@@ -73,21 +73,35 @@
   var token = null;
   var waiting = [];
 
+  // Two kinds of token: a Google sign-in token (lasts ~1 hour, this tab only) and the catalog's
+  // own "remember me" pass starting with "s1." (lasts 30 days, saved on this device).
+  var SESSION_KEY = 'uac:session';
+  function payload(t) {
+    try {
+      var p = t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+      while (p.length % 4) p += '=';
+      return JSON.parse(atob(p));
+    } catch (e) { return {}; }
+  }
   function tokenExpiry(t) {
-    try {
-      var p = t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
-      return JSON.parse(atob(p)).exp * 1000;
-    } catch (e) { return 0; }
+    var p = payload(t);
+    return t.indexOf('s1.') === 0 ? Number(p.x) || 0 : (p.exp || 0) * 1000;
   }
-  function tokenEmail(t) {
-    try {
-      var p = t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
-      return JSON.parse(atob(p)).email || '';
-    } catch (e) { return ''; }
-  }
-  function validToken(t) { return t && tokenExpiry(t) - Date.now() > 2 * 60 * 1000; }
+  function tokenEmail(t) { var p = payload(t); return p.e || p.email || ''; }
+  function validToken(t) { return !!t && tokenExpiry(t) - Date.now() > 2 * 60 * 1000; }
 
-  try { var saved = sessionStorage.getItem(TOKEN_KEY); if (validToken(saved)) token = saved; } catch (e) {}
+  try {
+    var savedSession = localStorage.getItem(SESSION_KEY);
+    var savedToken = sessionStorage.getItem(TOKEN_KEY);
+    if (validToken(savedSession)) token = savedSession;
+    else if (validToken(savedToken)) token = savedToken;
+  } catch (e) {}
+
+  function rememberSession(s) {
+    if (!s || s.indexOf('s1.') !== 0) return;
+    token = s;
+    try { localStorage.setItem(SESSION_KEY, s); sessionStorage.removeItem(TOKEN_KEY); } catch (e) {}
+  }
 
   function getToken() {
     if (validToken(token)) return Promise.resolve(token);
@@ -105,7 +119,7 @@
 
   function signOut(message) {
     token = null;
-    try { sessionStorage.removeItem(TOKEN_KEY); } catch (e) {}
+    try { sessionStorage.removeItem(TOKEN_KEY); localStorage.removeItem(SESSION_KEY); } catch (e) {}
     if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect();
     showGate(message);
   }
@@ -182,7 +196,7 @@
         body: JSON.stringify({ fn: fn, args: args, token: t })
       }).then(function (r) { return r.json(); });
     }).then(function (data) {
-      if (data.ok) return data.result;
+      if (data.ok) { rememberSession(data.session); return data.result; }
       if (data.error === 'auth') {
         if (authFailures >= 2) throw new Error('Sign-in was rejected by the catalog server (check that CLIENT_ID matches in Code.gs and catalog-bridge.js).');
         signOut('Please sign in again.');
