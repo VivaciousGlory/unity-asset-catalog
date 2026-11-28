@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unity Asset Catalog</title>
+<script src="catalog-bridge.js"></script>
+<style>
+:root{
+  --bg:#f6f6f4;--surface:#ffffff;--surface-2:#efefec;--text:#1d1d1b;--muted:#6b6b66;--line:#e2e2dd;
+  --accent:#3b5bdb;--accent-soft:#e7ecfd;--hit:#fff1b8;--shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+  --urp:#2b8a3e;--hdrp:#9c36b5;--birp:#495057;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141413;--surface:#1d1d1b;--surface-2:#262624;--text:#ececea;--muted:#9a9a94;--line:#31312e;
+  --accent:#8ea2ff;--accent-soft:#252c47;--hit:#5a4b12;--shadow:0 1px 2px rgba(0,0,0,.4);
+  --urp:#69db7c;--hdrp:#e599f7;--birp:#ced4da;}}
+:root[data-theme="dark"]{--bg:#141413;--surface:#1d1d1b;--surface-2:#262624;--text:#ececea;--muted:#9a9a94;--line:#31312e;
+  --accent:#8ea2ff;--accent-soft:#252c47;--hit:#5a4b12;--shadow:0 1px 2px rgba(0,0,0,.4);--urp:#69db7c;--hdrp:#e599f7;--birp:#ced4da;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1500px;margin:0 auto;padding:0 20px}
+.top{display:flex;gap:14px;align-items:center;padding:14px 0 10px}
+h1{font-size:17px;margin:0;white-space:nowrap;font-weight:650;letter-spacing:-.01em}
+.search{flex:1;position:relative}
+.search input{width:100%;font:inherit;font-size:15px;padding:10px 14px 10px 38px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);outline:none}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.search kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font:11px ui-monospace,monospace;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.meta{color:var(--muted);font-size:12.5px;white-space:nowrap}
+.bar{display:flex;gap:8px;align-items:center;padding:0 0 12px;flex-wrap:wrap}
+.chips{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 11px;font:inherit;font-size:12.5px;cursor:pointer}
+.chip span{color:var(--muted);margin-left:4px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip.on span{color:#ffffffcc}
+select,.btn{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:8px;padding:5px 8px;cursor:pointer}
+main{padding:16px 0 60px}
+.count{color:var(--muted);margin:0 0 12px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.thumb{aspect-ratio:16/9;background:var(--surface-2) center/cover no-repeat;position:relative}
+.thumb.none{display:grid;place-items:center;color:var(--muted);font-size:12px}
+.badge{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.62);color:#fff;font-size:11px;padding:2px 7px;border-radius:6px}
+.body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.name{font-weight:600;line-height:1.3}
+.sub{color:var(--muted);font-size:12px}
+.sum{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.why{font-size:11.5px;color:var(--text);background:var(--hit);border-radius:5px;padding:2px 6px;align-self:flex-start;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pipes{display:flex;gap:4px;margin-top:auto;padding-top:4px}
+.pipe{font-size:10.5px;font-weight:600;border:1px solid currentColor;border-radius:4px;padding:0 5px}
+.pipe.URP{color:var(--urp)}.pipe.HDRP{color:var(--hdrp)}.pipe.Built-in{color:var(--birp)}.pipe.Not{color:var(--muted);border-style:dashed}
+mark{background:var(--hit);color:inherit;border-radius:3px}
+.broken{font-size:11.5px;font-weight:600;color:#c92a2a;background:#fff0f0;border:1px solid #ffc9c9;border-radius:5px;padding:2px 6px;align-self:flex-start}
+/* detail */
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:20}
+.shade.open{display:block}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--surface);z-index:21;overflow:auto;transform:translateX(100%);transition:transform .18s;border-left:1px solid var(--line)}
+.panel.open{transform:none}
+.panel .hero{width:100%;display:block;background:var(--surface-2);cursor:zoom-in}
+.pbody{padding:18px 22px 40px}
+.pbody h2{margin:0 0 4px;font-size:20px;letter-spacing:-.01em}
+.close{position:sticky;top:10px;float:right;margin:10px 10px 0 0;z-index:2;background:var(--surface);border:1px solid var(--line);border-radius:50%;width:32px;height:32px;cursor:pointer;color:var(--text);font-size:18px;line-height:1}
+.kv{display:grid;grid-template-columns:130px 1fr;gap:6px 12px;margin:14px 0;font-size:13px}
+.kv div:nth-child(odd){color:var(--muted)}
+.path{font:12px ui-monospace,SFMono-Regular,monospace;word-break:break-all}
+.copy{margin-left:6px;font-size:11px;padding:1px 7px}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:22px 0 8px;font-weight:600}
+.stats{display:flex;flex-wrap:wrap;gap:8px}
+.stat{background:var(--surface-2);border-radius:8px;padding:6px 10px;font-size:12.5px}.stat b{font-size:15px;margin-right:4px}
+.names{display:flex;flex-wrap:wrap;gap:5px}
+.names button{font:12px ui-monospace,monospace;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:6px;padding:2px 7px;cursor:pointer}
+.names button:hover{border-color:var(--accent)}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.rel .card .body{padding:7px 9px}.rel .name{font-size:12.5px}
+.files{font-size:12.5px;margin:0;padding-left:18px}
+a{color:var(--accent)}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:30;display:none;place-items:center;cursor:zoom-out}
+.zoom.open{display:grid}.zoom img{max-width:96vw;max-height:94vh}
+.empty{padding:60px 0;text-align:center;color:var(--muted)}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);width:min(520px,calc(100vw - 32px));padding:20px 22px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+@media (max-width:700px){.wrap{padding:0 16px}.top{flex-wrap:wrap}.meta{display:none}.kv{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <h1>Unity Asset Catalog</h1>
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search names, prefabs, models, keywords… e.g. barrel, zombie, rain, police car" autocomplete="off">
+      <kbd>/</kbd>
+    </div>
+    <div class="meta" id="meta"></div>
+    <button class="btn" id="drivebtn" title="Where the hard drive's Unity Packages folder is on this computer">Drive location</button>
+    <button class="btn" id="theme" title="Toggle theme">◐</button>
+  </div>
+  <div class="bar">
+    <div class="chips" id="cats"></div>
+    <select id="group"><option value="">All folders</option><option>Themed</option><option>New For Backup</option><option>Custom Made</option></select>
+    <select id="pipe"><option value="">Any pipeline</option><option>Built-in</option><option>URP</option><option>HDRP</option></select>
+    <select id="sort"><option value="rel">Best match</option><option value="name">Name A–Z</option><option value="size">Largest</option><option value="new">Newest</option><option value="prefabs">Most prefabs</option></select>
+    <label class="sub" style="display:flex;gap:4px;align-items:center;font-size:12.5px"><input type="checkbox" id="brokenOnly"> Broken only</label>
+  </div>
+</div></header>
+<main class="wrap">
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</main>
+<div class="shade" id="shade"></div>
+<aside class="panel" id="panel" aria-hidden="true"></aside>
+<div class="zoom" id="zoom"><img alt=""></div>
+<dialog id="drivedlg">
+  <form method="dialog">
+    <h3 style="margin-top:0">Drive location on this computer</h3>
+    <p class="sub">Where is the hard drive's <b>Unity Packages</b> folder on this laptop? It's saved for this browser only, so each laptop keeps its own.</p>
+    <input id="driveinp" spellcheck="false" style="width:100%;font:13px ui-monospace,monospace;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--text)">
+    <div class="names" style="margin:10px 0 4px">
+      <button type="button" data-ex="/Volumes/Hard Drive/Unity Packages">Mac</button>
+      <button type="button" data-ex="E:\Unity Packages">Windows E:</button>
+      <button type="button" data-ex="D:\Unity Packages">Windows D:</button>
+      <button type="button" data-ex="F:\Unity Packages">Windows F:</button>
+    </div>
+    <p class="sub" style="font-size:12px">On Windows, open File Explorer → This PC to see which letter the drive has.</p>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px">
+      <button class="btn" type="button" id="drivereset">Reset</button>
+      <button class="btn" value="cancel">Cancel</button>
+      <button class="btn" value="ok" style="background:var(--accent);border-color:var(--accent);color:#fff">Save</button>
+    </div>
+  </form>
+</dialog>
+<script>
+// Two ways to run: opened as a local file (reads data.js + thumbs/ next to it), or served by the
+// Google Apps Script web app (asks the script for the data and screenshots stored in Google Drive).
+const GAS = !!(window.google && google.script && google.script.run);
+function loadingMsg(html) { document.getElementById("count").innerHTML = html; }
+function startCatalog() {
+  if (GAS) {
+    loadingMsg("Loading catalog from Google Drive…");
+    google.script.run
+      .withSuccessHandler(txt => {
+        try {
+          const m = txt.match(/window\.CATALOG_META=(.*?);\n/);
+          window.CATALOG_META = m ? JSON.parse(m[1]) : {};
+          const i = txt.indexOf("window.CATALOG=");
+          window.CATALOG = JSON.parse(txt.slice(i + 15).trim().replace(/;$/, ""));
+          boot();
+        } catch (err) { loadingMsg("Could not read the catalog data: " + err.message); }
+      })
+      .withFailureHandler(err => loadingMsg("Can't open the catalog: " + (err && err.message || err) +
+        "<br>Make sure this Google account has been given access to the shared catalog folder."))
+      .getCatalog();
+  } else {
+    const s = document.createElement("script");
+    s.src = "data.js";
+    s.onload = boot;
+    s.onerror = () => loadingMsg("data.js is missing. Run build_catalog.py with the drive connected.");
+    document.head.appendChild(s);
+  }
+}
+document.addEventListener("DOMContentLoaded", startCatalog);
+
+function boot() {
+const D = window.CATALOG || [], META = window.CATALOG_META || {};
+const $ = s => document.querySelector(s);
+// Screenshots: local files directly, or fetched from Drive in small batches as cards scroll into view.
+const thumbCache = new Map();
+const thumbName = e => e.thumb ? e.thumb.split("/").pop() : "";
+function thumbAttrs(e) {
+  if (!e.thumb) return "";
+  if (!GAS) return `style="background-image:url('${esc(e.thumb)}')"`;
+  const url = thumbCache.get(thumbName(e));
+  return url ? `style="background-image:url('${url}')"` : `data-thumb="${esc(thumbName(e))}"`;
+}
+let thumbQueue = new Set(), inFlight = 0, flushTimer;
+const io = GAS ? new IntersectionObserver(entries => {
+  for (const en of entries) if (en.isIntersecting) { io.unobserve(en.target); thumbQueue.add(en.target.dataset.thumb); }
+  clearTimeout(flushTimer); flushTimer = setTimeout(flushThumbs, 40);
+}, { rootMargin: "300px" }) : null;
+function applyThumb(name, url) {
+  document.querySelectorAll(`[data-thumb="${CSS.escape(name)}"]`).forEach(el => {
+    if (el.tagName === "IMG") el.src = url; else el.style.backgroundImage = `url('${url}')`;
+    el.removeAttribute("data-thumb");
+  });
+}
+function flushThumbs() {
+  while (thumbQueue.size && inFlight < 3) {
+    const batch = [...thumbQueue].slice(0, 8); batch.forEach(n => thumbQueue.delete(n));
+    const need = batch.filter(n => !thumbCache.has(n));
+    batch.filter(n => thumbCache.has(n)).forEach(n => applyThumb(n, thumbCache.get(n)));
+    if (!need.length) continue;
+    inFlight++;
+    google.script.run
+      .withSuccessHandler(map => { inFlight--; for (const n in map) { thumbCache.set(n, map[n]); applyThumb(n, map[n]); } flushThumbs(); })
+      .withFailureHandler(() => { inFlight--; flushThumbs(); })
+      .getThumbs(need);
+  }
+}
+function watchThumbs(root) { if (io) (root || document).querySelectorAll("[data-thumb]").forEach(el => io.observe(el)); }
+function copyText(t) {
+  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t).catch(() => fallbackCopy(t));
+  fallbackCopy(t);
+}
+function fallbackCopy(t) { const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand("copy"); } catch (e) {} a.remove(); }
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const store = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
+const fmtGB = b => (b/1073741824).toFixed(0) + " GB";
+const words = s => (s||"").toLowerCase().replace(/([a-z])([A-Z])/g,"$1 $2").split(/[^a-z0-9]+/).filter(w => w.length > 1);
+
+// Precompute searchable fields
+for (const e of D) {
+  e._name = e.name.toLowerCase();
+  e._cat = (e.cat + " " + (e.sub||"") + " " + e.group).toLowerCase();
+  e._names = [...(e.prefabs||[]), ...(e.models||[]), ...(e.scenes||[]), ...(e.audioN||[])];
+  e._namesL = e._names.map(n => n.toLowerCase().replace(/[_\-]/g," "));
+  e._kw = (e.kw||[]).join(" ") + " " + (e.top||[]).join(" ").toLowerCase();
+  e._files = e.files.map(f => f.n.toLowerCase()).join(" ");
+  e._set = new Set([...words(e.name), ...(e.kw||[]).slice(0,30), ...words(e.sub)]);
+}
+$("#meta").textContent = `${D.length} assets · ${fmtGB(META.bytes||0)} · updated ${META.built||"?"}`;
+
+const state = { q: store.get("q")||"", cat: "", group: "", pipe: "", sort: "rel" };
+$("#q").value = state.q;
+
+function score(e, terms) {
+  if (!terms.length) return { s: 1 };
+  let s = 0, why = "";
+  for (const t of terms) {
+    let ts = 0;
+    if (e._name.includes(t)) ts = e._name.split(/\W+/).includes(t) ? 12 : 9;
+    else if (e._cat.includes(t)) ts = 5;
+    else if (e._files.includes(t)) ts = 4;
+    else {
+      const i = e._namesL.findIndex(n => n.includes(t));
+      if (i >= 0) { ts = 3; if (!why) why = e._names[i]; }
+      else if (e._kw.includes(t)) { ts = 2; if (!why) why = "keyword: " + t; }
+    }
+    if (!ts) return null;           // every term must match somewhere
+    s += ts;
+  }
+  return { s, why };
+}
+
+function filtered() {
+  const terms = words(state.q);
+  const out = [];
+  for (const e of D) {
+    if (state.cat && e.cat !== state.cat) continue;
+    if (state.group && e.group !== state.group) continue;
+    if (state.pipe && !(e.pipes||[]).some(p => p.startsWith(state.pipe))) continue;
+    if (state.broken && !e.broken) continue;
+    const r = score(e, terms); if (!r) continue;
+    out.push({ e, ...r });
+  }
+  const k = state.sort;
+  out.sort((a,b) => k==="name" ? a.e.name.localeCompare(b.e.name)
+    : k==="size" ? b.e.size-a.e.size : k==="new" ? (b.e.date||"").localeCompare(a.e.date||"")
+    : k==="prefabs" ? ((b.e.counts||{}).prefabs||0)-((a.e.counts||{}).prefabs||0)
+    : (b.s-a.s) || a.e.name.localeCompare(b.e.name));
+  return out;
+}
+
+function hl(text, terms) {
+  let h = esc(text);
+  for (const t of terms) if (t.length > 1) h = h.replace(new RegExp("(" + t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")","ig"), "<mark>$1</mark>");
+  return h;
+}
+
+function card(e, why, terms) {
+  const th = e.thumb ? `<div class="thumb" ${thumbAttrs(e)}>` : `<div class="thumb none">No screenshot`;
+  const pipes = (e.pipes||[]).map(p => `<span class="pipe ${esc(p)}">${esc(p)}</span>`).join("");
+  return `<div class="card" data-id="${e.id}">${th}<span class="badge">${esc(e.cat)}</span></div>
+    <div class="body"><div class="name">${hl(e.name, terms||[])}</div>
+    <div class="sub">${e.ver ? "v" + esc(e.ver) + " · " : ""}${esc(e.sizeH)}${e.group!=="Themed" ? " · " + esc(e.group) : ""}</div>
+    ${e.broken ? `<div class="broken">⚠ Broken backup: re-download</div>` : ""}
+    ${why ? `<div class="why">contains: ${esc(why)}</div>` : ""}
+    <div class="sum">${esc(e.summary||"")}</div><div class="pipes">${pipes}</div></div></div>`;
+}
+
+let LIMIT = 120;
+function render() {
+  store.set("q", state.q);
+  const terms = words(state.q), res = filtered();
+  $("#count").textContent = `${res.length} of ${D.length} assets` + (state.q ? ` match “${state.q}”` : "");
+  $("#grid").innerHTML = res.length ? res.slice(0, LIMIT).map(r => card(r.e, r.why, terms)).join("")
+    + (res.length > LIMIT ? `<div class="empty" style="grid-column:1/-1"><button class="btn" id="more">Show ${Math.min(240, res.length-LIMIT)} more</button></div>` : "")
+    : `<div class="empty" style="grid-column:1/-1">Nothing found. Try a broader word, or clear the filters.</div>`;
+  const m = $("#more"); if (m) m.onclick = () => { LIMIT += 240; render(); };
+  watchThumbs($("#grid"));
+  // category chips with live counts (ignoring the category filter itself)
+  const cnt = {}; const save = state.cat; state.cat = "";
+  for (const r of filtered()) cnt[r.e.cat] = (cnt[r.e.cat]||0) + 1;
+  state.cat = save;
+  const cats = Object.keys(cnt).sort((a,b) => cnt[b]-cnt[a]);
+  $("#cats").innerHTML = `<button class="chip ${!state.cat?"on":""}" data-cat="">All</button>` +
+    cats.map(c => `<button class="chip ${state.cat===c?"on":""}" data-cat="${esc(c)}">${esc(c)}<span>${cnt[c]}</span></button>`).join("");
+}
+
+function related(e) {
+  const out = [];
+  for (const o of D) {
+    if (o === e) continue;
+    let inter = 0; for (const w of o._set) if (e._set.has(w)) inter++;
+    let s = inter / Math.sqrt((o._set.size||1) * (e._set.size||1));
+    if (o.cat === e.cat) s += .12; if (o.sub && o.sub === e.sub) s += .1;
+    if (s > .15) out.push([s, o]);
+  }
+  return out.sort((a,b) => b[0]-a[0]).slice(0, 12).map(x => x[1]);
+}
+
+// Drive location: each laptop can say where "Unity Packages" lives (Mac path or Windows drive letter).
+const DEFAULT_ROOT = META.root || "/Volumes/Hard Drive/Unity Packages";
+function driveRoot() { return store.get("driveRoot") || DEFAULT_ROOT; }
+function drivePath(rel) {
+  const root = driveRoot().replace(/[\\/]+$/, "");
+  const win = /^[A-Za-z]:/.test(root) || root.includes("\\");
+  return win ? root + "\\" + rel.replace(/\//g, "\\") : root + "/" + rel.replace(/\\/g, "/");
+}
+function showDrive() { const r = driveRoot(); $("#drivebtn").textContent = "Drive: " + (r.length > 26 ? "…" + r.slice(-24) : r); }
+$("#drivebtn").onclick = () => { $("#driveinp").value = driveRoot(); $("#drivedlg").showModal(); $("#driveinp").focus(); };
+$("#drivedlg").addEventListener("click", ev => {
+  if (ev.target.dataset.ex) $("#driveinp").value = ev.target.dataset.ex;
+  if (ev.target.id === "drivereset") $("#driveinp").value = DEFAULT_ROOT;
+});
+$("#drivedlg").addEventListener("close", () => {
+  if ($("#drivedlg").returnValue !== "ok") return;
+  const v = $("#driveinp").value.trim();
+  if (!v || v === DEFAULT_ROOT) { try { localStorage.removeItem("driveRoot"); } catch (e) {} } else store.set("driveRoot", v);
+  showDrive();
+  if ($("#panel").classList.contains("open") && location.hash.length > 1) open(+location.hash.slice(1));
+});
+showDrive();
+
+function open(id) {
+  const e = D[id]; if (!e) return;
+  const c = e.counts || {};
+  const order = [["prefabs","Prefabs"],["models","3D models"],["scenes","Scenes"],["scripts","Scripts"],["animations","Animations"],["audio","Audio"],["textures","Textures"],["materials","Materials"],["shaders","Shaders"],["vfx","VFX graphs"],["docs","Docs"]];
+  const nameBlock = (title, arr) => arr && arr.length ? `<h3>${title}</h3><div class="names">${arr.map(n => `<button data-q="${esc(n)}">${esc(n)}</button>`).join("")}</div>` : "";
+  const rel = related(e);
+  $("#panel").innerHTML = `<button class="close" id="x" aria-label="Close">×</button>
+    ${!e.thumb ? "" : !GAS ? `<img class="hero" src="${esc(e.thumb)}" alt="">`
+      : thumbCache.has(thumbName(e)) ? `<img class="hero" src="${thumbCache.get(thumbName(e))}" alt="">`
+      : `<img class="hero" data-thumb="${esc(thumbName(e))}" alt="" style="min-height:200px">`}
+    <div class="pbody">
+      <h2>${esc(e.name)}</h2>
+      <div class="sub">${esc(e.cat)}${e.sub ? " › " + esc(e.sub) : ""}${e.guessed ? " (guessed from name)" : ""} · ${esc(e.group)}</div>
+      <p>${esc(e.summary||"")}</p>
+      <div class="stats">${order.filter(([k]) => c[k]).map(([k,l]) => `<div class="stat"><b>${c[k]}</b>${l}</div>`).join("") || ""}</div>
+      <div class="kv">
+        <div>Version</div><div>${esc(e.ver||"—")}</div>
+        <div>Size</div><div>${esc(e.sizeH)}</div>
+        <div>Pipeline</div><div>${(e.pipes||[]).map(p => `<span class="pipe ${esc(p)}">${esc(p)}</span>`).join(" ") || "—"}</div>
+        <div>Installs to</div><div class="path">${(e.top||[]).map(t => "Assets/" + esc(t)).join("<br>") || "—"}</div>
+        <div>On the drive</div><div class="path">${esc(drivePath(e.folder))} <button class="btn copy" data-copy="${esc(drivePath(e.folder))}">Copy</button></div>
+        <div>Asset Store</div><div><a href="https://assetstore.unity.com/search?q=${encodeURIComponent(e.name.replace(/\bv?\d+(\.\d+)+.*/,""))}" target="_blank" rel="noopener">Search for it ↗</a></div>
+      </div>
+      <h3>Package files</h3>
+      <ul class="files">${e.files.map(f => `<li><span class="path">${esc(f.n)}</span> · ${(f.s/1048576).toFixed(1)} MB · ${esc(f.d)} <button class="btn copy" data-copy="${esc(drivePath(f.p))}" title="${esc(drivePath(f.p))}">Copy path</button></li>`).join("") || "<li>Unity project folder</li>"}</ul>
+      ${nameBlock("Prefabs inside", e.prefabs)}${nameBlock("3D models inside", e.models)}${nameBlock("Scenes", e.scenes)}${nameBlock("Audio clips", e.audioN)}
+      ${e.kw && e.kw.length ? `<h3>Keywords</h3><div class="names">${e.kw.slice(0,40).map(n => `<button data-q="${esc(n)}">${esc(n)}</button>`).join("")}</div>` : ""}
+      ${rel.length ? `<h3>Related assets</h3><div class="rel">${rel.map(o => card(o)).join("")}</div>` : ""}
+    </div>`;
+  $("#panel").classList.add("open"); $("#shade").classList.add("open"); $("#panel").scrollTop = 0;
+  watchThumbs($("#panel"));
+  $("#panel").setAttribute("aria-hidden","false");
+  history.replaceState(null, "", "#" + id);
+}
+function close() { $("#panel").classList.remove("open"); $("#shade").classList.remove("open"); $("#panel").setAttribute("aria-hidden","true"); history.replaceState(null, "", location.pathname); }
+
+document.addEventListener("click", ev => {
+  const t = ev.target;
+  const cardEl = t.closest(".card"); if (cardEl) { open(+cardEl.dataset.id); return; }
+  if (t.closest("#cats .chip")) { state.cat = t.closest(".chip").dataset.cat; LIMIT = 120; render(); return; }
+  if (t.id === "x" || t.id === "shade") { close(); return; }
+  if (t.dataset.q) { state.q = t.dataset.q; $("#q").value = state.q; close(); LIMIT = 120; render(); return; }
+  if (t.dataset.copy) { copyText(t.dataset.copy); t.textContent = "Copied"; setTimeout(() => t.textContent = "Copy", 1200); return; }
+  if (t.classList.contains("hero")) { $("#zoom img").src = t.src; $("#zoom").classList.add("open"); return; }
+  if (t.closest("#zoom")) $("#zoom").classList.remove("open");
+});
+let deb; $("#q").addEventListener("input", e => { clearTimeout(deb); deb = setTimeout(() => { state.q = e.target.value; LIMIT = 120; render(); }, 120); });
+for (const id of ["group","pipe","sort"]) $("#" + id).addEventListener("change", e => { state[id] = e.target.value; LIMIT = 120; render(); });
+$("#brokenOnly").addEventListener("change", e => { state.broken = e.target.checked; LIMIT = 120; render(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); $("#q").select(); }
+  if (e.key === "Escape") { if ($("#zoom").classList.contains("open")) $("#zoom").classList.remove("open"); else close(); }
+});
+$("#theme").onclick = () => { const cur = document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const nx = cur === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = nx; store.set("theme", nx); };
+if (store.get("theme")) document.documentElement.dataset.theme = store.get("theme");
+render();
+if (location.hash.length > 1) open(+location.hash.slice(1));
+} // end boot()
+</script>
+</body>
+</html>
