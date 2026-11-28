@@ -39,6 +39,9 @@ main{padding:16px 0 60px}
 .count{color:var(--muted);margin:0 0 12px;font-size:13px}
 .pickbar{display:flex;gap:8px;align-items:center;background:var(--accent-soft);border:1px solid var(--accent);border-radius:12px;padding:10px 12px;margin:0 0 12px}
 .pickbar>div{flex:1;min-width:0}.pickbar[hidden]{display:none}
+.pickbar.off{background:var(--surface);border-color:var(--line);padding:6px 10px}
+.pickbar .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;white-space:nowrap}
+@media (max-width:700px){.pickbar{flex-wrap:wrap}.pickbar>div{flex-basis:100%}}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .12s,border-color .12s}
 .card:hover{transform:translateY(-2px);border-color:var(--accent)}
@@ -277,10 +280,16 @@ const PICK = (URLP.get("pick") || "").split(/[^0-9]+/).filter(Boolean).map(Numbe
 const PICK_WHY = (URLP.get("why") || "").slice(0, 300);
 const state = { q: PICK.length ? "" : (store.get("q")||""), cat: "", group: "", pipe: "", sort: "rel", pick: PICK.length ? PICK : null };
 $("#q").value = state.q;
+const PICK_QS = location.search; // kept so "Back to AI picks" can return after a reset
 function clearPick() {
   state.pick = null;
   history.replaceState(null, "", location.pathname + location.hash);
   LIMIT = 120; render();
+}
+function restorePick() {
+  state.pick = PICK.slice(); state.q = ""; $("#q").value = ""; state.cat = "";
+  history.replaceState(null, "", location.pathname + PICK_QS);
+  LIMIT = 120; render(); scrollTo(0, 0);
 }
 
 function score(e, terms) {
@@ -346,13 +355,17 @@ function render() {
   store.set("q", state.q);
   const terms = words(state.q), res = filtered();
   $("#count").textContent = `${res.length} of ${state.pick ? state.pick.length + " picked" : D.length} assets` + (state.q ? ` match “${state.q}”` : "");
-  $("#pickbar").hidden = !state.pick;
+  $("#pickbar").hidden = !PICK.length;
+  $("#pickbar").classList.toggle("off", !state.pick);
   if (state.pick) {
     $("#pickbar").innerHTML = `<div><b>🤖 Picked by AI · ${state.pick.length} asset${state.pick.length === 1 ? "" : "s"}</b>` +
       (PICK_WHY ? `<div class="sub">${esc(PICK_WHY)}</div>` : "") + `</div>` +
-      `<button class="btn" id="pickcopy">Copy link</button><button class="btn" id="pickall">Show all assets</button>`;
+      `<button class="btn" id="pickcopy">Copy link</button><button class="btn primary" id="pickall">↺ Reset · all assets</button>`;
     $("#pickall").onclick = clearPick;
     $("#pickcopy").onclick = ev => { copyText(location.href.split("#")[0]); ev.target.textContent = "Copied"; setTimeout(() => ev.target.textContent = "Copy link", 1200); };
+  } else if (PICK.length) {
+    $("#pickbar").innerHTML = `<div class="sub">Showing all assets</div><button class="btn primary" id="pickback">↩ Back to AI picks (${PICK.length})</button>`;
+    $("#pickback").onclick = restorePick;
   }
   $("#grid").innerHTML = res.length ? res.slice(0, LIMIT).map(r => card(r.e, r.why, terms)).join("")
     + (res.length > LIMIT ? `<div class="empty" style="grid-column:1/-1"><button class="btn" id="more">Show ${Math.min(240, res.length-LIMIT)} more</button></div>` : "")
