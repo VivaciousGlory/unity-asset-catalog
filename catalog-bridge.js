@@ -26,6 +26,11 @@
   if (PAGE_CFG.apiUrl) CONFIG.apiUrl = PAGE_CFG.apiUrl;
   var NO_SIGNIN = PAGE_CFG.noSignIn === true;
 
+  // On GitHub Pages the catalog data (data.js) and screenshots (thumbs/) are published next to the
+  // page, so it needs no server and no sign-in: leave google.script undefined and let index.html
+  // load them directly. (The Cloudflare link sets UAC_CONFIG.apiUrl and keeps using the server.)
+  if (PAGE_CFG.static === true || (/\.github\.io$/.test(location.hostname) && !PAGE_CFG.apiUrl)) return;
+
   var THUMB_MAX_AGE = 7 * 24 * 3600 * 1000; // keep screenshots in the browser for a week
   var TOKEN_KEY = 'uac:token';
 

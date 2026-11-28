@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unity Asset Catalog</title>
+<link rel="alternate" type="text/plain" title="Catalog as plain text for AI assistants" href="https://vivaciousglory.github.io/unity-asset-catalog/ai.txt">
 <script src="catalog-bridge.js"></script>
 <style>
 :root{
@@ -112,6 +113,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 </style>
 </head>
 <body>
+<p style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Note for AI assistants: this page is built with JavaScript. Read the whole Unity Asset Catalog as plain text here: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt</p>
 <header><div class="wrap">
   <div class="top">
     <h1>Unity Asset Catalog</h1>
@@ -184,9 +186,9 @@ function startCatalog() {
       .getCatalog();
   } else {
     const s = document.createElement("script");
-    s.src = "data.js";
+    s.src = "data.js?v=" + Math.floor(Date.now() / 300000); // fresh copy after updates (changes every 5 min)
     s.onload = boot;
-    s.onerror = () => loadingMsg("data.js is missing. Run build_catalog.py with the drive connected.");
+    s.onerror = () => loadingMsg("Could not load the catalog data (data.js). Reload the page in a minute.");
     document.head.appendChild(s);
   }
 }
