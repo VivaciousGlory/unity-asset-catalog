@@ -63,7 +63,7 @@ mark{background:var(--hit);color:inherit;border-radius:3px}
 /* detail */
 .shade{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:20}
 .shade.open{display:block}
-.panel{position:fixed;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--surface);z-index:21;overflow:auto;transform:translateX(100%);transition:transform .18s;border-left:1px solid var(--line)}
+.panel{position:fixed;top:0;right:0;bottom:0;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;width:min(760px,100%);background:var(--surface);z-index:21;overflow:auto;transform:translateX(100%);transition:transform .18s;border-left:1px solid var(--line)}
 .panel.open{transform:none}
 .panel .hero{width:100%;display:block;background:var(--surface-2);cursor:zoom-in}
 .pbody{padding:18px 22px 40px}
@@ -104,8 +104,10 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
   .chip{flex:none;padding:6px 12px;scroll-snap-align:start}
   .bar select{width:100%;min-width:0;font-size:16px;padding:6px 4px;text-overflow:ellipsis}
   .bar label{grid-column:1/-1}
-  /* Filters slide away while scrolling down, come back when scrolling up */
-  header.collapsed .bar{display:none}
+  /* The top bar slides away while swiping down the list and back on swipe up.
+     transform only moves it visually, so the page never jumps mid-scroll. */
+  header{transition:transform .25s ease;will-change:transform}
+  header.hidehdr{transform:translateY(-100%)}
   main{padding-top:10px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .body{padding:8px 10px 10px}
@@ -193,30 +195,28 @@ function startCatalog() {
 }
 document.addEventListener("DOMContentLoaded", startCatalog);
 
-// Phones: hide the filter rows while scrolling down the list, show them again on scroll up.
+// Phones: slide the top bar away while swiping down the list, bring it back on swipe up.
+// Only the bar's position changes (CSS transform), never the page layout, so scrolling stays smooth.
 (function () {
-  let lastY = 0;
-  function setCollapsed(h, on) {
-    if (on === h.classList.contains("collapsed")) return;
-    if (on) {
-      // Keep the page from jumping: leave the same space below the header that the filters used.
-      const before = h.offsetHeight;
-      h.classList.add("collapsed");
-      h.style.marginBottom = (before - h.offsetHeight) + "px";
-    } else {
-      h.classList.remove("collapsed");
-      h.style.marginBottom = "";
-    }
-  }
-  addEventListener("scroll", () => {
-    const h = document.querySelector("header"), y = scrollY;
+  let lastY = scrollY, travel = 0, queued = false;
+  function update() {
+    queued = false;
+    const h = document.querySelector("header");
     if (!h) return;
-    if (innerWidth > 700 || y < 80 || h.contains(document.activeElement)) setCollapsed(h, false);
-    else if (y > lastY + 6) setCollapsed(h, true);
-    else if (y < lastY - 6) setCollapsed(h, false);
-    lastY = y;
-  }, { passive: true });
-  addEventListener("resize", () => { const h = document.querySelector("header"); if (h && innerWidth > 700) setCollapsed(h, false); });
+    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    if (innerWidth > 700 || y < 120 || h.contains(document.activeElement) || document.querySelector(".panel.open")) {
+      h.classList.remove("hidehdr"); travel = 0; lastY = y; return;
+    }
+    if (y < 0 || y > max) { lastY = y; return; }   // iPhone bounce at the top/bottom: ignore
+    const d = y - lastY; lastY = y;
+    if (d === 0) return;
+    if ((d > 0) !== (travel > 0)) travel = 0;       // direction changed: start counting again
+    travel += d;
+    if (travel > 40) h.classList.add("hidehdr");     // swiped down the list by 40px
+    else if (travel < -40) h.classList.remove("hidehdr"); // swiped back up by 40px
+  }
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener("resize", update);
 })();
 
 function boot() {
