@@ -81,7 +81,28 @@ a{color:var(--accent)}
 .empty{padding:60px 0;text-align:center;color:var(--muted)}
 dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);width:min(520px,calc(100vw - 32px));padding:20px 22px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
 dialog::backdrop{background:rgba(0,0,0,.45)}
-@media (max-width:700px){.wrap{padding:0 16px}.top{flex-wrap:wrap}.meta{display:none}.kv{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}
+@media (max-width:700px){.wrap{padding:0 16px}.top{flex-wrap:wrap}.meta{display:none}.kv{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+  /* Phone header: title + buttons, then full-width search, then one swipeable row of categories, then the dropdowns */
+  .wrap{padding:0 12px}
+  .top{gap:8px;padding:10px 0 8px}
+  h1{flex:1;min-width:0;font-size:16px;overflow:hidden;text-overflow:ellipsis}
+  #drivebtn{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #theme{flex:none}
+  .search{order:3;flex:1 1 100%}
+  .search input{font-size:16px;padding:9px 12px 9px 36px} /* 16px stops iPhone zooming in on tap */
+  .search kbd{display:none}
+  .bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 0 10px;transition:margin .2s,opacity .2s}
+  .chips{grid-column:1/-1;flex-wrap:nowrap;overflow-x:auto;margin:0 -12px;padding:0 12px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;padding:6px 12px;scroll-snap-align:start}
+  .bar select{width:100%;min-width:0;font-size:16px;padding:6px 4px;text-overflow:ellipsis}
+  .bar label{grid-column:1/-1}
+  /* Filters slide away while scrolling down, come back when scrolling up */
+  header.collapsed .bar{display:none}
+  main{padding-top:10px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .body{padding:8px 10px 10px}
+}
 </style>
 </head>
 <body>
@@ -161,6 +182,32 @@ function startCatalog() {
   }
 }
 document.addEventListener("DOMContentLoaded", startCatalog);
+
+// Phones: hide the filter rows while scrolling down the list, show them again on scroll up.
+(function () {
+  let lastY = 0;
+  function setCollapsed(h, on) {
+    if (on === h.classList.contains("collapsed")) return;
+    if (on) {
+      // Keep the page from jumping: leave the same space below the header that the filters used.
+      const before = h.offsetHeight;
+      h.classList.add("collapsed");
+      h.style.marginBottom = (before - h.offsetHeight) + "px";
+    } else {
+      h.classList.remove("collapsed");
+      h.style.marginBottom = "";
+    }
+  }
+  addEventListener("scroll", () => {
+    const h = document.querySelector("header"), y = scrollY;
+    if (!h) return;
+    if (innerWidth > 700 || y < 80 || h.contains(document.activeElement)) setCollapsed(h, false);
+    else if (y > lastY + 6) setCollapsed(h, true);
+    else if (y < lastY - 6) setCollapsed(h, false);
+    lastY = y;
+  }, { passive: true });
+  addEventListener("resize", () => { const h = document.querySelector("header"); if (h && innerWidth > 700) setCollapsed(h, false); });
+})();
 
 function boot() {
 const D = window.CATALOG || [], META = window.CATALOG_META || {};
