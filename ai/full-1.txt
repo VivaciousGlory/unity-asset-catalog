@@ -1,0 +1,426 @@
+# Unity Asset Catalog: full details, page 1 of 43
+Assets #0 to #24 (1070 assets in total).
+
+## #0 animal friends forest animals
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.4 | Size: 20.7 MB | Date: 2021-05-05 | Render pipelines: Not marked
+Summary: 5 prefabs, 30 3D models, 5 scenes, 5 animations, 26 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Forest Animals
+Contains: 5 prefabs, 30 3D models, 5 scenes, 5 animations, 26 textures, 15 materials
+Installs to: Assets/Forest Animals
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/animal friends forest animals
+Package files: Animal Friends Forest Animals v1.4.unitypackage (20.7 MB, 2021-05-05)
+Prefabs (5): Fox, Rabbit, Deer, Bear, Moose
+3D models (30): Fox Idle, Bear Idle, Fox Movement, Bear, Deer Misc, Moose Misc, Fox Jump, Bear Misc, Bear Jump, Moose Movement In Place, Deer Movement In Place, Deer Idle, Deer Jump, Bear Movement In Place, Moose Idle, Bear Movement, Rabbit Misc, Rabbit Movement, Moose, Moose Movement, Rabbit, Rabbit Jump, Fox Movement In Place, Moose Jump, Fox Misc, Rabbit Movement In Place, Fox, Rabbit Idle, Deer Movement, Deer
+Scenes (5): Fox, Rabbit, Moose, Deer, Bear
+Keywords (15): forest, animals, moose, rabbit, bear, deer, fox, eye, shine, movement, idle, jump, all, place, green
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b4fdfb2ef4c51810.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=0#0
+Asset Store search: https://assetstore.unity.com/search?q=animal%20friends%20forest%20animals
+
+## #1 Animals Monster Cartoon Collection - Animated
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: - | Size: 10.2 MB | Date: 2021-05-04 | Render pipelines: Not marked
+Summary: 10 prefabs, 10 3D models, 11 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Animals Monster Cartoon Collection
+Contains: 10 prefabs, 10 3D models, 11 textures, 11 materials, 1 docs
+Installs to: Assets/Animals Monster Cartoon Collection
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Animals Monster Cartoon Collection - Animated
+Package files: Animals Monster Cartoon Collection - Animated.unitypackage (10.2 MB, 2021-05-04)
+Prefabs (8): Crocodile, Horse, Gayal 2, Wolf 2, Deer, Jaguar, Puma, Camel
+3D models (8): Deer, Horse, Puma, Wolf 3, Crocodile 2, Jaguar, Camel, Gayal 2
+Keywords (16): animals, monster, cartoon, wolf, crocodile, deer, horse, gayal, puma, camel, jaguar, head, body, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4488933c7721a182.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1#1
+Asset Store search: https://assetstore.unity.com/search?q=Animals%20Monster%20Cartoon%20Collection%20-%20Animated
+
+## #2 Cartoon Characters - Mega Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 10.8 MB | Date: 2024-06-05 | Render pipelines: Not marked
+Summary: 30 prefabs, 30 3D models, 1 scenes, 10 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Cartoon Characters Evolution Mega Pack
+Contains: 30 prefabs, 30 3D models, 1 scenes, 10 textures, 11 materials, 2 docs
+Installs to: Assets/Cartoon Characters Evolution Mega Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Cartoon Characters - Mega Pack
+Package files: Cartoon Characters - Mega Pack v1.0.unitypackage (10.8 MB, 2024-06-05)
+Prefabs (10): Pincerdeer 01, Blueberry_02, Crabik2 02, Cactus lvl1, Worm 02, Spiderbat_01, Bizun_3, Crabik 01, Owl_03, Armadil_02
+3D models (10): Crabik2 02, Bizun_2, Spiderbat_01, Blueberry_03, Pincerdeer 02, Armadil_02, Crabik 03, Owl_03, Worm 03, Cactus lvl3
+Scenes (1): Demo
+Keywords (20): cartoon, characters, evolution, mega, crabik, pincerdeer, bizun, spiderbat, blueberry, owl, armadil, worm, cactus, lvl, tex, www, unityassetcollection, com, background, kaktus
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ff88c9f767c4716b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=2#2
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Characters%20-%20Mega%20Pack
+
+## #3 Cartoon Cute Animals Low Poly-Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: - | Size: 22.9 MB | Date: 2021-05-04 | Render pipelines: Not marked
+Summary: 5 prefabs, 5 3D models, 1 scenes, 6 animations, 5 textures. Pipeline: Not marked. Installs to: Assets/3D Assets
+Contains: 5 prefabs, 5 3D models, 1 scenes, 6 animations, 5 textures
+Installs to: Assets/3D Assets, Assets/Prefabs, Assets/Scenes
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Cartoon Cute Animals Low Poly-Pack
+Package files: cartoon-cute-animals-low-poly-pack-01-ar-vr-games-movies.rar (22.9 MB, 2021-05-04)
+Prefabs (5): Cat_Anim, Elephant_Anim, Duck, HedgeHog_Anim, Zebra
+3D models (5): Cat_Anim, Elephant_Anim, Zebra, HedgeHog_Anim, Duck
+Scenes (1): SampleScene
+Keywords (7): anim, elephant, duck, zebra, hedge, hog, cat
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/89389d2d3ee0c3f8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=3#3
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Cute%20Animals%20Low%20Poly-Pack
+
+## #4 Doggy
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0.0 | Size: 16.6 MB | Date: 2023-05-24 | Render pipelines: Not marked
+Summary: 4 prefabs, 13 3D models, 1 scenes, 1 animations, 4 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Lil Pupinduy
+Contains: 4 prefabs, 13 3D models, 1 scenes, 1 animations, 4 textures, 3 materials
+Installs to: Assets/Lil Pupinduy
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Doggy
+Package files: Doggy v1.0.0.zip (16.6 MB, 2023-05-24)
+Prefabs (2): Doggy_V3, Studio
+3D models (13): Anim_Jump_In, Anim_Slide, Anim_Walk, Studio, Anim_Run, Anim_Lose, Anim_Landing, Anim_Dash, Anim_Fall, Anim_Hit, Anim_Battle_Idle, Anim_Idle, Doggy
+Scenes (1): SampleScene
+Keywords (20): doggy, lil, pupinduy, character, clips, anim, studio, idle, jump, controller, slide, walk, run, map, lose, landing, dash, fall, hit, battle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8a831ee08d6b4326.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=4#4
+Asset Store search: https://assetstore.unity.com/search?q=Doggy
+
+## #5 FANTASY LIZARDS PACK
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 2.0 | Size: 578.3 MB | Date: 2023-12-21 | Render pipelines: Not marked
+Summary: 10 prefabs, 195 3D models, 5 animations, 46 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/HEROIC FANTASY CREATURES FULL PACK VOL 1
+Contains: 10 prefabs, 195 3D models, 5 animations, 46 textures, 16 materials, 2 docs
+Installs to: Assets/HEROIC FANTASY CREATURES FULL PACK VOL 1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/FANTASY LIZARDS PACK
+Package files: FANTASY LIZARDS PACK v2.0.unitypackage (578.3 MB, 2023-12-21)
+Prefabs (10): Dragonide_Legacy, MountainDragon_Legacy, LizardWarrior_PBR, Hydra_Legacy, Wyvern_PBR, MountainDragon_PBR, LizardWarrior_Legacy, Wyvern_Legacy, Dragonide_PBR, Hydra_PBR
+3D models (60): Wyvern@GetHit1, Dragonide@RunUnarmed, Wyvern@FlyStationarySpreadFire, Hydra@Turn45Left3toxicSpitCombo, MountainDragon@FlyStationaryToLanding, Hydra@Turn45Right3toxicSpitCombo_RM, Wyvern@Fly, Hydra@Turn45LeftBite3HitCombo, Dragonide@DefenseBlockedWeapon, Dragonide@IdleUnarmed, Dragonide@3HitComboForwardWeapon_RM, MountainDragon@Turn90Left_RM, MountainDragon@FlyStationary, Wyvern@GlideToLanding, Wyvern@SpitFireball, MountainDragon@Falling, Dragonide@IdleDefenseWeapon, Dragonide@2HitComboForwardWeapon_RM, MountainDragon@Turn90Left, Dragonide@4HitComboUnarmed, Wyvern@FlyStationaryToLanding, Hydra@Bite6HitCombo, MountainDragon@StrafeLeft, Dragonide@2HitComboUnarmed, Dragonide@2HitComboForwardUnarmed, Wyvern@Death, Wyvern@Idle, MountainDragon@WalkTurnRight, MountainDragon@StrafeRight, MountainDragon@Glide, Dragonide@IdleWeapon, LizardWarrior@StrafeRightSpear, MountainDragon@WalkTurnLeft, Hydra@GetHitFront1, LizardWarrior@WalkSpear_RM, SK_Dragonide, Dragonide@StrafeRUnarmed_RM, Dragonide@RunUnarmed_RM, Dragonide@4HitComboForwardUnarmed, Wyvern@FlyStationarySpitFireball, Dragonide@4HitComboForwardWeapon, MountainDragon@FlyStationaryToFalling, MountainDragon@IdleBreathe, Dragonide@WalkWeapon_RM, Wyvern@Walk_RM, LizardWarrior@RunSpear_RM, Hydra@Bite3HitComboForward, LizardWarrior@2HitComboForwardSpear, MountainDragon@ClawsAttackLeftForward, Hydra@Turn45Right3toxicSpitCombo, MountainDragon@StrafeRight_RM, Hydra@Turn45LeftBite3HitCombo_RM, MountainDragon@WalkTurnLeft_RM, LizardWarrior@2HitComboSpear, MountainDragon@FlyStationarySpreadFire, MountainDragon@IdleLookAround, LizardWarrior@StrafeRightSpear_RM, Dragonide@WalkWeapon, Dragonide@DefenseBlockedUnarmed, MountainDragon@ClawsAttack2HitComboForward_RM
+Keywords (60): fantasy, heroic, creatures, lizards, dragonide, dragon, lizard, warrior, wyvern, hydra, moutain, mountain, hit, combo, spear, forward, turn, attack, left, right, weapon, get, walk, strafe, unarmed, fly, run, stationary, bite, idle, body, spit, glide, death, claws, warhammer, props, smoothness, fire, toxic, falling, spread, controller, pbr, landing, defense, special, front, around, roar, take, off, blocked, fireball, runarmed, breathe, look, backwards, spinning, tail
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d5013f1ee7b4f1bb.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=5#5
+Asset Store search: https://assetstore.unity.com/search?q=FANTASY%20LIZARDS%20PACK
+
+## #6 Frogs Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 1.0 GB | Date: 2023-06-09 | Render pipelines: Not marked
+Summary: 7 prefabs, 27 3D models, 1 scenes, 1 animations, 88 textures, 17 materials, 26 shaders. Pipeline: Not marked. Installs to: Assets/_Frogs
+Contains: 7 prefabs, 27 3D models, 1 scenes, 1 animations, 88 textures, 17 materials, 26 shaders
+Installs to: Assets/_Frogs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Frogs Pack
+Package files: Frogs pack v1.0.unitypackage (1060.4 MB, 2023-06-09)
+Prefabs (3): FROG1_1, FROG2_3, GameObject
+3D models (17): die3, lang, Idle, Photo2, jump1, FROGtest, damage_right, FROG1, run, spit, damage_front, rotate_right, rotate_left, look_right, damage_left, look_left, damage_back
+Scenes (1): Scene
+Keywords (60): frogs, seamless, cubemaps, ground, ase, standart, diff, frog, beach, photo, rock, soil, wet, layer, gloss, bump, terrain, clay, rough, sky, august, mud, gravel, lava, moss, details, damage, bed, sandstone, die, swamp, noise, sided, walls, inner, glow, sunshafts, stone, blocks, right, left, bunp, snow, dots, plants, vertex, jump, transparent, cutout, masked, ice, web, biomass, sunset, rotate, rockdetail, marble, simple, look, caustic
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d6001c042a83420c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=6#6
+Asset Store search: https://assetstore.unity.com/search?q=Frogs%20Pack
+
+## #7 Jurassic Park Vol 1
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 3.7 | Size: 108.3 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 30 prefabs, 23 3D models, 1 scenes, 16 scripts, 13 animations, 144 audio clips, 144 textures, 22 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Jurassic Pack
+Contains: 30 prefabs, 23 3D models, 1 scenes, 16 scripts, 13 animations, 144 audio clips, 144 textures, 22 materials, 2 shaders, 2 docs
+Installs to: Assets/Jurassic Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Jurassic Park Vol 1
+Package files: Jurassic Pack Vol I 3.7.unitypackage (108.3 MB, 2023-06-23)
+Prefabs (30): Dilophosaurus, ThinTree, DINOISLAND, Triceratops, Compsognathus, splashparticle, myWeapon, Dimetrodon, PalmB, Grass, Brachiosaurus, Velociraptor, Flowers, Stegosaurus, Spinosaurus, Parasaurolophus, ripplesparticle, PalmC, Fern, bloodparticle, BanyanTree, Waypoint (0), Ankylosaurus, PalmA, Oviraptor, Tyrannosaurus Rex, Player, Pteranodon, BananaPlant, Mimosa
+3D models (23): Dime, Comp, BananaPlant, Grass, Rap, ThinTree, Fern, Brach, Flowers, Tric, Steg, BanyanTree, Dilo, Rex, Ptera, PalmA, Anky, Spino, PalmC, Ovi, Mimosa, Para, PalmB
+Scenes (1): DinoIsland
+Audio clips (30): Kent3, Ovi3, Chew, Quet1, Brach3, Para4, Ptera2, Anky4, Dilo4, Sniff1, Spino1, Mosa2, Styra3, Arche3, Rex1, Smallsplash, Bigstep, Igua1, Dimo1, Slip, Rap5, Arge3, Oura1, Tric4, Comp3, Ammo2, Hit_head, Dime1, Troo3, Proto4
+Keywords (60): jurassic, creatures, dino, island, water, watercaustics, caustic, terrain, trees, details, rex, shared, ovi, dilo, rap, comp, brach, para, anky, dime, spino, tric, steg, oviraptor, ptera, meshs, stegosaurus, parasaurolophus, velociraptor, dimetrodon, pteranodon, compsognathus, ankylosaurus, dilophosaurus, brachiosaurus, triceratops, spinosaurus, tyrannosaurus, sky, manager, troo, palm, mosa, styra, arge, tree, grass, layer, proto, pachy, carn, bary, galli, kent, quet, arche, igua, dimo, oura, jpshaders
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6e312f679c30c1b0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=7#7
+Asset Store search: https://assetstore.unity.com/search?q=Jurassic%20Park%20Vol%201
+
+## #8 Little Dragons Tiger v3.2
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 3.2 | Size: 99.1 MB | Date: 2021-05-04 | Render pipelines: Not marked
+Summary: 16 prefabs, 24 3D models, 2 scenes, 6 scripts, 18 animations, 27 audio clips, 125 textures, 119 materials, 20 shaders. Pipeline: Not marked. Installs to: Assets/Malbers Animations
+Contains: 16 prefabs, 24 3D models, 2 scenes, 6 scripts, 18 animations, 27 audio clips, 125 textures, 119 materials, 20 shaders, 1 docs
+Installs to: Assets/Malbers Animations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Little Dragons Tiger v3.2
+Package files: Little Dragons Tiger v3.2.unitypackage (99.1 MB, 2021-05-04)
+Prefabs (16): Tiger Drago PolyArt, Tiger Drago Realistic Big, Tiger Drago Toon, Toon Egg, LD Track, Tiger Drago PolyArt Baby, Tiger Drago Simple, Tiger Drago Toon Baby, Tiger Drago Realistic, Tiger Drago Simple Big, Tiger Drago Simple Baby, Realistic Egg, Tiger Drago Toon Big, Tiger Drago PolyArt Big, Tiger Drago Realistic Baby, Elemental Track
+3D models (24): TD_Sleep, TD_Fall, TD_Death, TD_Idles, TD_Swim, TD_Walk, TD_Trot, Tiger Drago Realistic, TD_Air Root Motion, Tiger Drago Toon, TD_Fire, TD_ActionsEmotions, Toon Egg, PolyArt Egg, TD_Air In Place, Realistic Egg, TD_Run, TD_Talk, Tiger Drago Simple, TD_WalkBack, TD_Egg, TD_AttackGround, TD_Turn, Tiger Drago PolyArt
+Scenes (2): Eggs, LDTiger Base Demo
+Audio clips (19): Flesh Hit, Wing Flap Big1, Hit Grave, Stump, Grass Step 02, Fire Explosion 2, Bullet Flesh, Fire Shake, Hit Small Creature 2, Explosion Small, Splash, Hit1, Rock Hit, Fire Throw, wing-flap-01, Flap Wing 2, Heavy Stomp, wing-flap-Big, Wing Flap 02
+Keywords (60): malbers, dragons, eyes, tiger, drago, dragon, little, realistic, eye, toon, eggs, egg, simple, fire, cat, green, animators, big, blue, blink, open, environment, round, sans, red, dilated, colors, steps, wide, ground, hits, breath, track, pink, hit, wings, fonts, scales, thin, yellow, wing, flap, grass, exotic, purple, orange, rocks, real, transparency, step, lemon, white, bright, blend, shapes, ball, direction, soft, sprit, menu
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b79b623de2cc0f3f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=8#8
+Asset Store search: https://assetstore.unity.com/search?q=Little%20Dragons%20Tiger
+
+## #9 Low Poly Monster Cartoon Collection 02
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: - | Size: 7.2 MB | Date: 2021-05-04 | Render pipelines: Not marked
+Summary: 10 prefabs, 10 3D models, 1 scenes, 10 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/low-poly-monster-cartoon-collection-02-animated-v1
+Contains: 10 prefabs, 10 3D models, 1 scenes, 10 textures, 10 materials, 1 docs
+Installs to: Assets/low-poly-monster-cartoon-collection-02-animated-v1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Low Poly Monster Cartoon Collection 02
+Package files: Low Poly Monster Cartoon Collection 02.unitypackage (7.2 MB, 2021-05-04)
+Prefabs (10): Tiger, Euschel, Anita, snake, Lion, Bueri, Beetle, Gorilla, Himler, scorpion
+3D models (10): Himler, Euschel, Bueri, Tiger, Anita, snake, Gorilla, Lion, Beetle, scorpion
+Scenes (1): SampleScene
+Keywords (18): monster, cartoon, animated, lion, gorilla, himler, euschel, tiger, bueri, anita, beetle, snake, scorpion, tail, goria, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8bfd33896a373f07.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=9#9
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Monster%20Cartoon%20Collection%2002
+
+## #10 Low Poly Monster Cartoon Collection 03 Animated
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: - | Size: 6.8 MB | Date: 2021-05-04 | Render pipelines: Not marked
+Summary: 10 prefabs, 10 3D models, 1 scenes, 11 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/lowpoly monster 03
+Contains: 10 prefabs, 10 3D models, 1 scenes, 11 textures, 11 materials, 1 docs
+Installs to: Assets/lowpoly monster 03
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Low Poly Monster Cartoon Collection 03 Animated
+Package files: Low Poly Monster Cartoon Collection 03 Animated.unitypackage (6.8 MB, 2021-05-04)
+Prefabs (9): Tree, Bird, Flea, Cactus, Sea Horse, Snake, Wolf, Wood Louse, Buddy
+3D models (9): Wood Louse, Cactus, Buddy, Tree 2, Flea, Wolf, Bird, Snake, Sea Horse
+Scenes (1): SampleScene
+Keywords (18): monster, tree, bird, wood, louse, wolf, cactus, buddy, flea, sea, horse, snake, eye, amor, www, unityassetcollection, com, body
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6db92b2eceac4f67.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=10#10
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Monster%20Cartoon%20Collection%2003%20Animated
+
+## #11 Low Poly Monster Cartoon Collection 06 Animated
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: - | Size: 7.3 MB | Date: 2021-05-04 | Render pipelines: Not marked
+Summary: 10 prefabs, 10 3D models, 1 scenes, 12 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Monster Cartoon Collection 06 Animated
+Contains: 10 prefabs, 10 3D models, 1 scenes, 12 textures, 7 materials, 1 docs
+Installs to: Assets/Low Poly Monster Cartoon Collection 06 Animated
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Low Poly Monster Cartoon Collection 06 Animated
+Package files: Low Poly Monster Cartoon Collection 06 Animated.unitypackage (7.3 MB, 2021-05-04)
+Prefabs (9): Crocodile, Griffin, Bee, Tonos, Lizard, Hornet, Rhinoceros, Eagle, Bear
+3D models (9): Bee, Lizard, Eagle, Bear, Crocodile, Hornet, Tonos, Rhinoceros, Griffin
+Scenes (1): SampleScene
+Keywords (16): monster, cartoon, animated, lizard, crocodile, tonos, bee, griffin, bear, hornet, rhinoceros, eagle, weapon, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/997c27dac5d9d610.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=11#11
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Monster%20Cartoon%20Collection%2006%20Animated
+
+## #12 MEGA Cute Pet Zoo
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 2.0 | Size: 283.2 MB | Date: 2023-07-06 | Render pipelines: Not marked
+Summary: 191 prefabs, 280 3D models, 12 scenes, 11 scripts, 50 animations, 98 textures, 108 materials. Pipeline: Not marked. Installs to: Assets/Suriyun
+Contains: 191 prefabs, 280 3D models, 12 scenes, 11 scripts, 50 animations, 98 textures, 108 materials, 3 docs
+Installs to: Assets/Suriyun, Assets/Scenes
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/MEGA Cute Pet Zoo
+Package files: MEGA Cute Pet Zoo 2.0.unitypackage (283.2 MB, 2023-07-06)
+Prefabs (80): Agent-SheepC, Agent-Pig, Agent-HorseB, TigerA, Sloth_A, Pangolin_A, Porcupine, BoarB, Agent-Porcupine, Agent-, Armadillo_A, Agent-Lioness, Agent-AlpacaB, Agent-PlatypusA, Agent-ElephantB, LeopardB, Agent-Giraffe, Ostrich, Agent-Armadillo_A, Malayan_A, GoatA, Agent-Otter_A, Agent-TigerC, Deer, Agent-Iguana_A, Framerate, Agent-Horse, Agent-PlatypusB, Agent-BuffaloB, PlatypusA, Agent-GorillaA, Agent-CatB, Agent-GoatB, Agent-WolfB, Agent-MonkeyB, DuckB, Chipmunk_A, Camel_B, Agent-GoatC, BuffaloB, Anteater_B, Agent-Mole, Agent-Sloth_A, Agent-Deer, Agent-Koala, Agent-CrocodileA, Chick, Agent-Pangolin_A, Agent-TigerA, Agent-Rabbit, Koala, Agent-Ostrich, Agent-LeopardA, Turtle, Agent-DogB, Area-Rest, Agent-TigerB, Agent-Cow, Agent-MonkeyA, Rhino, ... (+20 more)
+3D models (60): Animal_Monkey@Rest, ElephantB, Meerkat, Fox, Anim_Squirrel_Die, Animal_TypeC@Rest, Squirrel, Animal_Turtle@Attack, Animal_TypeB@Rest, Leopard, Anim_otter_Die, Peacock, Animal_Flamingo@Walk, Monkey, Anim_Possum_Damage, Anim_Squirrel_Jump, Animal_Turtle@Swim, Animal_Mole@Eat, Anim_Squirrel_Move, GoatB, Animal_Mole@Die, Rhino, Anim_Anteater_Attack, Animal_TypeB@Attack, Anim_Camel_Damage, Anim_Armadillo_Damage, Anim_Possum_Eat, Anim_Possum_Run, Anim_Anteater_Damage, Anim_Camel_Die, Animal_Peacock@Walk, Animal_Ostrich@Eat, Animal_TypeC@Die, Animal_TypeB@Idle, Animal_TypeC@Damage, Animal_Flamingo_Damage, Anim_Meerkat_Run, Animal_TypeC@Eat, Animal_Peacock@Damage, Anim_Meerkat_Jump, Rabbit, Anim_Squirrel_Eat, Anim_Meerkat_Damage, Animal_Crocodile@Jump, Animal_Platypus@Die, Animal_Gorilla_Attack, Animal_Kangaroo@Rest, Animal_Flamingo@Rest, Animal_Kangaroo_Attack, Anim_Possum_Rest, Animal_Crocodile@Die, Buffalo, Animal_TypeB@Run, Anim_Pangolin_Idle, Anim_otter_Rest, Animal_Turtle@Idle, Lioness, Anim_Armadillo_Eat, Malayan, Animal_Platypus@Idle
+Scenes (10): example_pet, Zoo_Showcase1, Cute Zoo 4 Prefab, Cute Zoo2 Prefab, Cute Zoo 4 Showcase, Showcase2, Cute Zoo3 Prefab, Cute Zoo2 Showcase, SampleScene, Cute Zoo3 Showcase
+Keywords (60): suriyun, cute, zoo, pet, animals, addon, animal, anim, agent, type, camel, monkey, squirrel, chameleon, platypus, armadillo, gorilla, crocodile, anteater, peacock, meerkat, sloth, turtle, pangolin, flamingo, possum, ostrich, malayan, rest, otter, mole, eat, mecanim, kangaroo, die, attack, damage, jump, idle, run, walk, goat, sheep, tiger, owl, elephant, alpaca, bear, horse, boar, bull, leopard, buffalo, wolf, cat, rabbit, iguana, duck, dog, mule
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3eeb1554705024e2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=12#12
+Asset Store search: https://assetstore.unity.com/search?q=MEGA%20Cute%20Pet%20Zoo
+
+## #13 MONSTER PACK VOL 10
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 524.8 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 7 prefabs, 162 3D models, 6 animations, 27 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+Contains: 7 prefabs, 162 3D models, 6 animations, 27 textures, 13 materials, 3 docs
+Installs to: Assets/Monster Full Pack Vol 2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/MONSTER PACK VOL 10
+Package files: MONSTER PACK VOL 10 v1.0.unitypackage (524.8 MB, 2024-09-26)
+Prefabs (7): Occisodonte, Funglicane, Carcinoptera, Scolokarck_Tint1, Kentriplokame, Scolokarck_Tint3 Variant, Scolokarck_Tint2 Variant
+3D models (60): Kentriplokame@Idle, Carcinoptera@FlyLeft, Funglicane@CrawlLeft_RM, Occisodonte@Death, Carcinoptera@FlyGetHitToFalling, Funglicane@GetHitLeft, Carcinoptera@CrawlBackwards, Occisodonte@GetHitFront, Scolokarck@WalkBackwards_RM, Scolokarck@WalkForward_RM, Occisodonte@GetHitRight, Funglicane@FlyStationary, Funglicane@Falling, Occisodonte@Turn90Right, Kentriplokame@StingerAttack, Funglicane@CrawlRight, Carcinoptera@Turn90Left_RM, Kentriplokame@GetHitFront, Occisodonte@DeathUnderWater, Funglicane@CrawlBackwards, Kentriplokame@CrawlBackwards_RM, SK_Occisodonte, Occisodonte@Turn90Left, Scolokarck@Turn90Left, SK_Scolokarck, Kentriplokame@TentacleSmashRightForward, Carcinoptera@GetHitRight, Scolokarck@Spit, Carcinoptera@GetHitFront, Occisodonte@WalkRight_RM, Scolokarck@JumpClawsAttack, Occisodonte@GetHitLeft, Funglicane@Death, Occisodonte@SwimTurnRight, Carcinoptera@Turn90Right_RM, Carcinoptera@CrawlRight_RM, Kentriplokame@CrawlRight, Occisodonte@SwimBite, Kentriplokame@CrawlRight_RM, Kentriplokame@TentacleSmashLeft, Funglicane@FlyGetHitToFalling, Kentriplokame@TentacleSmashRight, Scolokarck@WalkForward, Carcinoptera@ClawsAttack_RM, Funglicane@GetHitRight, Scolokarck@GetHitLeft, SK_Carcinoptera, Kentriplokame@TentacleSmashLeftForward_RM, Carcinoptera@GetHitBack, Occisodonte@Idle, Funglicane@FlyGetHit, Funglicane@Turn90Right_RM, Kentriplokame@CrawlForward_RM, Occisodonte@SwimForward, Funglicane@ConcentratedElectroBlast, Kentriplokame@GetHitBack, Carcinoptera@Idle, Occisodonte@Turn90Left_RM, Funglicane@Idle, Occisodonte@BiteForward
+Keywords (52): monster, funglicane, carcinoptera, scolokarck, occisodonte, kentriplokame, left, right, hit, get, crawl, turn, forward, attack, fly, walk, bite, backwards, jump, claws, death, tentacle, smash, tint, swim, idle, front, controller, smoothness, back, falling, under, water, emissive, taunt, stationary, concentrated, electro, blast, freeze, ground, roar, run, variant, www, unityassetcollection, com, stinger, spit, emississive, wings, boomer
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2f4b0e4fe7764219.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=13#13
+Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%2010
+
+## #14 MONSTER PACK VOL 11
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 545.9 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 12 prefabs, 208 3D models, 16 animations, 34 textures, 25 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+Contains: 12 prefabs, 208 3D models, 16 animations, 34 textures, 25 materials, 3 docs
+Installs to: Assets/Monster Full Pack Vol 2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/MONSTER PACK VOL 11
+Package files: MONSTER PACK VOL 11 v1.0.unitypackage (545.9 MB, 2024-09-26)
+Prefabs (12): CrustaspikanLarvae, Kupolobrach_Tint_Orange, Venodonte_Tint3 Variant, Kupolojuve_Tint_Orange, Venodonte_Tint1, Venodonte_Tint4 Variant, Crustaspikan, Kupolobrach_Tint_Blue Variant, Kupolobrach_Tint_Green Variant, Kupolojuve_Tint_Blue Variant, Kupolojuve_Tint_Green Variant, Venodonte_Tint2 Variant
+3D models (60): Crustaspikan@SpitterShot2, Crustaspikan@WalkForward_RM, Kupolojuve@FlyStationary, Crustaspikan@Turn180Right_RM, CrustaspikanLarvae@JumpBite, Crustaspikan@WalkBackwardsWithRock_RM, Kupolobrach@WalkLeft, Kupolobrach@2HitComboClawsAttackForward_RM, Kupolobrach@FlyGetHitToFalling, Crustaspikan@Turn180Left, Kupolobrach@FlyRight_RM, Kupolojuve@Death, Kupolobrach@WalkLeft_RM, Crustaspikan@Turn90RightFootStompAttack, Crustaspikan@Turn90Right, Crustaspikan@Turn90RightHandAttack, Kupolojuve@Turn90Right_RM, Kupolobrach@FeelerElectroShot, Kupolojuve@FlyTurn90Right_RM, Kupolobrach@FlySacksSprayGasAttack, CrustaspikanLarvae@Idle, Kupolobrach@Falling, Venodonte@Turn90Left, Crustaspikan@RightFootStompAttack, CrustaspikanLarvae@WalkForward_RM, Kupolojuve@GetHitRight, CrustaspikanLarvae@GetHitBack, Kupolobrach@GetHitLeft, Venodonte@JumpBiteAttack_RM, Kupolojuve@walkForward_RM, Kupolobrach@Idle, Kupolobrach@WalkRight_RM, Kupolojuve@FlyElectroShot, Kupolojuve@walkLeft, Venodonte@CrawlForward, Venodonte@AcidShot, CrustaspikanLarvae@Turn90Right, Kupolobrach@SpitProjectiles, Crustaspikan@Turn90Left, Kupolojuve@Idle, Kupolobrach@2HitComboClawsAttack, Kupolojuve@FlyBackwards_RM, Kupolojuve@DashSpikeAttack_RM, SK_Kupolobrach, CrustaspikanLarvae@JumpBite_RM, Venodonte@GetHitRight, Kupolojuve@FlyForward, Kupolobrach@GoToFly, Crustaspikan@Turn90LeftHandAttack_RM, Crustaspikan@Turn180Right, Kupolojuve@GetHitBack, Kupolobrach@GetHitRight, Kupolojuve@FlyClawsAttack_RM, Kupolobrach@SacksSprayGasAttack, CrustaspikanLarvae@Turn90Right_RM, Kupolojuve@FlyGetHitToFalling, Kupolobrach@JumpClawsAttack_RM, Crustaspikan@WalkForwardWithRock_RM, CrustaspikanLarvae@WalkLeft, CrustaspikanLarvae@WalkBackwards_RM
+Keywords (60): monster, kupolobrach, crustaspikan, venodonte, larvae, juvenile, kupolojuve, attack, right, left, fly, hit, walk, turn, forward, tint, get, claws, backwards, shot, emissive, jump, bite, combo, death, hand, crawl, green, blue, variant, rock, foot, stomp, idle, controller, roar, smoothness, freeze, electro, back, front, smash, spitter, falling, orange, sprint, feeler, acid, hands, ground, stationary, sacks, spray, gas, dissolve, spit, projectiles, dash, spike, taunt
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f10e0499674fbcb3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=14#14
+Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%2011
+
+## #15 MONSTER PACK VOL 12
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 616.9 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 9 prefabs, 141 3D models, 5 animations, 28 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+Contains: 9 prefabs, 141 3D models, 5 animations, 28 textures, 13 materials, 3 docs
+Installs to: Assets/Monster Full Pack Vol 2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/MONSTER PACK VOL 12
+Package files: MONSTER PACK VOL 12 v1.0.unitypackage (616.9 MB, 2024-09-26)
+Prefabs (9): Venosaur_Tint_Purple Variant, Arathrox, Limadon, Venosaur_Tint_Grey Variant, Venosaur_Tint_Brown Variant, Venosaur_Tint_Pink Variant, Serpmare, Fulgurodonte, Venosaur_Tint_Green
+3D models (60): Arathrox@Bite, Serpmare@GetOutOfTheGround, Venosaur@GetHitLeft, Arathrox@GetHitLeft, Venosaur@ClawsAttackLeftForward, Fulgurodonte@Turn90Left_RM, Fulgurodonte@Spit, Serpmare@SpitAttack, Venosaur@ClawsAttackRight, Arathrox@Turn90Left, Fulgurodonte@2HitComboClawsAttack, Venosaur@WalkRight, Fulgurodonte@WalkBackwards_RM, Fulgurodonte@ClawsAttackLeft, Limadon@RightClawsAttackForward_RM, Arathrox@GetHitBack, Limadon@Idle, Limadon@GetHitLeft, Limadon@RightClawsAttackForward, Limadon@BiteAttack, Serpmare@Death, Serpmare@GetHitFront, Venosaur@ClawsAttackLeftForward_RM, Serpmare@SpinningAttack, Serpmare@ClawsAttack, Fulgurodonte@GetHitLeft, Venosaur@JumpClawsAttack, Fulgurodonte@2HitComboClawsAttackForward, Fulgurodonte@ClawsAttackRightForward, Limadon@GetHitFront, Arathrox@GetHitRight, Venosaur@GetHitRight, Serpmare@RoarSpreadGas, Limadon@CrawlLeft, Fulgurodonte@ClawsAttackLeftForward, Venosaur@Spit, Limadon@Turn90Left_RM, Arathrox@Bite_RM, SK_Venosaur, Limadon@LeftClawsAttackForward_RM, Fulgurodonte@RamAttack, Fulgurodonte@ClawsAttackRightForward_RM, Venosaur@ClawsAttackLeft, Venosaur@Turn90Left, Fulgurodonte@WalkBackwards, Limadon@Roar, Arathrox@WalkForward_RM, Venosaur@ClawsAttackRightForward_RM, Fulgurodonte@WalkForward_RM, Arathrox@WalkBackwards, Venosaur@2HitComboClawsAttack_RM, Limadon@LeftClawsAttackForward, SK_Fulgurodonte, Limadon@CrawlBackwards_RM, Venosaur@2HitComboClawsAttack, Fulgurodonte@ClawsAttackRight, Venosaur@BiteAttack, Limadon@CrawlRight, Arathrox@Turn90Right_RM, Serpmare@Idle
+Keywords (57): monster, venosaur, fulgurodonte, limadon, arathrox, serpmare, attack, hit, left, claws, right, forward, walk, get, turn, tint, combo, backwards, crawl, bite, idle, controller, back, death, front, roar, smoothness, emissive, jump, variant, out, ground, spit, pink, purple, grey, freeze, ram, run, brown, green, www, unityassetcollection, com, spinning, spread, gas, red, feeler, concentrated, shot, sweep, electro, blast, underground, shoot, projectile
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/48389df8c099711c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=15#15
+Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%2012
+
+## #16 MONSTER PACK VOL 8
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 333.9 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 5 prefabs, 156 3D models, 6 animations, 21 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+Contains: 5 prefabs, 156 3D models, 6 animations, 21 textures, 9 materials, 3 docs
+Installs to: Assets/Monster Full Pack Vol 2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/MONSTER PACK VOL 8
+Package files: MONSTER PACK VOL 8 v1.0.unitypackage (333.9 MB, 2024-09-26)
+Prefabs (5): Caniathrox, Serparmat, Cephalonops, Pistriptere, Xenokarce
+3D models (60): Xenokarce@SmashAttackLeft, Pistriptere@GetHitRight, Caniathrox@WalkBackwards, Caniathrox@Run_RM, SK_Caniathrox, Pistriptere@Idle, Cephalonops@WalkLeft, Xenokarce@Turn90Left, Cephalonops@Idle, Serparmat@Turn90Right_RM, Pistriptere@2HitComboClawsAttack_RM, Caniathrox@Turn90Right, Xenokarce@SmashAttackRightForward, Pistriptere@TakeOff_RM, Caniathrox@WalkRight_RM, Serparmat@SpitAttack, Xenokarce@Roar1, Xenokarce@WalkBackwards_RM, Caniathrox@BiteForward_RM, Serparmat@CrawlLow, Xenokarce@WalkLeft_RM, Serparmat@Turn90Left_RM, Xenokarce@ClawsAttackLeftForward_RM, Caniathrox@WalkRight, Xenokarce@JumpSmashAttack_RM, Cephalonops@Death, Caniathrox@WalkBackwards_RM, Xenokarce@2HitComboClawsAttack_RM, Xenokarce@Turn90Right, Pistriptere@DeathHitTheGround, Xenokarce@WalkForward, Cephalonops@GetHitBack, Pistriptere@Landing, Cephalonops@WalkRight_RM, Cephalonops@JumpBiteAttack_RM, Pistriptere@GetHitLeft, Cephalonops@GetHitRigth, Pistriptere@Landing_RM, Cephalonops@BiteAttackForward, SK_Cephalonops, Serparmat@GetHit2, Caniathrox@WalkForward, Serparmat@BiteAttack, Caniathrox@WalkLeft, Xenokarce@GetHitBack, Caniathrox@Roar, SK_Pistriptere, Cephalonops@GetHitFront, Xenokarce@Idle, Serparmat@BiteAttackForward_RM, Caniathrox@Run, Cephalonops@Run_RM, Cephalonops@WalkLeft_RM, Xenokarce@WalkRight_RM, Xenokarce@WalkForward_RM, Serparmat@CrawlHigh, Pistriptere@Turn90Right_RM, Pistriptere@WalkRight, Caniathrox@Death, Xenokarce@WalkBackwards
+Keywords (47): monster, xenokarce, pistriptere, caniathrox, cephalonops, serparmat, attack, walk, left, hit, right, forward, get, turn, bite, claws, jump, smash, backwards, idle, combo, roar, death, smoothness, controller, run, crawl, back, front, freeze, take, off, spit, landing, high, falling, air, www, unityassetcollection, com, ground, rigth, angry, swim, fly, emissive, glide
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d1d8cae493368945.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=16#16
+Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%208
+
+## #17 Mouse Critter
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0.5 | Size: 616 KB | Date: 2019-02-08 | Render pipelines: Not marked
+Summary: 4 prefabs, 1 3D models, 1 scripts, 4 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Mouse
+Contains: 4 prefabs, 1 3D models, 1 scripts, 4 textures, 5 materials, 1 docs
+Installs to: Assets/Mouse
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Mouse Critter
+Package files: Mouse Critter v1.0.5.unitypackage (0.6 MB, 2019-02-08)
+Prefabs (4): Mouse, Mouse_c, Mouse_b, Mouse_d
+3D models (1): Mouse
+Keywords (2): mouse, wander
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/888159416f30c3cd.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=17#17
+Asset Store search: https://assetstore.unity.com/search?q=Mouse%20Critter
+
+## #18 Nature Elemental Epic Creature
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: - | Size: 29.2 MB | Date: 2024-09-24 | Render pipelines: Not marked
+Summary: 1 3D models, 1 scenes, 2 animations, 5 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/MN ARTS
+Contains: 1 3D models, 1 scenes, 2 animations, 5 textures, 4 materials
+Installs to: Assets/MN ARTS
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Nature Elemental Epic Creature
+Package files: Nature Elemental Epic Creature.rar (29.2 MB, 2024-09-24)
+3D models (1): nature_elemental
+Scenes (1): nature_elemental
+Keywords (9): elemental, nature, arts, monsters, leaves, final, emissive, skybox, floor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/70fd2f0e6d3d28ac.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=18#18
+Asset Store search: https://assetstore.unity.com/search?q=Nature%20Elemental%20Epic%20Creature
+
+## #19 Teddy Bear
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.1 | Size: 26.8 MB | Date: 2021-05-05 | Render pipelines: Not marked
+Summary: 8 prefabs, 23 3D models, 2 scenes, 1 animations, 18 textures, 21 materials. Pipeline: Not marked. Installs to: Assets/Teddybear
+Contains: 8 prefabs, 23 3D models, 2 scenes, 1 animations, 18 textures, 21 materials
+Installs to: Assets/Teddybear
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Teddy Bear
+Package files: Teddy Bear v1.1.unitypackage (26.8 MB, 2021-05-05)
+Prefabs (8): Panda RD, Misha RD, Misha, Teddy RD, Polar, TeddyBear, Polar RD, Panda
+3D models (18): fall1, wave, TeddyBear, land, jump, turnR90, standup, turnL90, sitidle, runjump, run, sit, idle2, walk, idlesad, TeddyAvatar, clap, freefall
+Scenes (2): Teddys, Variations
+Keywords (29): teddybear, tshirt, ribbon, hat, ragdolls, teddy, misha, turn, panda, polar, idle, fall, bear, wave, land, jump, standup, sitidle, runjump, run, teddys, variations, sit, walk, idlesad, avatar, floor, clap, freefall
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1221990c637d5031.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=19#19
+Asset Store search: https://assetstore.unity.com/search?q=Teddy%20Bear
+
+## #20 Vendor Character
+Hard drive: Office Assets Hard Disk
+Category: Animals > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 2.8 MB | Date: 2022-06-18 | Render pipelines: Not marked
+Summary: 1 prefabs, 8 3D models, 1 scenes, 1 scripts, 1 animations, 2 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Cattleya
+Contains: 1 prefabs, 8 3D models, 1 scenes, 1 scripts, 1 animations, 2 textures, 5 materials
+Installs to: Assets/Cattleya
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Fantasy/Vendor Character
+Package files: Vendor character 1.0.unitypackage (2.8 MB, 2022-06-18)
+Prefabs (1): Vendor_character
+3D models (8): idle_long_withBlinks, body_1, blinks, head_1, T_pose, idle_long_withoutBlinks, idle_short, selling
+Scenes (1): DemoScene
+Keywords (14): cattleya, head, body, grem, idle, blinks, long, vendor, character, pose, without, short, selling, controller
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/eeb1558e2087dc0e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=20#20
+Asset Store search: https://assetstore.unity.com/search?q=Vendor%20Character
+
+## #21 African Animal - Camel
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 2.0 | Size: 92.1 MB | Date: 2019-02-08 | Render pipelines: Not marked
+Summary: 6 prefabs, 2 3D models, 15 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/African Animal - Camel 2 (Dromedary)
+Contains: 6 prefabs, 2 3D models, 15 textures, 6 materials, 2 docs
+Installs to: Assets/African Animal - Camel 2 (Dromedary)
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/African Animal - Camel
+Package files: AfricanAnimal-Camel(Dromedary)-2.0.zip (92.1 MB, 2019-02-08)
+Prefabs (6): CamelDromedary_SuperLowpoly_RM, CamelDromedary_Highpoly_RM, CamelDromedary_Highpoly, CamelDromedary_SuperLowpoly, CamelDromedary_Lowpoly_RM, CamelDromedary_Lowpoly
+3D models (2): camel_dromader_rm, camel_dromader_ip
+Keywords (9): camel, dromedary, african, animal, dromader, cam, maya, super, highpoly
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f51df7b2cc1e86fd.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=21#21
+Asset Store search: https://assetstore.unity.com/search?q=African%20Animal%20-%20Camel
+
+## #22 African Animal Pack 1
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: - | Size: 121.8 MB | Date: 2018-09-14 | Render pipelines: Not marked
+Summary: 40 prefabs, 16 3D models, 35 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/African Animal Pack 1
+Contains: 40 prefabs, 16 3D models, 35 textures, 16 materials, 16 docs
+Installs to: Assets/African Animal Pack 1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/African Animal Pack 1
+Package files: AfricanAnimalPack1.unitypackage (121.8 MB, 2018-09-14)
+Prefabs (30): Rhino 1, Lioness_HP, RhinoLP, Lion_MR_LP_D, ElephantLP 2, crocodileLP_01, Lion_HP, Lioness_RM_HP, Lion_SLP, crocodile_01, Lion_MR_HP, Lion_SLP_D, Zebra, Lioness_LP, crocodileLP_02 1, Lioness_RM_SLP, Elephant 1, Lion_LP_D, HippoLP, Lioness_SLP, Lion_MR_SLP, Lion_MR_HP_D, Lion_MR_LP, Lion_HP_D, Lion_MR_SLP_D, Hippo, Lion_LP, crocodile_02 1, ZebraLP, Lioness_RM_LP
+3D models (14): Zebra, ZebraLP, crocodileLP_01, Elephant, RhinoLP, crocodile_01, lioness, lioness_RM, HippoLP, LionSV_MR, Hippo, LionSV, ElephantLP, Rhino
+Keywords (14): african, animal, crocodile, lion, lioness, elephant, zebra, hippo, rhinoceros, rhino, slp, lambert, tex, dark
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b4fe2bc4fa6a47b7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=22#22
+Asset Store search: https://assetstore.unity.com/search?q=African%20Animal%20Pack%201
+
+## #23 African Animal Pack 2
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 2.1 | Size: 171.6 MB | Date: 2019-02-08 | Render pipelines: Not marked
+Summary: 32 prefabs, 16 3D models, 24 textures, 17 materials. Pipeline: Not marked. Installs to: Assets/AfricanAnimalPack-2
+Contains: 32 prefabs, 16 3D models, 24 textures, 17 materials, 16 docs
+Installs to: Assets/AfricanAnimalPack-2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/African Animal Pack 2
+Package files: African Animal Pack 2 v.2.1.unitypackage (171.6 MB, 2019-02-08)
+Prefabs (16): HyenaLP 2, TigerLP 1, DromaderLP 1, GazelleLP, Giraffe, Buffalo, BuffaloLP, Gorilla 1, Dromader, GorillaLP, Gazelle, cheetahLP 1, Tiger 1, Hyena 2, cheetah 2, GiraffeLP
+3D models (16): Dromader, Hyena, Tiger, GiraffeLP, BuffaloLP, GorillaLP, Buffalo, Giraffe, cheetahLP, TigerLP, Gorilla, DromaderLP, GazelleLP, HyenaLP, Gazelle, cheetah
+Keywords (13): african, animal, cheetah, tiger, hyena, gorilla, dromader, buffalo, gazelle, giraffe, hiena, giraffetexture, gazela
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1326b72937946937.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=23#23
+Asset Store search: https://assetstore.unity.com/search?q=African%20Animal%20Pack%202
+
+## #24 Animal Full Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: - | Size: 349.0 MB | Date: 2018-01-22 | Render pipelines: Not marked
+Summary: 140 3D models, 47 textures, 24 materials. Pipeline: Not marked. Installs to: Assets/ANIMALS FULL PACK
+Contains: 140 3D models, 47 textures, 24 materials
+Installs to: Assets/ANIMALS FULL PACK
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Animal Full Pack
+Package files: ANIMALSFULLPACK.unitypackage (349.0 MB, 2018-01-22)
+3D models (60): BEAR@2LegsBiteAttack, BEAR@4LegsDeath, ZEBRA@galop, CHICKEN@idleEat, RHINOCEROS@idleBreathe, GOAT@death, PIG@walk, ZEBRA@death, CROCODILE@biteHigh, PIG, CROCODILE@run, CROCODILE@idleStand, BEAR@idle4Legs, SHEEP, RABBIT@idle1, CROCODILE@death, RABBIT, BEAR@4LegsClawsAttackR, SHEEP@run, BEAR@4LegsTo2Legs, CHICKEN@walk, RABBIT@run, GOAT@walk, GOAT, COW@getHit, HIPPOPOTAMUS, HIPPOPOTAMUS@walk, BEAR@getHitR, HIPPOPOTAMUS@swim, COW@pawL, STAG, RHINOCEROS@run, HIPPOPOTAMUS@run, RHINOCEROS@simpleAttack, BEAR@4LegsGetHit, COW, COW@walk, BEAR@paralysed, RHINOCEROS@death, CROCODILE@biteLow, GOAT@angry2, CROCODILE@idleRest, ZEBRA@getHit, BOAR@attack3, BOAR@idle1, HIPPOPOTAMUS@death, CROCODILE@walk, CHICKEN@runAngry, PIG@idle2, RABBIT@death, RHINOCEROS@getHit, GOAT@idleBreathe, STAG@hornAttack1, BOAR@walk, COW@run, STAG@idle2, CROCODILE@getHit, BEAR@punchFrontal, ELEPHANT, ZEBRA@walk
+Keywords (60): animals, forest, african, farm, bear, chicken, crocodile, cow, zebra, rhinoceros, goat, boar, stag, idle, hippopotamus, wolf, pig, rabbit, sheep, nrm, legs, lion, hit, attack, walk, diff, spec, get, death, run, elephant, fox, bite, eat, claws, breathe, tex, hair, angry, punch, lioness, swim, paw, horn, roar, ram, galop, high, stand, simple, paralysed, rest, frontal, catch, trow, away, trot, little, move, hop
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/026c5995521b16f4.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=24#24
+Asset Store search: https://assetstore.unity.com/search?q=Animal%20Full%20Pack
+
+NEXT PAGE (2 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-2.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

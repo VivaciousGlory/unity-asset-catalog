@@ -1,0 +1,424 @@
+# Unity Asset Catalog: full details, page 2 of 43
+Assets #25 to #49 (1070 assets in total).
+
+## #25 Animal Pack Deluxe
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 2 | Size: 729.1 MB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 47 prefabs, 253 3D models, 1 scenes, 1 scripts, 30 animations, 109 textures, 84 materials. Pipeline: Not marked. Installs to: Assets/Animal pack deluxe v2
+Contains: 47 prefabs, 253 3D models, 1 scenes, 1 scripts, 30 animations, 109 textures, 84 materials
+Installs to: Assets/Animal pack deluxe v2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Animal Pack Deluxe
+Package files: Animal pack deluxe v2.unitypackage (729.1 MB, 2023-06-26)
+Prefabs (29): Rhinoceros, Horse_v4, Longhorn_cattle_v1, Domestic_pig, Cat_v3, Chick_v1, Beagle, Celtic_wolfhound_v1, Goliath_spider, Tiger, Scottland_cattle, Indian_elephant, Tucano_bird_v1, Penguin, Cane_corso_v2, Zebra, Mud_pig_v2, Hellenic_hound_v2, Domestic_sheep, African_elephant, Cape_buffalo, Pug, Box_turtle, Green_lizard_v1, Leopard, Bat, Comodo_dragon, Camel, Snapping_turtle
+3D models (60): tucano_bird_idle_anim, pug_die, tiger_eat, penguin_die_anim, chick_walk_anim, Scottland_cattle_Run, cane_corso_sit, tiger_skeleton2, tiger_idleB, pug_idleSit, hellenic_hound_eat, Mud_pig_anim_run, leopard_anim_run, pug_run, African_elephant_eat, African_elephant_attackB, beagle_skeleton, Mud_pig_skeleton, Indian_elephant_skeleton, rhino_death, Cape_buffalo_Attack, Cape_Buffalo_Rig03, cane_corso_idleSit, tiger_walk, penguin_swim_anim, Scottland_cattle_Idle, African_elephant_death, celtic_wolfhound_die, horse_idleA_anim, Scottland_cattle_Eat, celtic_wolfhound_eat, celtic_wolfhound_sit, tiger_death, green_lizard_run_anim, Mud_pig_anim_eat, domestic_pig_anim_death, bat_rig, zebra_idleA_anim, goliath_spider_idle_anim, goliath_spider_attack_anim, pug_idleC, penguin_dive_anim, comodo_dragon_rig, tucano_bird_rig, hellenic_hound_idleA, Indian_elephant_death, snapping_turtle_bite_anim, celtic_wolfhound_idleSit, chick_bite_anim, leopard_skeleton, cane_corso_skeleton, pug_stand, cat_rig, beagle_sit, African_elephant_idleA, cat_drink_anim, celtic_wolfhound_stand, celtic_wolfhound_idleA, Indian_elephant_run, camel_run_anim
+Scenes (1): Demo_scene
+Keywords (60): animal, deluxe, anim, col, idle, elephant, pig, cattle, horse, domestic, turtle, nrml, cane, corso, controllers, controller, walk, hellenic, hound, celtic, wolfhound, beagle, pug, run, green, lizard, mud, cat, chick, longhorn, zebra, tucano, bird, tiger, eat, african, indian, leopard, attack, die, penguin, comodo, dragon, cape, buffalo, sheep, box, camel, goliath, spider, snapping, bat, rig, skeleton, rhinoceros, sit, bite, scotland, death, scottland
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fb8b883890fdba5d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=25#25
+Asset Store search: https://assetstore.unity.com/search?q=Animal%20Pack%20Deluxe
+
+## #26 Big Cats Bundle
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.1 | Size: 145.7 MB | Date: 2019-01-30 | Render pipelines: Not marked
+Summary: 18 prefabs, 6 3D models, 24 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Big Cats Bundle
+Contains: 18 prefabs, 6 3D models, 24 textures, 15 materials, 6 docs
+Installs to: Assets/Big Cats Bundle
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Big Cats Bundle
+Package files: Big Cats Bundle v1.1.unitypackage (145.7 MB, 2019-01-30)
+Prefabs (18): Leopard_Lowpoly_RM, Jaguar_SuperLowpoly_RM, Jaguar_SuperLowpoly, Leopard_Highpoly, Jaguar_Lowpoly, Cougar_SuperLowpoly, Leopard_SuperLowpoly, Jaguar_Lowpoly_RM, Cougar_Highpoly, Leopard_SuperLowpoly_RM, Cougar_SuperLowpoly_RM, Leopard_Lowpoly, Jaguar_Highpoly_RM, Cougar_Lowpoly, Jaguar_Highpoly, Cougar_Lowpoly_RM, Cougar_Highpoly_RM, Leopard_Highpoly_RM
+3D models (6): Cougar_rm, Leopard_rm, Leopard, Cougar, Jaguar_rm, Jaguar
+Keywords (13): cats, big, bundle, leopard, jaguar, cougar, puma, cat, black, snow, super, highpoly, brown
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d947e0550a00484a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=26#26
+Asset Store search: https://assetstore.unity.com/search?q=Big%20Cats%20Bundle
+
+## #27 Birds Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: - | Size: 67.7 MB | Date: 2022-11-23 | Render pipelines: Not marked
+Summary: 121 3D models, 7 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/ANIMALS FULL PACK
+Contains: 121 3D models, 7 textures, 7 materials
+Installs to: Assets/ANIMALS FULL PACK
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Birds Pack
+Package files: BIRDS_PACK_v1.02.unitypackage (67.7 MB, 2022-11-23)
+3D models (60): CROW@hop, GREAT_HORNED_OWL@goToFlyFloor, GREAT_HORNED_OWL@hitTheFloor, CROW@idle2, DUCK@idleWater1, SPARROW@hitTheFloor, SEAGULL@goToFly, EAGLE@idleBranch2, EAGLE@hitTheGround, PIGEON@fly, GREAT_HORNED_OWL@landingBranch, DUCK@groundedDeath, DUCK@FallingToHitTheFloor, PIGEON@glide, CROW@landing, PIGEON@idle3, SPARROW@walk, EAGLE@hop, SEAGULL@hitTheFloor, GREAT_HORNED_OWL@hop, CROW@inAirDeathHitTheFloor, DUCK@idle2, SEAGULL@landing, PIGEON@hop, EAGLE@goToFlyFloor, SPARROW@idle1, EAGLE@goToFlyBranch, CROW@walk, SPARROW@inAirDeathGoToFall, EAGLE@catchPrey, PIGEON@goToFly, EAGLE@idleFloor2, DUCK@fly, DUCK@inAirDeath, GREAT_HORNED_OWL@landingFloor, DUCK@hop, SEAGULL@falling, GREAT_HORNED_OWL@glidePrey, EAGLE@deathGoToFallPrey, GREAT_HORNED_OWL@glideNormal, SPARROW@groundedDeath, CROW@glide, DUCK@glide, SEAGULL@idle2, PIGEON, DUCK@falling, EAGLE@flyNormal, EAGLE@glideNormal, EAGLE@deathFloor, EAGLE@falling, SEAGULL@inAirDeathGoToFall, PIGEON@fall, SPARROW@hop, SEAGULL@walk, GREAT_HORNED_OWL@idleFloor1, SPARROW@falling, DUCK@floorGoToFly, EAGLE, DUCK@glideToLandingWater, CROW@goToFly
+Keywords (31): animals, birds, eagle, great, horned, owl, duck, crow, sparrow, seagull, pigeon, idle, golden, fly, floor, death, glide, branch, landing, fall, air, hop, hit, walk, prey, falling, water, grounded, catch, ground, swim
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0485e410086e5e90.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=27#27
+Asset Store search: https://assetstore.unity.com/search?q=Birds%20Pack
+
+## #28 Cartoon Cats pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.0 | Size: 53.2 MB | Date: 2023-05-31 | Render pipelines: Not marked
+Summary: 45 prefabs, 6 3D models, 2 scenes, 1 animations, 14 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Toon
+Contains: 45 prefabs, 6 3D models, 2 scenes, 1 animations, 14 textures, 14 materials, 1 docs
+Installs to: Assets/Toon
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Cartoon Cats pack
+Package files: Cartoon Cats pack v1.0.unitypackage (53.2 MB, 2023-05-31)
+Prefabs (6): Toon_Cat_Simple_c4, Toon_Cat_Fat_c7, Toon_Cat_Thin_c2, Toon_Cat_IP, Toon_Cat_All, Toon_Cat_RM
+3D models (6): Toon_Cat_Fat, Toon_Cat_Simple, Toon_Cat_All, Toon_Cat_IP, Toon_Cat_RM, Toon_Cat_Thin
+Scenes (2): Toon_Cats_Scene_Object, Toon_Cats_Scene_Demo
+Keywords (8): toon, cats, cat, simple, fat, thin, all, acontr
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a7efcd64b9de3c27.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=28#28
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Cats%20pack
+
+## #29 Complete J Suko Animals Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.0.8 | Size: 1.6 GB | Date: 2023-06-21 | Render pipelines: Not marked
+Summary: 149 prefabs, 338 3D models, 48 scenes, 137 scripts, 48 animations, 3 audio clips, 322 textures, 185 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/JSAllAnimals
+Contains: 149 prefabs, 338 3D models, 48 scenes, 137 scripts, 48 animations, 3 audio clips, 322 textures, 185 materials, 1 shaders, 41 docs
+Installs to: Assets/JSAllAnimals
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Complete J Suko Animals Pack
+Package files: Complete J Suko Animals pack v1.0.8.unitypackage (1682.7 MB, 2023-06-21)
+Prefabs (80): VogelkopBowerBirdOld, ArowanaModelTwoLODs, ManedWolf, OstrichTwoLODs, frogandskeleton, Ceratocanthus, SimpleSardineSkinWithControllerBoids, SardineSkinWithControllerBoids, frog, AllosaurusWithScript2SimpleCollider, AllosaurusSkinWithScript2SimpleCollider, PigeonVer1.2, Peltoceratoides2, Angelfish, PeltocerasRainbowTwoLODs, AllosaurusSkeleton, DunkleosteusGreen, GalapagosTortoiseLOD1, AdeliePenguinTwoLODs, FrogZForwardSkinSimple, AlligatorAnappingTurtleTwoLODs, FrogZForwardSimple, RedFootedTortoiseTwoLODs, AfricanSpurredTortoiseTwoLODs, PeltocerasStripeTwoLODs, AngelfishModelTwoLODs, PeltoceratoidesRainbow, SimpleFrogSkin, SardineSkinWithController, Seahorse, PeltocerasRockTwoLODs, BluePoisonDartFrogModelTwoLODs, AfricanSpurredTortoiseBrightTwoLODs, ChineseBoxTurtle, KomododragonModel, GeckoModel, ArchaeopteryxModelTwoLODs, Allosaurus, frogskeleton, TransparentSardine, AdeliePenguin, RedFootedTortoise, ArchaeopteryxModel, AllosaurusSkin2, AlligatorAnappingTurtleMossTwoLODs, FrogZForwardSkeleton, GreenSeaTurtle, VogelkopBowerBirdTwoLODs, AlligatorAnappingTurtleMoss, Allosaurus2Ragdoll, Secretarybird, AnomalocarisModel, AldabraTortoiseTwoLODs, SardineSkinWithDemoScript, RedCrownedCrane, GalapagosTortoiseTwoLODs, PeltocerasRock, frogskin, Iguana, AldabraTortoiseLOD1, ... (+20 more)
+3D models (60): PeltocerasShellModelLOD0, OstrichAnimationWalk, ManedWolfAnimationsGallopFastOnPlace, SecretarybirdAnimationGlide, AdeliePenguinModelTwoLODs, PenguinAnimationsStealWalk, HummingBirdHopAnimations, AldabraTortoiseModelTwoLODs, OstrichAnimationRun, ArchaeopteryxAnimationsBasic, PenguinAnimationsToboggan, AlligatorSnappingTurtleAnimationsBasic, OstrichAnimationJump, CeratocanthusModel, IguanaModelTwoLODs, BaldEagleModelLOD1, GiantTortoiseAnimationsDeathRebirth, GiantTortoiseAnimationsWalkInPlace, HarpyEagleAnimationsBasic, ManedWolfAnimationsCanter, KomododragonAnimationWalkingAttackHit, BowerBirdAnimationsHopOld, BaldEagleAnimationsJump, ArowanaAnimationHitDeathRebirth, BowerBirdAnimationsWalk, CrabAnimationsDefense, CrabAnimationsDefenseAimCrouch, AngelfishModel, BaldEagleAnimationsFall, BarnOwlAnimations2, HarpyEagleAnimationsCrouch, AlligatorAnappingTurtleModelTwoLODs, AldabraTortoiseModelLOD1, HarpyEagleAnimationsTree, SecretarybirdAnimationFlap1, BaldEagleAnimationsAdditionalGrounded, GeckoAnimationsRun, AlligatorSnappingTurtleAnimationsCrouchTurn, Shrimp, BluePoisonDartFrogTwoLODs, AlligatorSnappingTurtleAnimationsEat, OstrichAnimationSitdown, HarpyEagleAnimationsJump, PuncturedSphareFlip, ManedWolfModel, CapybaraAnimationSleep2, BowerBirdAnimationsHop, Seahorse, CeratocanthusAnimationWalkBack, GiantTortoiseAnimationsWalk, CapybaraAnimationIdle2, HarpyEagleAnimationsAdditionalWalkAndJump, ManedWolfAnimationsTransition, OstrichAnimationKichHitIdleFall, OrcaModel, GiantTortoiseAnimationsDrinkAndEat, RedFootedTortoiseAnimationsDeathAndRebirth, ChineseBoxTurtleAnimationsDeathRebirth, RedFootedTortoiseAnimationsIdle, ChineseBoxTurtleAnimationsStandOnPlace
+Scenes (8): Demo, DemoLite, demoVer1.2, Demo1.0, Demo1.2.1, DemoSceneVer1.0, DemoSceneVer1.0.1, demoVer1.4.1
+Audio clips (3): pocha, FrogVoice, basi
+Keywords (60): jsall, animals, vertebrata, reptiles, birds, turtles, fishes, invertebrate, turtle, baked, tortoise, eagle, frog, skeleton, allosaurus, ammonite, red, bird, amphibians, mammals, alligator, dinosaurus, snapping, bower, lizards, bald, sea, dunkleosteus, crab, two, freshwater, harpy, maned, wolf, sardine, giant, footed, secretarybird, penguin, ostrich, anomalocaris, box, old, ceratocanthus, cassowary, komododragon, capybara, owl, snow, archaeopteryx, iguana, barn, poison, dart, place, ver, shrimp, mosasaurus, gallimimus, controller
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4238b1e222227a3f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=29#29
+Asset Store search: https://assetstore.unity.com/search?q=Complete%20J%20Suko%20Animals%20Pack
+
+## #30 Dog Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: - | Size: 185.8 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 31 prefabs, 16 3D models, 29 textures, 23 materials. Pipeline: Not marked. Installs to: Assets/Dog Pack
+Contains: 31 prefabs, 16 3D models, 29 textures, 23 materials, 15 docs
+Installs to: Assets/Dog Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Dog Pack
+Package files: Dog Pack.unitypackage (185.8 MB, 2020-10-28)
+Prefabs (16): dogHP, GermanShepherd 1, Bulldog, dogMonster, DachschundLP, Wolf 2, Dobermann, WolfLP 1, SheepDog, DobermannLP, SheepDogLP, Dalmatian, DalmatianLP, Dachschund 2, GermanShepherdLP 1, dog
+3D models (16): SheepDogLP, Dachschund, dogMonster, dogHP, Wolf, Dobermann, GermanShepherd, DobermannLP, GermanShepherdLP, WolfLP, dog, Bulldog, SheepDog, Dalmatian, DalmatianLP, DachschundLP
+Keywords (23): dog, wolf, german, shepherd, chart, dachshund, sheep, dobermann, dalmatian, bulldog, dachschund, tex, high, resolution, armor, monster, hires, dalmatain, keyboard, doberman, shhep, gray, hound
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/21163017afeb2a2b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=30#30
+Asset Store search: https://assetstore.unity.com/search?q=Dog%20Pack
+
+## #31 Dog Tatra Sheepdog
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 3.1 | Size: 27.6 MB | Date: 2019-10-30 | Render pipelines: Not marked
+Summary: 12 prefabs, 2 3D models, 1 scenes, 1 animations, 5 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Dog - Tatra Sheepdog
+Contains: 12 prefabs, 2 3D models, 1 scenes, 1 animations, 5 textures, 2 materials, 2 docs
+Installs to: Assets/Dog - Tatra Sheepdog
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Dog Tatra Sheepdog
+Package files: Dog - Tatra Sheepdog v3.1.unitypackage (27.6 MB, 2019-10-30)
+Prefabs (6): TatraSheepdog_Lowpoly, TatraSheepdog_Lowpoly_RM (1), TatraSheepdog_SuperHighpoly (1), TatraSheepdog_Highpoly (1), TatraSheepdog_Highpoly_RM, TatraSheepdog_SuperHighpoly_RM
+3D models (2): tatrasheepdog_sv_rm_mx, tatrasheepdog_sv_ip_mx
+Scenes (1): Tatra Sheepdog
+Keywords (12): tatra, sheepdog, dog, highpoly, polish, tatrasheepdog, super, sheep, controller, black, wite, gloss
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/27831eaf3420692a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=31#31
+Asset Store search: https://assetstore.unity.com/search?q=Dog%20Tatra%20Sheepdog
+
+## #32 Dogs Big Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.0 | Size: 410.3 MB | Date: 2023-07-03 | Render pipelines: Not marked
+Summary: 85 prefabs, 70 3D models, 30 scenes, 14 animations, 76 textures, 34 materials. Pipeline: Not marked. Installs to: Assets/Realistic
+Contains: 85 prefabs, 70 3D models, 30 scenes, 14 animations, 76 textures, 34 materials, 13 docs
+Installs to: Assets/Realistic
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Dogs Big Pack
+Package files: Dogs big pack 1.0.unitypackage (410.3 MB, 2023-07-03)
+Prefabs (70): Husky_LOD_с1, G_Retriever_LowPoly, Bull_Terrier_LowPoly, Doberman_HighPoly, Shepherd_RM, Husky_RM_с2, Labrador_LOD_c2, Akita_LOD, Akita_HighPoly, Toy_Terrier_RM, Labrador_LowPoly_c2, Pitbull_LowPoly_c2, Doberman_LowPoly, Shepherd_IP, Dalmatian_RM, Husky_IP_с1, Doberman_IP, Akita_LowPoly, Dalmatian_LowPoly, Pitbull_IP_c2, Collie_LOD, Dalmatian_HIghPoly, Collie_RM, Pug_LowPoly, Pitbull_RM_c1, Corgi_IP, JR_Terrier_LowPoly, Doberman_LOD, Corgi_HighPoly, Labrador_IP_c2, Pug_RM, Pug_IP, Toy_Terrier_HighPoly, Corgi_RM, Collie_IP, Doberman_RM, Labrador_HighPoly_c2, Dalmatian_IP, JR_Terrier_RM, Shepherd_LowPoly, Corgi_LOD, JR_Terrier_LOD, Husky_HighPoly_с2, Pitbull_HighPoly_c1, Toy_Terrier_IP, Pug_LOD, Pitbull_LOD_c2, JR_Terrier_IP, Collie_HighPoly, Bull_Terrier_HighPoly, G_Retriever_HighPoly, Toy_Terrier_LowPoly, G_Retriever_IP, Dalmatian_LOD, Corgi_LowPoly, Toy_Terrier_LOD, JR_Terrier_HighPoly, Akita_IP, Husky_LowPoly_с2, Bull_Terrier_RM, ... (+10 more)
+3D models (60): Pug_HighPoly, Shepherd_LowPoly, Dalmatian_LOD, Akita_RM, JR_Terrier_RM, Husky_HighPoly, Dalmatian_LowPoly, Dalmatian_RM, Bull_Terrier_LowPoly, Doberman_HighPoly, Pitbull_LowPoly, Corgi_LowPoly, Husky_LOD, Pug_IP, Shepherd_LOD, Doberman_IP, JR_Terrier_HighPoly, Collie_LOD, G_Retriever_IP, G_Retriever_RM, Corgi_LOD, Akita_LowPoly, Collie_HighPoly, Husky_LowPoly, Toy_Terrier_HighPoly, Labrador_HighPoly, Shepherd_RM, Akita_HighPoly, Pitbull_LOD, Collie_IP, Pug_RM, Doberman_LOD, Corgi_RM, Bull_Terrier_RM, Husky_RM, Dalmatian_HIghPoly, Akita_IP, Labrador_LowPoly, JR_Terrier_LowPoly, Akita_LOD, JR_Terrier_LOD, Pitbull_HighPoly, Bull_Terrier_HighPoly, Pug_LOD, Toy_Terrier_LowPoly, G_Retriever_HighPoly, Corgi_HighPoly, Shepherd_IP, Pitbull_IP, Labrador_RM, Doberman_LowPoly, JR_Terrier_IP, G_Retriever_LOD, Toy_Terrier_IP, Bull_Terrier_IP, Husky_IP, Collie_RM, Corgi_IP, Bull_Terrier_LOD, Collie_LowPoly
+Scenes (20): Bull_terrier_Scene_Object, Labrador_Scene_Object, Dalmatian_Scene_Demo, Border_Collie_Scene_Demo, Dog_Doberman_Scene_Object, Pitbull_Scene_Object, Dogs_pack_Scene_Demo, Bull_terrier_Scene_Demo, Toy_Terrier_Scene_Object, Husky_Scene_Object, Pug_Scene_Demo, JR_Terrier_Scene_Object, Corgi_Scene_Object, Dog_G_Retiever_Scene_Demo, Pug_Scene_Object, JR_Terrier_Scene_Demo, Dog_Doberman_Scene_Demo, Dog_G_Retiever_Scene_Object, Corgi_Scene_Demo, Pitbull_Scene_Demo
+Keywords (22): dogs, realistic, terrier, labrador, husky, pitbull, pug, bull, doberman, corgi, shepherd, dalmatian, akita, toy, collie, retriever, anim, high, border, acontr, dog, retiever
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5de82fe492969ce6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=32#32
+Asset Store search: https://assetstore.unity.com/search?q=Dogs%20Big%20Pack
+
+## #33 Domestic Animal Pack 1
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.1 | Size: 367.9 MB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 24 prefabs, 9 3D models, 61 textures, 38 materials. Pipeline: Not marked. Installs to: Assets/Domestic Animal Pack 1
+Contains: 24 prefabs, 9 3D models, 61 textures, 38 materials, 9 docs
+Installs to: Assets/Domestic Animal Pack 1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Domestic Animal Pack 1 
+Package files: Domestic Animal Pack 1 v1.1.unitypackage (367.9 MB, 2023-06-26)
+Prefabs (22): Cat_Highpoly, Horse_Arab_HP 1, Cow_Highpoly, Horse_Arab_LP, Rabbit_Lowpoly, Bull_Highpoly, Rabbit_Highpoly, Pig_Lowpoly, Cow_Lowpoly, Goat_Highpoly, Cat_SuperHighpoly, Rabbit_SuperHighpoly, German_Shepherd_Highpoly, German_Shepherd_Lowpoly, German_Shepherd_SuperLowpoly, Goat_SuperHighpoly, Pig_Highpoly, Cat_Lowpoly, Cow_Horns_Highpoly, Cow_Horns_Lowpoly, Bull_Lowpoly, Goat_Lowpoly
+3D models (9): Bull, Rabbit, Horse_Arab, German_Shepherd, Goat, Pig, CAT_SV, BullLP, Cow
+Keywords (32): domestic, animal, goat, german, rabbit, cow, horse, bull, shepherd, dog, cat, pig, hog, highpoly, arab, black, brown, shephard, spec, sheppard, red, sadle, bridle, alpha, white, bump, super, horns, mane, dif, ambient, rabit
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4dd71b033f66e328.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=33#33
+Asset Store search: https://assetstore.unity.com/search?q=Domestic%20Animal%20Pack%201
+
+## #34 FARM ANIMALS PACK
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 2.0 | Size: 638.5 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 20 prefabs, 121 3D models, 5 animations, 37 textures, 35 materials. Pipeline: Not marked. Installs to: Assets/ANIMALS FULL PACK
+Contains: 20 prefabs, 121 3D models, 5 animations, 37 textures, 35 materials, 2 docs
+Installs to: Assets/ANIMALS FULL PACK
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/FARM ANIMALS PACK
+Package files: FARM ANIMALS PACK v2.0.unitypackage (638.5 MB, 2023-10-09)
+Prefabs (20): Cow2_Legacy, Pig_Legacy, Chicken3_PBR, Cow3_PBR, Chicken2_PBR, Cow2_PBR, Sheep_PBR, Cow1_PBR, Chicken3_Legacy, Pig_PBR, Chicken1_PBR, PigDirty_Legacy, Sheep_Legacy, Goat_PBR, PigDirty_PBR, Goat_Legacy, Cow1_Legacy, Cow3_Legacy, Chicken1_Legacy, Chicken2_Legacy
+3D models (60): Pig@Run_RM, Chicken@GetHit, Cow@Walk_RM, Pig@JumpAttack, SK_Cow, Goat@RamAttack, Goat@Run_RM, Sheep@SleepToGoBackUp, Pig@WalkTurnR, Pig@WalkTurnL_RM, Cow@SleepToGoBackUp, Chicken@IdleLay, Sheep@IdleGraze, Sheep@WalkTurnR, Goat@RunTurnR, Goat@IdleRest, Cow@Walk, Goat@IdleBaaa, Pig@ComboAttackForward_RM, Sheep@RestToGoBackUp, Pig@WalkTurnR_RM, Goat@RunTurnL, Pig@GoToRest, Goat@SleepToGoBackUp, Goat@RunTurnR_RM, Cow@Angry1, Pig@GetHit, Sheep@IdleLookAround, Chicken@Idle1, Pig@Chew, Cow@WalkTurnL, Goat@IdleBreathe, Pig@Rest, Cow@WalkTurnR, Pig@RunTurnL, Goat@RestToGoBackUp, Cow@IdleLookAround, Sheep@IdleBaaa, Cow@Resting, Goat@Angry2, Cow@IdleBreathe, Pig@attack, Cow@GoToRest, Cow@WalkTurnL_RM, Sheep@GetHit, Pig@RunTurnR_RM, Sheep@IdleChew, SK_Chicken, Cow@Attack_RM, Pig@JumpAttack_RM, Goat@RunTurnL_RM, Pig@ComboAttackForward, Pig@Walk_RM, Goat@walk, Pig@Run, Sheep@RunTurnL, Goat@walk_RM, Cow@IdleGraze, Pig@SniffleforFood, Chicken@Run_RM
+Keywords (43): animals, farm, cow, pig, goat, sheep, chicken, turn, run, walk, idle, fur, dirty, rest, pbr, attack, back, angry, smoothness, get, hit, sleep, controller, death, look, around, chew, breathe, hair, graze, jump, ram, baaa, combo, forward, lay, www, unityassetcollection, com, resting, snifflefor, food, sleeping
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/30895534920dc5f9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=34#34
+Asset Store search: https://assetstore.unity.com/search?q=FARM%20ANIMALS%20PACK
+
+## #35 Fish Pack v1.0
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.0 | Size: 9.3 MB | Date: 2021-06-23 | Render pipelines: Not marked
+Summary: 6 prefabs, 12 3D models, 6 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/FishPack
+Contains: 6 prefabs, 12 3D models, 6 textures, 7 materials
+Installs to: Assets/FishPack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Fish Pack v1.0
+Package files: Fish Pack v1.0.unitypackage (9.3 MB, 2021-06-23)
+Prefabs (6): Redbanded Fish, BlueBarred Fish, Pocketbutterfly Fish, Lunar Fish, Needlenose Fish, Redbreasted Fish
+3D models (7): Fish@idle, Fish01, Fish@swim, Fish@raise, Fish@swimInPlace, Fish@eat, Fish@loop
+Keywords (16): fish, swim, idle, redbanded, raise, blue, barred, pocketbutterfly, gravel, copy, place, eat, lunar, needlenose, loop, redbreasted
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6c051aaf48396098.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=35#35
+Asset Store search: https://assetstore.unity.com/search?q=Fish%20Pack
+
+## #36 Forest Animal - Deer Moose Family Pack
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.1 | Size: 463.2 MB | Date: 2023-07-05 | Render pipelines: Not marked
+Summary: 36 prefabs, 12 3D models, 46 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/Forest Animal - Deer & Moose Family Pack
+Contains: 36 prefabs, 12 3D models, 46 textures, 22 materials, 12 docs
+Installs to: Assets/Forest Animal - Deer & Moose Family Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Forest Animal - Deer Moose Family Pack
+Package files: Forest Animal - Deer Moose Family Pack v1.1.unitypackage (463.2 MB, 2023-07-05)
+Prefabs (36): MooseCalf_SuperHighpoly, Moose_Lowpoly_RM, DeerDoe_Lowpoly_RM, DeerDoe_Lowpoly, DeerDoe_Highpoly_RM, Fawn_SuperHighpoly_RM, Fawn_Highpoly_RM, Moose_Highpoly_RM, MooseCalf_Lowpoly_RM, Deer_Stag_Lowpoly, MooseCalf_Lowpoly, Moose_SuperHighpoly, Moose_Lowpoly, Deer_Stag_SuperHighpoly_RM, DeerDoe_Highpoly, Deer_Stag_Highpoly, Deer_Stag_SuperHighpoly, MooseCow_SuperHighpoly, Deer_Stag_Highpoly_RM, MooseCow_Lowpoly, MooseCalf_Highpoly, MooseCow_SuperHighpoly_RM, MooseCow_Highpoly, Deer_Stag_Lowpoly_RM, Fawn_Lowpoly_RM, MooseCalf_Highpoly_RM, Fawn_Lowpoly, Fawn_SuperHighpoly, Moose_SuperHighpoly_RM, MooseCalf_SuperHighpoly_RM, MooseCow_Lowpoly_RM, MooseCow_Highpoly_RM, Moose_Highpoly, DeerDoe_SuperHighpoly, Fawn_Highpoly, DeerDoe_SuperHighpoly_RM
+3D models (12): DoeDeer, Fawn, DoeDeer_RM, moose_rm, MooseCalf, Fawn_rm, Deer_Stag, moose_cow_rm, MooseCow, Moose, moosecalf_rm, Deer_Stag_RM
+Keywords (21): forest, animal, deer, moose, family, fawn, doe, young, elk, stag, cow, calf, hind, buck, highpoly, bull, super, spec, baby, black, moosecalf
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/134847b5c52a3f53.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=36#36
+Asset Store search: https://assetstore.unity.com/search?q=Forest%20Animal%20-%20Deer%20Moose%20Family%20Pack
+
+## #37 Forest Animals
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.0 | Size: 1.2 GB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 152 prefabs, 95 3D models, 53 scenes, 19 scripts, 38 animations, 82 textures, 61 materials. Pipeline: Not marked. Installs to: Assets/Realistic
+Contains: 152 prefabs, 95 3D models, 53 scenes, 19 scripts, 38 animations, 82 textures, 61 materials, 19 docs
+Installs to: Assets/Realistic
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Forest Animals
+Package files: Forest animals v1.0.unitypackage (1276.8 MB, 2023-06-26)
+Prefabs (80): Boar_Female_Highpoly_IP, Deer_stag_RM, Moose_cow_full_RM, Fox_cub_full_RM, Boar_cub_LODs_IP, Bear_male_HIghPoly_IP, Fox_cub_LowPoly_IP, Bear_female_LOD_2, Bear_cub_full_IP, Bear_cub_LOD_RM, Bear_cub_HighPoly_IP, Deer_red_HighPoly_RM, Hare_cub_LowPoly_RM, Bear_male_LOD_RM, Hare_cub_full_IP, Fox_male_full_IP, Boar_cub_Highpoly_RM, Hare_cub_LowPoly_IP, Deer_calf_LowPoly_IP, Deer_red_LowPoly_IP, Deer_doe_HighPoly_IP, Deer_calf_LODs_RM, Deer_stag_LowPoly_IP, Deer_stag_HighPoly_RM, Deer_stag_LODs_RM, Boar_cub_Highpoly_IP, Hare_male_HighPoly_IP, Wolf_cub_LowPoly_IP, Wolf_cub_HighPoly_IP, Bear_female_HighPoly, Boar_cub_Lowpoly_IP, Wolf_cub_LowPoly_RM, Bear_cub_LowPoly_IP, Wolf_male_LowPoly_C1, Boar_Female_LODs_IP, Hare_male_LOD_IP, Boar_Male_LODs_RM, Fox_male_LOD_RM, Boar_Male_LODs_IP, Bear_cub_full_RM, Bear_male_LowPoly_IP, Moose_calf_LowPoly_RM, Hare_cub_full_RM, Deer_doe_RM, Fox_cub_LowPoly_RM, Deer_stag_LowPoly_RM, Deer_calf_LowPoly_RM, Deer_calf_HighPoly_IP, Boar_Female_LODs_RM, Deer_red_LOD_IP, Moose_cow_full_IP, Moose_cow_LowPoly_IP, Fox_cub_LOD_RM, Deer_red_LowPoly_RM, Fox_male_LowPoly_IP, Wolf_cub_full_IP, Moose_cow_HighPoly_RM, Fox_male_full_RM, Fox_cub_HighPoly_RM, Hare_cub_LOD_RM, ... (+20 more)
+3D models (60): Boar_Male_RM, Wolf_cub_full_IP, Deer_stag_IP, Hare_cub_full_RM, Fox_cub_LOD, Boar_Female_LODs, Moose_bull_full_RM, Bear_male_HIghPoly, Deer_red_LOD, Moose_bull_LOD, Moose_bull_LowPoly, Fox_male_LowPoly, Deer_calf_HighPoly, Deer_stag_LowPoly, Deer_calf_IP, Deer_calf_LODs, Boar_cub_IP, Hare_cub_HighPoly, Boar_Female_Highpoly, Bear_cub_full_RM, Fox_male_full_RM, Boar_Female_IP, Bear_female_LowPoly, Deer_red_HighPoly, Bear_cub_full_IP, Moose_calf_LOD, Wolf_male_full_IP, Bear_male_LowPoly, Wolf_male_LODs, Boar_cub_RM, Bear_female_HighPoly, Fox_male_full_IP, Fox_cub_LowPoly, Fox_cub_full_IP, Boar_Male_Highpoly, Bear_male_LOD, Bear_cub_LOD, Deer_doe_LODs, Wolf_cub_LowPoly, Fox_male_HighPoly, Deer_doe_HighPoly, Moose_cow_LOD, Boar_Female_Mobile, Deer_calf_LowPoly, Moose_calf_full_IP, Hare_male_full_IP, Moose_cow_full_RM, Hare_cub_full_IP, Boar_Male_Lowpoly, Bear_cub_HighPoly, Wolf_cub_LOD, Moose_cow_full_IP, Wolf_male_full_RM, Moose_cow_LowPoly, Deer_red_LowPoly, Hare_male_LowPoly, Moose_calf_HighPoly, Fox_cub_HighPoly, Moose_calf_full_RM, Deer_red_RM
+Scenes (20): Moose_cow_Objects, Moose_family_Objects, Moose_family_Demo, Fox_male_Demo, Wolf_male_Short_Demo, Deer_doe_Demo, Hare_male_Demo, Fox_male_Objects, Fox_cub_Demo, Hare_family_Demo, Wolf_male_Short_Objects, Wolf_cub_Objects, Boar_Female_Demo_Scene, Bear_female_Demo, Wolf_family_Demo, Bear_male_Objects, Moose_bull_Demo, Fox_family_Objects, Bear_cub_Objects, Deer_stag_Objects
+Keywords (33): forest, animals, realistic, family, deer, male, bear, cub, moose, boar, wolf, fox, hare, deers, female, calf, stag, cow, red, doe, bull, high, plane, mobile, metall, highpoly, root, motion, metal, short, place, samec, inplace
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/917061ed0cad99e5.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=37#37
+Asset Store search: https://assetstore.unity.com/search?q=Forest%20Animals
+
+## #38 horseJocky
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: - | Size: 45.7 MB | Date: 2023-06-22 | Render pipelines: Not marked
+Summary: 12 prefabs, 1 3D models, 13 textures, 9 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Arabian with Jokey
+Contains: 12 prefabs, 1 3D models, 13 textures, 9 materials, 1 shaders, 1 docs
+Installs to: Assets/Arabian with Jokey
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/horseJocky
+Package files: horseJocky.unitypackage (45.7 MB, 2023-06-22)
+Prefabs (1): ArabianHorseJockey 4
+3D models (1): ArabianHorseJockey
+Keywords (12): arabian, jokey, horse, jockey, tex, arab, sadle, bridle, double, sided, mobile, bumped
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f509716235eae0c7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=38#38
+Asset Store search: https://assetstore.unity.com/search?q=horseJocky
+
+## #39 Komodo Dragon
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.1 | Size: 46.7 MB | Date: 2023-06-22 | Render pipelines: Not marked
+Summary: 2 prefabs, 8 3D models, 1 scenes, 3 scripts, 1 animations, 7 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/JSLizards
+Contains: 2 prefabs, 8 3D models, 1 scenes, 3 scripts, 1 animations, 7 textures, 3 materials, 1 docs
+Installs to: Assets/JSLizards
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Komodo Dragon
+Package files: Komodo dragon v1.1.unitypackage (46.7 MB, 2023-06-22)
+Prefabs (2): KomododragonModel, KomododragonModelTwoLODs
+3D models (8): KomododragonAnimationWalkingAttackHit, KomododragonModelTwoLODs, KomododragonAnimationBasic, KomododragonAnimationEat, KomododragonAnimationDeathRebirth, KomododragonModel, KomododragonAnimationSwim, KomododragonAnimationIdle
+Scenes (1): Demo
+Keywords (23): komododragon, jslizards, baked, komodo, two, soil, dragon, walking, attack, hit, small, friction, basic, eat, death, rebirth, camera, character, swim, doragon, idle, user, controller
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/16e7f629deb8717b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=39#39
+Asset Store search: https://assetstore.unity.com/search?q=Komodo%20Dragon
+
+## #40 North American Elk
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.0 | Size: 13.5 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 3 3D models, 3 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/NorthAmericanElk
+Contains: 3 3D models, 3 textures, 5 materials
+Installs to: Assets/NorthAmericanElk
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/North American Elk
+Package files: North American Elk v1.0.rar (13.5 MB, 2024-09-23)
+3D models (3): BullElk, SpikeElk, ElkCow
+Keywords (6): elk, north, american, bull, spike, cow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b7401e706a9898a3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=40#40
+Asset Store search: https://assetstore.unity.com/search?q=North%20American%20Elk
+
+## #41 Puppy Set
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.0 | Size: 4.7 MB | Date: 2022-02-03 | Render pipelines: Not marked
+Summary: 8 prefabs, 8 3D models, 1 scenes, 5 scripts, 4 animations, 6 textures, 17 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Resource
+Contains: 8 prefabs, 8 3D models, 1 scenes, 5 scripts, 4 animations, 6 textures, 17 materials, 1 shaders
+Installs to: Assets/Resource, Assets/Scripts, Assets/Scene
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Puppy Set
+Package files: Puppy Set v1.0.unitypackage (4.7 MB, 2022-02-03)
+Prefabs (4): BullDog, Sichu, Cocker, Malamute
+3D models (4): Malamute, Sichu, Cocker, BullDog
+Scenes (1): Puppy
+Keywords (21): resource, sichu, cocker, bull, dog, generic, malamute, custom, unlit, button, puppy, ramp, change, player, mera, click, play, anim, plane, wrap, mala
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/aade7bdff9d90382.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=41#41
+Asset Store search: https://assetstore.unity.com/search?q=Puppy%20Set
+
+## #42 Realistic Wolf
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 3.5 | Size: 291.8 MB | Date: 2023-06-22 | Render pipelines: HDRP
+Summary: 2 prefabs, 133 3D models, 2 scenes, 2 scripts, 7 animations, 32 audio clips, 35 textures, 43 materials, 19 shaders. Pipeline: HDRP. Installs to: Assets/Malbers Animations
+Contains: 2 prefabs, 133 3D models, 2 scenes, 2 scripts, 7 animations, 32 audio clips, 35 textures, 43 materials, 19 shaders, 1 docs
+Installs to: Assets/Malbers Animations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Realistic Wolf
+Package files: Realistic Wolf v3.5.unitypackage (291.8 MB, 2023-06-22)
+Prefabs (2): Wolf Cub, Wolf
+3D models (60): Wolfr_Sneak_Idle_Look Right, Wolfr_Sleep_to_Lie, Canine_Run, Wolfr_Idle Yawn, Canine_Swim, Wolfr_Fall_Land, Wolfr_Injured_Turn_L, Wolfr_Idle Look Left, Canine_Trot, Wolfr_Sneak_Turn_L, Wolfr_Damage_Back_R, Wolfr_Dodge_Left, Wolf Pa v2, Wolfr_Swim_Backwards, Wolfr_Injured_Turn_R, Wolfr_Idle_to_Sit, Canine_Fall_Edge_Forward, Wolfr_Damage_Front_L, Wolfr_Swim_Turn_L, Wolfr_Combat_Walk_Right, Wolfr_Eat, Wolfr_Idle_Scratch, Wolfr_Turn_Left, Wolfr_Injured_Walk_Left, Wolfr_Idle_Combat_Bark, Wolfr_Sneak_Idle, Wolfr_Damage_Back_L, Canine_Jump, Wolfr_PickUp, Wolfr_Walk_Right, Wolfr_Fall_Low, Wolfr_Fall_Low_Forward, Canine_Turn_Combat, Canine_Damaged, Wolfr_Swim_Idle, Wolfr_Attack_JumpForward, Wolfr_Sneak_Idle_Look Left, Wolfr_Lie_to_Sleep, Wolfr_Attack_Bite_Forward, Wolfr_Swim_Backwards_L, Wolfr_Jump_Forward, Wolfr_Lie_Howl, Wolfr_Trot_Right_120, Wolfr_Dodge_Right, Wolfr_Combat_Trot_Right, Wolfr_Damage_L, Wolfr_Combat_Trot_Forward, Wolfr_Sleep_Idle, Wolfr_Stun, Wolfr_Sit_to_Idle, Canine_Actions, Canine_PickUP, Wolfr_Swim_Forward, Wolfr_Jump_InPlace, Wolfr_Sit_Howl, Wolfr_Lie_01, Wolfr_Bark, Wolfr_Swim_Forward_L, Wolfr_Combat_Walk_Forward, Wolfr_Walk_Forward
+Scenes (2): Wolf Demo Realistic, Wolf Base Demo
+Audio clips (23): Flesh Hit, Wing Flap Big1, Whining, Hit Grave, Stump, Grass Step 02, Fire Explosion 2, Bullet Flesh, Fire Shake, Hit Small Creature 2, Explosion Small, Wolf Bark, Splash, Wolf Howl 2, Hit1, Rock Hit, Fire Throw, wing-flap-01, Wolf Bark Double, Flap Wing 2, Heavy Stomp, wing-flap-Big, Wing Flap 02
+Keywords (60): malbers, wolf, animals, forest, packs, wolfr, realistic, stances, anims, actions, swim, combat, canine, magic, forward, sneak, fall, locomotion, idle, walk, right, left, fur, damage, injured, turn, black, trot, fire, open, sans, steps, hits, run, idles, skin, gray, attacks, fluffy, lie, hit, wings, body, sit, eye, mouth, fonts, jump, white, attack, wing, flap, backwards, jumps, environment, grass, step, howl, look, sleep
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/03c7cea222f64faf.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=42#42
+Asset Store search: https://assetstore.unity.com/search?q=Realistic%20Wolf
+
+## #43 Rigged Sea Animals
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 2.0 | Size: 43.1 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 27 3D models, 26 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Rigged_Sea_Animals_Pack
+Contains: 27 3D models, 26 textures, 13 materials
+Installs to: Assets/Rigged_Sea_Animals_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Rigged Sea Animals
+Package files: Rigged Sea Animals v2.0.unitypackage (43.1 MB, 2023-06-23)
+3D models (27): Killer_whale@swim, Cuvier_beaked_whale, Common_dolphin, Striped_dolphin@swim, Bottlenose_dolphin@swim, Moray_eel, Sperm_Whale@loop_swim, Sperm_Whale@down, Moray_eel@breathing, Long_finned_pilot_whale@swim, Basking_shark, Long_finned_pilot_whale, Risso_dolphin, Bottlenose_dolphin, Sperm_Whale, Fin_whale@swim, Killer_whale, Striped_dolphin, Sea_Bream, Cuvier_beaked_whale@swim, Sperm_Whale@elusive, Risso_dolphin@swim, Basking_shark@swim, Common_dolphin@swim, Squid@loop_swim, Squid, Fin_whale
+Keywords (29): sea, rigged, animals, whale, dolphin, sperm, striped, killer, risso, cuvier, beaked, basking, shark, long, finned, pilot, bottlenose, fin, moray, eel, squid, swim, bream, dif, loop, down, nrm, breathing, elusive
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/94882f287b7e7b9e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=43#43
+Asset Store search: https://assetstore.unity.com/search?q=Rigged%20Sea%20Animals
+
+## #44 Sheep
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: - | Size: 5.1 MB | Date: 2019-02-08 | Render pipelines: Not marked
+Summary: 1 prefabs. Pipeline: Not marked. Installs to: Assets/Sheep
+Contains: 1 prefabs
+Installs to: Assets/Sheep
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Sheep
+Package files: Sheep.unitypackage (5.1 MB, 2019-02-08)
+Prefabs (1): Sheep
+Keywords (2): sheep, sharedassets
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8fb0ca53bc1cea2c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=44#44
+Asset Store search: https://assetstore.unity.com/search?q=Sheep
+
+## #45 Wild Life - Insects
+Hard drive: Office Assets Hard Disk
+Category: Animals > Realistic | Folder group: Themed
+Version: 1.7 | Size: 50.2 MB | Date: 2023-10-12 | Render pipelines: HDRP, URP
+Summary: 11 prefabs, 27 3D models, 2 scenes, 7 animations, 33 textures, 33 materials, 12 shaders. Pipeline: HDRP / URP. Installs to: Assets/Polygonmaker
+Contains: 11 prefabs, 27 3D models, 2 scenes, 7 animations, 33 textures, 33 materials, 12 shaders, 3 docs
+Installs to: Assets/Polygonmaker
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animals/Realistic/Wild Life - Insects
+Package files: Wild Life - Insects v1.7.unitypackage (50.2 MB, 2023-10-12)
+Prefabs (6): dragonfly_02, wasp_01, scarab_01, fly_02, bee, mosquito_02
+3D models (27): wasp, fly@fly, fly, mosquito@fly, dragonfly@ground, fly@ground, GolemMesh, bee, fly@hover, fly@walk, dragonfly@attack, wasp@attack, scarab, dragonfly@walk, mosquito, mosquito@ground, dragonfly, dragonfly@fly, dragonfly@hover, wasp@walk, fly@attack, mosquito@hover, mosquito@walk, wasp@fly, wasp@ground, wasp@hover, mosquito@attack
+Scenes (2): Demo, Main
+Keywords (41): wild, life, polygonmaker, series, insects, fly, dragonfly, mosquito, wasp, characters, scarab, toon, bee, golem, skin, ground, crystal, basic, double, forward, sided, hover, walk, attack, lit, skybox, cutout, defered, outline, ice, rotation, hdri, gray, pbr, cubemap, glass, modified, gradient, camera, profile, instructions
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/82942cf8e4b7bf23.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=45#45
+Asset Store search: https://assetstore.unity.com/search?q=Wild%20Life%20-%20Insects
+
+## #46 14 Arrow Animations
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 3.5 MB | Date: 2023-10-06 | Render pipelines: Not marked
+Summary: 14 prefabs, 14 3D models, 1 scenes, 1 materials. Pipeline: Not marked. Installs to: Assets/Arrow Animations
+Contains: 14 prefabs, 14 3D models, 1 scenes, 1 materials
+Installs to: Assets/Arrow Animations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/14 Arrow Animations
+Package files: 14 Arrow Animations v1.0.unitypackage (3.5 MB, 2023-10-06)
+Prefabs (1): arrow animation 12
+3D models (1): animated arrow 12
+Scenes (1): Arrow Animations scene
+Keywords (2): arrow, animated
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/99bebc00f7446c9f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=46#46
+Asset Store search: https://assetstore.unity.com/search?q=14%20Arrow%20Animations
+
+## #47 AA Use Phone Animations Package
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 16.0 MB | Date: 2025-01-04 | Render pipelines: Not marked
+Summary: 1 prefabs, 2 3D models, 1 scenes, 39 animations. Pipeline: Not marked. Installs to: Assets/animo
+Contains: 1 prefabs, 2 3D models, 1 scenes, 39 animations
+Installs to: Assets/animo
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/AA Use Phone Animations Package
+Package files: AA Use Phone Animations Package v1.0.zip (16.0 MB, 2025-01-04)
+Prefabs (1): Robot
+3D models (2): AA_use_phone, Robot
+Scenes (1): Demo
+Keywords (11): use, phone, animo, controller, stand, sit, walk, lie, down, robot, running
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/42dc623b554e1d9f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=47#47
+Asset Store search: https://assetstore.unity.com/search?q=AA%20Use%20Phone%20Animations%20Package
+
+## #48 AA Audience Cheer
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 18.3 MB | Date: 2025-01-08 | Render pipelines: Not marked
+Summary: 1 prefabs, 2 3D models, 1 scenes, 44 animations. Pipeline: Not marked. Installs to: Assets/Animo
+Contains: 1 prefabs, 2 3D models, 1 scenes, 44 animations
+Installs to: Assets/Animo
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/AA_Audience_Cheer
+Package files: AA_Audience_Cheer v1.0.zip (18.3 MB, 2025-01-08)
+Prefabs (1): Robot
+3D models (2): Robot, AA_Audience_Cheer_unity
+Scenes (1): Demo
+Keywords (7): audience, cheer, animo, controller, stand, sit, robot
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c8054369d757d10f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=48#48
+Asset Store search: https://assetstore.unity.com/search?q=AA%20Audience%20Cheer
+
+## #49 Animated Racing Arrows
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: - | Size: 388 KB | Date: 2022-12-08 | Render pipelines: Not marked
+Summary: 9 prefabs, 9 3D models, 1 scenes, 1 scripts, 8 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Animated racing arrows
+Contains: 9 prefabs, 9 3D models, 1 scenes, 1 scripts, 8 textures, 10 materials, 1 docs
+Installs to: Assets/Animated racing arrows
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Animated Racing Arrows
+Package files: Animated racing arrows.unitypackage (0.4 MB, 2022-12-08)
+Prefabs (3): zigzag4, 90_1, 45_2
+3D models (3): zigzag_2, 90_left, 45_left
+Scenes (1): scene
+Keywords (10): arrows, animated, racing, arrow, zigzag, left, animationtexture, black, floormaterial, glow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fbb4083366da9985.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=49#49
+Asset Store search: https://assetstore.unity.com/search?q=Animated%20Racing%20Arrows
+
+NEXT PAGE (3 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-3.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

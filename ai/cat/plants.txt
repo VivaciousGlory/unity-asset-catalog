@@ -1,0 +1,35 @@
+# Unity Asset Catalog: category "Plants" (22 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#689 Animated Trees Package | Plants | - | 251.0 MB | Office Assets Hard Disk | HDRP, URP | 60 prefabs, 33 3D models, 1 scenes, 6 scripts, 30 animations, 68 textures, 32 materials, 1 shaders. Pipeline: HDRP / URP. Installs to: Assets/Animated Trees Package
+#690 Decorative Plants 2 v1.0 | Plants | v1.0 | 113.7 MB | Office Assets Hard Disk | Not marked | 27 prefabs, 28 3D models, 3 scenes, 94 scripts, 1 animations, 6 audio clips, 72 textures, 60 materials, 75 shaders. Pipeline: Not marked. Installs to: Assets/Decorative Plants 2
+#691 Desert Plants | Plants | v1.0 | 1.2 GB | Office Assets Hard Disk | Not marked | 68 prefabs, 7 3D models, 2 scenes, 114 textures, 27 materials, 29 shaders. Pipeline: Not marked. Installs to: Assets/_DesertPlants
+#692 Desert Vegetation Pack | Plants | v1.0 | 23.9 MB | Office Assets Hard Disk | Not marked | 10 3D models, 1 scenes, 14 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/DessertVegetation
+#693 Fantasy plants 1 | Plants | v1.0 | 54.3 MB | Office Assets Hard Disk | Not marked | 38 prefabs, 1 3D models, 1 scenes, 24 textures, 10 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/_FantasyPlants1
+#694 Fantasy Plants 2 | Plants | v1.0 | 59.3 MB | Office Assets Hard Disk | Not marked | 31 prefabs, 1 3D models, 1 scenes, 15 textures, 6 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/_FantasyPlants2
+#695 Grass Pack | Plants | v1.4 | 77.3 MB | Office Assets Hard Disk | Not marked | 8 prefabs, 8 3D models, 1 scenes, 18 textures, 10 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GrassPack
+#696 GreenLeaf - Tree Pack 2 | Plants | v1.0 | 28.5 MB | Office Assets Hard Disk | Not marked | 30 prefabs, 90 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Tree Pack 2
+#697 Low Poly Trees Pack - Flowers | Plants | v1.0 | 2.4 MB | Office Assets Hard Disk | Not marked | 61 prefabs, 61 3D models, 7 scenes, 1 scripts, 1 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/ZLowPoly
+#698 Low Poly Trees Pack - Flowers2 | Plants | v1.0 | 3.4 MB | Office Assets Hard Disk | Not marked | 47 prefabs, 47 3D models, 8 scenes, 1 scripts, 1 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/ZLowPoly
+#699 Low Poly Vegetation Kit | Plants | - | 7.0 MB | Office Assets Hard Disk | Not marked | 44 prefabs, 44 3D models, 2 scenes, 8 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Vegetation Kit
+#700 Mountain Vegetation | Plants | v1.0 | 81.2 MB | Office Assets Hard Disk | Not marked | 19 prefabs, 64 3D models, 24 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/mountainveg
+#701 Nature Package | Plants | v1.3 | 296.9 MB | Office Assets Hard Disk | Not marked | 81 prefabs, 81 3D models, 2 scenes, 72 textures, 33 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/NaturePackage
+#702 Oak Trees Package | Plants | v2.11 | 125.7 MB | Office Assets Hard Disk | Built-in, HDRP, URP | 28 prefabs, 9 3D models, 5 scenes, 6 scripts, 2 animations, 42 textures, 19 materials, 11 shaders. Pipeline: Built-in / HDRP / URP. Installs to: Assets/Oak Trees Package
+#703 Realistic Trees Ultimate Pack | Plants | v1.0 | 62.4 MB | Office Assets Hard Disk | Not marked | 24 prefabs, 24 3D models, 1 scenes, 38 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/Hipernt
+#704 Stylized Trees and Foliage | Plants | - | 314.4 MB | Office Assets Hard Disk | Not marked | 204 prefabs, 33 3D models, 3 scenes, 1 scripts, 85 textures, 42 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Aquarius_Stylized_Trees
+#705 Trees Variety | Plants | v2.4 | 908.8 MB | Office Assets Hard Disk | Built-in | 75 prefabs, 4 3D models, 12 scenes, 83 scripts, 11 audio clips, 534 textures, 85 materials, 40 shaders. Pipeline: Built-in. Installs to: Assets/TreesVariety
+#943 GrassKit | Plants | - | 117.0 MB | Office Assets Hard Disk | Built-in, URP | 34 prefabs, 20 3D models, 23 scripts, 36 textures, 34 materials, 42 shaders. Pipeline: Built-in / URP. Installs to: Assets/GrassKit
+#955 Advanced Terrain Grass | Plants | v1.4 | 126.4 MB | Office Assets Hard Disk | Built-in | 12 prefabs, 13 3D models, 5 scenes, 17 scripts, 1 animations, 40 textures, 22 materials, 28 shaders. Pipeline: Built-in. Installs to: Assets/AdvancedTerrainGrass
+#993 Low Poly Fantasy Forest | Plants | - | 123.9 MB | Office Assets Hard Disk | Not marked | 733 prefabs, 726 3D models, 3 scenes, 13 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Mnostva_Art
+#994 Low Poly Plant Collections | Plants | v2.1 | 26.0 MB | Office Assets Hard Disk | Not marked | 102 prefabs, 102 3D models, 2 scenes, 11 textures, 12 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Gamester
+#1046 Summer Forest - Stylized Nature Environment | Plants | - | 114.2 MB | Office Assets Hard Disk | Not marked | 21 prefabs, 17 3D models, 2 scenes, 33 textures, 21 materials, 17 shaders. Pipeline: Not marked. Installs to: Assets/Ilumisoft
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

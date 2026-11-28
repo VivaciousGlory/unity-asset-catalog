@@ -1,0 +1,338 @@
+# Unity Asset Catalog: full details, page 43 of 43
+Assets #1049 to #1069 (1070 assets in total).
+
+## #1049 Toon Deserted Temples
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: 1.0.1 | Size: 562.9 MB | Date: 2025-07-04 | Render pipelines: Built-in
+Summary: No Unity assets listed. Pipeline: Built-in. Installs to: Assets/Toon Deserted Temples
+Contains: 1 docs
+Installs to: Assets/Toon Deserted Temples
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Toon Deserted Temples
+Package files: Toon Deserted Temples v1.0.1 (23 Dec 2024).unitypackage (562.9 MB, 2025-07-04)
+Keywords (6): toon, deserted, temples, read, first, built
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f8492c3ab4a2f186.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1049#1049
+Asset Store search: https://assetstore.unity.com/search?q=Toon%20Deserted%20Temples
+
+## #1050 Toony Tiny Citizens Megapack
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: - | Size: 14.1 MB | Date: 2025-10-07 | Render pipelines: Not marked
+Summary: 49 prefabs, 345 3D models, 1 scenes, 4 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/ToonyTinyPeople
+Contains: 49 prefabs, 345 3D models, 1 scenes, 4 textures, 3 materials
+Installs to: Assets/ToonyTinyPeople
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Toony_Tiny_Citizens_Megapack
+Package files: Toony_Tiny_Citizens_Megapack_v1_2_1.zip (14.1 MB, 2025-10-07)
+Prefabs (12): M_police_03, M_farmer_02, M_civilian_02, F_civilian_09, M_doctor, F_doctor, M_punk_03, M_priest, M_worker_01, F_nurse_01, F_police, F_nun
+3D models (60): f_head_02, m_fight_idle, f_head_55_hat, m_fight_damage, head_04, head_30_cap_C, f_head_59_punk, f_weapon_talk, f_pistol_shoot, f_head_58_pilot, m_fight_attack_B, f_weapon_death_D, f_death_A, w_hatchet, f_wave, f_talk, m_melee_combat_attack_B, head_39_hat_D, f_weapon_throw, m_fight_jump_A_start, w_heavywrench, f_head_48_hat, m_talk, head_17_longhair_B, head_51_pilot_B, m_fight_walk_rm, m_weapon_interact_B, head_26_senior_C, m_melee_combat_walk, f_pistol_idle_A, f_melee_combat_draw, m_pistol_walk_rm, f_head_49_hat, m_fight_attack_A, head_27_senior_D, m_weapon_talk, head_add_glasses_B, m_fight_run, m_run, head_59_nurse, f_weapon_idle_A, head_40_hat_E, m_melee_run_rm, f_pistol_walk, f_melee_combat_jump_C_land, f_head_57_police, f_pistol_shoot_burst, w_club, head_29_cap_B, f_melee_combat_jump_B_loop, f_jump_C_land, m_death_A, f_weapon_idle_B, Male_Citizens_customizable, f_damage, head_63_punk_B, m_melee_combat_jump_B_loop, f_head_63_punk, w_machete, head_add_glasses_C
+Scenes (1): TT_Citizens_sample_scene
+Keywords (60): citizens, toony, tiny, people, male, female, heads, head, weapon, melee, fight, jump, civilian, combat, run, equipment, walk, idle, pistol, hat, death, punk, police, interact, loop, shoot, attack, start, land, damage, cap, throw, farmer, draw, add, glasses, panic, longhair, nurse, talk, wave, senior, burst, pilot, beret, worker, afro, doctor, customizable, nun, cowboyhat, hatchet, heavywrench, club, machete, fireaxe, wrench, baseballbat, revolver, flipknife
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/05af5c73ad8038f3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1050#1050
+Asset Store search: https://assetstore.unity.com/search?q=Toony%20Tiny%20Citizens%20Megapack
+
+## #1051 Train Controller Railroad System ULTIMATE COLLECTION
+Hard drive: Office Assets Hard Disk
+Category: Vehicles (guessed from name) | Folder group: New For Backup
+Version: 3.4.3 | Size: 1.3 GB | Date: 2025-06-29 | Render pipelines: Not marked
+Summary: 300 prefabs, 258 3D models, 27 scenes, 131 scripts, 14 animations, 14 audio clips, 327 textures, 105 materials. Pipeline: Not marked. Installs to: Assets/WSM Game Studio
+Contains: 300 prefabs, 258 3D models, 27 scenes, 131 scripts, 14 animations, 14 audio clips, 327 textures, 105 materials, 15 docs
+Installs to: Assets/WSM Game Studio
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Train Controller Railroad System ULTIMATE COLLECTION
+Package files: Train Controller Railroad System ULTIMATE COLLECTION v3.4.3 (27 Jun 2025).zip (1282.1 MB, 2025-06-29)
+Prefabs (80): RailroadBuilder, LongRailroad_CW_3_prefab, Switch_01_Blue, Locomotive_01_Orange_Black, PassengerWagon_01_Colliders, Bench_02_Blue, SubwayCart_01_B, BridgeTrussTopPoles_02_Red, Button_01_Black, BridgeTrussVerticalPoles_01, BarsSet_02, Bench_01_Blue, SuspensionCollider_Big, TenderWagon_01_PassengerSensor, Locomotive_01_Blue, SteamLocomotive_01_Colliders, s_Locomotive_01_White_Black, s_Locomotive_01_Blue_Black, s_CargoWagon02_Brown, PassengerWagon_01_Brown Variant, PlatformWagon_Red_13_4_RedContainer, s_TrainSample_Addon2, BridgeTruss_02_End, s_CargoWagon02_Orange_Gravel, Rails_01_prefab, PlatformWagon_Red_13_4, RailSensor, SteamLocomotiveWheelsSFX, SpeedChangeZone, s_SubwaySample_01, Locomotive_01_Colliders, LongRailroad_ACW_4_prefab, BridgeAbutmentTop_02, StationStairs_01_End, RailSwitch_100mx20m_Parallel, BenchSet_03, TrainBumper_Small, SmokeParticles, Control_Panel, Tunnel_02_Entrance, CableCar_01_Bench_Long, BridgeGuardrailsPoles_02, StationStairsGuardrails_01_Start, CableCar_01_Door, PassengerWagon_01_Green Variant, Mic_01, DoubleDoor, Railroad_100mGap_prefab, s_SteamLocomotive_01_Green Variant, DefaultJointAnchor, FlyingCam, CargoWagon01_Gray, Locomotive_Red, s_PlatformWagon_Black_13_4, s_Locomotive_01_Orange_Black, Bars_01, BridgeTrussTopPoles_02, TrainBumper_Big, Railroad_200mGap_prefab, RailSwitch_100mx20m, ... (+20 more)
+3D models (60): Control_Panel, Locomotive_01_Interior, SM_Pier_Segment_01, SM_Abutment_Bottom_02, SM_Abutment_Segment_02_Colliders, SteamLocomotive_01_FurnaceDoor, SM_Bridge_Segment_02_Colliders, SM_Bridge_End_02_Colliders, SubwayCart_01_B, SM_PlatformYellowLine_01_R, SM_StationSignMast_01_Collider, PassengerWagon_01_Door, Rails_100m, JanneyCoupler_low, SM_Abutment_Top_01, CableCar_RailSegment_Collider, Subway_01_Door_Double_Left, TrainWheelsSupport, SM_Guardrail_Segment_01, SteamLocomotive_01_LOD0, SteamLocomotive_01_Lever, SM_Truss_StartPost_01_Colliders, SM_TrashCan_01, SM_Pier_Segment_02_Colliders, SM_Bridge_Start_01, SM_TrackBallast_01_End_Colliders, SM_Guardrail_End_01, SM_Guardrail_Poles_02_Colliders, SM_Abutment_Segment_02, SM_PlatformGuardrailSegment_01_R, SM_Truss_TopPost_02, SM_PlatformSegment_01, CableCar_01_Glass, Rails_40m_22_5d_Guide, SM_Tunnel_Segment_01, Bumpers_60cm_low, SM_PlatformShelter_01_Colliders, SM_Bridge_End_01_Colliders, Bars_01, Stopblock_01_low, SM_Pier_Top_01_Colliders, SM_Truss_Segment_02, SM_PlatformGuardrailPoles_01_L_Colliders, SM_Truss_EndPost_01, SubwayCart_01_A, SM_Bridge_End_02, TrainWheels, DirectionIndicator_01, SM_PlatformYellowLine_01_R_Colliders, SM_Truss_StartPost_02_Colliders, SM_Truss_Top_02_Colliders, SM_PlatformStairsGuardrails_01, Subway_01_Glass_Doors, TrainJoint_Front, Locomotive_01_LOD_2, SM_Guardrail_End_01_Colliders, Rails_160m_90d, RailsSegment_LOD0, SM_Tunnel_Segment_02_Colliders, SubwayCart_01_LowerDetails
+Scenes (20): DemoAddon1, UI_Input_PhysicsBasedTrain, PhysicsBased_SubwayDemo_1, Cable Car Physics Based Demo, TrainStation_Demo, LongRailroad_SplineBasedTrain, SplineBased_SubwayDemo_1, Tunnel_Demo, Demo_SplineBasedTrain, DemoAddon2_Train, TrainStation_PhysicsBasedTrain, PlayerInput_SplineBasedTrain, DemoAddon1_Train, LongRailroad_PhysicsBasedTrain, TrainStation_SplineBasedTrain, InGameWagonCoupling_SplineBasedTrain, PhysicsBased_SteamTrainDemo, SplineBased_SteamTrainDemo, Bridges_Demo, UI_Input_SplineBasedTrain
+Audio clips (14): TrainMovingLoopSFX, WagonConnectionSFX, CableCarBell, TrainDoor, TrainWheelsSFX, TrainBell, SubwayDoorWarning, SubwayHornSFX, SlidingDoorSFX, TrainHorn, SteamLocomotive_WheelsLoop_01, SteamLocomotive_Whistle_01, DieselLocomotiveMotor, TrainBrakesSFX
+Keywords (60): game, wsm, studio, train, controller, railroad, addons, expansion, procedural, locomotive, wagon, shared, builder, steam, subway, bridges, parts, cargo, long, car, colliders, cable, baked, station, rails, bridge, acw, truss, blue, collider, platform, profiles, wheels, profile, red, based, passenger, sfx, creator, wagons, segment, details, mixed, spline, tunnels, switch, gap, guardrail, tender, black, bench, terrain, physics, themes, smr, green, top, tunnel, door, container
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/017ca5f418c767ba.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1051#1051
+Asset Store search: https://assetstore.unity.com/search?q=Train%20Controller%20Railroad%20System%20ULTIMATE%20COLLECTION
+
+## #1052 Two Handed Samurai Sword Animset
+Hard drive: Office Assets Hard Disk
+Category: Animations (guessed from name) | Folder group: New For Backup
+Version: - | Size: 88.2 MB | Date: 2025-09-18 | Render pipelines: Not marked
+Summary: 2 prefabs, 128 3D models, 1 scenes, 127 animations, 15 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/SamuraiAnimsetPro
+Contains: 2 prefabs, 128 3D models, 1 scenes, 127 animations, 15 textures, 6 materials, 1 docs
+Installs to: Assets/SamuraiAnimsetPro
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Two_Handed_Samurai_Sword_Animset
+Package files: Two_Handed_Samurai_Sword_Animset_v1_0.zip (88.2 MB, 2025-09-18)
+Prefabs (2): Armature_Prefab, Weapon_Uchigatana_Sheath_Prefab
+3D models (60): Attack_Combo_02_03_Anim, Crouch_In_Anim, Crouch_Walk_F_L_Anim, Dead_Anim, Attack_Combo_03_Anim, Armature, Crouch_Walk_F_R_Anim, Attack_Combo_01_04_Anim, Air_Attack_06_In_Anim, Jump_B_Anim, Air_Attack_05_Anim, Crouch_Walk_R_Anim, Attack_Combo_01_05_Anim, Attack_Combo_01_Anim, Run_F_Anim, Walk_F_R_Anim, Hit_Air_Anim, Air_Attack_01_Anim, Jump_Super_F_In_Anim, Hit_Drop_03_Loop_Anim, Crouch_Idle_Anim, Down_01_Getup_Anim, Crouch_Walk_B_L_Anim, Down_02_Idle_Anim, Air_Attack_03_Anim, Air_Attack_05_Out_Anim, Hit_01_B_Anim, Run_B_L_Anim, Walk_B_Anim, Buff_out_Anim, Air_Attack_05_Loop_Anim, Hit_Drop_03_End_Anim, Hit_01_R_Anim, Run_L_Anim, Weapon_Retraction_Anim, Buff_Loop_Anim, Block_Out_Anim, Air_Attack_02_Anim, Weapon_Uchigatana_Sheath, Jump_B_Loop_Anim, Hit_Drop_02_Anim, Block_Hit_Anim, Turn_L_180_Anim, Dodge_L_Anim, Block_Breach_Anim, Down_01_Idle_Anim, Attack_Combo_02_Anim, Hit_Drop_01_End_Anim, Sprint_Out_Anim, Down_02_Getup_Anim, Attack_Sprint_Anim, Crouch_Walk_B_R_Anim, Sprint_In_Anim, Air_Attack_Combo_Anim, Air_Attack_06_Anim, Crouch_Walk_F_Anim, Attack_Combo_02_04_Anim, Walk_F_L_Anim, Run_F_L_Anim, Jump_In_Anim
+Scenes (1): Demo
+Keywords (57): samurai, animset, controller, anim, place, root, attack, combo, jump, hit, walk, air, crouch, loop, out, drop, armature, montage, run, block, down, weak, dodge, turn, sprint, super, idle, weapon, buff, legs, body, arms, camera, grid, getup, two, end, start, rgb, uchigatana, smoothness, transparency, dead, counter, attacks, rising, retraction, sheath, hold, breach, recovery, deployment, map, avatar, sword, wall, emissive
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0b1806959b1f4f4c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1052#1052
+Asset Store search: https://assetstore.unity.com/search?q=Two%20Handed%20Samurai%20Sword%20Animset
+
+## #1053 UIEffect
+Hard drive: Office Assets Hard Disk
+Category: UI (guessed from name) | Folder group: New For Backup
+Version: 4.0.0 | Size: 90 KB | Date: 2026-11-28 | Render pipelines: Not marked
+Summary: 31 scripts, 1 textures, 7 shaders. Pipeline: Not marked
+Contains: 31 scripts, 1 textures, 7 shaders
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/UIEffect
+Package files: UIEffect-4.0.0-preview.9.zip (0.1 MB, 2026-11-28)
+Keywords (30): enums, uieffect, uishiny, uidissolve, uihsv, modifier, mode, uishadow, uitransition, uigradient, uittransition, transition, cginc, uisync, uiflip, shadow, style, blur, area, graphic, connector, packer, cache, parameter, matrix, player, dirty, scope, import, menu
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/75d26fdc676180b7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1053#1053
+Asset Store search: https://assetstore.unity.com/search?q=UIEffect
+
+## #1054 uLipSync
+Hard drive: Office Assets Hard Disk
+Category: Scripts (guessed from name) | Folder group: New For Backup
+Version: 3.1.4 | Size: 135.9 MB | Date: 2026-11-28 | Render pipelines: Not marked
+Summary: 17 prefabs, 28 3D models, 25 scenes, 75 scripts, 31 animations, 391 audio clips, 57 textures, 27 materials, 11 shaders. Pipeline: Not marked. Installs to: Assets/uLipSync
+Contains: 17 prefabs, 28 3D models, 25 scenes, 75 scripts, 31 animations, 391 audio clips, 57 textures, 27 materials, 11 shaders, 27 docs
+Installs to: Assets/uLipSync
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/uLipSync
+Package files: uLipSync-v3.1.4-with-Samples.unitypackage (135.9 MB, 2026-11-28)
+Prefabs (16): 60 FPS Setter, JumpPos, uLipSync-VRM0, BoxUnityChan, Directional light for UnityChan, CamPos, uLipSync Profile UI, unitychan, LookPos, FrontPos, unitychan_dynamic_locomotion, UI Phoneme, unitychan_dynamic, Locator_IKtarget, Main Camera, LookAtPos
+3D models (21): unitychan_UMATOBI00, unitychan_ARpose1, unitychan_WALK00_R, unitychan_WAIT01, unitychan_WALK00_B, unitychan_JUMP00, unitychan_REFLESH00, unitychan_RUN00_F, unitychan_HANDUP00_R, unitychan_WALK00_L, unitychan_LOSE00, unitychan_RUN00_R, unitychan_RUN00_L, BoxUnityChan, unitychan_JUMP01B, unitychan_DAMAGED01, unitychan_WIN00, unitychan_JUMP00B, unitychan_WALK00_F, unitychan_SLIDE00, unitychan
+Scenes (20): 01-1. Play Audio Clip, 12-2. WebGL x AudioClip (Generated at Runtime), SplashScreen_Light, 04-1. VRM 0.X, 05. Bake, SecondaryAnimation, 04-3. VRM 0.X Animation Bake, 12-1. WebGL x AudioClip, 01-2. Calibration, 02-1. Mic Input, 10-2. Runtime Setup VRM1.0, 03. AudioSource Proxy, 02-2. Mic Calibration, SplashScreen_Dark, Locomotion, 08-1. Texture (Multiple Textures), 08-2. Texture (Tiling), 11. UI, ActionCheck, 09. Animator
+Audio clips (4): univ1272, univ1197a, univ1197c, univ1197b
+Keywords (60): lip, sync, chan, voice, univ, vrm, unitychan, license, logo, ucl, face, blend, shape, splash, screen, timeline, stage, baked, hecomi, chara, debug, others, luul, locomotion, tile, profile, eye, player, english, silhouette, body, light, web, setup, hair, animators, clip, util, profiles, look, skin, guideline, jump, pos, dark, terms, condition, read, wait, mth, calibration, rules, japanese, mouth, svg, arpose, walk, bake, blink, cheek
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/36ef2a46de889b01.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1054#1054
+Asset Store search: https://assetstore.unity.com/search?q=uLipSync
+
+## #1055 Ultimate GUI Kit
+Hard drive: Office Assets Hard Disk
+Category: UI (guessed from name) | Folder group: New For Backup
+Version: 1.0.4 | Size: 28.4 MB | Date: 2025-09-16 | Render pipelines: Not marked
+Summary: 29 prefabs, 30 scenes, 48 scripts, 9 audio clips, 245 textures. Pipeline: Not marked. Installs to: Assets/Ultimate GUI Kit
+Contains: 29 prefabs, 30 scenes, 48 scripts, 9 audio clips, 245 textures, 5 docs
+Installs to: Assets/Ultimate GUI Kit
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Ultimate GUI Kit
+Package files: Ultimate GUI Kit v1.0.4.unitypackage (28.4 MB, 2025-09-16)
+Prefabs (24): StoreObjects, Right_Button, Progress_Background, BestScoreBoard, MainMenuObjects, ScriptGameObject 1, EasyObjects, FirstBackground, ReloadButon, Tutorial, HUD, Menu_Button, MenuBackground 1, Left_Button, MediumObjects, HardObjects, Paused_Background, ChoosepowerObjects, Play_Button, TimeIsUp, Exit_Button, pondomaniaclogos, MiniBestScoreBoard, CountDown
+Scenes (6): MediumLevel6, HardLevel6, MainMenu, EasyLevel8, LevelSelect, SplatchScreen
+Audio clips (8): Picked Coin Echo 2, Menu Selection Click, glassbell, old-dirt-road, VickysCabinLodge, round_end, chipquest, nashville-boogie
+Keywords (60): facebook, gui, ultimate, android, com, bin, classes, res, drawable, button, widget, internal, src, like, dialog, picker, graph, request, sdk, background, session, xhdpi, tooltip, blue, app, hdpi, fragment, action, controller, game, view, authorization, mdpi, client, level, events, token, logger, black, pressed, login, list, third, party, cache, listener, xcode, callback, activity, values, layout, strategy, builder, native, grey, web, selected, focused, progress, error
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/91251a2dffa66620.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1055#1055
+Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20GUI%20Kit
+
+## #1056 Ultimate Loot VFX Pack 175 Effects
+Hard drive: Office Assets Hard Disk
+Category: Particles (guessed from name) | Folder group: New For Backup
+Version: - | Size: 27.0 MB | Date: 2025-10-07 | Render pipelines: Not marked
+Summary: 175 prefabs, 42 3D models, 1 scenes, 2 scripts, 107 textures, 149 materials, 7 shaders. Pipeline: Not marked. Installs to: Assets/Piloto Studio
+Contains: 175 prefabs, 42 3D models, 1 scenes, 2 scripts, 107 textures, 149 materials, 7 shaders, 1 docs
+Installs to: Assets/Piloto Studio
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Ultimate_Loot_VFX_Pack_175_Effects
+Package files: Ultimate_Loot_VFX_Pack_175_Effects_v1_1.zip (27.0 MB, 2025-10-07)
+Prefabs (80): LootFlash_Cash, Gems_7, LootPickup_HoveringCircular_Red, LootBeam_Generic_Legendary, CoinCash_2, Lootbeams_Runic_Common, Lootbeam_ArcaneMagic, ExtremeLootBeam_Extreme_Rare, FiatMoney_2, Lootbeam_Bloody, LootCylinder_Swirls_Orange, Lootbeams_Flare_Epic, Lootbeam_Sludge, CoinCrown_12, Lootbeam_Acid, LootBeam_Generic_Uncommon, Rings_13, Lootbeams_Golden, Loot_Poof, Lootbeam_DarkLighting, Lootbeam_Demonic, Lootbeam_TechCubes, Lootbeams_Runic_Uncommon, Lootbeams_Flare_Rare, LootCylinder_Simple_Purple, Lootbeams_NatureRare, LootBeam_Generic_Rare, LootBeam_Rainbow, LootCylinder_Swirls_Purple, LootBeam_Tech_Legendary, GroundHover_Tech_Rare, LootCylinder_Simple_Blue, LootBeam_Extreme_Common, Lootbeam_Holy, LootBeam_Tech_Uncommon, Lootbeam_Dark, LootCylinder_Shocking_Red, Lootbeams_Flare_Colorless, Lootbeam_Fire, LootCylinder_Swirls_Green, Lootbeams_Runic_Legendary, LootBeam_Universe_1, ExtremeLootBeam_Extreme_Legendary, Lootbeam_Pentagram, GroundHover_Tech_Epic, LootCylinder_Swirls_Red, Lootbeams_Runic_Epic, Lootbeam_Ice, LootCylinder_Simple_Red, LootCylinder_Shocking_Grey, GroundHover_Generic_Common, LootBeam_Tech_Epic_V2, LootBeam_Tech_Common, LootCylinder_Simple_Grey, LootBeam_Tech_Epic, GroundHover_Generic_Uncommon, LootPickup_HoveringCircular_Blue, LootBeam_Extreme_Uncommon, LootPickup_HoveringCircular_Purple, LootPickup_HoveringCircular_Grey, ... (+20 more)
+3D models (35): Cylinder_TaperedBottomsUpFlipped, SM_dolarsign, SM_coin_001_copper, ConeWide, SM_coin_002, fbx_tornade_002_3, Dirt.002, DiscRadialUV_Twisted, WindCone_Big, fbx_cylinder_002, PlanarCone, SM_gem_001, fbx_tornade_001_1, HalfCircle_Soulercoaster, SM_dolar_002, fbx_tornade_003_2, UVSphere_FlatPoles, SM_coin_002_copper, SM_ring_001_silver, DiscRadialUV_Twisted_Flipped, InfiniteBackground_Better, Hexagon, fbx_cylinder_001_vertical, fbx_sphere_004, IceShards, SmokeSphere_001, SM_coin_002_silver, SM_Cubes_Impact, LiquidLoop, SimplePlane_Decal, SM_coin_001_silver, SM_ring_001, RadialUV_Disc_Dense, Soulercoaster_Circular, SM_ring_001_copper
+Scenes (1): Ultimate Loot VFX Pack
+Keywords (60): piloto, studio, vfx, loot, ultimate, shared, coin, lootbeam, tech, flare, lootbeams, gems, rainbow, cash, generic, alpha, fiat, money, crown, rings, beam, soft, thematic, trail, cylinder, smoke, trails, cyllinders, add, extreme, fire, ground, noise, shock, ring, circular, runic, hovering, impact, packed, wind, reforged, arcane, gradient, groundhover, hover, simple, spark, rare, additive, light, legendary, epic, uncommon, holy, harsh, nature, blue, ice, anime
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1056#1056
+Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Loot%20VFX%20Pack%20175%20Effects
+
+## #1057 Underground - Modular Abandoned Basement Bunker Environment URP
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: - | Size: 391.1 MB | Date: 2025-09-19 | Render pipelines: Not marked
+Summary: 33 prefabs, 25 3D models, 1 scenes, 82 textures, 24 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Ilumisoft
+Contains: 33 prefabs, 25 3D models, 1 scenes, 82 textures, 24 materials, 2 shaders
+Installs to: Assets/Ilumisoft
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Underground___Modular_Abandoned_Basement_Bunker_Environment_URP
+Package files: Underground___Modular_Abandoned_Basement_Bunker_Environment_URP_v1_0.rar (391.1 MB, 2025-09-19)
+Prefabs (30): pipe_b_1m, Barrel_Blue, pipe_a_junction, Wooden Box, pipe_b_junction, Cable_03, Wall_b_4x3, Beam, Cable_Set, Barrel_Red, pipe_b_0_5m, Ceiling_4x6, pipe_a_curve, pipe_a_2m, Metal_Shelf, Wall_a_4x3, Metal_Shelf_Tarped, Pallet, Lamp, pipe_a_cap, pipe_b_2m, Barrel_Green, Floor_4x4, pipe_b_curve, Cardboard_Box, pipe_b_cap, Locker, pipe_a_1m, pipe_a_0_5m, wall_door
+3D models (22): Locker, Floor_4x4, Barrel, beam, Wall_Door_4x3, Ceiling_4x4, Door_frame, cable_02, Metal_Shelf_Tarped, Cardboard_Box, pipe_1m, pipe_0_5m, Pallet, pipe_curve, Metal_Shelf, Lamp, Door, Wooden_Box, pipe_cap, pipe_2m, Wall_4x3, pipe_junction
+Scenes (1): Sample
+Keywords (60): environment, ilumisoft, underground, props, map, pipeset, concrete, barrel, wall, door, box, pipe, cable, ceiling, blue, floor, lamp, metal, shelf, decals, decal, beam, wooden, locker, tiled, pallet, cardboard, pipes, frame, cables, white, tarp, probe, lined, baking, reflection, lightmap, comp, cell, red, green, pebbles, junction, curve, profiles, cap, leak, light, dirt, dir, tarped, profile, lighting, shadowmask, shared, bricks, emissive, support, showcase, skyand
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ffa6c69e4d875f05.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1057#1057
+Asset Store search: https://assetstore.unity.com/search?q=Underground%20-%20Modular%20Abandoned%20Basement%20Bunker%20Environment%20URP
+
+## #1058 Unity Massive VFX Explosions Pack
+Hard drive: Office Assets Hard Disk
+Category: Particles (guessed from name) | Folder group: New For Backup
+Version: - | Size: 21.4 MB | Date: 2025-06-28 | Render pipelines: Not marked
+Summary: 5 prefabs, 1 scenes, 12 textures, 1 materials, 1 VFX graphs. Pipeline: Not marked. Installs to: Assets/EldamarStudio
+Contains: 5 prefabs, 1 scenes, 12 textures, 1 materials, 1 VFX graphs, 1 docs
+Installs to: Assets/EldamarStudio
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Unity Massive VFX Explosions Pack
+Package files: Unity Massive VFX Explosions Pack.zip (21.4 MB, 2025-06-28)
+Prefabs (1): Explosion_04
+Scenes (1): ExplosionScene
+Keywords (19): explosion, eldamar, studio, massive, system, vfx, small, flame, temperature, tile, fire, ball, light, cloud, post, processing, profile, map, nofire
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/db0726130ef55be1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1058#1058
+Asset Store search: https://assetstore.unity.com/search?q=Unity%20Massive%20VFX%20Explosions%20Pack
+
+## #1059 uNode 3 Pro
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: - | Size: 9.3 MB | Date: 2025-09-12 | Render pipelines: Not marked
+Summary: 2 prefabs, 4 scenes, 671 scripts, 131 textures, 2 materials. Pipeline: Not marked
+Contains: 2 prefabs, 4 scenes, 671 scripts, 131 textures, 2 materials, 3 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/uNode_3_Pro
+Package files: uNode_3_Pro_v3_2_2.zip (9.3 MB, 2025-09-12)
+Prefabs (2): Pick Up, Pickup
+Scenes (3): Main, Scene, Roll-a-ball
+Keywords (60): com, maxygames, nodes, node, control, graph, event, drawer, gui, field, property, uielement, reflection, views, classes, general, view, transition, type, class, value, state, code, window, custom, item, generator, system, mouse, integrations, serializer, controls, odin, native, resolver, ugui, vsicons, component, fake, vector, flow, behavior, trees, xml, input, attribute, trigger, selector, ufo, styles, port, element, unode, machines, physics, global, commands, theme, style, enter
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/57d97cfdd1ba44bf.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1059#1059
+Asset Store search: https://assetstore.unity.com/search?q=uNode%203%20Pro
+
+## #1060 uSurvival
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: 1.87 | Size: 313.6 MB | Date: 2025-10-07 | Render pipelines: Built-in
+Summary: 119 prefabs, 77 3D models, 2 scenes, 360 scripts, 3 animations, 77 audio clips, 435 textures, 159 materials, 43 shaders. Pipeline: Built-in. Installs to: Assets/uSurvival
+Contains: 119 prefabs, 77 3D models, 2 scenes, 360 scripts, 3 animations, 77 audio clips, 435 textures, 159 materials, 43 shaders, 45 docs
+Installs to: Assets/uSurvival, Assets/PostProcessing
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/uSurvival
+Package files: uSurvival v1.87.zip (313.6 MB, 2025-10-07)
+Prefabs (80): door_frame_structure, Palette, SlotChatMessageInfo, wall_inner_wide_metalstripes, wheel_type1, PaletteStructure, boxes_stack_4x, SlotFurnaceIngredient, Tree, SlotInventory, metalpiece4, liftshaftBase, roof_square, A7, coldDrinks, BulletDecal, Cartridge 9 × 19mm Parabellum, Football Helmet, Arrow, megaphone, Crossbow, SlotFurnaceFuel, H1, SlotCraftingIngredient, Zombie, keepClear, wall_inner_wide_dirthorizontal, antenna, SlotChatMessageWhisper, corrugatedIron, Banana, wall_inner_wide_dirtvertical, lamp_outside_wallmounted, Dragee, gunsPoster, STG44, Fire (IgnoreRaycast layer so Trigger doesn't block Bullets), table, wall_inner_square_dirthorizontal, door_exit_outer_right, door_exit_outer_left, telegraphPole, BloodSplatter, Cartridges 9 × 19mm Parabellum, ToolTip, fan, Axe, extents_wall_bottom, wall_boundary_corner_inwards, electric_box, carpet, switchUnit, SlotCraftingResult, ladder, wall_inner_wide_bluestripe, BattleRoyaleSphere, exitPoster, liftshaftElement, extents_wall_top, wall_boundary, ... (+20 more)
+3D models (60): Idle2Crouch_Neutral2Crouch2Idle, Idle_JumpUpLow_NoHands1Step_Idle, Idle_IdleToIdlesR, IdleTo_BackFlipDown_High_ToIdle, WheelMovecs, lowpoly_crossbow_2_0, Idle_JumpUpMedium_2Hands_Idle, Idle_JumpDownLow_FlipOnHands_Idle, DefaultAvatar, archerySet, Idle_JumpDownHigh_Roll_Idle, env_stealth_static, prop_television, Idle_JumpUpHigh_StepBack_Idle, prop_lift_exit, IdleGrab_FrontHigh, HumanoidJumpAndFall, Volund_Rig_decimated, Football Helmet, door_exit_outer, Idle_JumpDownMed_Idle, Idle_JumpDownLow_BackFlip_Idle, OceanPlane, prop_battleBus, HumanoidIdleJumpUp, pistol, Idle_CannotUp_Idle, medi, Sphere with Normals on the inside, prop_cctvCam, MCP_prone_crawling01, HumanoidMidAir, Volund_decimated_pistolpose, Idle_JumpDownLow_SideFlip_Idle, MCP_ladder01, MuzzleFlash, Idle_CannotDown_Idle, JogBackward_NtrlFaceFwd, MCP_punches01_rotationfix, humanoid_turnOnSpot, prop_lift_exit_collision, Bullet, axe, RunBackward_NtrlFaceFwd, RunForward_NtrlFaceFwd, prop_wallPanel_A, CHAHIN_BANANA, Idle_JumpDownLow_Idle, Idle_JumpUpMedium_NoHands1Step_Idle, Idle_JumpUpLow_NoHands_Idle, new_thin_zombie, MCP_swimming, prop_switchUnit, Idle_JumpDownHigh_Idle, Volund_decimated_riflepose, medi_closed, prop_wallPanel_C, Idle_Ready, metal_barrel_open, IdleGrab_Neutral
+Scenes (2): World, ExampleScene
+Audio clips (26): AlsoSprachZarathustra, player_fs_solidmetal_3, player_killed_1, Heartbeat-SoundBible.com-1259675634, hit01, door_opening, M1 Garand Single-SoundBible.com-1941178963, player_hit_by_missile, enemy_FlyingBuzzer_Hover, player_fs_catwalk_3, airlock_door_open_old, crossbow_dryshot, player_shooting_old, Woosh-Mark_DiAngelo-4778593, Eject Clip And Re-Load-SoundBible.com-423238371, locked_doors_opening, player_hit, Dog Bite-SoundBible.com-107030898, player_fall_down, airlock_door_open, crossbow_shot_and_hit, airlock_door_close, door_closing, Dry Fire Gun-SoundBible.com-2053652037, airlock_door_close_old, player_shooting
+Keywords (60): survival, essentials, stealth, public, domain, post, processing, mirror, prop, items, environment, game, kenney, volund, characters, dff, transport, nrm, player, bluenoise, mocap, ldr, lll, battle, raw, item, tile, bus, angry, bots, network, idle, blacksmith, websocket, from, water, decal, punches, wall, hits, hit, ninja, components, broadleaf, apathy, license, sqlite, props, weaver, motion, resized, interacting, door, panel, slot, blood, banana, custom, axe, drink
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/768b40569b726c81.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1060#1060
+Asset Store search: https://assetstore.unity.com/search?q=uSurvival
+
+## #1061 Visual Scripting Enhancer
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: - | Size: 1.3 MB | Date: 2025-09-12 | Render pipelines: Not marked
+Summary: 50 scripts, 2 textures. Pipeline: Not marked. Installs to: Assets/Plugins
+Contains: 50 scripts, 2 textures, 4 docs
+Installs to: Assets/Plugins
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Visual_Scripting_Enhancer
+Package files: Visual_Scripting_Enhancer_v1_1_1.zip (1.3 MB, 2025-09-12)
+Keywords (60): buddy, enhancer, visual, scripting, menus, graph, action, management, patcher, actions, dependencies, layout, windows, harmony, window, menu, contextual, node, layouters, fat, context, layouter, provider, modifiers, automatic, panel, flow, smart, netstandard, error, extension, disconnect, style, querier, license, disconnecter, state, wrench, converter, connection, preferences, constraints, changelog, constrainter, extensions, arrange, manifest, deps, iaction, structure, unavailable, sugiyama, magic, numbers, clean, patch, retriever, read, delete, light
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/60519a11f8cd763e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1061#1061
+Asset Store search: https://assetstore.unity.com/search?q=Visual%20Scripting%20Enhancer
+
+## #1062 VolFx - VFX Toolkit Post Processing Timeline Tracks Shaders Tools
+Hard drive: Office Assets Hard Disk
+Category: Particles (guessed from name) | Folder group: New For Backup
+Version: 2.9.1 | Size: 170.9 MB | Date: 2025-09-11 | Render pipelines: URP
+Summary: 4 prefabs, 6 3D models, 12 scenes, 292 scripts, 28 animations, 16 audio clips, 1612 textures, 14 materials, 64 shaders. Pipeline: URP. Installs to: Assets/VolFx
+Contains: 4 prefabs, 6 3D models, 12 scenes, 292 scripts, 28 animations, 16 audio clips, 1612 textures, 14 materials, 64 shaders, 14 docs
+Installs to: Assets/VolFx
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/VolFx___VFX_Toolkit_Post_Processing_Timeline_Tracks_Shaders_Tools
+Package files: VolFx___VFX_Toolkit_Post_Processing_Timeline_Tracks_Shaders_Tools_v2_9_1__03_Aug_2025_.0LupCRu-.zip (85.5 MB, 2025-09-11); unityunreal.com_VolFx - VFX Toolkit Post Processing Timeline Tracks Shaders Tools v2.9.1 (03 Aug 2025).unitypackage (85.5 MB, 2025-09-10)
+Prefabs (2): ScreenFx, Rain
+3D models (3): cone, SPH2, fb_abWishFairy
+Scenes (6): Shadows (Advanced) (Unity 6 Fix), _Aesthetic (Timeline), ScreenFx, _VolFx (Tech), _Art (Base), Shadows (Advanced)
+Audio clips (8): VolFx_LogoA, FilmProj_A, Hit, Ambience, FilmProj_B, Fshhh, VolFx_LogoB, FilmProj_C
+Keywords (60): vhs, passes, lib, old, movie, tape, noise, shades, screen, dither, glitch, stars, ascii, vols, grain, aestetic, add, major, palette, timeline, palettes, jpeg, pixelation, map, pass, gradient, flow, wish, fairy, watercolor, attributes, drawer, pix, comics, attribute, grad, decorations, dissolve, minor, medium, abstract, sphere, pattern, outline, warp, camera, curve, grayscale, states, bloom, sharpen, shadows, blur, distort, invert, chromatic, posterize, slice, soc, scanlines
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/328f23c42e6011f7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1062#1062
+Asset Store search: https://assetstore.unity.com/search?q=VolFx%20-%20VFX%20Toolkit%20Post%20Processing%20Timeline%20Tracks%20Shaders%20Tools
+
+## #1064 VR Cartoon Hand v1.4
+Hard drive: Office Assets Hard Disk
+Category: Vehicles (guessed from name) | Folder group: New For Backup
+Version: 1.4 | Size: 42.5 MB | Date: 2022-06-18 | Render pipelines: Not marked
+Summary: 2 prefabs, 3 3D models, 3 scenes, 1 scripts, 1 animations, 7 textures, 8 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/vr cartoon hand
+Contains: 2 prefabs, 3 3D models, 3 scenes, 1 scripts, 1 animations, 7 textures, 8 materials, 1 shaders
+Installs to: Assets/vr cartoon hand
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/VR Cartoon Hand v1.4
+Package files: VR Cartoon Hand v1.4.unitypackage (42.5 MB, 2022-06-18)
+Prefabs (2): vr_cartoon_hand_prefab_right, vr_cartoon_hand_prefab_left
+3D models (3): controllers, vr_cartoon_hand_right, sticks
+Scenes (3): webdemo, Vr cartoon hand - Shaders, Vr cartoon hand
+Keywords (26): hand, cartoon, sources, ghost, sleeve, right, animators, diff, stick, blue, nrm, fresnel, transparent, rim, controllers, ocl, red, webdemo, blank, brown, left, handanimations, controller, black, sticks, spec
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1064#1064
+Asset Store search: https://assetstore.unity.com/search?q=VR%20Cartoon%20Hand
+
+## #1065 Wingman - Your Inspectors Best Friend
+Hard drive: Office Assets Hard Disk
+Category: Scripts (guessed from name) | Folder group: New For Backup
+Version: 1.2.1 | Size: 553 KB | Date: 2025-07-04 | Render pipelines: Not marked
+Summary: 7 scripts, 1 textures. Pipeline: Not marked. Installs to: Assets/Wingman
+Contains: 7 scripts, 1 textures, 1 docs
+Installs to: Assets/Wingman
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Wingman - Your Inspectors Best Friend
+Package files: Wingman - Your Inspectors Best Friend v1.2.1 (04 Jun 2025).unitypackage (0.5 MB, 2025-07-04)
+Keywords (7): wingman, persistent, clipboard, component, copy, read, container
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0f0557ad2693350e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1065#1065
+Asset Store search: https://assetstore.unity.com/search?q=Wingman%20-%20Your%20Inspectors%20Best%20Friend
+
+## #1066 Winter Environment Low Poly Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: - | Size: 21.6 MB | Date: 2025-06-28 | Render pipelines: Not marked
+Summary: 270 prefabs, 270 3D models, 6 scenes, 9 scripts, 9 textures, 69 materials. Pipeline: Not marked. Installs to: Assets/EldamarStudio
+Contains: 270 prefabs, 270 3D models, 6 scenes, 9 scripts, 9 textures, 69 materials, 3 docs
+Installs to: Assets/EldamarStudio
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Winter Environment Low Poly Pack
+Package files: Winter Environment Low Poly Pack.zip (21.6 MB, 2025-06-28)
+Prefabs (35): Stone_04, Terrain_06, Tree_04, Welcome_Sign, House_06_Merged, Fence, House_05_Merge, Road_Turn_01, Campfire_var_02, PlayerControllerFPS, Stick, Cliff_03, Torch_var_02, House_07_Merged, Cave, Lantern, House_08_Merged, Mailbox, House_02_Merged, House_03_Merged, House_02_Mirrored, Wood, Fence_Bush, Fence_Damage_02, Tent, House_09_Merged, Root_02, Low_Poly_Fire, Boat, Terrain_06_var_01, Ice, House_01_Merged, Road, SnowVFX, House_04_Merged
+3D models (31): Root_02, Lantern, Terrain_02, Torch_var_02, Tree_07, House_05_Merge, Ice, Stone_10, Fence, Wood, Cliff_03, House_04_Merged, House_01_Merged, Campfire_var_01, Boat, Welcome_Sign, Fence_Bush, House_08_Merged, Stick, Tent, Road_Turn_01, Cave, House_06_Merged, House_07_Merged, House_02_Merged, House_03_Merged, Road, Fence_Damage_02, House_02_Mirrored, Mailbox, House_09_Merged
+Scenes (2): Overview Scene, Winter Environment Low Poly Pack
+Keywords (60): winter, environment, eldamar, studio, tree, stone, terrain, house, merged, var, torch, fence, root, road, cliff, turn, campfire, wood, light, vfx, damage, profile, controller, lantern, welcome, sign, merge, ice, grass, player, dark, stick, cave, boat, bush, mailbox, mirrored, tent, blue, snow, simple, camera, purple, wall, skyand, fog, fps, pink, overview, white, rock, red, crystal, post, processing, hdadditional, fire, building, prop, brown
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b413ddde921ef602.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1066#1066
+Asset Store search: https://assetstore.unity.com/search?q=Winter%20Environment%20Low%20Poly%20Pack
+
+## #1067 World Map Strategy Kit 2
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: 16.5 | Size: 169.7 MB | Date: 2025-07-09 | Render pipelines: URP
+Summary: 21 prefabs, 5 3D models, 52 scenes, 262 scripts, 77 textures, 62 materials, 53 shaders. Pipeline: URP. Installs to: Assets/WorldMapStrategyKit
+Contains: 21 prefabs, 5 3D models, 52 scenes, 262 scripts, 77 textures, 62 materials, 53 shaders, 20 docs
+Installs to: Assets/WorldMapStrategyKit
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/World Map Strategy Kit 2
+Package files: World Map Strategy Kit 2 v16.5 (June 17_ 2025).zip (169.7 MB, 2025-07-09)
+Prefabs (21): Viewport, MiniMap, CityCapitalRegionSpot, TickerBand, UICanvasMiniMap, StarSprite, arrowCapSprite, SpritePrefab, CompleteTank, Quad, MountPointSpot, SpaceShuttleSprite, Arrow3d, WorldMapStrategyKit, VikingShip, CitySpot, Airplane, Tower, TargetSprite, CityCapitalCountrySpot, Sphere
+3D models (5): Model, towerObj, AirplaneOriginal, Ship, Tank
+Scenes (9): Demo, Scene, TestScene, SDFRegion, MiniMap CanvasUI, DemoUIPopulation, MiniMap, DemoUIAndSaveLoad, SpaceShuttleScene
+Keywords (60): map, world, strategy, wmsk, viewport, path, third, party, finding, tri, triangulation, generator, earth, general, unlit, country, polygon, terrain, geom, internal, wmskpriv, region, point, entities, unit, provinces, province, delaunay, clipping, behaviours, overlay, drawing, sweep, tank, scenic, outline, war, custom, line, intro, mini, grid, selection, gradient, tile, info, ship, element, slippy, input, panel, lines, cell, tower, expansion, alpha, airplane, clipper, font, hexify
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cf4e9dc97174bc80.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1067#1067
+Asset Store search: https://assetstore.unity.com/search?q=World%20Map%20Strategy%20Kit%202
+
+## #1068 Wrestler Finishers Volume
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: - | Size: 10.1 MB | Date: 2025-09-11 | Render pipelines: Not marked
+Summary: 2 prefabs, 51 3D models, 1 scenes, 1 scripts, 48 animations, 3 materials. Pipeline: Not marked. Installs to: Assets/Wrestler_Finishers_Volume_1
+Contains: 2 prefabs, 51 3D models, 1 scenes, 1 scripts, 48 animations, 3 materials
+Installs to: Assets/Wrestler_Finishers_Volume_1
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Wrestler_Finishers_Volume
+Package files: Wrestler_Finishers_Volume_1_v1_0.zip (10.1 MB, 2025-09-11)
+Prefabs (2): Android, WrestlingRing
+3D models (48): Wrestler_TurnbuckleStun_HitReact_MidSection, Paired_Clothesline_Vic, Android_SkeletalMesh, Wrester_GutKick, Wrestler_Ring_Enter_ThroughRopes, Wrester_Stagger02, Paired_IrishWhip_RopeBounceBack_Att, Paired_Clothesline_Att, Paired_FaceBuster_Vic, T_pose, Paired_JawBreaker_Att, Paired_IrishWhip_Att, Paired_Stunner_Vic, Wrestler_TurnbuckleStun_ClimbAndTaunt, Paired_DDT_Vic, Paired_DDT_Att, Paired_IrishWhip_TurnBuckleStun_Att, Paired_ScissorKick_Att, Paired_FaceBuster_Att, Paired_SideSlam_Vic, Paired_IrishWhip_Vic, Paired_PowerBombSlam_Vic, Paired_JawBreaker_Vic, Paired_PressUpDrop_Att, Paired_ScissorKick_Vic, Paired_IrishWhip_RopeBounceBack_Vic, Wrester_BackHandSlap, Paired_Stunner_Att, Wrestler_TurnbuckleStun_Idle, Paired_ScoopSlam_Vic, Paired_PressUpDrop_Vic, Wrestler_TurnbuckleStun_Exit, Paired_ThePeoplesKnee_Att, Wrestler_Taunt03, Wrestler_Ring_ClimbUpToRopes_Enter, Paired_ThePeoplesKnee_Vic, Wrester_Idle, Wrestling_Ring_Mesh, Wrestler_Ring_ClimbUpToRopes_Exit, Wrestler_Ring_ClimbUpToRopes_IdleLoop, Paired_PowerBombSlam_Att, Wrestler_TurnbuckleStun_HitReact_Head, Paired_IrishWhip_TurnBuckleStun_Vic, Paired_QuickDDT_Vic, Wrestler_Ring_RollInFromGround, Paired_QuickDDT_Att, Paired_ScoopSlam_Att, Paired_SideSlam_Att
+Scenes (1): Wrestler_Finishers
+Keywords (60): wrestler, finishers, paired, controllers, vic, att, stun, ring, irish, whip, slam, turnbuckle, wrester, taunt, ropes, climb, ddt, kick, back, idle, hit, react, clothesline, stunner, enter, stagger, rope, bounce, exit, face, buster, jaw, breaker, turn, buckle, peoples, knee, scissor, side, scoop, quick, power, bomb, press, drop, mid, section, through, android, gut, hand, slap, roll, from, ground, wrestling, loop, head, skeletal, floor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6d2c9aac079cac6a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1068#1068
+Asset Store search: https://assetstore.unity.com/search?q=Wrestler%20Finishers%20Volume
+
+## #1069 Zombie Pack 01
+Hard drive: Office Assets Hard Disk
+Category: Characters (guessed from name) | Folder group: New For Backup
+Version: - | Size: 405.1 MB | Date: 2025-09-12 | Render pipelines: Not marked
+Summary: 6 prefabs, 7 3D models, 1 scenes, 6 animations, 42 textures, 15 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Zombies
+Contains: 6 prefabs, 7 3D models, 1 scenes, 6 animations, 42 textures, 15 materials, 1 shaders
+Installs to: Assets/Zombies
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Zombie_Pack 01
+Package files: Zombie_Pack_01_v1_0.zip (405.1 MB, 2025-09-12)
+Prefabs (6): ZombieFem02_Prefab, ZombieMale02_Prefab, ZombieFem01_Prefab, ZombieFem03_Prefab, ZombieMale01_Prefab, ZombieMale03_Prefab
+3D models (7): Teeth, ZombieMale02_mesh, ZombieMale03_mesh, ZombieMale01_mesh, ZombieFem01_mesh, ZombieFem03_mesh, ZombieFem02_mesh
+Scenes (1): Scene_Demo
+Keywords (18): zombie, zombies, male, female, mobile, skull, orm, fem, gangs, controler, turn, table, walk, teeth, idle, floor, character, simple
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2d1bfde2432b3322.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1069#1069
+Asset Store search: https://assetstore.unity.com/search?q=Zombie%20Pack%2001
+
+This is the last page.
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

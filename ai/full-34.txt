@@ -1,0 +1,431 @@
+# Unity Asset Catalog: full details, page 34 of 43
+Assets #825 to #849 (1070 assets in total).
+
+## #825 Third Person Controller
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 2.0.7 | Size: 409.7 MB | Date: 2020-09-29 | Render pipelines: Not marked
+Summary: 114 prefabs, 804 3D models, 2 scenes, 349 scripts, 23 animations, 186 audio clips, 295 textures, 107 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Opsive
+Contains: 114 prefabs, 804 3D models, 2 scenes, 349 scripts, 23 animations, 186 audio clips, 295 textures, 107 materials, 4 shaders, 2 docs
+Installs to: Assets/Opsive
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Controller
+Package files: Third Person Controller v2.0.7.rar (409.7 MB, 2020-09-29)
+Prefabs (80): Smoke, PistolClip, BloodDecal, FootstepWaterSplash, Spark, HallWindow, MuzzleFlash, BulletDecalGeneric4, MeleeDirtDust, Explosion, RoomWall1, Monitors, TimeOrb, HallT, CeilingLightRectangle, Shell, CrateExplosion, RoomCeiling, ThirdPersonControllerBow, Hall, Arrow, ArcheryTarget, ShieldPickup, BigCrateExplosion, Stairway, PlatformSmall, UltimateCharacterControllerBowPickup, ShotgunPickup, BulletDecalWood2, KnifePickup, UFPMKatanaPickup, CeilingLightSquare, WhiteCrate, PistolPickup, Platform, HallEnd, Rocket, MeleeWaterSplash, ExplodingCrate, Trail, ThirdPersonControllerBowPickup, ThirdPersonControllerKatana, MovingTargetHorizontal, HallDoubleRoom, MeleeSpark, SniperRiflePickup, GrassParticle, Gate, StairwayStairFloor, RoomFloorQuad, GrenadeTarget, Blood, RoomCeilingQuad, WeaponPad, CrateDestructible, UltimateCharacterControllerBow, RoomFloor, FragGrenade, Splinter, BulletSandDust, ... (+20 more)
+3D models (60): JumpWalkFwd, ShotgunItemFire, WalkFwdTurnRight, BoxingJoe, WalkBwd, BowRideAttack, BodyKickHighFromAim, KatanaAttack1FromAim, KnifeCrouchAttack1HeavyFromIdle, StopRightWalkBwd, RocketLauncherCrouchReloadLow, BowAimFallWalkStrafeRight, SniperRifleCrouchMeleeAttackFromIdle, ShieldUnequipFromAim, FragGrenadeSecondaryThrowLeft, AssaultRifleItemIdle, StopRightRunFwdTurnLeft, SniperRifleCrouchDryFire, PlatformSmall, FragGrenadeDropItem, KnifeCrouchDropItem, SniperRifleIdle, CrouchFallStrafeLeft, SniperRifleCrouchAim, BodyAim, FallWalkFwd, AimFallWalkStrafeRight, RideWalk, PistolFire, AssaultRifleCrouchUnequipFromIdle, KatanaCrouchAttack2FromIdle, AimCrouchFallFwd, MeleeAimCrouchFall, AimCrouchFall, SniperRifleCrouchReloadMid, FragGrenadeCrouchPrimaryThrowLight, BowAimWalkFwd, RocketLauncherCrouchMeleeAttackFromIdle, ShotgunCrouchMeleeAttackFromIdle, RocketLauncherCrouchIdle, RocketLauncherFire, PistolCrouchFire, JumpRunFwd, RideRun, BowAimJumpStrafeRight, MeleeAimCrouchBwd, ShotgunCrouchMeleeAttackFromAim, AssaultRifleCrouchReloadHigh, RocketLauncherCrouchDryFire, BowAimJumpBwd, AssaultRifleEquipFromIdle, AssaultRifleEquipFromAim, KatanaCrouchAttack2RecoilToIdle, AimCrouchStrafeRight, BowCrouchAttack, PistolItemIdle, MuzzleFlash, MeleeAimCrouchStrafeRight, SwordAttack1RecoilToIdle, BowCrouchDropItem
+Scenes (2): UltimateCharacterControllerDemo, ThirdPersonControllerDemo
+Audio clips (30): MeleeSlash2, HealthPackPickup, BowUnequip, ShellTile5, PunchKick3, BulletImpactGrass2, ItemPickup, SwordWood4, BulletImpactWood1, SwordWater2, LandGrass, ShellMetal3, FragGrenadeUnequip, ShieldEquip, BulletImpactMetal2, FootstepMetal3, SwordMetal4, BulletImpactSand3, FootstepWood3, BulletImpactTile1, RocketLauncherEquip, BulletImpactFlesh1, FootstepSand2, PistolFire, InAirSlash1, BowEquip, TurretFire, ShellWood2, FootstepTile3, BulletImpactWater2
+Keywords (60): character, controller, ultimate, opsive, items, shooter, melee, crouch, aim, abilities, rifle, idle, from, surface, pistol, bow, item, person, third, shotgun, sniper, presets, walk, sword, props, assault, system, jump, rocket, run, attack, room, launcher, inspectors, preset, left, turn, right, movement, shield, hall, knife, fall, grenade, katana, fwd, bwd, inspector, camera, frag, bullet, strafe, stop, reload, equip, body, shell, unequip, dual, blitz
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e0a17bef108eae2e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=825#825
+Asset Store search: https://assetstore.unity.com/search?q=Third%20Person%20Controller
+
+## #826 Third Person Controller - Shooter Template
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 2.5.5 | Size: 225.5 MB | Date: 2021-04-28 | Render pipelines: Not marked
+Summary: 219 prefabs, 46 3D models, 8 scenes, 316 scripts, 20 animations, 67 audio clips, 333 textures, 227 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Invector-3rdPersonController
+Contains: 219 prefabs, 46 3D models, 8 scenes, 316 scripts, 20 animations, 67 audio clips, 333 textures, 227 materials, 4 shaders, 6 docs
+Installs to: Assets/Invector-3rdPersonController
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Controller - Shooter Template
+Package files: Third Person Controller - Shooter Template v2.5.5.unitypackage (225.5 MB, 2021-04-28)
+Prefabs (80): vShooterController_Inventory, vCollectableRPG, vAmmoAssaultRifle_NoInventory, Pendulum_prefab, vShooterController_NoInventory, ItemSlot, vManaPotion, ArrowProjectile_NoInventory, vMeleeDisplayWeapon_Standalone, base_floor_b, lockOnSprite, vAmmoRPG_Inventory, vAssaultRifle_NoInventory, cardboardBox, ThrowManager, vWeapon2.0, vCollectable_vRifle, vDecal_DirtD, vDecal_Barrel, dustSplash, AutoCrouchTrigger_prefab, ShooterAttachments, ShooterEquipSlot 1, AssaultRifleModel, vShotgun-detach, spikes, MovingPlatform_prefab, spike_base, SpikeFloor_prefab, vAxe_Collectable, floor_detail_b, CharacterPreview_UI, EnemyAI_C, vGrenadeSmoke_AI, ramp45, vShield, ClimbUp_prefab, HUD, base_floor_e, PunchingBag, VBOT2.0_BLACKEDITION, vGrenadeRifleEnemys, AimCanvas 2.5d, platform, vCollectableHandgun, vShotgun_NoInventory, Ladder_Inclined_prefab, vBarrels, RifleClip, platforms, tunel, vDefaultBullet, vDecal_DirtC, Inventory_ShooterMelee, vGrenadeRifle3, VirtualShield (1), SwordV_long, vMeleeController_NoInventory, vAmmoHandgun_Inventory, enemyHealthUI, ... (+20 more)
+3D models (46): vBow, Shooter_UpperBodyPoses, SwordV_short, bullet, health, Shooter_Archery, Ladder_Action_Animation_R, Ladder_Action_Animation_L, octagon, invector-icon, SwordV_long, StairsMesh, VBOT_LOD, BigRoom, Shooter_StrafeMoveset, Basic_Actions, Door, vKatana, sphere-health, Basic_StrafeMoveset, Basic_FreeMovement, Vases, AssaultRifleWithClip, vWeapon2.0, Shooter_Shot&Reload, Melee_CombatSet, wire_low_c, Melee_Strafe2HandMoveset, V-bot@Bow, Ladder, vShield, sign, vAxe, AnimatedArrow, vBarrel, Invector-Chest, bone, v_potion, vBot@lowpoly, collectable, VbotLadderSlide, Melee_StrafeMoveset, brickWall, V-bot@Highpoly, cube, vKatana_Long
+Scenes (8): Invector_Melee_GameOver, Invector_MeleeCombat_NoInventory, Invector_ShooterMelee_NOInventory, Invector_BasicLocomotion, Invector_Shooter_Inventory&HipFire, Invector_InventoryExamples, Invector_ShooterMelee, Invector_MeleeCombat
+Audio clips (30): EmptyClip_C, RPG@Fire, Knife Hit Wall 3, grass1, Asphalt (4), Metal_D, keypadCheck, Sniper@Shot, EmptyClip_A, Rifle@Reload, EmptyClip_B, PumpShotgun@Reload2, slash_B, EmptyClip_D, slash_E, PumpShotgun@FireB, Kick, gravel, Hit 2, Sniper@Reload, Explosion_A, Rifle@Fire, Handgun@Fire, Explosion_B, bulletAir, BombBeep, Block 1, BloodHit_C, PumpShotgun@FireA, Vase Breaks Sound
+Keywords (60): invector, controller, person, basic, locomotion, shooter, melee, manager, item, combat, dmodels, weapons, generic, others, weapon, decal, inventory, bot, system, character, foot, rifle, characters, props, bullet, prototype, step, ammo, shield, health, sword, archery, hud, camera, damage, barrel, black, door, body, metal, simple, elements, custom, difuse, bow, keyboard, control, environment, vbot, steps, trigger, throw, floor, katana, shotgun, virtual, attributes, list, vases, axe
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7fa53cd28feb81db.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=826#826
+Asset Store search: https://assetstore.unity.com/search?q=Third%20Person%20Controller%20-%20Shooter%20Template
+
+## #827 Third Person Cover Shooter Template
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.6.2 | Size: 329.1 MB | Date: 2019-10-29 | Render pipelines: Built-in
+Summary: 61 prefabs, 453 3D models, 5 scenes, 256 scripts, 14 animations, 44 audio clips, 192 textures, 126 materials, 7 shaders. Pipeline: Built-in. Installs to: Assets/ThirdPersonCoverShooter
+Contains: 61 prefabs, 453 3D models, 5 scenes, 256 scripts, 14 animations, 44 audio clips, 192 textures, 126 materials, 7 shaders, 1 docs
+Installs to: Assets/ThirdPersonCoverShooter
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Cover Shooter Template
+Package files: Third Person Cover Shooter Template 1.6.2.unitypackage (329.1 MB, 2019-10-29)
+Prefabs (57): Sparks, shell, Auto flare, Hurt, Footsteps Test, TankGirl, Rifle, Practice Target, Footsteps, Terrain, ThrowExplosionPreview, GranadeBigExplosion, SmokeGrenadeFX, TankGirlTopDown, Healing, Blood, SniperGirlTopDown, Jump, DpsManTopDown, Damage, TankMan, TankManTopDOWN, Death zombie, Blood Zombie, ExplosionPreview, Cop Chief, GrenadePath, gun, ZombieGuy2 (mirror), Hurt zombie, AIEnemy, Explosion, Bullet, Land, ZombieGuy1, Scope, Hit_anyting, Cop, HitAnythingParticles, MacheteGuy, ZombieGuy1 (Mirror), HitAnythingParticles sand, SniperGirl 1, ToxicGrenadeFX, Soldier, Desert, PistolShootParticles, BloodParticles, Death, Pistol, Defence, RifleShootParticles, Bullet (small), Phone, Main Camera, Bullet (sniper), cowboy (riged)
+3D models (60): shield, Crouch_Wall_Left_Idle, Rifle_Crouch_Turn_Right_90_002, PlatformPrototype08x01x08, shell, Rifle_Crouch_ForwardLeft_002, Pistol_Kick, JoinInnerPrototype01x06x01, Climb_Wall_Medium, Pistol_Crouch_Wall_Left, Machete_Walk_Backward, Death, Pistol_Crouch_Wall_Left_Idle_001, PistolShield_Walk_Backwad, PillarPrototype02x08x02, cowboy (riged), InjuiredWalkBackwardLeft, Pistol_Walk_BackwardLeft_001, Rifle_TallWalMidl_Idle_Left_001, Pistol_Idle_gun_down, idle_TallWall_Right, Rifle_step_Right, Pistol_Run_Left, Pistol_Crouch_BackwardRight, Rifle_TallWall_Shoot_Corner_Left_Idle_shoot02, Pistol_Crouch_Idle_Shoot_001, Rifle_Idle, Run_Jump_Left_Fall, Tpose, Run_Right, Pistol_Crouch_Idle_001, Crouch_Idle_pistol, Rifle_UnEquip, Machete_Crouch_Walll_Left, Jump_Up, ZombieWalkForward, Machete_Walk_hit, Machete_Walk_Forward, 2xPistol_Run_Forward_Left_002, Machete_Walk_ForwardRight, Pistol_Run_Backwards_Left_HDown, Rifle_TallWalMidl_Idle_Right_001, Pistol_Walk_ForwardRight_001, Throw_granade_RightHand, cow_cover_throw_granade_lefthand_low_left, Rifle_Shoot_Corner_Right_Idle, FistsGetHitBack, Pistol_TallWall_Walk_Right_001, JoinOuterPrototype02x06x02, Pistol_Run_Left_HDown, FistsWalkLeft, MacheteRunRight, grenade2, cover_throw_granade_lefthand_middle, PistolShieldl_Walk_Backwards_Right, Pistol_dive_forward, boy_Simple_attack, Fist_Hit, Pistol_Idle_1, Rifle_Crouch_Right_002
+Scenes (5): Third person cover, Strategy scene PC (beta), Night scene, Prototype scene, Mobile scene
+Audio clips (30): RELOAD_Rechamber_Leaver_Action_stereo, Jump, FIREARM_Handgun_B_FS92_9mm_Fire_Short_Reverb_Tail_RR2_stereo, RELOAD_Pump_stereo, Moan_03_, normal_shotgun_03, Moan_04_, GRUNT_Male_Hurt_03, FIREARM_Shotgun_Model_01_Fire_Single_RR2_stereo, shield_sound, Land, GORE_Stab_02_mono, Footstep02, GORE_Splat_Hit_Deep_mono, Moan_08_, FIREARM_Shotgun_Model_01_Fire_Single_RR3_stereo, GORE_Splat_Hit_Short_mono, GORE_Stab_03_mono, GRUNT_Male_Hurt_Long, FIREARM_Sniper_Rifle_Model_01_Fire_Single_RR3_stereo, FIREARM_Assault_Rifle_Model_01_Fire_Single_RR1_stereo, FIREARM_Shotgun_Model_01_Fire_Single_RR1_stereo, EXPLOSION_Medium_Bright_Kickback_stereo, GORE_Splat_Hit_Bubbles_mono, FIREARM_Assault_Rifle_Model_01_Fire_Single_RR3_stereo, FIREARM_Sniper_Rifle_Model_01_Fire_Single_RR2_stereo, IMPACT_Generic_09_Short_mono, MARTIAL_ARTS_Kick_Punch_RR10_mono, normal_shotgun_-Soundeffects-1522730314, 104320__proxima4__desert-simple
+Keywords (60): cover, third, person, shooter, gun, pistol, right, left, rifle, walk, cowboy, run, forward, crouch, idle, prototyping, wall, grenade, character, hit, shotgun, tank, man, controllers, backward, girl, tall, strategy, sniper, explosion, machete, shoot, grass, shield, turn, prototype, weapons, fists, thompson, zombie, mobile, camera, tpose, smoke, shell, action, backwards, actions, dps, mecanim, extra, stereo, util, granade, jump, corner, hdown, swing, listener, zombies
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/51fa9aaaee87d808.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=827#827
+Asset Store search: https://assetstore.unity.com/search?q=Third%20Person%20Cover%20Shooter%20Template
+
+## #828 Third Person Motion Controller
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: - | Size: 27.6 MB | Date: 2018-03-05 | Render pipelines: Not marked
+Summary: 2 prefabs, 63 3D models, 8 scenes, 249 scripts, 3 animations, 88 textures, 20 materials, 6 shaders. Pipeline: Not marked. Installs to: Assets/ootii
+Contains: 2 prefabs, 63 3D models, 8 scenes, 249 scripts, 3 animations, 88 textures, 20 materials, 6 shaders, 4 docs
+Installs to: Assets/ootii
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Motion Controller
+Package files: Third Person Motion Controller.unitypackage (27.6 MB, 2018-03-05)
+Prefabs (2): Ladder, PlayerBot
+3D models (60): Y_Bot, RunStrafe, Proto, unity_Idle_JumpUpMedium_2Hands_Idle, RunForward, ootii_Jump, Cone, RunBackward, unity_PlantNTurn180_Run_R_2, Sleeping, unity_Idle_JumpUpHigh_StepBack_Idle, unity_RunJump_ToLeft_4, Pyramid, unity_IdleRotate, Unity_IdleGrab_FrontHigh, unity_IdleToRunTurn, unity_HalfSteps2Idle_PasingLongStepTOIdle, Unity_Sneak, ootii_Slide, Cover, unity_SWalk_v2, unity_WalkFWD_v2, unity_WalkFWD, unity_Crouch, Utilities_01, ootii_ScaleWall, RunPivot180, unity_Run_JumpUpHigh_Run, ootii_ClimbMid, unity_Walk, ootii_ClimbCrouch, unity_PushedBack, Cylinder, IdleToReady, unity_Idle2walk_AllAngles, unity_BWalk, InvBox, unity_Idle2Strafe_AllAngles, ootii_Punch, ootii_Idle, unity_InStrideUp, unity_SWalk, unity_WalkForward_NtrlFaceFwd, unity_WalkJump_ToLeft_R_2, unity_IdleGrab_Neutral, unity_Idle2walk_v2, unity_Idle2Run_v2, ootii_RunningJump, cmu_Balance_89_06, ootii_StandingJump, Pipe, unity_JogForward_NtrlFaceFwd, ootii_Ladder, RunForward_v2, ootii_ClimbCrouchShimmy, unity_Idle_IdleToIdlesR, unity_Idle2Run_AllAngles, InvCube, unity_IdleGrab_LowFront, Plane
+Scenes (8): demo_TopDown, demo_WallWalking, demo_Terrain, demo_Flying, demo_Climbing, demo_Interacting, demo_AMP_SSMP_SCMP, demo_NavMesh
+Keywords (60): ootii, code, framework, controller, motion, actors, controllers, humanoid, actor, motions, basic, character, shared, life, cores, inventory, run, idle, geometry, game, attributes, walk, button, utilities, running, packs, box, climbing, input, combat, blue, cameras, helpers, all, walking, ybot, jump, body, drivers, helper, climb, proto, primitives, light, collider, square, nav, debug, enum, driver, items, reactors, message, reticle, ext, idling, rig, item, crosshair, strafe
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d9a99dec28f37ac8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=828#828
+Asset Store search: https://assetstore.unity.com/search?q=Third%20Person%20Motion%20Controller
+
+## #829 Third Person Swimming Add-on
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.4 | Size: 11.2 MB | Date: 2021-06-02 | Render pipelines: Not marked
+Summary: 7 prefabs, 3 3D models, 1 scenes, 2 scripts, 1 animations, 4 audio clips, 9 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Invector-3rdPersonController
+Contains: 7 prefabs, 3 3D models, 1 scenes, 2 scripts, 1 animations, 4 audio clips, 9 textures, 5 materials
+Installs to: Assets/Invector-3rdPersonController
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Swimming Add-on
+Package files: Third Person Swimming Add-on v1.4.unitypackage (11.2 MB, 2021-06-02)
+Prefabs (7): vThirdPersonSwimming, impactWaterRing, waterDropRotFix, Pool, impactWaterFX, bubbles, Swimming_ Particles & Sounds
+3D models (3): VbotSwimmingNew, swimming_idle, SwimmingPack
+Scenes (1): Invector_Addon_Swimming
+Audio clips (4): underwater, exitWater, waterSplash, waterSound
+Keywords (33): swimming, invector, person, controller, add, ons, water, addon, impact, splash, ring, lightmap, comp, reflection, probe, jet, shadowmask, third, underwater, exit, vbot, under, trigger, dir, orange, lighting, light, drop, rot, fix, pool, bubbles, idle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/15292481baf00bbb.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=829#829
+Asset Store search: https://assetstore.unity.com/search?q=Third%20Person%20Swimming%20Add-on
+
+## #830 Title FX Pack
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: - | Size: 29.0 MB | Date: 2023-09-20 | Render pipelines: Not marked
+Summary: 1 scenes, 5 scripts, 24 textures, 22 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/OrangedKeys
+Contains: 1 scenes, 5 scripts, 24 textures, 22 materials, 2 shaders, 1 docs
+Installs to: Assets/OrangedKeys
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Title FX Pack
+Package files: Title FX Pack.unitypackage (29.0 MB, 2023-09-20)
+Scenes (1): TITLEFX_SampleScene
+Keywords (22): title, oranged, keys, noise, tfx, random, text, titlefx, gui, profiles, lens, post, process, outline, show, case, welcome, dirt, import, profile, dir, read
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1f5e79b07204f7d6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=830#830
+Asset Store search: https://assetstore.unity.com/search?q=Title%20FX%20Pack
+
+## #831 Tropical South-East Asia Rainforest Jungle Pack
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.0 | Size: 580.6 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 83 prefabs, 82 3D models, 1 scenes, 6 scripts, 444 textures, 64 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/STF
+Contains: 83 prefabs, 82 3D models, 1 scenes, 6 scripts, 444 textures, 64 materials, 1 shaders
+Installs to: Assets/STF
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Tropical South-East Asia Rainforest Jungle Pack
+Package files: Tropical South-East Asia Rainforest Jungle Pack v1.0.unitypackage (580.6 MB, 2023-11-02)
+Prefabs (36): SM_tree04a, SM_washpalm02, SM_boulder02, SM_bouldergroup05, SM_fern03, SM_groundplant03, SM_bush01, SM_groundplant08c, SM_bananatree04, SM_tree02b, SM_tree11, SM_LianaProp_02tall, SM_bamboo01, SM_LianaProp_04, SM_palm06, SM_groundplant05b, SM_groundfiller02, SM_trunk02, SM_bamboo03b, SM_tree01a, SM_bamboo01a, SM_bamboo03a, SM_groundplant08b, SM_tree01d, SM_tree07a, SM_tree01f, SM_palm09a, SM_tree01c, SM_tree01e, SM_palm01b, SM_tree01b, SM_groundplant08d, SM_groundplant08a, SM_palm09c, SM_tree02a, SM_palm09b
+3D models (35): SM_tree04, SM_groundplant08b, SM_bananatree02, SM_groundplant08c, SM_bouldergroup05, SM_LianaProp_03, SM_palm01, SM_tree02b, SM_fern03, SM_groundplant01, SM_boulder03, SM_groundplant08d, SM_tree01f, SM_bamboo02, SM_LianaProp_02tall, SM_washpalm02, SM_tree01c, SM_palm01new, SM_palm09a, SM_trunk01, SM_bush03, SM_tree01e, SM_tree01b, SM_tree01a, SM_tree01d, SM_groundfiller02, SM_bamboo03b, SM_groundplant05b, SM_palm09b, SM_bamboo03a, SM_tree07a, SM_palm09c, SM_tree02a, SM_tree04a, SM_groundplant08a
+Scenes (1): TropicalPrefabsGrid
+Keywords (53): stf, tropical, leaves, palm, tree, small, ambientocclusion, basecolor, bark, boulder, liana, group, shared, palmtree, trunk, groundplant, bamboo, prop, fern, bananatree, fernleaves, groundfiller, ground, washpalm, trim, lianas, ends, bush, banana, atrim, extra, warp, bouldergroup, rocks, grass, rock, dead, tall, namdeadleaves, dgrid, look, grid, screenshotter, stfdemo, terrain, auto, rotate, profile, control, fly, camera, cull, stfmouse
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1936898fd43c600e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=831#831
+Asset Store search: https://assetstore.unity.com/search?q=Tropical%20South-East%20Asia%20Rainforest%20Jungle%20Pack
+
+## #832 U sky Beta
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.5 | Size: 58.7 MB | Date: 2021-05-17 | Render pipelines: Not marked
+Summary: 1 prefabs, 8 scenes, 34 scripts, 15 textures, 6 materials, 15 shaders. Pipeline: Not marked. Installs to: Assets/uSky
+Contains: 1 prefabs, 8 scenes, 34 scripts, 15 textures, 6 materials, 15 shaders, 4 docs
+Installs to: Assets/uSky
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/U sky Beta
+Package files: uSky 20 Beta uSkyPro v1.5.unitypackage (58.7 MB, 2021-05-17)
+Prefabs (1): uSkyPro
+Scenes (8): uSkyPro Basic Scene - (Mobile Skybox), Lighting, uSkyPro and FogGradient, Lighting and FogGradient, uSkyPro Basic Scene, uSkyPro (Single Component Only), Timeline, uSkyPro Atmospheric Scattering
+Keywords (60): sky, beta, clouds, setup, component, skybox, precompute, alternative, stars, timeline, terrain, mobile, atmospheric, lighting, moon, fog, gradient, scattering, atmosphere, light, shafts, camera, gui, way, mouse, drag, controller, plane, glow, basic, header, layout, shadow, distance, helper, miky, reflection, probe, updater, polar, over, cast, change, log, tiler, logo, post, orbit, target, frame, rate, access, skypro, roadmap, attribute, display, time, dshader, util, milky
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b9b84eb7c079ed26.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=832#832
+Asset Store search: https://assetstore.unity.com/search?q=U%20sky%20Beta
+
+## #833 UI Builder
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: - | Size: 72.2 MB | Date: 2018-09-27 | Render pipelines: Not marked
+Summary: 308 prefabs, 98 scenes, 20 animations, 931 textures. Pipeline: Not marked. Installs to: Assets/UI - BUILDER
+Contains: 308 prefabs, 98 scenes, 20 animations, 931 textures, 2 docs
+Installs to: Assets/UI - BUILDER
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UI Builder
+Package files: UI-Builderv1.2.unitypackage (72.2 MB, 2018-09-27)
+Prefabs (62): Button_13, GameExample_5, ColorPalette_17, Tag_5, Panel_16, __MobileAllExamples, FillingObject_10, ButtonIcons_1, GameTablet_5, TaskManager_6, ScrollbarHorizontal_3, SliderVertival_3, Open Sans - Light Italic, WatchWeatherApp_2, DayClock, WeatherApp, InputField_9, KeyPad_3, SliderHorizontal_1, Calculator, ScrollView_1, PanelButtons_4, Bubble_3, WatchTimerApp_1, Switch_3, Open Sans - Italic , Charts, CameraApp_1, DataSyncPanel, Toggle_4, ScrollbarVertical_2, Camera, ButtonOutline_3, CalendarApp_3, Open Sans - Semibold Italic , Open Sans - Extrabold Italic, NightClock, Calendar_1, InputFieldLogIn, SocialApp_1, MusicApp, CircleButton_5, Open Sans - Bold , TopBar, __IconographyPreview, ChartsApp_1, Notification, Open Sans - Bold Italic , __SlicedPanels-Circles-Knots-Tags-Preview, Open Sans - Regular , Social, Open Sans - Extrabold , StartCanvas, __TabletAllExamples, Open Sans - Semibold , __TypographyPreview, __Ready-Made Component Elements, InputFieldContactForm, __ColorsPalettePreview, __DesktopAllExamples, ... (+2 more)
+Scenes (20): GameExample_21, Chart, KeyPad_2, CalendarApp_1, GameTablet_5, TaskManager_5, Charts, WeatherApp_1, MusicApp_1, SocialApp_1, ChartsApp_1, Calendar_1, Music, Calculator, CameraApp_1, Clock, Social, EmptyStartScene, WatchTimerApp_1, Weather
+Keywords (60): builder, panels, stroke, radius, corner, one, panel, pop, arrows, side, media, labels, all, elements, place, mobile, app, weather, tablet, technology, label, games, navigation, navi, game, standart, social, desktop, circles, buttons, fill, tags, scroll, location, button, size, circle, task, calendar, beffio, open, tom, lassota, sans, bubble, camera, big, photography, calculator, music, toggles, switches, middle, charts, bars, views, custom, schemes, switch, palette
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/02b1fc669365becd.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=833#833
+Asset Store search: https://assetstore.unity.com/search?q=UI%20Builder
+
+## #834 UI Object 3d Renderer
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.14 | Size: 16.0 MB | Date: 2019-10-29 | Render pipelines: Not marked
+Summary: 10 prefabs, 3 3D models, 1 scenes, 19 scripts, 18 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/UI
+Contains: 10 prefabs, 3 3D models, 1 scenes, 19 scripts, 18 textures, 8 materials, 9 docs
+Installs to: Assets/UI
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UI Object 3d Renderer
+Package files: UIObject3D Render 3D Models on any Unity UI Canvas 1.14.unitypackage (16.0 MB, 2019-10-29)
+Prefabs (10): UIObject3D_Cylinder, weapon_box_white, Barrel, UIObject3D, weapon_box_sand, Chest, weapon_box_green, UIObject3D_Cube, UIObject3D_Sphere, weapon_box_jungle
+3D models (3): weapon_box, Chest, big_wood_barrel
+Scenes (1): Example Scene
+Keywords (53): uiobject, nobiax, boxes, barrel, chest, big, weapon, box, diffus, camo, outline, white, background, green, jungle, sand, dlight, dscene, manager, wood, rotate, sharp, dtimer, cylinder, grid, logo, transparent, help, dprocessor, dcontainer, dcamera, user, guide, starfield, dmenu, items, dutilities, ammo, lowmat, controller, dimage, placeholder, more, dexample, camera, component, cube, dlayer, sphere, drag, change, list, deditor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f9a9734dca72b360.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=834#834
+Asset Store search: https://assetstore.unity.com/search?q=UI%20Object%203d%20Renderer
+
+## #835 Ultimate Rope Editor
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.21 | Size: 2.7 MB | Date: 2019-02-08 | Render pipelines: Not marked
+Summary: 3 prefabs, 3 3D models, 4 scenes, 10 scripts, 5 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Ultimate Game Tools
+Contains: 3 prefabs, 3 3D models, 4 scenes, 10 scripts, 5 textures, 15 materials, 1 docs
+Installs to: Assets/Ultimate Game Tools
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Ultimate Rope Editor
+Package files: Ultimate Rope Editor v1.21.unitypackage (2.7 MB, 2019-02-08)
+Prefabs (3): ring, Sphere Prefab, Coil
+3D models (3): ring, lamp, crate
+Scenes (4): 03 - Rope with coil, 01 - Simple Rope, 02 - Lamp, 04 - Breakable ropes
+Keywords (29): rope, ultimate, game, lamp, crate, ring, logic, coil, sphere, ropes, simple, physic, breakable, diffuseheight, slippery, ground, die, timer, gray, global, fpsobject, shooter, link, black, cable, yellow, white, cromado, relieve
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/af446ebce0f9d532.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=835#835
+Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Rope%20Editor
+
+## #836 Ultimate Selector
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 2.5a | Size: 16.1 MB | Date: 2020-01-22 | Render pipelines: Not marked
+Summary: 47 prefabs, 11 3D models, 25 scenes, 105 scripts, 15 animations, 87 textures, 25 materials. Pipeline: Not marked. Installs to: Assets/Malbers Animations
+Contains: 47 prefabs, 11 3D models, 25 scenes, 105 scripts, 15 animations, 87 textures, 25 materials, 1 docs
+Installs to: Assets/Malbers Animations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Ultimate Selector
+Package files: Ultimate Selector v2.5a.unitypackage (16.1 MB, 2020-01-22)
+Prefabs (37): Selector Active Mesh Example, Card Magic Deer, Cube Blue, Canvas Double Selector (4 Radial), Card Cougar, Card Fire Wolf, Card Flip World, Linear Vertical, Card Bengala Tiger, Card Fennec Fox, Card Tiger, Items, SelectorCharacter Grid, Canvas Selector 4 Radial, Card Simple Moose, Selector Empty 3D, SelectorCharacter Front, Card Flip, SelectorCharacter Right Radial, Canvas Selector 8 Radial, Card Flip Custom, Rigid FPC wrist Selector, Fake Linear Loop, Card Hell Boar, Cube Green, Selector, Boxes Frame Camera, Chest Circular Inertia, Chest Circular, Cube Red, PolyArtHuman, FreeLookCameraRig, Empty Selector, Canvas Selector Grid , Canvas Selector 8 Radial Corner Selector, Front Radial Icons Animals, Selector Card Flip Runtime Add_Remove
+3D models (11): Chest, PolyArtHuman Arm, Bow, Geo, Axe, Hat, Christmas Hat, PolyArtHuman, Sword, Pistol, boxi
+Scenes (20): Active Meshes Example, Characters Right Radial, Characters Grid, Word Radial Canvas on Wrist, Cards Linear  Screen, xCards AddRemove at RunTime (Item Sets), Selector Radial 8 Slot, Selector Radial 4 Slot, z_Grid Highlight Move, Linear Vertical, Chest Circular Animationss, Fake Linear Loop, Boxes Radial Screen, Chest Inertia Enabled, Linear Horizontal, Cards Radial World, Radial Canvas Corner, Double Selector 4 Radial, Empty Selector, Front Radial Animals
+Keywords (60): malbers, selector, ultimate, animals, card, camera, radial, variables, transform, compatible, items, selectors, reflection, probe, linear, events, cards, chest, front, character, open, characters, canvas, var, flip, world, sans, right, physic, accesories, grid, input, look, circular, selected, idle, fonts, screen, word, float, reference, first, person, custom, active, blend, event, male, map, manager, drawer, controller, tiger, mevent, messages, wrist, enter, original, blue, vertical
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/84885623a9fe368b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=836#836
+Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Selector
+
+## #837 UMotion Pro - Animation Editor
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.20p03 | Size: 30.7 MB | Date: 2019-11-05 | Render pipelines: Not marked
+Summary: 1 3D models, 1 scenes, 11 scripts, 8 animations, 141 textures, 13 materials, 7 shaders. Pipeline: Not marked. Installs to: Assets/UMotionEditor
+Contains: 1 3D models, 1 scenes, 11 scripts, 8 animations, 141 textures, 13 materials, 7 shaders, 79 docs
+Installs to: Assets/UMotionEditor, Assets/UMotionExamples
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UMotion Pro - Animation Editor
+Package files: UMotion Pro - Animation Editor v1.20p03.unitypackage (30.7 MB, 2019-11-05)
+3D models (1): Robot Kyle
+Scenes (1): UMotionExampleScene
+Keywords (60): umotion, manual, pages, clip, miscellaneous, internal, pose, robot, lesson, playback, styles, kyle, layers, button, mac, bar, sdk, menu, application, windows, native, export, property, view, dialog, setup, issue, iksetup, wizard, custom, assistant, exported, projects, delete, edit, mode, unlit, controller, configuration, controllers, bone, line, practice, event, constraint, mirror, mapping, child, play, character, logo, window, license, add, channels, import, idle, walk, curve, animated
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b3b761d33f5ec601.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=837#837
+Asset Store search: https://assetstore.unity.com/search?q=UMotion%20Pro%20-%20Animation%20Editor
+
+## #838 Universal Fighting Engine (Basic) v1.8.1
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.8.1 | Size: 70.8 MB | Date: 2021-05-19 | Render pipelines: Not marked
+Summary: 46 prefabs, 7 3D models, 1 scenes, 47 scripts, 56 animations, 51 audio clips, 124 textures, 50 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/UFE
+Contains: 46 prefabs, 7 3D models, 1 scenes, 47 scripts, 56 animations, 51 audio clips, 124 textures, 50 materials, 2 shaders, 3 docs
+Installs to: Assets/UFE, Assets/StreamingAssets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Universal Fighting Engine (Basic) v1.8.1
+Package files: Universal Fighting Engine (Basic) v1.8.1.unitypackage (70.8 MB, 2021-05-19)
+Prefabs (44): TextureIntroScreen, Font3_Prefab, StoryModeCongratulationsScreen, BluetoothGameScreen, Helmet, PauseScreen, TextureConversationBeforeBattleScreen, OptionsScreen, HitEffect2, StoryModeContinueScreen, MainMenuScreenBluetooth, TextureStoryModeEndingScreen, StageSelectionScreen, GroundBounce, LoadingBattleScreen, Main Camera, AlternativeCharacterSelectionScreen, Block, TextureConversationAfterBattleScreen, VersusModeScreen, Font6_Prefab, HostGameScreen, TrainingRoom, FireBallHit, CF-UFE-4Buttons, CF-UFE-2Buttons, CharacterSelectionScreen, VideoIntroScreen, Font4_Prefab, Fireball, StoryModeGameOverScreen, Font2_Prefab, VersusModeAfterBattleScreen, Font1_Prefab, JoinGameScreen, CF-UFE-6Buttons, NetworkGameScreen, BattleGUI, Mike, CreditsScreen, ConnectionLostScreen, FireballBig, TextureStoryModeOpeningScreen, MainMenuScreen
+3D models (6): Plane, GuardSphere1, Demo_Character, TrainingRoom, Helmet, GroundCylinder
+Scenes (1): TrainingRoom
+Audio clips (25): swing_punch3, button-16, ely_jump_grunt2, Jab-SoundBible.com-1806727891, menu_nav1, land_feet1, fem_hit_hurt1, ely_hit_hurt3, finalRound, block_hit6, ely_attack_grunt2, round1, hit_body1, ely_die2, punch_swing, Right Cross-SoundBible.com-1721311663, fem_fireball_grunt, hit_body_hard1, BoxCat_Games_-_25_-_Victory, streets_of_asia_2, menu_choose_char, DST-FlyingCobra, Upper Cut-SoundBible.com-1272257235, face_punch, fight
+Keywords (60): ufe, gui, characters, mike, character, screen, others, combat, accessories, font, fonts, hit, moves, punch, templates, input, voices, map, select, impact, kick, viewer, selection, ely, button, buttons, medium, light, block, heavy, crouching, hurt, jumping, battle, bar, mode, stages, background, menu, intro, game, training, standing, die, attack, attacks, off, stage, grunt, story, swings, swing, options, land, manager, loading, round, life, hud, credits
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a9e23245cc8e1d45.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=838#838
+Asset Store search: https://assetstore.unity.com/search?q=Universal%20Fighting%20Engine%20(Basic)
+
+## #839 Universal Fighting Engine (PRO)
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: - | Size: 285.3 MB | Date: 2021-05-19 | Render pipelines: Built-in
+Summary: 92 prefabs, 55 3D models, 1 scenes, 257 scripts, 136 animations, 53 audio clips, 391 textures, 99 materials, 7 shaders. Pipeline: Built-in
+Contains: 92 prefabs, 55 3D models, 1 scenes, 257 scripts, 136 animations, 53 audio clips, 391 textures, 99 materials, 7 shaders, 11 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Universal Fighting Engine (PRO)
+Package files: Universal Fighting Engine (PRO).zip (285.3 MB, 2021-05-19)
+Prefabs (80): CF2-Axis-Debugger, CF2-Watermark-Canvas, CF2-Webplayer-Touch-Marker-GUI, CF2-Gamepad-Notifier, CF2-Aircraft-Rig, CF2-Base-Helicopter-Controller-Rig, CF2-Car-Simple-Digital-Rig, CF2-Edys-Vehicle-Physics-Wheel, CF2-Edys-Vehicle-Physics, CF2-FPP-Rig, CF2-Realistic-FPS-Prefab-Rig, CF2-Realistic-FPS-Prefab-v1.23-Rig, CF2-Fighting-2P2K-Rig, CF2-Fighting-PKG-Arch-Rig, CF2-Fighting-PKG-Triangle-Rig, CF2-DuakStick-Rig, CF2-JRPG, CF2-Swipe-Slasher-Rig, CF2-Complete-Physics-Platformer-Kit-Rig, CF2-Corgi-Engine-Jetpack-Rig, CF2-RollerBall-Rig, Arcade-8-way-Joystick, Digital-Left-Right-Joystick, Yoke-with-Region, Trolles, Izzy, Mike, MikeAlt, Darcksid-Hu, MasonModle, Joan, Mecanim_Bot, Ninja1, Robot Kyle, Helmet, Font1_Prefab, Font2_Prefab, Font3_Prefab, Font4_Prefab, Font6_Prefab, AlternativeCharacterSelectionScreen, BattleGUI, BluetoothGameScreen, CharacterSelectionScreen, ConnectionLostScreen, CreditsScreen, HostGameScreen, JoinGameScreen, LoadingBattleScreen, MainMenuScreen, MainMenuScreenBluetooth, NetworkGameScreen, OptionsScreen, PauseScreen, StageSelectionScreen, StoryModeCongratulationsScreen, StoryModeContinueScreen, StoryModeGameOverScreen, TextureConversationAfterBattleScreen, TextureConversationBeforeBattleScreen, ... (+20 more)
+3D models (54): Troll, Girl, Demo_Character, Mesh, block_crouching, block_standing, knocked_back, forward_dash, heavy_kick_crouching, heavy_kick_jumping, heavy_kick_standing, heavy_punch_crouching, heavy_punch_jumping, heavy_punch_standing, houyoku_sen, light_kick_crouching, light_kick_jumping, light_kick_standing, light_punch_crouching, light_punch_jumping, light_punch_standing, medium_kick_crouching, medium_kick_jumping, medium_kick_standing, medium_punch_crouching, medium_punch_jumping, medium_punch_standing, crouching, idle, jump_down, jump_up, landing, move_backward, move_forward, falling, get_up_from_back, ground_on_back, ground_on_neck, hit_high_crouching, hit_high_standing, hit_low_crouching, hit_low_standing, knocked_up, ko_back, ko_belly, Joan, femalerobot, Ninja, Robot Kyle, Helmet, GroundCylinder, GuardSphere1, Plane, TrainingRoom
+Scenes (1): TrainingRoom
+Audio clips (27): swing_punch1, block_hit5, hit_body1, hit_body_hard1, Jab-SoundBible.com-1806727891, Right Cross-SoundBible.com-1721311663, Upper Cut-SoundBible.com-1272257235, land_feet1, ely_attack_grunt, ely_die1, ely_hit_hurt1, ely_jump_grunt, button-16, menu_choose_char, menu_nav1, Assassins LOOP, BoxCat_Games_-_25_-_Victory, DST-FlyingCobra, Evading LOOP, streets_of_asia_2, face_punch, fem_fireball_grunt, fem_hit_hurt1, fight, finalRound, punch_swing, round1
+Keywords (60): ufe, characters, control, freak, gui, izzy, joan, moves, mike, mecanim, robot, touch, kyle, temp, inspectors, girl, hit, button, screen, anim, character, input, punch, kick, others, light, addons, crouching, heavy, combat, templates, accessories, standing, internal, inspector, ninja, font, jumping, controls, rig, fuzzy, medium, binding, troll, fonts, network, earthborn, buttons, gamepad, select, rigs, profile, wav, voices, third, party, map, selection, mason, ely
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fe4aa8accdb2289f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=839#839
+Asset Store search: https://assetstore.unity.com/search?q=Universal%20Fighting%20Engine%20(PRO)
+
+## #840 Universal Vehicle Controller
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.5.31 | Size: 260.9 MB | Date: 2023-12-21 | Render pipelines: URP
+Summary: 176 prefabs, 20 3D models, 15 scenes, 95 scripts, 5 animations, 41 audio clips, 207 textures, 81 materials. Pipeline: URP. Installs to: Assets/UniversalVehicleController
+Contains: 176 prefabs, 20 3D models, 15 scenes, 95 scripts, 5 animations, 41 audio clips, 207 textures, 81 materials, 8 docs
+Installs to: Assets/UniversalVehicleController
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Universal Vehicle Controller
+Package files: Universal Vehicle Controller v1.5.31.unitypackage (260.9 MB, 2023-12-21)
+Prefabs (80): Truck_Wheel_Front, Road_Line_40_WithupBorders, CarSFX, Trailer_Red, E_Line, E_ZoneLineR, Road_Turn_90_WithTwist_90_L, Road_Line_40, EditrorPrefab_Wing_Left, PG86_Drift, LightObject, Road_Twist_45_L, Road_Uphill, BigCylinder, SimpleCharacterController, Directional Light, E_Rock_01, RoadCone, PlasticBlock, E_ZoneAngleTL, Wheel_03, E_ZoneAngleTR, Box_8x2x8, Red_Shards, Road_Ring_Big, E_ZoneAngleDR, E_BarrelOil_Red, E_ZoneAngleDL, E_TrashBag, E_ZoneLineD, PressStatic, EditrorPrefab_Wing_Right, ConcreteBlock, GroundDetection, MuscleCarSFX, Box_32x2x32, Wall, E_HandrailVertical, GMS_4x4, TrashBox, Dashboard_NewCar, MotorbikeSFX, Truck_Wheel_Rear, E_WoodBox, PlayerController_ForMobile, Border_01_Left, Trailer_Green, BarrelWater, Road_Turn_5, E_RoadCone, E_LineCap, PlayerController, E_ZoneLineT, E_CardboardBox, CarVFX, E_ZoneLineL, E_Border_Collider, RotateBigCylinder, MobileUI, DieselTruckSFX, ... (+20 more)
+3D models (17): F_Dashboards, F_Wheel_01, F_PrototypeProps, Brakes, F_Motorbike, F_GMS_4x4, RoadProps_01, S34, F_Truck, F_RoadLines, Trees, Border_01, F_PG86, F_Road_Props_03, F_Brakes, F_Rocks, RaceProps
+Scenes (15): RaceScene, PrototypeScene_RaceAI, RaceScene_RaceAI, RaceScene_PursuitAI, DriftSceneNight, DriftScene_DriftAI, DriftScene, Menu, PrototypeScene_CharacterController, PrototypeScene, DriftScene_CharacterController, RaceScene_CharacterController, RaceScene_SplitScreen, RaceScene_Bikes_RaceAI, DriftScene_SplitScreen
+Audio clips (30): SlipGravel, SlipAsphalt, MoveGravel, TruckEngine_01_Idle, Suspension_3, Engine_02_Idle, BlowOff, MetalCollision_Easy, TreeCollision_Easy, Shards_Easy, PlasticCollision_Easy, StoneCollision_Medium, Air, TruckEngine_01_High, Engine_02_Start, Turbo, Engine_01_Start, MetalFriction, ElectroEngine_01, Crash_Medium, Shards_Medium, Wind, Engine_02_High, TreeCollision_Strong, TruckEngine_01_Start, MotorbikeEngine_01_High, BackFire_02, MoveAsphalt, Engine_01_Idle, StoneCollision_Strong
+Keywords (60): vehicle, controller, environment, road, vehicles, props, prototype, mtl, truck, game, race, line, play, wheel, lines, terrain, font, gms, car, drift, extra, fonts, mobile, opacity, roads, balance, half, components, turn, motorbike, rocks, reflection, probe, trailer, zone, parts, rock, oswald, dashboards, border, box, engine, controls, desert, sfx, container, lights, light, character, layers, share, tech, mono, grid, lighting, tree, short, screen, smoke, grass
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/689e3047082c74e9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=840#840
+Asset Store search: https://assetstore.unity.com/search?q=Universal%20Vehicle%20Controller
+
+## #841 Urban Traffic System 2018
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: - | Size: 783.6 MB | Date: 2019-04-06 | Render pipelines: Not marked
+Summary: 157 prefabs, 130 3D models, 12 scenes, 52 scripts, 4 animations, 7 audio clips, 351 textures, 190 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/UTS_PRO
+Contains: 157 prefabs, 130 3D models, 12 scenes, 52 scripts, 4 animations, 7 audio clips, 351 textures, 190 materials, 1 shaders, 7 docs
+Installs to: Assets/UTS_PRO, Assets/Standard Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Urban Traffic System 2018
+Package files: Urban Traffic System 20182.unitypackage (783.6 MB, 2019-04-06)
+Prefabs (46): Jeep, Police_1, Big_Road_75, Gyroscooter_2_Man_44, Bicycle_Man_55, Gyroscooter_2_Girl_11, Gyroscooter_Man_111, Car_8, Big_Road_UP_10, Big_Road_Crossroads Loop, City_bus, Gyroscooter_Girl_66, Girl_77, Man_77, Truck_1, Man_Player, Truck_1 1, TCrossroad, MiniBus_Ambulance, SchoolBus, Point prefab, Population System, Big_Road_Crossroads, Taxi, SkidTrail, MiniBus_Commercial, SportBike, Road_2_line, Gas_Trailer, Trailer, MiniBus, StandardCrossroad-2, Scooter, Big_Road_Short, Big_Road_down_5, Right and left motion_without people, Road_2_line_Crossroad, Big_Bus, Traffic Light_1, Road_2_lines_90, Road_2_line_3_road, Big_Road_Ring, Fire_Truck, Big_Road_UP_10_2, Traffic Light_3 (1), Road_2_lines_small_90
+3D models (60): Taxi_1, man_claphands, Man_99, B_anim, Scooter, Big_Road_85, Big_Road_Short, Road_2_lines_90, HumanoidRunTurnSharp, Car_5, Traffic Light_3, man_talk1, Police_2, Man_Player, Girl_66, HumanoidJumpAndFall, Gyroscooter_2_Man_33, girl_idle1, Jeep_2, City_bus, HumanoidIdleJumpUp, Gas_Trailer 1, Road_2_lines_small_90, girl_claphands, HumanoidIdle, Truck_1, Gyroscooter_Girl_11, HumanoidMidAir, Road_2018, girl_listen, SportBike, Gyroscooter_Man_33, Big_Road_Ring, Big_Road_up_5, Big_Road_Crossroads, Biker, HumanoidRun, Bicycle_Man_33, Road_2_line_Crossroad, biker_girl, HumanoidWalkTurn, HumanoidRunTurn, Big_Bus, MiniBus_Ambulance, Gyroscooter_2_Girl_11, Big_Road_UP_10_2, girl_talk1, Trailer, HumanoidStandTurn, girl_walk, man_idle2, MiniBus, Big_Road_down_10, girl_run, Circle prefab, man_walk, HumanoidWalkTurnSharp, girl_cheer, hands_up, Fire_Truck
+Scenes (12): Vehicles & Terrain, Standard_Crossroad, Right and left motion, Crossroad night, Cars_Gyro_Bikes_Peoples, Talking people, Vehicles & Terrain night, CrossroadLoop, Truck_control_Crossroad, Player_Crossroad, Walking people, Audience
+Audio clips (6): Alarm, AccelerationLow, Horn, Truck engine, city, Skid
+Keywords (60): uts, cars, car, road, people, big, bus, parts, terrain, roads, man, body, girl, light, truck, mini, wheels, night, gyroscooter, police, city, jeep, traffic, lights, gyro, bike, bicycle, scooter, bicycles, sport, tire, day, lines, trailer, fire, taxi, taillight, headlights, third, person, hair, character, alpha, characters, crossroad, vehicles, gas, humanoid, path, controlled, manager, skate, board, walk, alfa, street, concert, norm, paths, map
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9115483f62f39f32.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=841#841
+Asset Store search: https://assetstore.unity.com/search?q=Urban%20Traffic%20System%202018
+
+## #842 UV Paint
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.84e | Size: 84.0 MB | Date: 2019-01-31 | Render pipelines: Not marked
+Summary: 1 prefabs, 2 3D models, 1 scenes, 9 scripts, 1 animations, 1 audio clips, 32 textures, 15 materials, 8 shaders. Pipeline: Not marked. Installs to: Assets/iRobi
+Contains: 1 prefabs, 2 3D models, 1 scenes, 9 scripts, 1 animations, 1 audio clips, 32 textures, 15 materials, 8 shaders, 2 docs
+Installs to: Assets/iRobi
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UV Paint
+Package files: UVPaint v1.84e.unitypackage (84.0 MB, 2019-01-31)
+Prefabs (1): ShadeCont
+3D models (2): Idles, TeddyBear
+Scenes (1): UVPaint Place
+Audio clips (1): Vacation_Uke
+Keywords (60): uvpaint, robi, accessories, teddy, controllers, character, sources, bear, click, transparent, bird, scratches, mouse, left, fonts, empty, paint, brush, duvar, plugin, custom, music, painter, bump, floor, project, eyes, twitter, fart, cutout, uiscaller, look, flower, scroll, back, right, font, place, unlit, pctwo, sides, black, mob, idles, heart, shade, cont, tongue, ign, smiley, fpsinput, controller, dissolve, load, splashes, bouton, aim, preview, bug, fix
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2c0ab91af5b35920.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=842#842
+Asset Store search: https://assetstore.unity.com/search?q=UV%20Paint
+
+## #843 Zip n Swing
+Hard drive: Office Assets Hard Disk
+Category: Scripts | Folder group: Themed
+Version: 1.01 | Size: 35.5 MB | Date: 2021-04-26 | Render pipelines: Not marked
+Summary: 13 3D models, 3 scenes, 6 scripts, 2 animations, 16 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Zip n Swing
+Contains: 13 3D models, 3 scenes, 6 scripts, 2 animations, 16 textures, 3 materials, 1 docs
+Installs to: Assets/Zip n Swing
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Zip n Swing
+Package files: Zip n Swing v1.01.unitypackage (35.5 MB, 2021-04-26)
+3D models (13): TurnLeft, roll, DefaultAvatar, SmallJumpForward, sideStep, jump, Animation, Walk, Constructor, SmallJump, land, TurnRight, Run
+Scenes (1): SampleScene_1
+Keywords (31): swing, zip, avatar, map, body, eyes, face, zns, jump, turn, zipn, small, player, left, roll, forward, side, step, node, move, line, points, walk, constructor, land, get, started, control, znscontrol, right, run
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f5e99751d885a609.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=843#843
+Asset Store search: https://assetstore.unity.com/search?q=Zip%20n%20Swing
+
+## #844 Quibli Anime Shaders and Tools
+Hard drive: Office Assets Hard Disk
+Category: Shaders | Folder group: Themed
+Version: - | Size: 129.4 MB | Date: 2023-06-14 | Render pipelines: URP
+Summary: 6 prefabs, 120 3D models, 10 scenes, 70 scripts, 4 animations, 131 textures, 235 materials, 24 shaders. Pipeline: URP. Installs to: Assets/Quibli
+Contains: 6 prefabs, 120 3D models, 10 scenes, 70 scripts, 4 animations, 131 textures, 235 materials, 24 shaders, 1 docs
+Installs to: Assets/Quibli
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Shaders/Quibli Anime Shaders and Tools
+Package files: Quibli Anime Shaders and Tools.unitypackage (129.4 MB, 2023-06-14)
+Prefabs (6): Grass Patch Long 1, SampleScene - Grass Patch, Nature - Grass Patch Long, Foliage Generator, Grass Mesh Generator, Nature - Grass Patch Short
+3D models (60): BuildingBlock_3_2, Kitchenware_Vase05_TeapotLid, NatureScene_FenceStick, BuildingBlock_2_2, hammer_low, Pillar_deco_2, NatureScene_Ground, NatureScene_Rock_Simple, MeshCarrier_07_MballCapsules, Pillar_part_9, Bicycle, Building_Roof_deco_2, Stud, small_plane, MeshCarrier_06_MballSquare, MeshCarrier_12_Capsule, SampleScene_Tree_Trunk, Scooter, Road_Sign_4, Building_Decoration_2, BuildingBlock_1_1, magneticlevel_low, CityScene_TreeTrunk, NatureScene_ElectricityPylon, MeshCarrier_04_HalfEllipsis, BuildingBlock_4_2, BuildingBlock_2_1_p1, MeshCarrier_02_NoiseSphere, Tram, MeshCarrier_08_Drops_1, Gutter_part_5, MeshCarrier_03_Dome, TrafficLights_Train, Kitchenware_Vase07, Sticker_2, Building_Decoration_Cords_1, Ladder_1, Workbench_Low, BuildingBlock_3_3_roof, MeshParticle_Octagon, Road_part1, Kitchenware_Spoon, MeshCarrier_Cloud_03, Pillar_part_5_lantern, Workbench, Car_1, Pillar_part_4_lantern, safetygoggles_low, MeshCarrier_10_SeparateSpheres, brush_low, Trash_Bin, Blinds_1, BuildingBlock_2_roof, MeshParticle_CrossPlanes, Pillar_part_7_wire_anchor, Pillar_part_8_wire_anchor, safetyhat_low, Wire_Roll, BuildingBlock_2_ladder, NatureScene_Car
+Scenes (10): [Demo] Kitchenware_Materials_02_Glossy_Blends_Vibrant, [Demo] Kitchenware_Materials_01_Matte_Vibrant, [Demo] Kitchenware_Materials_03_Glossy_Fixed_Vibrant, [Demo] SampleSceneWithQuibli, [Demo] City, [Demo] Nature, [Demo] Plants, [Demo] Mugs, [Demo] Kitchenware_Materials_04_Toony_Fixed_Monochrome, [Demo] Clouds
+Keywords (60): quibli, kitchenware, city, foliage, plants, attributes, nature, ellen, carrier, clouds, building, props, sets, grass, generator, mugs, bush, generated, contour, vibrant, cloud, fill, vase, billboard, plant, property, take, attribute, drawer, party, presets, fixed, glossy, plastic, block, light, mug, paint, metal, post, process, trash, exported, part, smoothness, mball, wall, pillar, bushes, toony, monochrome, drawers, matte, road, blends, occulusion, validator, sphere, shared, skybox
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0ad15e6185f3241e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=844#844
+Asset Store search: https://assetstore.unity.com/search?q=Quibli%20Anime%20Shaders%20and%20Tools
+
+## #845 See-through Shader
+Hard drive: Office Assets Hard Disk
+Category: Shaders | Folder group: Themed
+Version: 1.8.6 | Size: 122.0 MB | Date: 2025-01-03 | Render pipelines: Built-in, HDRP, URP
+Summary: 2 prefabs, 15 3D models, 20 scenes, 126 scripts, 1 animations, 77 textures, 70 materials, 25 shaders. Pipeline: Built-in / HDRP / URP
+Contains: 2 prefabs, 15 3D models, 20 scenes, 126 scripts, 1 animations, 77 textures, 70 materials, 25 shaders, 4 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Shaders/See-through Shader 
+Package files: See-through Shader v1.8.6 (31 Oct 2024).zip (122.0 MB, 2025-01-03)
+Prefabs (2): ThirdPersonController, Vegetation
+3D models (15): HumanoidRunTurnSharp, medievalHouse, Ethan, pine02, HumanoidJumpAndFall, HumanoidIdleJumpUp, HumanoidIdle, HumanoidMidAir, HumanoidRun, HumanoidWalkTurn, HumanoidRunTurn, HumanoidStandTurn, HumanoidWalkTurnSharp, HumanoidWalk, HumanoidCrouch
+Scenes (20): 00_OverviewAllMethods, 03_MassPlacement_DefaultEffectRadius, 02_PrefabPlayer, 01_TriggerByParent_Dedicated_Enter_Exit_Triggers, 02_NoPlayer_Raycast, 04_MassPlacement_TriggerAll, 01_Zoning_AllZoneTypes, 03_Zoning, 05_RaycastTrigger_PrefabPlayer, 01_Basic_Clear_within_Radius, 06_CrossSection, 01_NoPlayer, 00_Overview, 01_TriggerByParent, 01_TriggerByParent_Dedicated_Enter_Exit_Triggers_Group_via_Parent_GameObject, 01_TriggerByParent_Zoning_Example, 04_RaycastTrigger, 00_Overview_CrossSection, 02_CrossSection_Zoning_Castle, 03_Zoning_CombinedMeshes
+Keywords (60): com, shadercrew, seethroughshader, ref, combined, house, player, see, medieval, gui, through, person, stsshader, trigger, third, curve, stsreference, customization, sts, custom, based, curves, independent, leaf, characters, character, graph, triggers, toggles, components, lit, replacement, cross, section, zoning, native, extension, throug, group, unlit, handwritten, logo, uiblock, zone, wood, dissolve, uiblocks, humanoid, pine, parent, synchronization, floor, raycast, box, toggle, transition, collider, stscustom, tree, stackable
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4e5d727d9bcbe20b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=845#845
+Asset Store search: https://assetstore.unity.com/search?q=See-through%20Shader
+
+## #846 5 Night Skyboxes
+Hard drive: Office Assets Hard Disk
+Category: Skyboxes | Folder group: Themed
+Version: 1.0 | Size: 22.8 MB | Date: 2024-12-10 | Render pipelines: Not marked
+Summary: 1 prefabs, 5 scenes, 2 animations, 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/LucirgoSoft
+Contains: 1 prefabs, 5 scenes, 2 animations, 30 textures, 5 materials
+Installs to: Assets/LucirgoSoft
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/5 Night Skyboxes
+Package files: 5 Night Skyboxes v1.0.unitypackage (22.8 MB, 2024-12-10)
+Prefabs (1): Main Camera
+Scenes (1): LS SkyBox Nigth 04
+Keywords (13): nigth, lucirgo, soft, lcrg, skyboxes, out, prev, box, sky, camera, sbky, nigths, skybox
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b9854f0626f6b1e7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=846#846
+Asset Store search: https://assetstore.unity.com/search?q=5%20Night%20Skyboxes
+
+## #847 AzureSky Dynamic Skybox
+Hard drive: Office Assets Hard Disk
+Category: Skyboxes | Folder group: Themed
+Version: 7.1.2 | Size: 364.6 MB | Date: 2023-01-09 | Render pipelines: Not marked
+Summary: 4 prefabs, 5 scenes, 23 scripts, 12 audio clips, 28 textures, 14 materials, 10 shaders. Pipeline: Not marked. Installs to: Assets/Azure[Sky] Dynamic Skybox
+Contains: 4 prefabs, 5 scenes, 23 scripts, 12 audio clips, 28 textures, 14 materials, 10 shaders, 4 docs
+Installs to: Assets/Azure[Sky] Dynamic Skybox
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/AzureSky Dynamic Skybox
+Package files: AzureSky Dynamic Skybox v7.1.2.unitypackage (364.6 MB, 2023-01-09)
+Prefabs (3): Azure[Sky] Dynamic Skybox, Thunder 2, Thunder 1 (Sound Only)
+Scenes (5): Default, GI, Weather Zones, Scene, Mars
+Audio clips (8): Light Wind Forest Sound, Heavy Wind Sound, Heavy Rain Sound, Thunder Sound 5, Medium Wind Sound, Medium Rain Sound, Light Wind Desert Sound, Light Rain Sound
+Keywords (60): azure, sky, dynamic, skybox, static, profiles, clouds, utilities, rain, cloud, forest, tropical, controller, thunder, weather, override, mars, transparent, inspector, light, heavy, wind, fogness, medium, fog, replacements, scripting, properties, alpha, profile, time, snow, beta, logo, terrain, thunders, zones, starfield, single, layer, empty, ripple, unlit, clear, sun, environment, multiply, scattering, water, overcast, camera, blend, sphere, support, slider, api, getting, started, disk, plane
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ae24cee00c54e203.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=847#847
+Asset Store search: https://assetstore.unity.com/search?q=AzureSky%20Dynamic%20Skybox
+
+## #848 Day Skyboxes Pack 2
+Hard drive: Office Assets Hard Disk
+Category: Skyboxes | Folder group: Themed
+Version: - | Size: 24.2 MB | Date: 2013-09-28 | Render pipelines: Not marked
+Summary: 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Day Skyboxes Pack 2
+Contains: 30 textures, 5 materials
+Installs to: Assets/Day Skyboxes Pack 2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/Day Skyboxes Pack 2
+Package files: Day Skyboxes Pack 2.unitypackage (24.2 MB, 2013-09-28)
+Keywords (7): day, skyboxes, left, front, right, back, down
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4e9f8977d36f00c3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=848#848
+Asset Store search: https://assetstore.unity.com/search?q=Day%20Skyboxes%20Pack%202
+
+## #849 Night Skyboxes pack 2
+Hard drive: Office Assets Hard Disk
+Category: Skyboxes | Folder group: Themed
+Version: - | Size: 13.5 MB | Date: 2020-09-11 | Render pipelines: Not marked
+Summary: 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Night Skyboxes Pack 2
+Contains: 30 textures, 5 materials
+Installs to: Assets/Night Skyboxes Pack 2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/Night Skyboxes pack 2
+Package files: Night Skyboxes Pack 2.unitypackage (13.5 MB, 2020-09-11)
+Keywords (7): night, skyboxes, left, front, right, back, down
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2602d1f1b232174c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=849#849
+Asset Store search: https://assetstore.unity.com/search?q=Night%20Skyboxes%20pack%202
+
+NEXT PAGE (35 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-35.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

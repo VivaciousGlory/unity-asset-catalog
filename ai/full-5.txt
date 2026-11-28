@@ -1,0 +1,424 @@
+# Unity Asset Catalog: full details, page 5 of 43
+Assets #100 to #124 (1070 assets in total).
+
+## #100 Synty ANIMATION - Idles
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.1.0 | Size: 70.6 MB | Date: 2025-01-02 | Render pipelines: Not marked
+Summary: 4 prefabs, 670 3D models, 2 scenes, 11 scripts, 102 animations, 3 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Synty
+Contains: 4 prefabs, 670 3D models, 2 scenes, 11 scripts, 102 animations, 3 textures, 4 materials, 2 docs
+Installs to: Assets/Synty
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Synty ANIMATION - Idles
+Package files: Synty ANIMATION - Idles v1.1.0 (02 Dec 2024).zip (70.6 MB, 2025-01-02)
+Prefabs (4): SM_Prop_SmartPhone_01, SM_Prop_Cup_01, SM_Prop_Donut_01, SM_Prop_Comb_01
+3D models (60): A_POLY_IDL_Eat_Hold_Enter_Masc, A_MOD_IDL_Posture_Slumped_Exit_Masc, A_POLY_IDL_HandsOnHips_Base_Exit_Masc, A_POLY_IDL_Thoughtful_R_ChinScratch_Femn, A_MOD_IDL_Inspect_Legs_Femn, A_POLY_IDL_Stretch_Squat_Femn, A_MOD_IDL_Lean_B_Base_Loop_Masc, A_POLY_IDL_Lean_R_ArmsFolded_Exit_Femn, A_POLY_IDL_Look_L_Behind_Femn, A_MOD_IDL_Stretch_Calf_Femn, A_MOD_IDL_Lean_L_Base_Enter_Femn, A_MOD_IDL_UsePhone_TwoHands_Squinting_Exit_Masc, A_MOD_IDL_UsePhone_TwoHands_Enter_Masc, A_POLY_IDL_ArmsFolded_Casual_Enter_Femn, A_POLY_IDL_HeadNod_Thanks_Femn, A_POLY_IDL_Thoughtful_R_Enter_Femn, A_POLY_IDL_Look_Up_Femn, A_POLY_IDL_ArmsFolded_Grumpy_Enter_Femn, A_MOD_IDL_Wave_Double_Loop_Femn, A_POLY_IDL_UsePhone_OneHand_Enter_Masc, A_MOD_IDL_Sway_Drunk_Loop_Femn, A_MOD_IDL_Eat_Hold_Loop_Femn, A_POLY_IDL_PointHand_Index_L_Femn, A_POLY_IDL_UsePhone_TwoHands_Squinting_Loop_Masc, A_MOD_IDL_Lean_L_HandOnHip_Loop_Masc, A_POLY_IDL_Drink_Shot_Masc, A_POLY_IDL_WeightShift_L_Femn, A_MOD_IDL_Drink_Hold_Exit_Masc, A_POLY_IDL_Lean_B_ArmsFoldedLegUp_Enter_Masc, A_POLY_IDL_ArmsFolded_Casual_Loop_Femn, A_POLY_IDL_Inspect_Hands_Masc, A_POLY_IDL_Pray_Kneeling_Exit_Masc, A_POLY_IDL_UsePhone_OneHand_Video_Exit_Masc, A_POLY_IDL_UsePhone_TwoHands_Enter_Femn, A_POLY_IDL_Thoughtful_L_Loop_Femn, A_MOD_IDL_UsePhone_OneHand_Enter_BackPocket_Masc, A_MOD_IDL_Stretch_Arms_Femn, A_POLY_IDL_Eat_Small_Femn, A_MOD_IDL_Pray_CrossChest_Masc, A_MOD_IDL_Lean_R_HandOnHip_Loop_Masc, A_MOD_IDL_Look_L_Scared_Masc, A_POLY_IDL_Lean_R_Base_Loop_Femn, A_POLY_IDL_UsePhone_OneHand_Video_Enter_Femn, A_POLY_IDL_UsePhone_OneHand_Call_Loop_Femn, A_MOD_IDL_Wave_Double_Enter_Masc, A_POLY_IDL_Pray_Kneeling_Enter_Femn, A_MOD_IDL_HeadNod_Small_Masc, A_POLY_IDL_Look_L_Masc, A_POLY_IDL_PickNose_Exit_Masc, A_POLY_IDL_UsePhone_TwoHands_Scrolling_Femn, A_MOD_IDL_HeadNod_Large_Femn, A_POLY_IDL_UsePhone_OneHand_Video_Loop_Femn, A_POLY_IDL_Look_Down_Femn, A_MOD_IDL_UsePhone_OneHand_Exit_Masc, A_MOD_IDL_PointHand_Index_F_Small_Masc, A_MOD_IDL_UsePhone_OneHand_Loop_Femn, A_POLY_IDL_Pray_Standing_Loop_Masc, A_POLY_IDL_PlayWithHair_L_SweepBack_Masc, A_MOD_IDL_Bored_FootTap_Masc, A_MOD_IDL_HandsOnHips_Base_Loop_Femn
+Scenes (2): Gallery_01_Sidekick, Gallery_01_Polygon
+Keywords (60): synty, idles, idl, polygon, sidekick, stances, masculine, feminine, femn, masc, mod, actions, phone, lean, use, hand, loop, arms, folded, exit, enter, timelines, posture, timeline, hands, one, thoughtful, head, wave, look, pray, eat, hips, drink, stretch, point, inspect, two, hip, prop, bored, pick, nose, nod, bone, shake, sway, play, hair, plead, squinting, weight, shift, video, small, call, selfie, hold, grumpy, large
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/137a43b5c9e28c3a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=100#100
+Asset Store search: https://assetstore.unity.com/search?q=Synty%20ANIMATION%20-%20Idles
+
+## #101 Thai Boxing Animset
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 164.3 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 10 3D models, 1 scenes, 9 animations, 6 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/ThaiBoxing_AnimSet_Pro
+Contains: 10 3D models, 1 scenes, 9 animations, 6 textures, 5 materials, 1 docs
+Installs to: Assets/ThaiBoxing_AnimSet_Pro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Thai Boxing Animset
+Package files: Thai Boxing Animset v1.0.unitypackage (164.3 MB, 2023-12-06)
+3D models (10): ThaiBoxer@Combos, ThaiBoxer, ThaiBoxer@Hands, ThaiBoxer@Blocks_and_Evasion, ThaiBoxer@Turns, ThaiBoxer@General, ThaiBoxer@Elbows, ThaiBoxer@Legs, ThaiBoxer@Moves, ThaiBoxer@Hits
+Scenes (1): ThaiBoxer
+Keywords (21): thai, boxing, anim, boxer, controller, clothes, blocks, evasion, combos, eye, turns, elbows, hands, hits, general, moves, legs, lids, notes, opacity, body
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2b6a6e533243898d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=101#101
+Asset Store search: https://assetstore.unity.com/search?q=Thai%20Boxing%20Animset
+
+## #102 Throwing Animations
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.1 | Size: 4.2 MB | Date: 2023-07-06 | Render pipelines: Not marked
+Summary: 6 prefabs, 20 3D models, 1 scenes, 5 scripts, 11 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Kevin Iglesias
+Contains: 6 prefabs, 20 3D models, 1 scenes, 5 scripts, 11 animations, 2 textures, 2 materials
+Installs to: Assets/Kevin Iglesias
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Throwing Animations
+Package files: Throwing Animations v1.1.unitypackage (4.2 MB, 2023-07-06)
+Prefabs (6): Throwing@Javelin, Throwing@Tomahawk, Throwing@BigAxe, ThrowerDummy, Throwing@Knife, Floor
+3D models (12): Throwing@Throw04, Throwing@SpearChange01, Throwing@SpearThrow02, Throwing@Damage02, Throwing@TakeProp01, Throwing@Knife, Throwing@Javelin, ThrowerDummy, Throwing@BigAxe, Throwing@Tomahawk, Throwing@Idle02, Throwing@Death01
+Scenes (1): Throwing Animations - Demo Scene
+Keywords (25): throwing, kevin, iglesias, throw, controllers, props, spear, death, change, damage, prop, big, axe, idle, floor, take, knife, javelin, thrower, dummy, tomahawk, receive, idles, trick, multiple
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e9bd6699270fd342.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=102#102
+Asset Store search: https://assetstore.unity.com/search?q=Throwing%20Animations
+
+## #103 ULTIMATE ANIMATION COLLECTION
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.62 | Size: 1014.2 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 1 prefabs, 2948 3D models, 76 textures, 39 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 1 prefabs, 2948 3D models, 76 textures, 39 materials, 22 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ULTIMATE ANIMATION COLLECTION
+Package files: ULTIMATE ANIMATION COLLECTION v1.62.zip (1014.2 MB, 2023-12-06)
+Prefabs (1): Campfire
+3D models (60): Humanoid@WallClimbUpLeft_RM, Humanoid@GetHitRightHeavy2HandedGun_RM, Humanoid@StrafeRightTakeCoverCrouchingShotgun_RM, Protof-Actor@InjuredAnimset, Humanoid@GoBackToCoverRightStandingAssaultRifle_RM, Humanoid@TakeCoverThrowGrenadeLeftCrouchingBazooka, Humanoid@CrouchBackwardsRightAiming2Guns_RM, Humanoid@ShootSecondaryCrouching2HandedGun, Humanoid@CrouchForwardRightBowLoaded_RM, Humanoid@WalkInjuredC_RM, Humanoid@JumpBackwardsCreature_RM, Humanoid@FallingAssaultRifle, Humanoid@WalkLeftAiming2HandedGun_RM, Humanoid@RunForwardLeftAimingMinigun, Humanoid@Taunt3, Humanoid@GetHitBackHeavyMinigun, Humanoid@WalkInjuredE, Humanoid@DeadLeft, Humanoid@JumpAttack2HandMelee_RM, Humanoid@PushCubeForwardRight_RM, Humanoid@WallClimbDownLeft_RM, Humanoid@StrafeRightTakeCoverStandingShotgun_RM, Humanoid@LeftHook1_RM, Humanoid@StrafeLeftTakeCoverStandingUnarmed_RM, Humanoid@GoOutOfCoverLeftStandingAssaultRifle, Humanoid@WallClimbDownRight_RM, Humanoid@DodgeForwardCombat_RM, Humanoid@IdlePeekRightTakeCoverStanding2Guns, Humanoid@SprintForwardShotgun_RM, Humanoid@Pass1MeterObstacleLeftAssaultRifle_RM, Humanoid@Attack1BLeapForwardFencing, Humanoid@DeadRight, Humanoid@GetHitFrontHeavyCombat, Humanoid@IdleSit13LookLeft, Humanoid@StrafeRightTakeCoverCrouchingMinigun, Humanoid@GoBackToCoverRightCrouchingBazooka_RM, Humanoid@CrouchForwardAimingShotgun_RM, Humanoid@RunForwardCombat_RM, Humanoid@GoBackToCoverRightStandingUnarmed, Humanoid@IdleBreatheHandsOnHead, Humanoid@CrouchGoToTakeCoverCrouching2HandedGun_RM, Humanoid@3HitComboAttackZombie, Humanoid@MeleeAttackCombo2HandedGun, Humanoid@WalkForwardLeftBowLoaded_RM, Humanoid@ThrowGrenade2Crouching2HandedGun, Humanoid@DeathBackHandsupHostage, Humanoid@CrouchForwardRightDualSwords_RM, Humanoid@SmashingFists, Humanoid@PutBackWeapons2S&S, Humanoid@WalkBackwardsFencing_RM, Humanoid@GoBackToCoverLeftCrouchingUnarmed_RM, Humanoid@IdleZombieB, Humanoid@WalkZombieA, Humanoid@WallJumpRight, Humanoid@GetBackUpBack, Humanoid@LandingHeavy, Humanoid@GetHitRightLight2HandMelee, Humanoid@RunRightCombat, Humanoid@Attack1BLeapForwardFencing_RM, Humanoid@CrouchRightWizard
+Keywords (60): animset, protofactor, ultimate, humanoid, motions, right, handed, left, melee, forward, idle, walk, gun, minigun, shotgun, rifle, guns, assault, swords, bazooka, dual, bow, crouch, aiming, cover, run, backwards, hit, weapon, combat, get, fencing, take, wizard, prop, double, back, crowd, arrow, unarmed, crouching, sword, basic, locomotion, standing, shield, attack, fists, injured, creature, hand, bare, heavy, zombie, combo, sit, front, peek, obstacle, campfire
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/bf0c9d7451ceabfa.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=103#103
+Asset Store search: https://assetstore.unity.com/search?q=ULTIMATE%20ANIMATION%20COLLECTION
+
+## #104 Ultimate Traversal Anims
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.1.0 | Size: 67.7 MB | Date: 2024-09-16 | Render pipelines: URP
+Summary: 2 prefabs, 608 3D models, 1 scenes, 1 scripts, 315 animations, 6 materials. Pipeline: URP. Installs to: Assets/Universal_Traversal_Anims
+Contains: 2 prefabs, 608 3D models, 1 scenes, 1 scripts, 315 animations, 6 materials, 2 docs
+Installs to: Assets/Universal_Traversal_Anims
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Ultimate Traversal Anims
+Package files: Ultimate Traversal Anims v1.1.0.unitypackage (67.7 MB, 2024-09-16)
+Prefabs (2): Android, AndroidNew
+3D models (60): AnimSeq_Traversal_Movement_Run_ForwardRight, Traversal_Wall_Climb_4Limbs_Hold_Idle_To_Ledge_Climb_HangingIdle, Traversal_Climb_EdgeHold_Walk_Right, Traversal_NarrowSpace_SideStep_End, Traversal_Wall_Climb_DownRight, AnimSeq_Traversal_Movement_Run_n_KneeSlide_WholeSequence, AnimSeq_Traversal_Wall_Climb_UpLeft_HalfDistance, Traversal_LedgeWalk_Right_End, AnimSeq_Traversal_Movement_CartWheelLeft, Traversal_Movement_Run_n_Slide_End, Traversal_Platform_JumpAcross_InTheAir_Loop, AnimSeq_Traversal_Wall_Climb_LookRight_Loop, Traversal_Movement_Run_n_KneeSlide_Pistol_Loop, AnimSeq_Traversal_Climb_Leap_Behind_Up, AnimSeq_Traversal_Slide_45Degree_Slope_Sitting_End, AnimSeq_Traversal_Movement_Run_n_Slide_End, AnimSeq_Traversal_Wall_Climb_UpLeft, Traversal_Movement_Sprint_Alt01, AnimSeq_Traversal_BarSwing_ForwardAcross_SwingJump_FallingLoop, Traversal_Ledge_Climb_HangingIdle_InPlaceRoot, Traversal_Wall_Climb_Up_LeftHand_HalfDistance, AnimSeq_Traversal_Wall_Climb_Left, Traversal_Movement_Run_Stop, Traversal_BalanceBeam_Forward_Start, Traversal_Ledge_Climb_OutwardCorner_Left, AnimSeq_Traversal_Slide_45Degree_Slope_Loop, Traversal_Fence_130cm_JumpOver_FromRunToRun, AnimSeq_Traversal_Climb_RightHand_GripSlip_Loop, Traversal_SingleLegJumps_RightLeg_Turn_Left90, Traversal_Movement_Jump_InPlace_WholeSequence, AnimSeq_Traversal_BarSwing_ForwardAcross_HangingIdle, Traversal_Platform_JumpAcross_PostLanding, Traversal_Ladder_Climb_Down_Start, Traversal_Wall_Climb_Down_RightHand_HalfDistance, Traversal_LedgeWalk_Left_Cancel_Crouched, Traversal_BalanceBeam_Forward_Run, AnimSeq_Traversal_Wall_Climb_DeathFall_Loop, AnimSeq_Traversal_Wall_Climb_Start_Jump_fromRunning, AnimSeq_Traversal_Wall_Climb_4Limbs_Hold_Idle_To_Ledge_Climb_HangIdle, Traversal_SingleLegJumps_RightLeg_Turn_Right90, Traversal_LedgeWalk_Right_Cancel, AnimSeq_Traversal_Ladder_Climb_Idle, AnimSeq_Traversal_Slide_Floor_Standing_WholeSequence, AnimSeq_Traversal_Wall_Climb_Down_LeftHand, Traversal_Window_BreakGlass, AnimSeq_Traversal_Movement_Run_n_KneeSlide_Start, AnimSeq_Traversal_Climb_Squat_Idle, AnimSeq_Traversal_BarSwing_ForwardAcross_Hanging_Shimmy_Left, Traversal_Movement_Run_n_KneeSlide_Pistol_WholeSequence, Traversal_Movement_Walk_ForwardRight, Traversal_Movement_Run_BackLeft, Traversal_Fence_345cm_ClimbOver, AnimSeq_Traversal_LedgeWalk_Right_WholeSequence, Traversal_SingleLegJumps_LefttLeg_Turn_Left90, Traversal_Climb_LeftHand_GripSlip_End, Traversal_Movement_Walk_BackRight, AnimSeq_Traversal_Climb_Start_fromCliffTop, Traversal_Movement_FrogJump_91cmHeight_JumpForward, Traversal_BalanceBeam_Turn_180, AnimSeq_Traversal_Window_ClimbThrough
+Scenes (1): Ultimate_Traversal_Anims
+Keywords (60): traversal, anims, place, controllers, climb, anim, seq, versions, movement, right, left, wall, run, walk, ledge, jump, forward, loop, slide, start, end, idle, across, leg, down, swing, bar, whole, sequence, from, crouched, corner, balance, beam, hand, updated, back, single, jumps, degree, slope, prop, turn, hanging, leap, hold, platform, ladder, half, distance, gate, narrow, fence, over, squat, step, knee, outward, degrees, sitting
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5a272b8d4ad6670a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=104#104
+Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Traversal%20Anims
+
+## #105 Vendors and Customers
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 42.1 MB | Date: 2024-03-21 | Render pipelines: Not marked
+Summary: 288 3D models, 1 scenes, 1 scripts, 255 animations, 19 materials. Pipeline: Not marked. Installs to: Assets/Vendors_and_Customers
+Contains: 288 3D models, 1 scenes, 1 scripts, 255 animations, 19 materials
+Installs to: Assets/Vendors_and_Customers
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Vendors and Customers
+Package files: Vendors and Customers v1.0.zip (42.1 MB, 2024-03-21)
+3D models (60): Chef_WorkStation_WokStirFry_AddSauce03, Server_PlaceFoodOnTable_RightSide, Customer_Sit_Chair_Exit_Right, Customer_Sit_Chair_Idle_Femenine_WaveHello_Right, Chef_WorkStation_Inspect_Start, StaticMesh_Bar_Table, Customer_Sit_Chair_Enter_Front, Chef_WorkStation_FryingPan_End, Chef_WorkStation_FryingPan_ServeLeftSide, Customer_Standing_WaitingInLine01, Server_TalkGesture_RightSide, Bartender_Idle_Standing_Serve_PintGlass, StaticMesh_Chopsticks_hand_r_Attach, Customer_Sit_Chair_Idle_LeanBack, Chef_WorkStation_KnifeChop_Idle, Bartender_Idle_Standing_HandsOnTable_ElbowLean_Greeting_Wave, Customer_Sit_Chair_Drink_Cup_Chug, StaticMesh_Spatula, Chef_WorkStation_KnifeChop_CuttingBoard_SlowCuts, Bartender_Idle_Standing_Scared_HandsUp, Customer_LegUpPose_Start, Server_Broom_Sweep_End, Cashier_FlatSceen_Inputs_Single, Chef_WorkStation_KneedDough, Chef_WorkStation_KnifeChop_Loop02, SkeletalMesh_PintGlass, Customer_Sit_Stool_Scared_HandsUp_Start, Cashier_Greeting_WaveHello, Chef_WorkStation_BigPot_Stir_Taste, StaticMesh_Plate, Bartender_Idle_Standing_HandsOnTable_Loop, Server_Broom_Sweep_Start, Customer_Sit_Chair_Idle_LeanBack_End, Bartender_Idle_Standing_HandsOnTable_ElbowLean_Loop, Cashier_Scared_HandsUp_Start, Server_Idle_HoldingFood, Cashier_Handout_End, StaticMesh_FryingPan, Customer_Sit_Chair_Eat_NoodleBowl_End, Customer_Sit_Chair_Scared_Loop02, Customer_Idle_Indecisive01, Cashier_Greeting_Bow, Customer_Lean_OnBar_LefttSide_TalkGesture01, Customer_Sit_Chair_Idle_CrossLegs_WaveHello_Left, StaticlMesh_PintGlass, SkeletonMesh_ClothRag, StaticMesh_KitchenTable_Small, Customer_Sit_Chair_Idle_CrossLegs_End, Customer_Sit_Chair_Idle_ElbowsOnTable, Customer_Lean_OnBar_LeftSide_Scared_HandsUp_Loop, Customer_Sit_Stool_FistCheer_LeftHand, Customer_Sit_Chair_Enter_Right, Customer_Sit_Chair_Idle_ElbowsOnTable_Enter, Bartender_Idle_Standing_HandsOnTable_WipeCounter_End, Customer_Sit_Chair_Idle_Surprised, Chef_WorkStation_FlatTop_Start, Customer_Sit_Chair_Idle_HandsOnTable_Exit, Customer_Sit_Chair_Idle_FistCheer01, Customer_Sit_Chair_Drink_Cup_Sip, Chef_WorkStation_FryingPan_Idle
+Scenes (1): Vendors_and_Customers
+Keywords (60): vendors, customers, customer, controllers, sit, idle, chair, standing, chef, work, station, hands, loop, table, lean, start, end, bartender, dishes, side, scared, left, right, stool, cashier, talk, gesture, bar, pint, hello, wave, stir, shaker, exit, static, enter, glass, knife, server, prop, wok, hand, fry, drink, eat, counter, cheer, inspect, elbow, wipe, frying, pan, chop, flat, big, sauce, femenine, back, cup, wash
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/64032e5e3da419ca.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=105#105
+Asset Store search: https://assetstore.unity.com/search?q=Vendors%20and%20Customers
+
+## #106 Very Animation
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.2.26 | Size: 12.5 MB | Date: 2024-07-28 | Render pipelines: Not marked
+Summary: 2 prefabs, 2 3D models, 5 scenes, 432 scripts, 21 animations, 8 textures, 5 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/VeryAnimation
+Contains: 2 prefabs, 2 3D models, 5 scenes, 432 scripts, 21 animations, 8 textures, 5 materials, 3 shaders, 5 docs
+Installs to: Assets/VeryAnimation
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Very Animation
+Package files: Very Animation v1.2.26 (25 Jul 2024).unitypackage (12.5 MB, 2024-07-28)
+Prefabs (2): Human_Generic, Human
+3D models (2): Human, Human_Generic
+Scenes (5): OriginalIK, ParameterRelatedCurves, FootIK, Edit while paused, RootMotion
+Keywords (60): collada, very, library, grendgine, physics, kinematics, reflection, types, technique, rep, custom, motion, profiles, texturing, instance, root, geometry, array, enums, rendering, curves, gles, window, articulated, string, uanimation, systems, controller, type, sampler, edit, flow, param, while, paused, pose, shape, parameters, float, glsl, camera, surfaces, lighting, helpers, bind, generic, template, sid, transform, human, parameter, foot, analytical, constraint, circle, profile, topology, related, joints, assembly
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fe6459969fd873fc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=106#106
+Asset Store search: https://assetstore.unity.com/search?q=Very%20Animation
+
+## #107 Villager Animation Pack
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: - | Size: 19.2 MB | Date: 2022-08-31 | Render pipelines: Not marked
+Summary: 51 prefabs, 128 3D models, 6 scenes, 14 scripts, 42 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Kevin Iglesias
+Contains: 51 prefabs, 128 3D models, 6 scenes, 14 scripts, 42 animations, 2 textures, 2 materials, 1 docs
+Installs to: Assets/Kevin Iglesias
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Villager Animation Pack
+Package files: Villager_Animations_Pack_v1.3.unitypackage (19.2 MB, 2022-08-31)
+Prefabs (34): Human Villager - Runner02, Human Villager - Repairman02, Human Villager - Seeder02, No IK Dwarf - Warhammer, Dwarf Villager - Farmer01, Human Villager - Farmer01, Human Villager - Forager01, Human Villager - Miner02, Dwarf Villager - Miner02, No IK Dwarf - Rifle, Human Villager - Gardener01, Dwarf Villager - Forager, IK Dwarf - Rifle, Human Villager - CarryingBucket01, No IK Dwarf - Shockwave, Dwarf Villager - Lumberjack, No IK Human 2H Sword, Human Villager - Lumberjack01, Dwarf Villager - Gardener01, Dwarf Villager - Digger02, Human Villager - Digger01, Dwarf Villager - Seeder02, IK Dwarf - Warhammer, IK Human 2H Sword, No IK Dwarf Pickaxe, IK Dwarf - Shockwave, Human Villager - Blacksmith01, Human Villager - Fisherman01, No IK Dwarf 2H Sword, IK Dwarf 2H Sword, IK Dwarf Pickaxe, Dwarf Villager - Builder, Human Villager - Builder01, Dwarf Villager - CarryingBucket01
+3D models (60): Villager@Fishing01, Villager@Axe-Chopping02, Villager@Walk01[RootMotion], VillagerDwarf, VillagerShovel, Ground, Table, Villager@Hammer-Working05, Dwarf Character, BerryBushes, 2H Warhammer Idle01, Cauldron, Villager@Shovel, Villager@Sack, Villager@Farm-Walk01[RootMotion], Villager@Sawing01, Villager@Farm-Walk02, Villager@Pickaxe-Mining03, VillagerPickaxe, Villager@Death02[RootMotion], Villager@CarryingHeavy-Lift01, Villager@Farm-Idle01, VillagerSpoon, Villager@Death01, VillagerBucket, BuildingCamp, VillagerKnife, VillagerSaw02, VillagerSack, Villager@Walk01, Villager@Carrying-Lift01, Villager@Farm-Working01, Villager@Pickaxe-Idle01, Villager@Carrying-Idle01, Villager@Axe-Idle01, Villager@Carrying-Run01, Sword, Villager@CarryingHeavy-Run01[RootMotion], Villager@Damage02, Villager@Pickaxe-Walk01, Villager@Skinning01, Anvil, Villager@Gathering03, Villager@Buckets, Villager@CarryingHeavy-Run01, 2H Sword Attack, Shockwave Attack, Villager@HandsClosed-Walk01, Villager@WateringCan, FallenTree, VillagerAxe, FarmRow, RockOre, LogPile, 2H Sword, Villager@HandsClosed-Idle01, Farm, Villager@Carrying-Drop01, LogPileLarge, Villager@ToolRightHand-Run01
+Scenes (4): Villager Example Scene 1.1, Villager Example Scene 1.0 - Human, IKHelperTool - Example Scene, Villager Example Scene 1.0 - Dwarf
+Keywords (60): villager, kevin, iglesias, ikhelper, human, controllers, dwarf, villagers, walk, idle, carrying, root, motion, working, pickaxe, hammer, farm, sword, heavy, miner, run, axe, bucket, hands, closed, fishing, warhammer, seeder, digger, lift, gathering, cooking, sawing, mining, rifle, running, runner, watering, death, smb, gardener, shockwave, characters, repairman, seeding, plant, skinning, buildings, forager, berries, log, pile, chopping, shovel, character, sack, farmer, camp, saw, worker
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/31cbe393fc48e207.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=107#107
+Asset Store search: https://assetstore.unity.com/search?q=Villager%20Animation%20Pack
+
+## #108 Yoga MoCap 01
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 17.3 MB | Date: 2023-06-22 | Render pipelines: Not marked
+Summary: 1 prefabs, 16 3D models, 1 scenes, 1 scripts, 1 animations, 8 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Yoga_MoCap_01
+Contains: 1 prefabs, 16 3D models, 1 scenes, 1 scripts, 1 animations, 8 textures, 6 materials, 1 docs
+Installs to: Assets/Yoga_MoCap_01
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Yoga MoCap 01
+Package files: Yoga MoCap 01 v1.0.unitypackage (17.3 MB, 2023-06-22)
+Prefabs (1): MorroMan_Yoga_MoCap_01
+3D models (15): reverse namaste, bird of paradise, standing split, eagle pose, goddess pose, tree pose, MorroMan_Yoga_MoCap_01, chair pose, twisted hand to big toe pose, standing pose sequence 01, Yoga_Mat, dancer pose, extended hand to big toe pose, side bends, hand to big toe pose
+Scenes (1): Yoga_MoCap_DemoScene
+Keywords (34): yoga, cap, pose, morro, man, phong, standing, hand, big, toe, smoothness, transparency, sequence, reverse, namaste, bird, paradise, floor, split, eagle, goddess, tree, camera, follow, chair, greyredsquare, description, twisted, black, skybox, dancer, extended, side, bends
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/40f6566c491958ca.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=108#108
+Asset Store search: https://assetstore.unity.com/search?q=Yoga%20MoCap%2001
+
+## #109 Zombie Animations Set
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 17.6 MB | Date: 2024-09-20 | Render pipelines: Not marked
+Summary: 127 3D models, 1 scenes, 1 scripts, 121 animations, 3 materials. Pipeline: Not marked. Installs to: Assets/Zombie_Animations
+Contains: 127 3D models, 1 scenes, 1 scripts, 121 animations, 3 materials
+Installs to: Assets/Zombie_Animations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Zombie Animations Set
+Package files: Zombie Animations Set v1.0.unitypackage (17.6 MB, 2024-09-20)
+3D models (60): Zombie_Attack_90TurnRight, Zombie_Idle_Electricuted, Paired_Zombie_BiteAttempt_Enter_Vic, Paired_Zombie_BiteAttempt_BiteNeck_Loop_Vic, Zombie_Idle_Death, Paired_Zombie_BiteAttempt_BiteNeck_Att, Zombie_Walk_01_ForwardLeft, Zombie_Walk_04_Forward_InPlace, Zombie_Run_01_Left_InPlace, Zombie_Walk_Fast01_Forward_InPlace, Zombie_Idle_Jump_Loop, Zombie_Idle_Jump, Paired_Zombie_BiteAttempt_Loop_Vic, Zombie_Idle_CrouchEating, Zombie_Attack03, Zombie_Walk_01_BackLeft_InPlace, Zombie_Walk_01_ForwardLeft_InPlace, Zombie_Run_01_ForwardLeft, Zombie_Idle_Search, Zombie_Walk_02_Forward_InPlace, Zombie_Crawl_Idle_Search, Android_SkeletalMesh, Zombie_Crawl_CrawlIdle_To_Stand, Zombie_HitReact_LeftLeg, Paired_Zombie_BiteAttempt_BiteNeck_FromBehind_Loop_Vic, Zombie_Run_02_Forward, Zombie_Run_01_Forward_InPlace, Paired_Zombie_BiteAttempt_BiteNeck_FromBehind_ElbowOff_Vic, Zombie_Run_01_Right, Zombie_Walk_01_Left_InPlace, Zombie_Turn_Left90, Zombie_Turn_180, Zombie_Crawl_OutOfGround_To_CrawlIdle, Zombie_Run_01_Forward, Paired_Zombie_Crawl_BiteLeg_FromFront_Start_Att, Zombie_Walk_01_Back_InPlace, Zombie_Run_01_BackLeft, Zombie_Walk_03_Forward_InPlace, Zombie_Crawl_Back, Zombie_Run_01_ForwardLeft_InPlace, Zombie_Walk_01_ForwardRight, Zombie_Crawl_Forward, Paired_Zombie_BiteAttempt_BiteNeck_FromBehind_Start_Att, Paired_Zombie_BiteAttempt_BiteNeck_FromBehind_End_Att, Zombie_Attack_90TurnLeft, Zombie_Idle_TripOverToCrawlIdle_KneeHeight, T_pose, Zombie_Run_01_BackLeft_InPlace, Zombie_Sprint_02_Forward_InPlace, Zombie_Attack_ForwardJump, Paired_Zombie_BiteAttempt_Enter_Att, Paired_Zombie_Crawl_BiteLeg_Vic, Paired_Zombie_Crawl_BiteLeg_Loop_Vic, Paired_Zombie_BiteAttempt_BiteNeck_FromBehind_Vic, Zombie_Crawl_Attack01_PowerForward, Zombie_Walk_01_BackLeft, Zombie_Sprint_01_Forward_InPlace, Zombie_Walk_Fast01_Forward, Zombie_Walk_04_Forward, Zombie_Walk_01_Right_InPlace
+Scenes (1): Zombie_Animations
+Keywords (60): zombie, controllers, bite, paired, forward, attempt, crawl, walk, place, idle, att, run, vic, neck, left, right, back, leg, from, loop, behind, attack, start, turn, hit, end, react, jump, sprint, off, crouch, eating, enter, search, fast, elbow, front, trip, over, arm, hand, weap, push, electricuted, death, legs, stand, knee, power, mid, exit, head, walls, android, skeletal, out, ground, pose, skybox, floor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/addef26ea8107521.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=109#109
+Asset Store search: https://assetstore.unity.com/search?q=Zombie%20Animations%20Set
+
+## #110 Zombie MoCap
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1 | Size: 22.1 MB | Date: 2023-10-31 | Render pipelines: Not marked
+Summary: 1 prefabs, 24 3D models, 1 animations, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/Zombie
+Contains: 1 prefabs, 24 3D models, 1 animations, 1 textures, 1 materials, 1 docs
+Installs to: Assets/Zombie
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Zombie MoCap
+Package files: Zombie MoCap v1.unitypackage (22.1 MB, 2023-10-31)
+Prefabs (1): sword
+3D models (11): zombie combo attack, zombie idle, zombie taking hits 3, zombie attack 3, zombie shuffle, zombie turn around, character, shield, zombie walk 1, zombie death, zombie combo attack victim
+Keywords (19): zombie, attack, taking, hits, combo, idle, walk, description, sword, shuffle, turn, around, character, shield, death, controller, morro, man, victim
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/61e15aa6969904e4.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=110#110
+Asset Store search: https://assetstore.unity.com/search?q=Zombie%20MoCap
+
+## #111 Zombie Motion
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.3 | Size: 174.4 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 57 3D models, 104 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/Zombie_Motion
+Contains: 57 3D models, 104 animations, 6 materials
+Installs to: Assets/Zombie_Motion
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Zombie_Motion
+Package files: Zombie_Motion v1.3.unitypackage (174.4 MB, 2023-11-16)
+3D models (22): Zombie_walking_07, Zombie_Etc_03, Zombie_Idle_05, Zombie_Hurdle_08, Zombie_walking_03_walk, Zombie_Shot_Down_03, Zombie_Attack_moving_02, Zombie_Attack_shot_02, Zombie_Run_01, Zombie_Attack_moving_03_b, Zombie_walking_05_walk, Zombie_Attack_moving_03_c, Zombie_walking_07_walk, Zombie_walking_02_walk, Zombie_walking_08_walk, Zombie_walking_01_walk, Zombie_Attack_Idle_02, Zombie_walking_06_walk, Zombie_walking_04_walk, Zombie_Run_01_Walk, Zombie_Attack_moving_03_a, Zombie_Run_02_Walk
+Keywords (18): zombie, motion, res, clip, controller, idle, walk, walking, attack, hurdle, shot, down, moving, run, etc, name, human, template
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f6c8fb6fa217fc6f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=111#111
+Asset Store search: https://assetstore.unity.com/search?q=Zombie%20Motion
+
+## #112 First Person Generic Arms Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Character Props | Folder group: Themed
+Version: 2.0 | Size: 132.1 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 1 3D models, 1 scenes, 12 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/fpArms_skin
+Contains: 1 3D models, 1 scenes, 12 textures, 2 materials
+Installs to: Assets/fpArms_skin
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Character Props/First Person Generic Arms Pack 
+Package files: First Person Generic Arms Pack v2.0.unitypackage (132.1 MB, 2020-10-28)
+3D models (1): fpArms_skin
+Scenes (1): fpArms_skin
+Keywords (5): skin, arms, male, female, trans
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9fce2a2e29b4441f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=112#112
+Asset Store search: https://assetstore.unity.com/search?q=First%20Person%20Generic%20Arms%20Pack
+
+## #113 Footwear Collection
+Hard drive: Office Assets Hard Disk
+Category: Characters > Character Props | Folder group: Themed
+Version: - | Size: 30.0 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 15 prefabs, 15 3D models, 2 scenes, 1 scripts, 24 textures, 16 materials. Pipeline: Not marked
+Contains: 15 prefabs, 15 3D models, 2 scenes, 1 scripts, 24 textures, 16 materials, 1 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Character Props/Footwear Collection
+Package files: Footwear Collection.zip (30.0 MB, 2023-10-09)
+Prefabs (4): Boots 1, Sandals 1, Shoes 1, slippers
+3D models (4): Boots 1, Sandals 1, Shoes 1, slippers
+Scenes (1): Demo
+Keywords (12): shoes, boots, sandal, sandals, wood, slippers, black, terrain, rotate, move, camera, txt
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/332ea54beac79f53.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=113#113
+Asset Store search: https://assetstore.unity.com/search?q=Footwear%20Collection
+
+## #114 Hands for VR Basic
+Hard drive: Office Assets Hard Disk
+Category: Characters > Character Props | Folder group: Themed
+Version: - | Size: 24.2 MB | Date: 2023-06-15 | Render pipelines: Not marked
+Summary: 12 prefabs, 14 3D models, 1 scenes, 1 scripts, 2 animations, 14 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/BasicVRHands
+Contains: 12 prefabs, 14 3D models, 1 scenes, 1 scripts, 2 animations, 14 textures, 6 materials
+Installs to: Assets/BasicVRHands
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Character Props/Hands for VR Basic
+Package files: Hands_for_VR_Basic_v1.0.unitypackage (24.2 MB, 2023-06-15)
+Prefabs (12): male_hand_low_l, male_hand_low_r, female_hand_low_r, male_hand_lowest_l, male_hand_high_l, female_hand_low_l, male_hand_lowest_r, female_hand_high_r, female_hand_high_l, male_hand_high_r, female_hand_lowest_l, female_hand_lowest_r
+3D models (13): male_high_r, male_hand_low_r, male_hand_high_l, female_hand_low_l, female_hand_low_r, male_hand_lowest_l, male_hand_high_r, female_hand_high_r, male_hand_lowest_r, female_hand_high_l, male_hand_low_l, female_hand_lowest_l, female_hand_lowest_r
+Scenes (1): AnimationTestScene
+Keywords (13): basic, vrhands, hand, male, female, high, hands, left, right, lowest, subdermal, unnamed, controller
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/49bd0553f188ce3e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=114#114
+Asset Store search: https://assetstore.unity.com/search?q=Hands%20for%20VR%20Basic
+
+## #115 UMA Hair Pack 01
+Hard drive: Office Assets Hard Disk
+Category: Characters > Character Props | Folder group: Themed
+Version: 1.4.2 | Size: 43.7 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 31 prefabs, 31 3D models, 1 scenes, 42 textures. Pipeline: Not marked. Installs to: Assets/UMA
+Contains: 31 prefabs, 31 3D models, 1 scenes, 42 textures, 4 docs
+Installs to: Assets/UMA
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Character Props/UMA Hair Pack 01
+Package files: UMA Hair Pack 1 v1.4.2.unitypackage (43.7 MB, 2020-10-28)
+Prefabs (31): M_Beard 5_Skinned, M_Hair 7 Sides_Skinned, M_Hair_9_Skinned, M_Hair 2_Skinned, F_Hair 5_Skinned, F_Hair 4_Skinned, F_Hair 1_Skinned, M_Beard 5 Band_Skinned, F_Hair 6 band_Skinned, F_Hair 3_Skinned, M_Hair 4_Skinned, M_Hair 8_Skinned, M_Beard 4_Skinned, F_Hair 9_Skinned, F_Hair 8_Skinned, M_Hair 7 band_Skinned, F_Hair 6_Skinned, M_Hair 7_Skinned, M_Hair 5_Skinned, M_Hair 3_Skinned, F_Hair 7_Skinned, M_Beard 3_Skinned, M_Hair 1_Skinned, M_hair 3 band_Skinned, M_Beard 1_Skinned, F_Hair 5 BAND_Skinned, F_Hair 11_Skinned, F_Hair2_Skinned, F_Hair 7 bands_Skinned, M_Hair 6_Skinned, M_Beard 2_Skinned
+3D models (10): M_hair4, M_beard 5, F_Hair7bands, M_hair3 band, F_Hair5BAND, M_hair7band, F_Hair11, M_beard 5band, F_Hair6band, M_hair7sides
+Scenes (1): UMA Hair Pack_1.4
+Keywords (37): uma, hair, male, slots, female, beard, band, skinned, slot, overlays, plane, help, fem, stubble, sides, bald, bands, reference, adding, libraries, resized, generated, quick, screen, hunter, dec, head, braid, recipe, tutorial, email, text, requirements, thumbs, support, links, character
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5d5a9bd8ad60cc2f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=115#115
+Asset Store search: https://assetstore.unity.com/search?q=UMA%20Hair%20Pack%2001
+
+## #116 UMA Hair Pack Vol 2
+Hard drive: Office Assets Hard Disk
+Category: Characters > Character Props | Folder group: Themed
+Version: 1.0.4 | Size: 127.9 MB | Date: 2022-12-13 | Render pipelines: Not marked
+Summary: 13 3D models, 38 textures, 3 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/UMA
+Contains: 13 3D models, 38 textures, 3 materials, 2 shaders, 4 docs
+Installs to: Assets/UMA
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Character Props/UMA Hair Pack Vol 2
+Package files: UMA Hair pack Vol2 v1.0.4.unitypackage (127.9 MB, 2022-12-13)
+3D models (6): Female Hair 06, M_Hair_05, Male_Vol.2_Hair_01, Male_Hair_04_Afro, F_Hair_03_VOL2, F_Hair_02
+Keywords (39): hair, uma, female, male, shared, slot, slots, afro, wardrobe, dreads, stubble, recipe, overlay, anisotropic, band, aniso, hairpack, wardrobes, beard, braid, grey, tight, final, flowmap, blend, flow, map, not, umawardrobe, cut, out, head, alpha, blends, dread, notes, fade, cutout, bands
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5a4d1ef7e0c627db.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=116#116
+Asset Store search: https://assetstore.unity.com/search?q=UMA%20Hair%20Pack%20Vol%202
+
+## #117 UMA Spectacles Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Character Props | Folder group: Themed
+Version: 1.0 | Size: 50.7 MB | Date: 2023-06-22 | Render pipelines: Not marked
+Summary: 2 3D models, 36 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/UMA
+Contains: 2 3D models, 36 textures, 1 materials, 2 docs
+Installs to: Assets/UMA
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Character Props/UMA Spectacles Pack
+Package files: UMA Spectacles pack v1.0.unitypackage (50.7 MB, 2023-06-22)
+3D models (2): M_Spectacles, F_Spectacles
+Keywords (22): spectacles, uma, male, slots, transparent, female, wardrobes, slot, recipe, overlays, overlay, transparency, colors, smoothness, adjust, spectacle, fade, www, unityassetcollection, com, copy, blends
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/bcb1eec390e834bb.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=117#117
+Asset Store search: https://assetstore.unity.com/search?q=UMA%20Spectacles%20Pack
+
+## #118 20 Creatures MegaPack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 480.1 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 23 prefabs, 231 3D models, 1 scenes, 23 animations, 93 textures, 70 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Cretures_MegaPack
+Contains: 23 prefabs, 231 3D models, 1 scenes, 23 animations, 93 textures, 70 materials, 1 shaders
+Installs to: Assets/Cretures_MegaPack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/20 Creatures MegaPack
+Package files: 20 Creatures MegaPack v1.0.rar (480.1 MB, 2024-09-23)
+Prefabs (23): Insect, Creature_Spider, Nasty, Slug, Daemon, Pangolin, Fat, Horned, Ripper_Dog, Creature_Shell, Cocoon, Organic_Trap, BUg, Troll, Creature mutant, Alien, Creepy, Creature_exterminator, Creature Devourer, Poisonous_claw, Titan, Hunter, Creature_Rock
+3D models (60): Mutant@Attack(2), Titan@Walk, Slug@Attack(3), Nasty@Attack(2), Troll@Attack(2), Titan@Shout2, Character_01@Idle, Bug@Walk, Spider@Walk, Insect@Death, Rock@Death, Rock@GetHit, Bug@Jump, Character_01@Attack(3), Insect@Attack(1), Mesh, Hunter@Jump, Troll@GetHit, Daemon@Death, Exterminator, Spider@GetHit, Daemon@Attack(1), Nasty, Bug, Titan@Attack(1), Fat@Attack(2), Nasty@Death, Poisonous_claw@Dead, Character_01@Jump, Ripper_dog@Walk, Pangolin@Attack(1), Spider@Attack(1), Troll@Idle, Slug@Jump_down, Cocoon, Devourer@Shout, Alien@Shout, Hunter@Run, Exterminator@Death, Slug@Idle, Nasty@Shout, Fat@Idle, Organic_trap@Idle, Slug@Run, Titan@Jump, Creepy@Walk, Ripper_dog@Attack(3), Alien, Mutant@Attack(2)1, Daemon@GetHit, Daemon@Jump, Fat@Run, Ripper_dog@Shout, Ripper_dog@GetHit, Ripper_dog@Jump, Pangolin@Jump, Titan, Alien@GetHit, Creepy@Attack(3), Rock@Run
+Scenes (1): Cretures_MegaPack
+Keywords (53): cretures, mega, creature, attack, slug, mutant, titan, exterminator, ripper, dog, bug, rock, daemon, fat, alien, horned, spider, creepy, hunter, pangolin, nasty, insect, troll, devourer, shell, poisonous, claw, organic, trap, cocoon, creatures, idle, get, hit, shout, walk, death, jump, run, character, reature, stand, name, dead, standardmaterial, down, mettallic, two, sided, emessive, oher, hornet, flying
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dcf69c1b0036cedf.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=118#118
+Asset Store search: https://assetstore.unity.com/search?q=20%20Creatures%20MegaPack
+
+## #119 20k Animated Fantasy Female Characters
+Hard drive: Office Assets Hard Disk
+Category: Characters > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 5.8 MB | Date: 2019-06-11 | Render pipelines: Not marked
+Summary: 131 prefabs, 4 3D models, 1 scenes, 1 animations, 41 textures, 43 materials. Pipeline: Not marked. Installs to: Assets/20kFemaleCharacters
+Contains: 131 prefabs, 4 3D models, 1 scenes, 1 animations, 41 textures, 43 materials, 1 docs
+Installs to: Assets/20kFemaleCharacters
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/20k Animated Fantasy Female Characters
+Package files: 20k Animated Fantasy Female Characters v1.0.unitypackage (5.8 MB, 2019-06-11)
+Prefabs (25): NPC_Female_Tools_Hammer_01, NPC_Female_Hair_001_03, NPC_Female_Hair_004_01, Stone_002, Bag_001, NPC_Female_Tools_Axe_001, NPC_Female_Hat_005, NPC_Miner1, Fruits_003, NPC_Female_Hair_003_03, NPC_Builder3, NPC_Female_Hair_002_02, Wood_001, NPC_Blacksmith3, NPC_Porter1, NPC_Female_Models, NPC_Normal3, Fish_002, NPC_Female_Tools_Saw_001, NPC_Lumberjack3, NPC_Female_Main, NPC_Female_Tools_Pick_01, NPC_Female_Full, NPC_Female_Empty, NPC_Female_Tools_Shovel_001
+3D models (4): NPC_Female_Animations, NPC_female_test, NPC_Female_Models, NPC_Female_Mecanim
+Scenes (1): 20kFemaleCharacters_scene
+Keywords (36): female, characters, npc, hats, hair, hat, leather, desktop, hairs, straw, bronze, metal, axe, gold, miner, porter, builders, lumberjacks, blacksmiths, basket, fruits, builder, hammer, blacksmith, saw, lumberjack, pick, shovel, stone, bag, wood, fish, name, controller, mecanim, empty
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dae24faf0718b538.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=119#119
+Asset Store search: https://assetstore.unity.com/search?q=20k%20Animated%20Fantasy%20Female%20Characters
+
+## #120 30k Animated Fantasy Characters
+Hard drive: Office Assets Hard Disk
+Category: Characters > Fantasy | Folder group: Themed
+Version: 1.2 | Size: 5.9 MB | Date: 2019-06-11 | Render pipelines: Not marked
+Summary: 251 prefabs, 5 3D models, 1 scenes, 1 animations, 45 textures, 45 materials. Pipeline: Not marked. Installs to: Assets/30kAnimatedCharacters
+Contains: 251 prefabs, 5 3D models, 1 scenes, 1 animations, 45 textures, 45 materials, 1 docs
+Installs to: Assets/30kAnimatedCharacters
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/30k Animated Fantasy Characters
+Package files: 30k Animated Fantasy Characters v1.2.unitypackage (5.9 MB, 2019-06-11)
+Prefabs (23): NPC_Builder3, NPC_Hair_005, NPC_Hat_002, NPC_Lumberjack3, NPC_Beard_003, NPC_Tools_Saw_001, NPC_Tools_Axe_002, NPC_Tools_Pick_01, NPC_Tools_Shovel_001, NPC_Blacksmith1, NPC_Miner1, NPC_Porter2, Fruits_002, NPC_Normal3, Fish_002, NPC_Backet_003, Bag_002, NPC_Tools_Hammer_01, Stone_001, Wood_002, NPC_Empty, NPC_MainPrefab, NPC_AllModels_Prefab
+3D models (5): NPC_Models, NPC_Animations_swim, NPC_Mecanims, NPC_Mecanims_swim, NPC_Animations
+Scenes (1): 30kAnimatedCharacters_scene
+Keywords (51): characters, animated, npc, hair, beard, hats, hairs, beards, hat, desktop, leather, brown, man, blue, grey, white, black, green, purple, red, straw, blonde, metal, bronze, axe, gold, blond, porter, miner, lumberjacks, builders, lumberjack, blacksmiths, builder, basket, fruits, saw, pick, shovel, blacksmith, hammer, swim, mecanims, fish, bag, stone, wood, backet, empty, controller, all
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d96d3dc85bf97c5d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=120#120
+Asset Store search: https://assetstore.unity.com/search?q=30k%20Animated%20Fantasy%20Characters
+
+## #121 3D Character Pack 4 characters LuciSoft
+Hard drive: Office Assets Hard Disk
+Category: Characters > Fantasy | Folder group: Themed
+Version: - | Size: 185.0 MB | Date: 2023-03-23 | Render pipelines: Not marked
+Summary: 12 prefabs, 14 3D models, 5 scenes, 16 animations, 47 textures, 37 materials. Pipeline: Not marked. Installs to: Assets/LCRG Characters
+Contains: 12 prefabs, 14 3D models, 5 scenes, 16 animations, 47 textures, 37 materials
+Installs to: Assets/LCRG Characters
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/3D Character Pack 4 characters LuciSoft
+Package files: 3D Character Pack 4 characters LuciSoft.unitypackage (185.0 MB, 2023-03-23)
+Prefabs (11): Grey 00II00, Grey 00II00 no visor, Eve TW Book, LCRG Alien gray 01 avatar, Eve TW Magical Wand, Eldra Character prefab, Grey 00II00 no hair, Grey 00II00 no face, Eve TW Broom, LCRG Alien green 01 avatar, Eve Teen Witch 01
+3D models (11): Eve TW Book, Eva pose 03, Grey 00II00 p01, Back Dome 1, Eve Teen Witch, Grey 00II00 anim, Eldra character, Eve TW Magical Wand, Eve TW Broom, Grey 00II00, LCRG Alien 01
+Scenes (5): Characters demo scene, Eve teen Witch demo scene, Aliens 01 prev scene, Eldra demo scene, Grey demo scene
+Keywords (60): characters, lcrg, grey, eve, teen, witch, eldra, character, body, transparency, alien, face, camera, smoothness, hair, phong, head, armor, accesories, clothes, profiles, anim, poses, eva, pose, sotana, gray, whead, ody, substance, profile, ead, reflection, probe, spell, magical, gret, rotation, prev, book, acce, love, back, dome, avatar, wand, eyes, broom, green, transp, visor, manifest, plane, name, aliens, lighting, metal, inner, btransp, bitmcg
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/776beb6928383021.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=121#121
+Asset Store search: https://assetstore.unity.com/search?q=3D%20Character%20Pack%204%20characters%20LuciSoft
+
+## #122 9 Cartoon Characters
+Hard drive: Office Assets Hard Disk
+Category: Characters > Fantasy | Folder group: Themed
+Version: - | Size: 12.4 MB | Date: 2021-05-11 | Render pipelines: Not marked
+Summary: 9 prefabs, 21 3D models, 2 scenes, 20 textures, 23 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/PPP
+Contains: 9 prefabs, 21 3D models, 2 scenes, 20 textures, 23 materials, 4 shaders
+Installs to: Assets/PPP
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/9 Cartoon Characters
+Package files: 9 Cartoon Characters.unitypackage (12.4 MB, 2021-05-11)
+Prefabs (9): C002_Char, C006_Char, C001_Char, C003_Char, C007_Char, C005_Char, C009_Char, C004_Char, C008_Char
+3D models (2): C008, desk
+Scenes (2): scene, _ToonShadingSample
+Keywords (18): ppp, cartoon, character, face, cloth, toon, shading, sources, toony, char, desk, lighted, outline, basic, max, project, lighting, ramp
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/828e926e717706fd.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=122#122
+Asset Store search: https://assetstore.unity.com/search?q=9%20Cartoon%20Characters
+
+## #123 Cartoon Zombies Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Fantasy | Folder group: Themed
+Version: - | Size: 176.1 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 37 prefabs, 132 3D models, 1 scenes, 10 animations, 46 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Cartoon_Zombies_Pack
+Contains: 37 prefabs, 132 3D models, 1 scenes, 10 animations, 46 textures, 13 materials
+Installs to: Assets/Cartoon_Zombies_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Cartoon Zombies Pack
+Package files: Cartoon Zombies Pack.rar (176.1 MB, 2024-09-23)
+Prefabs (32): Sign_Mesh, Building_2, Boy, Gunner, Box_2, Medic, Ground_Mesh, Barrel, Сhicken, Woods_Mesh, Fat_Zombie, Flower_Mesh, Cone, Wires_Mesh, Stand_Mesh, Rat, Drinker, Hydrant_Mesh, Donut_Mesh, Soldier, Pillar_Mesh, Mask, Garbage_Mesh, Monster, Block, Fence_2_Mesh, Tire_Mesh, Grass_Mesh, Tower_Mesh, Thak, Fence_Mesh, Tree_Mesh
+3D models (60): Box_2_Mesh, Medic_Mesh, Fence_2_Mesh, Flower_Mesh, Medic@Jump, Medic@Run_Z, Medic@Walk_Z, Сhicken_Mesh, Gunner@Run_Z, Woods_Mesh, Fat_Zombies@Attack_1, Boy_Mesh, Drinker@Dead, Rat@Idle, Mask@Run_Z, Medic@Run, Fat_Zombies@Walk_Fast, Drinker@Run_Z, Mask@Walk, Medic@Attack_2, Medic@Get_Hit, Block_Mesh, Drinker@Run, Mask@Dead, Sign_Mesh, Tank@Attack, Wires_Mesh, Gunner@Get_Hit, Fat_Zombies@Walk_Fast_Z, Soldier@Run, Fat_Zombies@Jump, Rat@Walk, Mask@Jump, Tank@Move, Soldier@Get_Hit, Сhicken@Get_Hit, Tree_Mesh, Gunner@Walk, Сhicken@Dead, Tank@Dead, Сhicken@Jump, Stand_Mesh, Gunner@Jump, Fat_Zombies@Idle, Mask@Attack_1, Monster@Walk, Monster@Attack_2, Gunner@Run, Monster@Run_Z, Tank@Idle, Drinker_Mesh, Tire_Mesh, Monster@Idle, Gunner_Mesh, Drinker@Walk_Z, Rat_Mesh, Fat_Zombies@Attack_Boom, Monster@Get_Hit, Barrel_Mesh, Soldier@Walk
+Scenes (1): Demo_Scene
+Keywords (52): zombies, cartoon, zombie, level, hicken, medic, drinker, gunner, fat, monster, soldier, rat, tank, walk, attack, boy, run, characters, controller, dead, idle, get, hit, building, metalic, jump, aniamtions, stand, box, fence, shout, barrel, sign, flower, woods, fast, ground, block, wires, move, tree, cone, tire, hydrant, thak, donut, garbage, pillar, grass, tower, boom, emissive
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d25807082b453795.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=123#123
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Zombies%20Pack
+
+## #124 Elf rider animated character
+Hard drive: Office Assets Hard Disk
+Category: Characters > Fantasy | Folder group: Themed
+Version: 1.0 | Size: 4.8 MB | Date: 2024-06-05 | Render pipelines: Not marked
+Summary: 1 prefabs, 1 3D models, 1 scenes, 1 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Fantasy animated characters pack
+Contains: 1 prefabs, 1 3D models, 1 scenes, 1 animations, 2 textures, 2 materials, 2 docs
+Installs to: Assets/Fantasy animated characters pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Elf rider animated character
+Package files: Elf rider animated character v1.0.unitypackage (4.8 MB, 2024-06-05)
+Prefabs (1): Elf_Rider
+3D models (1): Elf_Rider
+Scenes (1): Elf_rider
+Keywords (9): animated, elf, rider, fantasy, characters, character, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/98e46c9dacda6fa1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=124#124
+Asset Store search: https://assetstore.unity.com/search?q=Elf%20rider%20animated%20character
+
+NEXT PAGE (6 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-6.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

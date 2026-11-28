@@ -1,0 +1,423 @@
+# Unity Asset Catalog: full details, page 11 of 43
+Assets #250 to #274 (1070 assets in total).
+
+## #250 Helicopter Master
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.1 | Size: 60.7 MB | Date: 2021-05-08 | Render pipelines: Built-in
+Summary: 30 prefabs, 1 scenes, 97 scripts, 30 animations, 86 audio clips, 118 textures, 3 materials. Pipeline: Built-in
+Contains: 30 prefabs, 1 scenes, 97 scripts, 30 animations, 86 audio clips, 118 textures, 3 materials, 7 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Helicopter Master
+Package files: Helicopter Master v1.1.zip (60.7 MB, 2021-05-08)
+Prefabs (8): Bullet_73, Mini Bullet_100, Coin, Enemy 2, coin effect, Explosion, Rocket, Belvedere
+Scenes (1): Game
+Audio clips (30): snd_ingame_enemy_shoot_spread, snd_ingame_shoot_hit_obstacle_var_03, snd_anim_enter_pregame, snd_anim_enter, snd_special_weapons_laser, snd_menu_X_close_popups, snd_home_options_enter, snd_ingame_chops_collide, snd_shop_open_popup, snd_anim_new_best, snd_shop_buy_gems, snd_tutorial_next_step, snd_ingame_boss_explode_var_02, snd_menu_button_generic, snd_ingame_coin_spawn, snd_ingame_coin_get, snd_options_checkbox_uncheck, snd_ingame_chop_going_loop, snd_anim_hangar_get_big_cannon, snd_anim_hangar_get_armor3, snd_anim_daily_reward, snd_special_weapons_missle, snd_victory, snd_revive_button_yes_use_gems, mus_birds_of_glory_menu_theme_loop, snd_hangar_button_upgrade, snd_ingame_item_get_multiplier, mus_birds_of_glory_map_theme_loop, snd_levelmap_new_level, snd_ingame_gem_spawn
+Keywords (60): helicopter, master, code, library, cache, metadata, img, game, snd, screen, google, ads, mobile, sheet, ogg, ipadhd, ipad, ingame, anim, android, assemblies, bullet, platforms, enemy, var, client, ground, jungle, api, popup, hangar, map, general, play, services, reward, project, explode, animators, daily, boss, shoot, get, bridge, dcd, baa, shop, over, birds, glory, engine, mini, coin, home, loop, snow, city, eda, native, app
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d8cf4af6b24d0d56.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=250#250
+Asset Store search: https://assetstore.unity.com/search?q=Helicopter%20Master
+
+## #251 Hex - Game Template
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.4 | Size: 1.0 MB | Date: 2023-12-15 | Render pipelines: Not marked
+Summary: 6 prefabs, 3 scenes, 80 scripts, 7 animations, 3 audio clips, 8 textures. Pipeline: Not marked. Installs to: Assets/Ilumisoft
+Contains: 6 prefabs, 3 scenes, 80 scripts, 7 animations, 3 audio clips, 8 textures, 5 docs
+Installs to: Assets/Ilumisoft
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Hex - Game Template
+Package files: Hex - Game Template v1.4.zip (1.0 MB, 2023-12-15)
+Prefabs (6): Main Camera, Game Tile, Overlay Canvas, Scene Loader, Load Savegame Question, Background Image
+Scenes (3): Game, Menu, Help
+Audio clips (3): select, merge, pop
+Keywords (60): hex, ilumisoft, game, tile, selection, manager, grid, fonts, score, input, board, validators, operations, savesystem, level, behaviour, menu, mode, overlay, canvas, button, sfx, operation, factories, events, igame, upgrade, options, validator, playables, liberation, sans, animators, yield, instructions, over, move, factory, movement, merge, bundle, return, sdf, ofl, iselection, handler, components, line, highscore, info, type, management, loader, utilities, check, ican, process, load, savegame, comfortaa
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f72e6d2dc7ba586d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=251#251
+Asset Store search: https://assetstore.unity.com/search?q=Hex%20-%20Game%20Template
+
+## #252 Highway Racer
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 96.1 MB | Date: 2017-12-07 | Render pipelines: Not marked
+Summary: 52 prefabs, 18 3D models, 6 scenes, 199 scripts, 10 animations, 47 audio clips, 191 textures, 138 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/Highway Racer
+Contains: 52 prefabs, 18 3D models, 6 scenes, 199 scripts, 10 animations, 47 audio clips, 191 textures, 138 materials, 5 shaders, 7 docs
+Installs to: Assets/Highway Racer
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Highway Racer
+Package files: Highway Racer.unitypackage (96.1 MB, 2017-12-07)
+Prefabs (41): BombedBus, RCCWheelSlipAsphalt, Contact Sparkles, HR_Headlight Projector, Mirrors, TrafficCar3, BrakeLight, MobileTiltControlRig, RCCTerrain, HR_Camera, HR_GameplayCanvas, MobileAircraftControls, DualTouchControls, HR_Rain, RCCWheelSlipSand, HR_TrailRenderer, PlayerCar4, Highway RoadGroup, IndicatorLight, Wheel_2, Smoothed Sidewalk Colliders, HR_WaterSplash, ChassisJoint, HeadlightProjector, RCCWheelSlipGrass, HR_Explosion, HR_Car Shadow Projector, MobileSingleStickControl, Prototype RoadGroup, DustStorm, HR_Siren Lights, FramerateCounter, RCCExhaust, ReverseLight, HR_MainMenuCanvas, HR_Reflection Probe, HR_Gameover Canvas, HR_SkidmarksManager, HeadLight, CarTiltControls, HoodCamera
+3D models (8): TrafficCar4, PlayerCar2, HighwayRoadGroup1, powerlinepole2, Wheels, E36, Bomb, Road_Asphalt
+Scenes (6): Prototype Testing, MainMenu, HighwayRainy, HighwayNight, HighwaySunny, HighwarCarCreateScene
+Audio clips (30): GearShifting4, TurboBlow1, AsphaltSkid, MuscleEngineOff, ExhaustFire4, VanEngineOff, Indicator, Explosion, GrassSkid, Turbo, EngineOff, BuggyEngineOff, Brakes, LabelSlide, carimpact3, Counting, E36Idle, SportEngineOff, NearMiss, ButtonClick, BombBeep, EngineOn, BuggyEngineOn, MuscleEngineOn, engineloop, CarHorn, PoliceHorn, SandSkid, E36Off, SportEngineOn
+Keywords (60): highway, racer, car, controller, realistic, player, traffic, cars, only, input, platform, road, cross, light, rcc, sources, button, engine, dashboard, skyboxes, wheel, body, mobile, animators, exhaust, flares, vehicles, dawn, dusk, camera, projectors, overcast, asphalt, systems, bloom, physics, gear, windows, headlight, grass, bomb, wheels, black, menu, turbo, manager, reflection, sunny, smoke, projector, rainy, lightmap, comp, night, correction, headlights, lens, blur, signals, power
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ecb060c39dc8f7d9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=252#252
+Asset Store search: https://assetstore.unity.com/search?q=Highway%20Racer
+
+## #253 Jigsaw puzzle
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 53.6 MB | Date: 2022-02-04 | Render pipelines: Not marked
+Summary: 12 prefabs, 2 3D models, 10 scenes, 21 scripts, 4 animations, 5 audio clips, 57 textures, 8 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/_JigsawPuzzle_Kit
+Contains: 12 prefabs, 2 3D models, 10 scenes, 21 scripts, 4 animations, 5 audio clips, 57 textures, 8 materials, 1 shaders, 3 docs
+Installs to: Assets/_JigsawPuzzle_Kit
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Jigsaw puzzle
+Package files: Jigsaw_puzzle_-_Creator_Kit.unitypackage (53.6 MB, 2022-02-04)
+Prefabs (12): _MainCamera, _Dialog, _Canvas, Table, vase, Ducks_9, Toggle_Music, Toggle_Sound, ButtonTemplate, Puzzle_RedFlowers_4x4, vase_broken, Puzzle_YellowFlowers_6x5
+3D models (2): vase_broken, vase
+Scenes (10): Puzzle_3D, Splash, Puzzle_Classic_Smooth, Puzzle_Imported, Puzzle_RuntimeGeneration_Load, Puzzle_Swap_Smooth, Puzzle_AdditionalInfo, MainMenu, Puzzle_RuntimeGeneration, Puzzle_Rotated_Narrow
+Audio clips (5): grab, drop, assemble, music, click
+Keywords (60): puzzle, jigsaw, cartoon, blue, puzzles, skin, system, bonus, vase, buttons, sources, bars, bar, joystick, window, progrees, button, manager, toggle, piece, controller, flowers, red, sub, inspector, pressed, arrows, atlases, dialog, music, elements, simple, characters, game, bow, background, scroll, generator, vert, splash, smooth, generation, element, yellow, ducks, assembled, bevel, manual, pause, character, pose, arrow, camera, broken, table, load, square, off, font, panel
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/970963e1b1e92ad2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=253#253
+Asset Store search: https://assetstore.unity.com/search?q=Jigsaw%20puzzle
+
+## #254 Jigsaw Puzzle - Template game with ads
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 11.2 MB | Date: 2023-06-15 | Render pipelines: Not marked
+Summary: 5 prefabs, 1 3D models, 1 scenes, 6 scripts, 10 animations, 8 audio clips, 30 textures, 387 materials. Pipeline: Not marked. Installs to: Assets/Puzzle
+Contains: 5 prefabs, 1 3D models, 1 scenes, 6 scripts, 10 animations, 8 audio clips, 30 textures, 387 materials, 2 docs
+Installs to: Assets/Puzzle
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Jigsaw Puzzle - Template game with ads
+Package files: Jigsaw puzzle - Template game With ads.unitypackage (11.2 MB, 2023-06-15)
+Prefabs (4): PPuz_8x14, PPuz_4x6, PPuz_6x10, PPuz_10x16
+3D models (1): Puzzle+3D+Pieces
+Scenes (1): Puzzle Game
+Audio clips (8): ClickSFX, DesplegarSFX, Barajar, ErrorSFX, PauseSFX, FixGrupoSFX, MisionComplete, FixFondoSFX
+Keywords (60): puzzle, pieces, tiled, imagen, sfx, anims, editable, manager, offline, screenshots, ppuz, screen, language, botones, hex, fonts, input, text, guide, sombra, carga, hexagonal, menu, helper, complete, fix, nav, areas, vmat, door, panel, control, click, frame, download, manifest, parrot, physics, dsettings, blanco, reagrupar, cluster, prev, background, hint, video, desplegar, build, sheet, barajar, attach, pieza, tick, recuadro, grobold, koi, fish, marco, nota, quality
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/168f56c9f3bf7856.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=254#254
+Asset Store search: https://assetstore.unity.com/search?q=Jigsaw%20Puzzle%20-%20Template%20game%20with%20ads
+
+## #255 Kids Coloring Book With Magin Pen
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 166.0 MB | Date: 2023-07-10 | Render pipelines: Not marked
+Summary: 1 scenes, 51 scripts, 1 textures. Pipeline: Not marked. Installs to: Assets/IronSource
+Contains: 1 scenes, 51 scripts, 1 textures, 3 docs
+Installs to: Assets/IronSource, Assets/ExternalDependencyManager, Assets/GoogleMobileAds
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Kids Coloring Book With Magin Pen
+Package files: Kids Coloring Book With Magic Pen.rar (166.0 MB, 2023-07-10)
+Scenes (1): IronSourceDemo
+Keywords (60): iron, manager, external, dependency, android, google, iunity, rewarded, video, handler, resolver, manifest, impression, segment, processor, mediated, network, libs, banner, dependencies, constants, agent, offerwall, osbridge, interstitial, config, initialization, impl, manual, mediation, inspector, events, jar, iosresolver, mobile, ads, gley, admob, patch, logo, small, initilizer, unsupported, platform, build, postprocessor, sdkdependencies, json, license, menu, osagent, iadapter, dispatcher, plist, iagent, project, bridge, error, placement, coroutines
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fb10f6f4dde3de90.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=255#255
+Asset Store search: https://assetstore.unity.com/search?q=Kids%20Coloring%20Book%20With%20Magin%20Pen
+
+## #256 colorss
+Hard drive: Office Assets Hard Disk
+Category: Complete Games > Kids Coloring Book With Magin Pen | Folder group: Themed
+Version: - | Size: 878.9 MB | Render pipelines: -
+Summary: Contents not scanned yet (run scan_contents.py with the drive connected).
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Kids Coloring Book With Magin Pen/colorss
+Package files: Unity project folder
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=256#256
+Asset Store search: https://assetstore.unity.com/search?q=colorss
+
+## #257 Kids Learn ABC
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 92.3 MB | Date: 2022-02-09 | Render pipelines: Built-in
+Summary: 23 prefabs, 9 scenes, 90 scripts, 40 animations, 223 audio clips, 454 textures. Pipeline: Built-in
+Contains: 23 prefabs, 9 scenes, 90 scripts, 40 animations, 223 audio clips, 454 textures, 7 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Kids Learn ABC
+Package files: Kids Education ABC.rar (92.3 MB, 2022-02-09)
+Prefabs (15): CanvasForBack, Congratz UI, Dot, Level 1, Line, Left Button, Blank Letter, Letter Tile, Right Button, Submenu Button, Words Icon, FillThick, LineThick, Wrong Icon, GameManager
+Scenes (9): Find the Answer, Learn to Read, Learn to Write, Menu List, Patterns, Puzzle, Quiz, Splash Screen, Submenu Select
+Audio clips (30): animal0, anml0, build_letters, connect_the_dots_to_see_the_image, drag_and_drop_the_letters, drag_and_drop_the_letter_into_the_box, find_the_object_that_starts_with, trace, excellent, good_job, good_thinking, great, keep_it_up, nice, perfect, thats_correct, yupi, forest_birds, little_a, little_b, little_c, little_d, little_e, little_f, little_g, little_h, little_i, little_j, little_k, little_l
+Keywords (60): library, cache, metadata, words, animal, puzzle, are, little, part, tracing, anml, ads, google, mobile, obj, name, dot, connect, fill, android, trace, pict, outline, henframe, level, menu, platforms, anim, quiz, backgrounds, bad, find, api, play, services, write, learn, faa, answer, frame, fonts, project, manager, baa, ceb, client, butterflyframe, ede, cfd, fcd, bec, abd, fad, bbd, cbb, assemblies, cef, aaf, aed, cbe
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/60251af18da195cc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=257#257
+Asset Store search: https://assetstore.unity.com/search?q=Kids%20Learn%20ABC
+
+## #258 Kids Memory Game - Insects
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 1.9 MB | Date: 2023-06-14 | Render pipelines: Not marked
+Summary: 2 prefabs, 6 scenes, 8 scripts, 16 audio clips, 27 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Kids Memory Game - Insects
+Contains: 2 prefabs, 6 scenes, 8 scripts, 16 audio clips, 27 textures, 2 materials, 1 docs
+Installs to: Assets/Kids Memory Game - Insects
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Kids Memory Game - Insects
+Package files: Kids Memory Game - Insects.unitypackage (1.9 MB, 2023-06-14)
+Prefabs (2): SoundManager, Card
+Scenes (5): 4. NormalLevel, 2. Learning, 3. EasyLevel, 5. HardLevel, 1. Main
+Audio clips (3): card, ding, hooray
+Keywords (42): game, kids, memory, insects, manager, btn, level, card, learning, hard, easy, input, nav, areas, off, physics, dsettings, blue, help, cluster, splash, title, build, red, home, quality, preset, open, time, play, ding, vfxmanager, dynamics, connect, hooray, back, android, controller, project, tag, camera, aspect
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4a2ff80b7fd82a27.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=258#258
+Asset Store search: https://assetstore.unity.com/search?q=Kids%20Memory%20Game%20-%20Insects
+
+## #259 Line Color - Unity Complete Game Source Code
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 221.9 MB | Date: 2023-07-06 | Render pipelines: Not marked
+Summary: 3 prefabs, 28 scenes, 34 scripts, 20 textures, 18 materials, 17 shaders. Pipeline: Not marked. Installs to: Assets/TextMesh Pro
+Contains: 3 prefabs, 28 scenes, 34 scripts, 20 textures, 18 materials, 17 shaders, 8 docs
+Installs to: Assets/TextMesh Pro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Line Color - Unity Complete Game Source Code
+Package files: Line Color - Unity Complete Game Source Code.zip (221.9 MB, 2023-07-06)
+Prefabs (2): TextMeshPro - Prefab 1, Text Popup
+Scenes (20): 25 - Sunny Days Example, 18 - ScrollRect & Masking & Layout, 08 - Improved Text Alignment, 06 - Extra Rich Text Examples, 03 - Line Justification, 01-  Single Line TextMesh Pro, 12a - Text Interactions, 11 - The Style Tag, 23 - Animating Vertex Attributes, 20 - Input Field with Scrollbar, 14 - Multi Font & Sprites, 02 - Multi-line TextMesh Pro, 10 - Bullets & Numbered List Example, 22 - Basic Scripting Example, 16 - Linked text overflow mode example, 17 - Old Computer Terminal, 21 - Script Example, 13 - Soft Hyphenation, 07 - Superscript & Subscript Example, 12 - Link Example
+Keywords (60): text, extras, fonts, sdf, tmp, liberation, sans, gradient, surface, mobile, bold, bangers, drop, benchmark, vertex, anton, tmpro, line, style, vertical, presets, emoji, one, ofl, shadow, overlay, crate, roboto, wipe, pattern, bitmap, masking, outline, oswald, sunny, days, green, overflow, linked, small, soft, ssd, breaking, characters, sheets, logo, floor, dark, light, selector, ground, controller, tag, cap, numbers, floating, event, multi, frame, rate
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c618997e7516b76f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=259#259
+Asset Store search: https://assetstore.unity.com/search?q=Line%20Color%20-%20Unity%20Complete%20Game%20Source%20Code
+
+## #260 Magic Nail Spa Salon
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 81.3 MB | Date: 2023-06-23 | Render pipelines: Built-in
+Summary: 27 prefabs, 7 scenes, 104 scripts, 69 animations, 5 audio clips, 89 textures, 13 materials, 3 shaders. Pipeline: Built-in
+Contains: 27 prefabs, 7 scenes, 104 scripts, 69 animations, 5 audio clips, 89 textures, 13 materials, 3 shaders, 10 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Magic Nail Spa Salon
+Package files: Magic Nail Spa Salon.zip (81.3 MB, 2023-06-23)
+Prefabs (27): ButtonCrossPromotion, Deco, DialogSavePictureManager, DualNativeAdHolder, LoadingMenu, LockButton, NativeAdHolder, ParticleGlow, Particles, DailyReward, PopUpCrossPromotionOfferWall, PopUpDialog, PopUpDialogSavePicture, PopUpGameOver, PopUpInterstitial, PopUpLevelComplete, PopUpMessage, PopUpPause, PopUpRate, PopUpSettings, SelectionPopUp, TabButton, Replica, ScrollRect, SuccessParticle, Tattoo, WebelinxBanner
+Scenes (7): CanvasQuadPaint, DemoQuadPaint, FinalScene, GameplayFinger, GameplayHand, MainScene, Splash
+Audio clips (5): 1.Gameplay Music, 2.ButtonClick1, 3.ButtonClick2,odabir item-a, 4.Fotoaparat, BeeLogo
+Keywords (60): ads, native, mobile, from, magic, nail, spa, salon, paint, bin, android, sharedassets, advanced, google, values, menu, play, services, release, res, pop, brushes, license, client, size, anim, brush, platforms, nails, bee, project, api, controller, manager, idle, bubble, template, libs, popups, reward, popup, button, daily, body, selection, banner, resolver, headers, backgrounds, star, third, party, licenses, interstitial, transition, support, arriving, manifest, basement, gass
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b0489602396c10e2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=260#260
+Asset Store search: https://assetstore.unity.com/search?q=Magic%20Nail%20Spa%20Salon
+
+## #261 Max Hexa Pipe Flow
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 72.6 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 77 prefabs, 5 3D models, 31 scenes, 396 scripts, 13 animations, 7 audio clips, 452 textures, 14 materials, 27 shaders. Pipeline: Not marked. Installs to: Assets/plugins
+Contains: 77 prefabs, 5 3D models, 31 scenes, 396 scripts, 13 animations, 7 audio clips, 452 textures, 14 materials, 27 shaders, 263 docs
+Installs to: Assets/plugins, Assets/NGUI, Assets/FacebookSDK
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Max Hexa Pipe Flow
+Package files: Max Hexa Pipe Flow.unitypackage (72.6 MB, 2021-05-08)
+Prefabs (52): Orc Bracers, Refractive Atlas, soil1c, levelButton4, Control - Colored Slider, soil15, Refractive Font - Header, SciFi Atlas, Control - Simple Text Box, Storage Icon Template, Control - Colored Checkbox, Control - Colored Horizontal Scroll Bar, section, soil1f, Control - Simple Popup List, soil1e, Refractive Font - Normal, GAv4, newlevelfont, Control - Simple Vertical Scroll Bar, Fantasy Atlas, mainTexture, soil1b, Control - Colored Vertical Scroll Bar, Arimo20, Control - Background, Control - Simple Checkbox, Orc, OpenIABEventManager, score_font, section_font, Control - Simple Input Field, Control - Colored Progress Bar, Wooden Atlas, Control - Simple Button, Control - Simple Vertical Slider, rotateCount, white, Orc Shoulders, Control - Simple Horizontal Slider, soil1d, Control - Colored Popup List, SciFi Font - Header, Control - Colored Button, levelNumber, Control - Simple Progress Bar, Fantasy Font - Normal, Coalition, Control - Simple Horizontal Scroll Bar, SciFi Font - Normal, water_anim, intro
+3D models (5): FBX@idle, FBX@idleBreaks, FBX, Shoulders, Bracers
+Scenes (20): Tutorial 3, Example 11 - Drag & Drop, TestScene_CSharp, Example 5 - Lights and Refraction, TestScene_UnityScript, OpenIAB-demo, PlayScene, MenuScene, Example 2 - Interaction, LevelScene, Example 9 - Quest Log, Example 4 - Controller Input, Example 0 - Control Widgets, Example 14 - Endless Scroll Views, Example 1 - Anchors, Example X - Character, Example 7 - Scroll View (Panel), Example 8 - Scroll View (Camera), Example 6 - Draggable Window, Example 12 - Chat Window
+Audio clips (7): game_over, complete_level, Crumple, Tap, click, Rumble, Swipe
+Keywords (60): google, android, play, services, lib, res, ngui, values, sdk, level, strings, facebook, drawable, signin, btn, streaming, text, dark, light, plus, headers, location, mobile, atlases, intro, fbsdkshare, wallet, hdpi, xhdpi, xxhdpi, mdpi, interaction, ads, disabled, pressed, focused, control, open, tvdpi, section, water, wooden, button, orc, analytics, bolts, result, fbsdkcore, client, colored, iab, internal, soil, system, tween, results, unlit, complete, simple, refractive
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/52306bb09bb13d00.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=261#261
+Asset Store search: https://assetstore.unity.com/search?q=Max%20Hexa%20Pipe%20Flow
+
+## #262 Minicar Race Creator
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.4 | Size: 261.6 MB | Date: 2021-04-18 | Render pipelines: Not marked
+Summary: 322 prefabs, 161 3D models, 19 scenes, 106 scripts, 15 audio clips, 384 textures, 234 materials. Pipeline: Not marked. Installs to: Assets/MCR Creator
+Contains: 322 prefabs, 161 3D models, 19 scenes, 106 scripts, 15 audio clips, 384 textures, 234 materials, 5 docs
+Installs to: Assets/MCR Creator
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Minicar Race Creator
+Package files: Minicar Race Creator v1.4.unitypackage (261.6 MB, 2021-04-18)
+Prefabs (80): Front_Ray_SlowCar, P3_Dump_Truck, P6_Commercial, P6_Van, Road_Beam_Double_04_Grp, Road_Grp_12, P3_Commercial, Rx8_Road_02_Grp, P1_Sport, Rx5_Road_01_Grp, P4_Family_Car, P6_Classic, P4_Van, PlayerListEntry_MCR, Road_Beam_Simple_02_Grp, P4_Dump_Truck, P7_Sport, P6_Buggy, Canvas_TestMode, Rock_Small, P1_Van, Cone_Signaling, P4_Classic, P8_Sport, ObjectsReference, Rx4_Road_04_Grp, P8_Classic, P8_Dump_Truck, P6_Family_Car, Rx3_Road_02_Grp, Road_Beam_Simple_01_Grp, Rock_Grp_08, P2_Buggy, Rx5_Road_03_Grp, Road_Sign_Turn, championshipManager, Demo_Car, P2_Family_Car, Rx2_Road_02_Grp, Respawn_Collider, Rock_Sand_01, P5_Commercial, P4_Commercial, P4_Sport, Canvas_MainMenu, Board_01, P8_Truck, GM_Photon, Rock_02, z_P1_Example, Explosion_01, P2_Truck, Road_Beam_Simple_07_Grp, Grp, Floor_Sand_Large, P7_Buggy, P6_Truck, P1_Commercial, P4_Buggy, P5_Classic, ... (+20 more)
+3D models (60): Road_Beam_Simple_05_Collider, Board_02, Rx3_Road_02_Side_01, Rx8_Road_01_Side_01, Rock_06_v2, Rx5_Road_05_Side_02, Rx3_Road_03_Side_02, Rx2_Road_02, Car_Demo_Wheel, Rx3_Road_01_Side_01, Rx8_Road_06_Side_02, Rx4_Road_03_Rock, Floor_v2B, P1_Car_Sport, Rx3_Road_01, Road_Beam_Double_01_Collider, Rx4_Road_05, Rx5_Road_05_Rock, Rx4_Road_01_Rock, Road_Beam_Double_02_Collider, Rx2_Road_02_Side_01, P1_Car_Truck_03, Road_Sign_Closed, Rx1_Road_02_Side_01, Rx8_Road_05_Rock, Rx4_Road_02_Side_01, Rx5_Road_05, Car_Demo, Car_Classic_Body, Rx3_Road_01_Rock, Rx5_Road_04_Side_02, Car_Wheel_01, Rx8_Road_06_Rock, Cone_Signaling, Rx1_Road_01_Rock, Rx5_Road_01_Side_02, Rx5_Road_03_Rock, Beam_Long_01, Road_Beam_Double_06_Collider, Rx8_Road_02, Rx1_Road_01, Rx3_Road_04_Rock, Road_Beam_Double_05, Rx5_Road_02_Side_01, Road_Beam_Simple_06, Road_Beam_Double_03_Collider, Rx8_Road_01_Rock, Rock_Big_04_v2, Rx4_Road_05_Rock, P1_Car_Classic_02, Rx8_Road_04_Side_02, Beam_Small_03, Rx2_Road_02_Rock, Rock_Small_v2, Rx8_Road_04_Rock, Road_Sign_Turn, Rx8_Road_02_Side_02, Rx3_Road_02_Rock, Car_Van_Body, Rx1_Road_01_Side_01
+Scenes (19): Track_03_BridgeMadness, StarterKit, Menu, Track_04_Snake hill, Track_02_RockIsland, LightProbTuto1, Track_09_Desert Valley, AI_Obstacle, Track_06_Monkey bridge, TrackTuto1, Track_05_Windy road, Intro, Track_01_CactusCounty, Track_08_Warm weather, AI_Variation, Track_07_The big eight, Showroom, MCR_Lobby, TuningZone
+Audio clips (11): MotorEngine_Loop_08, Impact_03, MCR_InGame_Music, Car_Explosion, Boom_01, MCR_Menu_Music, Chest_big_open_02, Button_Click, Bomb_Bip_VeryShort, Skid_25, UI_Organic_08
+Keywords (60): mcr, creator, car, cars, environment, road, interface, online, grp, track, btn, truck, mobile, championship, rock, multiplayer, tracks, desktop, beam, choice, ready, off, buggy, use, classic, van, sport, commercial, dump, family, side, menu, logo, name, buttons, lightmap, comp, board, blue, manager, black, start, green, pause, inputs, simple, multi, game, results, room, audios, orange, race, quality, sand, collider, shadow, double, next, result
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8ce26d351ff804e7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=262#262
+Asset Store search: https://assetstore.unity.com/search?q=Minicar%20Race%20Creator
+
+## #263 Mobile Skating game with tilt controls
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 38.3 MB | Date: 2019-11-05 | Render pipelines: Not marked
+Summary: 9 prefabs, 14 3D models, 4 scenes, 25 scripts, 7 animations, 9 audio clips, 148 textures, 79 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Resources
+Contains: 9 prefabs, 14 3D models, 4 scenes, 25 scripts, 7 animations, 9 audio clips, 148 textures, 79 materials, 2 shaders, 2 docs
+Installs to: Assets/Resources, Assets/Skier, Assets/TerrainToolkit
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Mobile Skating game  with tilt controls
+Package files: Mobile Ski Game with Tilt Controls.unitypackage (38.3 MB, 2019-11-05)
+Prefabs (9): particleSkir, Rag, rock, Tree, skiPrefab, triggerPref, particleSkiL, DeepPowderEmitter, camera
+3D models (12): boulders, finished, skier, SkimanFinal, boulder, rocket, fencing2_chainlink, snowboard_rail, slopestyle_park_run, finish, fencing, your_dead
+Scenes (4): localscore, help, mainMenu, singleRun
+Audio clips (9): ski_turn_01_smallfile, ski_onboard_loop_01-smallfile, 43024-Gun_Runner_64, ouch, ski_turn_01, snowboard_wipeout_01, wahoo, ski_onboard_loop_01, snowboard_wipeout_01-smallfile
+Keywords (60): skier, terrain, toolkit, ramps, parks, rocks, run, slopestyle, park, orig, sunny, back, img, final, map, wip, trees, skyboxes, sman, ski, snowboard, fencing, boulders, chipped, white, tree, terrains, infinite, button, health, rail, mobile, left, skiman, stop, black, bcg, right, reload, front, export, pislar, play, green, down, blue, red, rock, rocket, chainlink, boulder, skierfbm, attachments, turn, smallfile, arrow, off, body, help, port
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/44ab5a2bd3956c38.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=263#263
+Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Skating%20game%20with%20tilt%20controls
+
+## #264 Mountain Racer
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 283.9 MB | Date: 2023-06-09 | Render pipelines: Not marked
+Summary: 14 prefabs, 44 3D models, 1 scenes, 1 audio clips, 83 textures, 26 materials. Pipeline: Not marked. Installs to: Assets/Racing Map
+Contains: 14 prefabs, 44 3D models, 1 scenes, 1 audio clips, 83 textures, 26 materials
+Installs to: Assets/Racing Map
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Mountain Racer
+Package files: mountain racer.unitypackage (283.9 MB, 2023-06-09)
+Prefabs (13): biliboard1, wilsongran_prefab, textil flag, metal barrier, start flag, barrier Small Wooden, storlansgran_prefab, barrier small wooden curve, barrier concrete, sign_left curve, sign multiple curve, barrier wooden, road cone Prefab
+3D models (32): trafficpolemultiple, trafficlight_green, barrier_smallwooden, trafficlight_yellow, banner_stand4, rock15, f1_house01, barrier_metal, storglansgran_lod0, f1_well01, trafficlight_red, barrier_smallwooden_curve, f1_barn01_lod3, biliboard, signinfodiamond, mushroom_LOD2, f1_tub, f1_wroof, f1_house03_lod2, f1_shack01, f1_barrel, barrier_concrete, f1_crate_lod, f1_haywaggon, f1_house01_lod3, f1_barn01, wilsongran_lod0, barrier_wooden, roadcone, f1_bench, f1_church_1_lod2, f1_house02_lod2
+Scenes (1): scene
+Audio clips (1): WoodAmbience_60sec_wind
+Keywords (60): racing, map, village, props, lightmap, ambient, scale, rocks, wood, rock, skybox, barrier, bricks, old, win, shut, mushrooms, day, flag, metal, biliboard, sablon, start, leaf, grass, banner, stand, house, wooden, curve, mushroom, glass, planks, collidable, trafficlight, door, con, dirt, thumbnail, checkerboard, roof, rough, window, ground, shields, wilsongran, smallwooden, yellow, flags, tree, bark, small, logo, barn, signinfodiamond, concrete, barrel, ivy, sign, left
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5cbd83f8f5a2ac11.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=264#264
+Asset Store search: https://assetstore.unity.com/search?q=Mountain%20Racer
+
+## #265 Office Unity Complete Game
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 152.3 MB | Date: 2023-06-02 | Render pipelines: Built-in
+Summary: 49 prefabs, 36 3D models, 9 scenes, 262 scripts, 9 animations, 20 audio clips, 127 textures, 31 materials, 41 shaders. Pipeline: Built-in
+Contains: 49 prefabs, 36 3D models, 9 scenes, 262 scripts, 9 animations, 20 audio clips, 127 textures, 31 materials, 41 shaders, 6 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Office Unity Complete Game
+Package files: Office Unity Complete Game.zip (152.3 MB, 2023-06-02)
+Prefabs (45): Emplored, EmploredB, Employea, EmployeaB, Employeah, EmployeahB, Employee, EmployeeB, NavigationBaker, bossa, Desk, Floor, Idle_Coffee, Idle_Pecera, Idle_Puff, Idle_Vending, Office, Wall, Wall_Door, Wall_Ventana, EmployeeCanvas, GameCanvas, MainMenuCanvas, FX_Fireworks_Blue_Large, FX_GunFlash, FX_Lightray, FX_PoolSplash_01, FX_Rubble, FX_Smoke, FX_Smoke_Small, FX_Steam, FX_TireSmoke, FX_WaterSplash, FX_WaterSplatter, FX_BloodSplatter, FX_DirtSplatter, FX_Dust_Prefab_01, FX_Explosion_Rubble, FX_Fire, FX_Fireworks_Blue_Small , FX_Fireworks_Green_Large, FX_Fireworks_Green_Small, FX_Fireworks_Yellow_Large, FX_Fireworks_Yellow_Small, FX_FlameThrower
+3D models (34): WheelMovecs, FX_GunFlash, FX_Lightray, FX_PoolSplash_01, FX_Rubble, Pinball, Puff, run_anim, sleep_anim, Table, Toboganeishon, walking_anim, Wall, Wall_Door, Wall_window, working_anim, Workplace, idle 3_anim, idle_anim, jump_anim, machangaroja_pose, machanga_pose, machangonegro_pose, machango_pose, Office, On_vacation, bossa, Coffe_maker, Couch, destroy_anim, Drink_machine, Fish_tank, Floor, idle 2_anim
+Scenes (9): Carlota, Javi, ExampleScene, Game, MainMenu, Demo, Marcos_GameScene, Marcos_GameUI, Marcos_OfficeGenerator
+Audio clips (18): male_crying, male_yay, murmur, pay_money, plane, rage1, Run Amok, Typing, why, yuppie, button, door, female_crying, female_yay, fired, game_over, knock_knock_cv, level_up
+Keywords (60): library, cache, metadata, post, processing, player, bluenoise, ldr, lll, google, managed, ads, engine, mobile, employee, android, module, simple, edc, fea, feb, ace, bde, fca, fdc, dfd, abb, cad, dbd, fba, cfc, fbe, bad, acb, dda, cff, ceb, ccd, ebe, aba, ded, dee, dmodels, bbd, bdd, cee, bcd, bfb, ddc, acd, cbc, edf, cdf, components, dcf, dcb, eaf, eab, ada, eee
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/987fe062e03dabfe.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=265#265
+Asset Store search: https://assetstore.unity.com/search?q=Office%20Unity%20Complete%20Game
+
+## #266 Paint Book Unity Complete Project
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 15.7 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 3 prefabs, 27 scenes, 33 scripts, 20 textures, 18 materials, 14 shaders. Pipeline: Not marked. Installs to: Assets/TextMesh Pro
+Contains: 3 prefabs, 27 scenes, 33 scripts, 20 textures, 18 materials, 14 shaders, 8 docs
+Installs to: Assets/TextMesh Pro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Paint Book Unity Complete Project
+Package files: Paint Book Unity Complete Project.rar (15.7 MB, 2021-05-08)
+Prefabs (2): TextMeshPro - Prefab 1, Text Popup
+Scenes (20): 25 - Sunny Days Example, 18 - ScrollRect & Masking & Layout, 08 - Improved Text Alignment, 06 - Extra Rich Text Examples, 03 - Line Justification, 01-  Single Line TextMesh Pro, 12a - Text Interactions, 11 - The Style Tag, 23 - Animating Vertex Attributes, 20 - Input Field with Scrollbar, 14 - Multi Font & Sprites, 02 - Multi-line TextMesh Pro, 10 - Bullets & Numbered List Example, 22 - Basic Scripting Example, 16 - Linked text overflow mode example, 17 - Old Computer Terminal, 21 - Script Example, 13 - Soft Hyphenation, 07 - Superscript & Subscript Example, 12 - Link Example
+Keywords (60): text, extras, fonts, sdf, tmp, liberation, sans, gradient, surface, bold, bangers, drop, benchmark, vertex, anton, mobile, line, style, vertical, presets, tmpro, emoji, one, ofl, shadow, overlay, crate, roboto, wipe, pattern, bitmap, masking, outline, oswald, sunny, days, green, overflow, linked, small, soft, breaking, characters, sheets, logo, floor, dark, light, selector, ground, controller, tag, cap, numbers, floating, event, multi, frame, rate, counter
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f0740833a7cec3dc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=266#266
+Asset Store search: https://assetstore.unity.com/search?q=Paint%20Book%20Unity%20Complete%20Project
+
+## #267 PiPe - Complete Unity Game
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 12.3 MB | Date: 2023-06-07 | Render pipelines: Not marked
+Summary: 4 prefabs, 2 scenes, 22 scripts, 8 animations, 9 audio clips, 47 textures. Pipeline: Not marked. Installs to: Assets/Plugins
+Contains: 4 prefabs, 2 scenes, 22 scripts, 8 animations, 9 audio clips, 47 textures, 1 docs
+Installs to: Assets/Plugins, Assets/Sprites, Assets/Scripts
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/PiPe - Complete Unity Game
+Package files: PiPe - Complete Unity Game.unitypackage (12.3 MB, 2023-06-07)
+Prefabs (4): Blue, Green, Yellow, Red
+Scenes (2): MainMenu, GameScene
+Audio clips (6): swing3, enterPipe, buttonClick, end, newHiScore, bg_music
+Keywords (60): ads, headers, gui, background, manager, monetization, wrapper, engine, android, pipe, delegate, placement, animals, purchasing, error, swing, uadsbanner, advertisements, analytics, game, fonts, text, slide, upurtransaction, adapter, state, button, controller, reward, idle, cloud, btn, details, banner, square, modules, json, additions, umonpromo, utilities, menu, facebook, corner, tree, fence, purchase, extended, unsupported, clouds, landscape, anim, portrait, mon, view, usrvunity, promo, umonrewardable, blue, pooling, soft
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f8bfb9a650f7159f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=267#267
+Asset Store search: https://assetstore.unity.com/search?q=PiPe%20-%20Complete%20Unity%20Game
+
+## #268 POP BLOCKS Puzzle Game Kit
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.2.3 | Size: 41.0 MB | Date: 2024-06-06 | Render pipelines: URP
+Summary: 92 prefabs, 5 scenes, 235 scripts, 96 animations, 23 audio clips, 370 textures, 33 materials, 2 shaders. Pipeline: URP. Installs to: Assets/POPBlocks
+Contains: 92 prefabs, 5 scenes, 235 scripts, 96 animations, 23 audio clips, 370 textures, 33 materials, 2 shaders, 9 docs
+Installs to: Assets/POPBlocks
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/POP BLOCKS Puzzle Game Kit
+Package files: POP BLOCKS Puzzle Game Kit v1.2.3.zip (41.0 MB, 2024-06-06)
+Prefabs (80): coins_shop_menu, booster_hammer_effect, Lightning, Idle_multicolor, Pinwheel, Items_wooden_particles, pre_complete, GlassSquare, complete_menu, UI, target play menu, gamefield_border, booster_button, bubble_effect, Daily, plank_layer, Score, tutorial_booster, fail_menu, FacebookLeadboardManager, 256 Jar FIREFLY Item, ServerTime, Arrow, tutorial_target, 256 Toy BEAR, LeadboardPOpupElement, BallItemNoncolor, exit_menu, Popups, target 2, Toy, Items_particles_nonColor, gamefield_border_2 1, GameManager, BombBomb, info_menu, Square, Items_particles_color_ball, explosive_effect, life_shop_menu, NatHit, bonus_items_appearance, 256 FIREFLY, Girl_character_idle, WinTrail, Snail, car_booster, out_of_moves, AdsManager, star_1, ToyBig, target X, play_02_menu, AvatarManager, Rocket, reward_popup, Bomb, BallItem, Item, booster_play, ... (+20 more)
+Scenes (5): grid, for_icons, map, game, main
+Audio clips (21): buy_coins, Explosion_02, toy car, destroy_blocks, Lollipop, pop_ball, Jelly_crash, background_music, Buttons, Create_bonus, Get_star_ingredient, tap, Woosh_01, pot_falling, Cheers, rocket, mm_snail, spin_bonus, box_break, No_match, snail_happy
+Keywords (60): popblocks, level, items, game, general, gui, levels, map, character, item, server, button, gameplay, popups, bonus, network, booster, snapshots, menu, timeline, dotween, manager, part, ads, play, logo, bear, rocket, blocks, spin, tutorial, shop, integrations, demigiant, unmask, reorderable, girl, panel, boosters, list, master, ugui, star, slot, toy, char, move, snail, anim, transform, upm, handle, popup, epsilon, leadboard, targets, coins, bomb, tutorials, parts
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d4d0394b2e2248a1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=268#268
+Asset Store search: https://assetstore.unity.com/search?q=POP%20BLOCKS%20Puzzle%20Game%20Kit
+
+## #269 PRISON ESCAP PLAN PREMIUM GAME
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 44.3 MB | Date: 2021-05-08 | Render pipelines: -
+Summary: Could not read contents: cannot open archive (unsupported format or password)
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/PRISON ESCAP  PLAN  PREMIUM GAME
+Package files: PRISON ESCAPE PLAN - PREMIUM GAME.rar (44.3 MB, 2021-05-08)
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1a2955f0bedde804.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=269#269
+Asset Store search: https://assetstore.unity.com/search?q=PRISON%20ESCAP%20PLAN%20PREMIUM%20GAME
+
+## #270 Racing Game Template v 1.054
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.054 | Size: 118.7 MB | Date: 2017-11-01 | Render pipelines: Not marked
+Summary: 47 prefabs, 29 3D models, 10 scenes, 88 scripts, 1 animations, 27 audio clips, 151 textures, 242 materials, 10 shaders. Pipeline: Not marked. Installs to: Assets/Standard Assets
+Contains: 47 prefabs, 29 3D models, 10 scenes, 88 scripts, 1 animations, 27 audio clips, 151 textures, 242 materials, 10 shaders, 2 docs
+Installs to: Assets/Standard Assets, Assets/TurnTheGameOn
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Racing Game Template v 1.054
+Package files: Racing Game Template v 1.054.unitypackage (118.7 MB, 2017-11-01)
+Prefabs (28): Networked Player Car (7), OilDrums_Combined, Mission Control Fence_FBX, Wall Tunnel02a, Audio Clip - Race Timer, SmashBoxes, Sport Car, Opponent Car 1, Terrain, WaterFall_Combined_Upper, Road _Assembly_FBX, Wall Tunnel, SkidTrail, Parkinglot_FBX, WaterFall_Combined_Lower, MissionControl_FBX, Coastline, Tunnel_Gallery, Lobby Player, LightPole_Combined, Sea_Rock_FBX02, Electrical Towers, IK Driver, WaterBasicDaytime, Select Match Button, Waypoint, Audio Clip - Nitro, Wall Curve
+3D models (28): Road_Assembly_FBX, Ethan, electricalTower_set, Tree_Generic, LightPole_FBX, Mission_Control_Fence_FBX, Sea_Rock_FBX02, Mini Map Arrow, Platform, roadsign, Road_Coll, MissionControl_FBX_v2, oildrum_set, Parkinglot_FBX, Side Mirror, CarCollider, Arrow, BridgeSupport_FBX, Wall Tunnel, Cube, Wall Tunnel02a, Gallery_FBX, Coastline FBX, Mirrors, CubePrototype02x02x02, WaterBasicPlane, Wall Curve, Sport Car
+Scenes (10): 0Circuit Hills, M1Circuit Hills, Garage, 3Race 3 Name, IK Driver Mobile Demo, M0Open World, 2Race 2 Name, 4Race 4 Name, IK Driver Web Demo, 1Race 1 Name
+Audio clips (26): engine_loop_clickfix3_pitch, Wind-loop_stereo_22khz_16bit, Menu Button Select, car_skid, DecelerationHigh, CanEngine_L_lower-register, AccelerationLow, CanEngine_E_midlow-register, CarTutorialSong, Nitro, CarEngine_DEFL_tunnel_boost, Menu Button Back, CanEngine_K_passing-rush, Race Timer, CanEngine_F_midhigh-register, Collision1, CarEngine_DEFL_tunnel-add_small, CanEngine_F_midhigh-register_mono, Shift, Car_crash1_smaller, DecelerationLow, Skid, AccelerationHigh, car_crash, car_start, CanEngine_D_upper-register
+Keywords (60): game, racing, turn, template, environment, race, track, car, cars, opponent, player, tree, broadleaf, water, speed, conifer, desktop, sport, vehicles, road, brake, input, glass, platform, body, basic, vfx, wall, tunnel, mission, control, fence, manager, rim, caliper, multiplayer, light, cross, tile, physics, networked, rock, sky, assembly, lights, sea, bump, branches, textuers, bridge, network, terrain, engine, alpha, third, person, character, leaves, map, arrow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c97aa79b748c9c25.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=270#270
+Asset Store search: https://assetstore.unity.com/search?q=Racing%20Game%20Template%20v
+
+## #271 Racing on Bridge
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 45.1 MB | Date: 2023-07-03 | Render pipelines: Not marked
+Summary: 28 prefabs, 27 3D models, 9 scenes, 103 scripts, 2 animations, 4 audio clips, 566 textures, 31 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GUI Mobile Hyper-Casual
+Contains: 28 prefabs, 27 3D models, 9 scenes, 103 scripts, 2 animations, 4 audio clips, 566 textures, 31 materials, 2 shaders, 3 docs
+Installs to: Assets/GUI Mobile Hyper-Casual, Assets/GoogleMobileAds, Assets/Plugins
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Racing on Bridge
+Package files: Racing on Bridge.zip (45.1 MB, 2023-07-03)
+Prefabs (12): ADAPTIVE, BANNER, CENTER, FULL_BANNER, LARGE_BANNER, LEADERBOARD, MEDIUM_RECTANGLE, SMART_BANNER, 1024x768, 768x1024, The Character 1, Canvas
+3D models (13): Belly Dance, Hip Hop Dancing, Idle, Jogging, Knocked Down, The Character 1, uploads_files_2626770_Stanchion, Cake, CherryCake, chocolate, Donut, Lollipop, SugarWafle
+Scenes (5): SampleScene, Demo, level1, levelloader, Demo_Sugar_pack
+Audio clips (4): ballclick, ballsplaced, complete particle effect, jingle_victory
+Keywords (60): mobile, gui, hyper, casual, items, menu, ads, google, white, android, emojis, buttons, game, button, client, home, outline, screens, platforms, sugar, potion, characters, character, additional, voodoo, background, yellow, blue, green, androidx, purple, api, dummy, win, diamonds, bag, artwork, stars, gift, level, aar, prize, bar, progress, key, machine, chest, open, pub, sword, play, rewarded, club, skull, interstitial, lifecycle, shield, case, bolt, diamond
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a089e3cddfa22e67.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=271#271
+Asset Store search: https://assetstore.unity.com/search?q=Racing%20on%20Bridge
+
+## #272 RollyBalls Unity Project
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 15.0 MB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 5 prefabs, 4 scenes, 70 scripts, 4 audio clips, 11 textures, 8 materials. Pipeline: Not marked
+Contains: 5 prefabs, 4 scenes, 70 scripts, 4 audio clips, 11 textures, 8 materials, 2 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/RollyBalls Unity Project
+Package files: RollyBallsUnityProject.rar (15.0 MB, 2023-06-26)
+Prefabs (5): IAPTestButton, BallScoreText, Cylinder, Notch, Sphere
+Scenes (4): TestScene-Ads, TestScene-IAP, LevelCreator, Main
+Audio clips (4): ball-out, bkg_music, btn_click, level-complete
+Keywords (60): rolly, balls, level, json, circle, square, triangle, framework, ads, utilities, game, iap, manager, fonts, project, creator, roboto, button, network, ball, popup, screen, mobile, list, ttf, btn, bkg, handler, handlers, save, wall, condensed, toggle, iaptest, window, iapsettings, testing, item, behaviour, cylinder, wav, music, complete, bold, light, regular, event, events, iapmanager, iapproduct, expandable, progress, recyclable, slider, uianimation, pool, singleton, worker, notch, sphere
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b898df540e1a72b0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=272#272
+Asset Store search: https://assetstore.unity.com/search?q=RollyBalls%20Unity%20Project
+
+## #273 RTS Battle Kit 2.4
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 2.4 | Size: 18.8 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 76 prefabs, 23 3D models, 4 scenes, 30 scripts, 24 animations, 2 audio clips, 65 textures, 128 materials. Pipeline: Not marked. Installs to: Assets/RTS Battle Kit 2.4
+Contains: 76 prefabs, 23 3D models, 4 scenes, 30 scripts, 24 animations, 2 audio clips, 65 textures, 128 materials, 1 docs
+Installs to: Assets/RTS Battle Kit 2.4
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/RTS Battle Kit 2.4
+Package files: RTS Battle Kit 2.4.unitypackage (18.8 MB, 2021-05-08)
+Prefabs (64): Unit shop button, target, arrow, Low poly enemy viking, Low poly knight with shield - ragdoll, Castle tower small, Low poly knight with shield, round tower fractured, Low poly giant - ragdoll, Low poly knight with shield x9, tower fractured, Low poly archer x8, Castle tower round roof, Castle wall 1, Manager, Unit shop, Low poly unarmed knight x16, Low poly cavalry, Castle gate, Low poly unarmed knight, Spawn circle, Low poly archer - ragdoll, Low poly goblin cavalry, Low poly skeleton, Kill label, gate fractured, Low poly viking, Character button, Low poly unarmed knight - ragdoll, Low poly giant x3, Mobile, Low poly bot - ragdoll, Player castle, Low poly goblin cavalry - ragdoll, Low poly giant, wall fractured, New unit effect, Low poly bot, Castle (multiplayer), Die particles, Low poly goblin - ragdoll, Enemy Castle, Castle tower round, Castle bridge, Unit button multiplayer, Spawn effect, Low poly enemy archer - ragdoll, Low poly cavalry - ragdoll, Low poly enemy archer, small tower fractured, Mobile multiplayer, Bomb explosion, Low poly enemy viking - ragdoll, Canvas_ UI panels, Low poly wizard, Low poly knight, Low poly goblin, Low poly knight - ragdoll, Camera, Low poly wizard - ragdoll, ... (+4 more)
+3D models (23): Low poly wizard, Low poly cavalry character, selected object, Low poly enemy viking, Low poly giant, low poly boat, tower fractured, Low poly cavalry goblin horse, Low poly knight, Low poly unarmed soldier, round tower fractured, flag, Low poly cavalry horse, catapult, Low poly goblin, Low poly skeleton, castle parts, Low poly archer, Low poly bot, tree, Multiplayer battle ground, Low poly knight with shield, wall fractured
+Scenes (4): Game Scene, Start Menu, Single player demo, Lobby
+Audio clips (2): Run, Attack
+Keywords (60): battle, rts, characters, multiplayer, photon, castle, character, animators, knight, fractured, archer, skybox, goblin, enemy, shield, parts, wizard, ragdolls, ragdoll, cavalry, button, skeleton, giant, manager, bot, tower, unarmed, arrow, sky, unit, ground, wall, camera, shirt, horse, metal, game, viking, spawn, round, bridge, shop, target, sword, background, start, spear, boat, boots, minimap, ads, mobile, catapult, lance, front, helmet, gate, skin, circle, grass
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3179af4e56ecbeda.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=273#273
+Asset Store search: https://assetstore.unity.com/search?q=RTS%20Battle%20Kit
+
+## #274 SFX Retro Police Station wav mp3
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 38.8 MB | Date: 2023-12-21 | Render pipelines: Not marked
+Summary: 40 audio clips. Pipeline: Not marked
+Contains: 40 audio clips, 1 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/SFX Retro Police Station wav mp3
+Package files: SFX Retro Police Station wav mp3.zip (38.8 MB, 2023-12-21)
+Audio clips (9): A_RetroPoliceStation_Typewriter_Loop, A_RetroPoliceStation_ClockTicking_Loop_002, A_RetroPoliceStation_BurningSmoking_Loop_001, A_RetroPoliceStation_Fan_Loop_002, A_RetroPoliceStation_Smoking_001, A_RetroPoliceStation_Fluorescent_001, A_RetroPoliceStation_PoliceRadio_Loop_004, A_RetroPoliceStation_SwingingLamp_Loop, A_RetroPoliceStation_Ambiance_Loop
+Keywords (17): police, retro, station, loop, wav, smoking, radio, fan, fluorescent, clock, ticking, burning, store, typewriter, swinging, lamp, ambiance
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5f57bd3a93679a7a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=274#274
+Asset Store search: https://assetstore.unity.com/search?q=SFX%20Retro%20Police%20Station%20wav%20mp3
+
+NEXT PAGE (12 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-12.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

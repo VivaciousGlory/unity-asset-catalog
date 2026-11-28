@@ -1,0 +1,26 @@
+# Unity Asset Catalog: category "Water" (13 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#929 Calm Water | Water | v1.6.4 | 33.4 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 5 3D models, 2 scenes, 10 scripts, 1 animations, 21 textures, 14 materials, 8 shaders. Pipeline: Not marked. Installs to: Assets/Calm Water
+#930 Ceto Ocean system for Unity | Water | v1.1.0 | 2.9 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 1 3D models, 1 scenes, 98 scripts, 12 textures, 6 materials, 27 shaders. Pipeline: Not marked. Installs to: Assets/Ceto
+#931 Easy Water | Water | v2.99 | 17.7 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 1 scenes, 3 scripts, 4 audio clips, 29 textures, 8 materials, 39 shaders. Pipeline: Not marked. Installs to: Assets/EasyWater
+#932 Low Poly Underwater Pack | Water | v1.02 | 29.1 MB | Office Assets Hard Disk | URP | 157 prefabs, 148 3D models, 3 scenes, 14 scripts, 6 textures, 15 materials, 18 shaders. Pipeline: URP. Installs to: Assets/Ventuar
+#933 MobileOceanWater | Water | - | 15.5 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 3 3D models, 1 scenes, 13 scripts, 15 textures, 9 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/MobileOcean
+#934 R.A.M 2019 - River Auto Material | Water | v1.7.9.5 | 1.5 GB | Office Assets Hard Disk | URP | 16 prefabs, 3 3D models, 4 scenes, 101 scripts, 222 textures, 74 materials, 21 shaders. Pipeline: URP. Installs to: Assets/NatureManufacture Assets
+#935 Realistic Water Fountain | Water | v1.0 | 128.3 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 1 3D models, 1 scenes, 1 scripts, 1 audio clips, 20 textures, 14 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Realistic_Water_Fountain
+#936 Stylized Water 2 | Water | v2.1.4 | 17.9 MB | Office Assets Hard Disk | Not marked | 15 prefabs, 6 3D models, 3 scenes, 11 scripts, 47 textures, 18 materials, 8 shaders. Pipeline: Not marked. Installs to: Assets/StylizedWater
+#937 Water for Car | Water | - | 104 KB | Office Assets Hard Disk | Not marked | 1 prefabs, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/_MyAssets
+#945 OceanKit | Water | - | 2.3 MB | Office Assets Hard Disk | Not marked | 3 scripts, 3 textures, 1 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/OceanKit
+#950 WaterKit | Water | - | 167.1 MB | Office Assets Hard Disk | Built-in | 13 prefabs, 91 scripts, 267 textures, 16 materials, 76 shaders. Pipeline: Built-in. Installs to: Assets/KriptoFX
+#987 KWS2 Dynamic Water System | Water | v1.0.13 | 551.7 MB | Office Assets Hard Disk | Built-in | 19 prefabs, 22 3D models, 13 scenes, 91 scripts, 3 animations, 11 audio clips, 347 textures, 73 materials, 78 shaders. Pipeline: Built-in. Installs to: Assets/KriptoFX
+#1047 Swimming Pool | Water | - | 63.5 MB | Office Assets Hard Disk | Not marked | 3 3D models, 7 textures. Pipeline: Not marked
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

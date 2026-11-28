@@ -1,0 +1,430 @@
+# Unity Asset Catalog: full details, page 37 of 43
+Assets #900 to #924 (1070 assets in total).
+
+## #900 Low Poly Motorcycle Pack 01
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 1.4 MB | Date: 2023-06-09 | Render pipelines: Not marked
+Summary: 10 prefabs, 4 3D models, 1 scenes, 18 materials. Pipeline: Not marked. Installs to: Assets/MotorcyclePack_01
+Contains: 10 prefabs, 4 3D models, 1 scenes, 18 materials
+Installs to: Assets/MotorcyclePack_01
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Low Poly Motorcycle Pack 01
+Package files: Low Poly Motorcycle Pack 01 v1.0.unitypackage (1.4 MB, 2023-06-09)
+Prefabs (9): Motorcycle_03-red, Motorcycle_03-green, Motorcycle_02, Motorcycle_03-sand, Motorcycle_04-blue, Motorcycle_04-yellow, Motorcycle_04-green, Motorcycle_03-blue, Motorcycle_04-red
+3D models (1): Motorcycle_03
+Scenes (1): MotorcyclePack_01
+Keywords (15): motorcycle, paint, red, blue, green, light, white, yellow, sand, black, glass, metal, leather, orange, chrome
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1e892f36a9fd8407.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=900#900
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Motorcycle%20Pack%2001
+
+## #901 Luxury Yacht v1.0
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 2.1 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 1 prefabs, 1 3D models, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/yacht
+Contains: 1 prefabs, 1 3D models, 1 textures, 1 materials
+Installs to: Assets/yacht
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Luxury Yacht v1.0
+Package files: Luxury Yacht v1.0.unitypackage (2.1 MB, 2021-05-08)
+Prefabs (1): yacht_prefab
+3D models (1): yacht_mesh
+Keywords (1): yacht
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fc4ca6969f485302.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=901#901
+Asset Store search: https://assetstore.unity.com/search?q=Luxury%20Yacht
+
+## #902 Mega Pack Cars with Armor
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 719.7 MB | Date: 2018-09-21 | Render pipelines: Not marked
+Summary: 30 prefabs, 30 3D models, 172 textures, 87 materials. Pipeline: Not marked. Installs to: Assets/Cars
+Contains: 30 prefabs, 30 3D models, 172 textures, 87 materials
+Installs to: Assets/Cars
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Mega Pack Cars with Armor
+Package files: MegaPackCarswithArmorv1.0.unitypackage (719.7 MB, 2018-09-21)
+Prefabs (19): s_05b, f_01, S_03b, SC_02b, SC_02c, s_01b, SC_01b, s_01, SC_04b, f_02b, SC_01, SC_5b, f_01b, f_04b, f_03b, s_02b, f_05b, s_04b, SC_03b
+3D models (19): f_05b, f05, s_04, f_01b, SC_5b, SC_5, f_04b, s_05b, SC_02b, SC_04b, SC_03b, f_02b, S_03b, s_02b, SC_02c, f_03b, SC_01b, s_01b, s_04b
+Keywords (12): cars, trucks, sport, sedans, car, wheel, destroyed, armor, spec, mount, diff, nrm
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7e2c4b01f9859b44.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=902#902
+Asset Store search: https://assetstore.unity.com/search?q=Mega%20Pack%20Cars%20with%20Armor
+
+## #903 Military Aircraft Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 4 | Size: 53.0 MB | Date: 2022-10-31 | Render pipelines: Not marked
+Summary: 30 prefabs, 7 3D models, 1 scenes, 5 scripts, 15 animations, 27 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Military Aircraft Pack
+Contains: 30 prefabs, 7 3D models, 1 scenes, 5 scripts, 15 animations, 27 textures, 7 materials
+Installs to: Assets/Military Aircraft Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Military Aircraft Pack
+Package files: Military Aircraft Pack v4.unitypackage (53.0 MB, 2022-10-31)
+Prefabs (28): MQ9, A10, Turret Small Cannon, Generic Bomb 2, Missile Large, AH64 Prefab, F16 Bomb, MQ9 Prefab, AH64 Missile, EH101 Prefab, Missile Small, Machine Gun Pivot, AC130 Bomb, F16, AC130 Prefab, Mini Camera Full, AH64, Search Light Pivot, Mini Camera Half, A10 Prefab, Turret Full, Turret Half, Missile Medium, Turret Minigun, F16 Prefab, EH101, AC130, Turret Large Cannon
+3D models (7): EH101, MQ9, AC130, Weapons, F16, A10, AH64
+Scenes (1): Demo
+Keywords (37): military, aircraft, weapons, cinematic, controller, transparency, smoothness, detail, turret, bomb, landing, gear, missile, generic, camera, circle, small, cannon, large, post, processing, pivot, pan, mini, half, rotate, hover, display, machine, gun, horizontal, search, light, track, medium, minigun, vertical
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ce62ccd12af79ab9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=903#903
+Asset Store search: https://assetstore.unity.com/search?q=Military%20Aircraft%20Pack
+
+## #904 Mobile 10 Cars
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.2 | Size: 142.8 MB | Date: 2022-09-28 | Render pipelines: Not marked
+Summary: 20 3D models, 1 scenes, 33 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Mobile10Cars
+Contains: 20 3D models, 1 scenes, 33 textures, 13 materials
+Installs to: Assets/Mobile10Cars
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Mobile 10 Cars
+Package files: Mobile 10 Cars v1.2.unitypackage (142.8 MB, 2022-09-28)
+3D models (20): Kopic, Karane, Atilog, Mumati_Wheel, Paralo, Cubara_Wheel, Pakas, Cubara, Paralo_Wheel, Kopic_Wheel, Sira, Terra, Pakas_Wheel, Liga, Mumati, Liga_Wheel, Sira_Wheel, Atilog_Wheel, Karane_Wheel, Terra_Wheel
+Scenes (1): _Mobile 10 Cars
+Keywords (15): mobile, cars, karane, atilog, cubara, kopic, mumati, terra, pakas, liga, sira, paralo, dfs, wheel, nrm
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1704a0a18f055a65.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=904#904
+Asset Store search: https://assetstore.unity.com/search?q=Mobile%2010%20Cars
+
+## #905 Mobile Humvee Military Vehicle Pack v1.1
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.1 | Size: 66.3 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 6 prefabs, 1 3D models, 2 scenes, 1 scripts, 22 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Mobile Humvee Vehicle Pack
+Contains: 6 prefabs, 1 3D models, 2 scenes, 1 scripts, 22 textures, 10 materials, 1 docs
+Installs to: Assets/Mobile Humvee Vehicle Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Mobile Humvee Military Vehicle Pack v1.1
+Package files: Mobile Humvee Military Vehicle Pack v1.1.unitypackage (66.3 MB, 2021-05-08)
+Prefabs (1): Humvee_01
+3D models (1): Humvee
+Scenes (2): camara3d, Sample Scene
+Keywords (16): humvee, mobile, vehicle, transparency, camara, tyre, bitmap, camera, plane, smoothness, road, sky, box, ambient, wheel, skybox
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b18e4155f98f0228.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=905#905
+Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Humvee%20Military%20Vehicle%20Pack
+
+## #906 Modern War Helicopters v1.03
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.03 | Size: 13.9 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 5 prefabs, 5 3D models, 10 textures, 5 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Modern War Helicopters
+Contains: 5 prefabs, 5 3D models, 10 textures, 5 materials, 1 shaders
+Installs to: Assets/Modern War Helicopters
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Modern War Helicopters v1.03
+Package files: Modern War Helicopters v1.03.unitypackage (13.9 MB, 2021-05-08)
+Prefabs (5): A1, U6, H1, M6, TG
+3D models (5): H1, TG, M6, A1, U6
+Keywords (6): modern, war, helicopters, double, reflection, mwh
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/65ce8b989d73bebc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=906#906
+Asset Store search: https://assetstore.unity.com/search?q=Modern%20War%20Helicopters
+
+## #907 Monster Truck Pack v1.1
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.1 | Size: 145.2 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 16 3D models, 1 scenes, 16 textures, 32 materials. Pipeline: Not marked. Installs to: Assets/monsterpack_mob
+Contains: 16 3D models, 1 scenes, 16 textures, 32 materials
+Installs to: Assets/monsterpack_mob
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Monster Truck Pack v1.1
+Package files: Monster Truck Pack v1.1.unitypackage (145.2 MB, 2021-05-08)
+3D models (16): the_missile, the_bandit, the_tiger, the_bandit_collider, the_comet, the_bison_no_lights, the_hound, engine, the_bison, garage, the_missile_collider, the_tiger_collider, the_comet_collider, the_bison_collider, the_hound_collider, the_hound_no_lights
+Scenes (1): monsterpack
+Keywords (21): monsterpack, mob, bison, hound, garage, tiger, missile, comet, bandit, collider, tire, glass, skyboxes, driver, lights, engine, generic, sky, city, cube, monster
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/afd41ca2ba895e91.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=907#907
+Asset Store search: https://assetstore.unity.com/search?q=Monster%20Truck%20Pack
+
+## #908 PQ Muscle Car Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.2.1 | Size: 60.6 MB | Date: 2023-06-27 | Render pipelines: Not marked
+Summary: 36 prefabs, 50 3D models, 1 scenes, 96 textures, 150 materials. Pipeline: Not marked. Installs to: Assets/Phasequad
+Contains: 36 prefabs, 50 3D models, 1 scenes, 96 textures, 150 materials
+Installs to: Assets/Phasequad
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/PQ Muscle Car Pack
+Package files: PQ Muscle Car Pack v1.2.1.unitypackage (60.6 MB, 2023-06-27)
+Prefabs (22): Muscle_05_Hotrod, muscle_05, Muscle_07_Police, Muscle_05_Normal, Muscle_02_Normal, Muscle_03_Normal, Muscle_07_Taxi, Muscle_02_Hotrod, wheels_2, Muscle_01_Hotrod, Muscle_01_Normal, Muscle_08_Normal, Muscle_06_Sport, Muscle_04_Normal, Muscle_09_Normal, Muscle_09_Lowrider, Muscle_04_Sport, Muscle_01_Sport, Muscle_07_Normal, Muscle_04_Pickup, Muscle_06_Normal, Muscle_10_Normal
+3D models (22): muscle_05, wheel3_r, Spoiler_01, Wheel2_l, Wheel2, wheel8_r, wheel4_r, Supercharger_02, Muscle_04_pu, wheel6_l, Wheel1_l, wheel5_r, wheel6_r, Wheel2_r, wheel8_l, wheel7_r, arrow, wheel7_l, Wheel3_l, wheel4_l, Wheel1_r, wheel5_l
+Scenes (1): demoscene
+Keywords (46): muscle, cars, phasequad, modern, city, guages, msc, lights, wheel, car, details, salon, interiors, wheels, interior, rearl, frontl, alpha, chrome, grille, int, tire, special, leather, wood, black, taxi, supercharger, hotrod, steel, police, tparts, sport, extra, spoiler, cop, glass, plastic, def, second, extracolor, mirror, arrow, lowrider, demoscene, pickup
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fa8b406ae8201000.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=908#908
+Asset Store search: https://assetstore.unity.com/search?q=PQ%20Muscle%20Car%20Pack
+
+## #909 Rally Car Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 17.1 MB | Date: 2018-09-21 | Render pipelines: Not marked
+Summary: 15 prefabs, 15 3D models, 15 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/RallyCarPack
+Contains: 15 prefabs, 15 3D models, 15 textures, 15 materials
+Installs to: Assets/RallyCarPack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Rally Car Pack
+Package files: RallyCarPack-1.0.zip (17.1 MB, 2018-09-21)
+Prefabs (15): Vulcan, Meister, Juggernaut, ForceZ, ADP, Spear, Eclipse, PetiteXS, Tsunami, Boca, Sunny, Bison, Hound, Rhino, Bullet350
+3D models (15): Tsunami, Sunny, PetiteXS, ForceZ, Vulcan, ADP, Meister, Bullet350, Boca, Spear, Rhino, Bison, Eclipse, Hound, Juggernaut
+Keywords (17): rally, car, vulcan, meister, tsunami, spear, juggernaut, rhino, force, adp, hound, sunny, petite, eclipse, bullet, boca, bison
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9e5baa3074564416.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=909#909
+Asset Store search: https://assetstore.unity.com/search?q=Rally%20Car%20Pack
+
+## #910 RCC Prefab Collection - Unlock Game Assets
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 754 KB | Date: 2023-12-21 | Render pipelines: Not marked
+Summary: 15 prefabs, 1 scenes. Pipeline: Not marked. Installs to: Assets/RCC Prefab Collection - Unlock Game Assets
+Contains: 15 prefabs, 1 scenes, 1 docs
+Installs to: Assets/RCC Prefab Collection - Unlock Game Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/RCC Prefab Collection - Unlock Game Assets
+Package files: RCC Prefab Collection - Unlock Game Assets v1.0.unitypackage (0.7 MB, 2023-12-21)
+Prefabs (7): U_SC03, U_MC04, U_CC02, U_EC05, U_CMC01, U_HC02, U_SUV02_Military_04
+Scenes (1): All Vehicle Prefabs
+Keywords (9): rcc, unlock, game, cmc, suv, read, all, vehicle, military
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d239df53a2b8fab0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=910#910
+Asset Store search: https://assetstore.unity.com/search?q=RCC%20Prefab%20Collection%20-%20Unlock%20Game%20Assets
+
+## #911 Real Car 8
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 61.0 MB | Date: 2023-07-11 | Render pipelines: Not marked
+Summary: 1 prefabs, 1 3D models, 1 scenes, 6 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Real Car 8
+Contains: 1 prefabs, 1 3D models, 1 scenes, 6 textures, 4 materials
+Installs to: Assets/Real Car 8
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Real Car 8
+Package files: Real Car 8 v1.0.unitypackage (61.0 MB, 2023-07-11)
+Prefabs (1): Real Car 8
+3D models (1): Real Car 8
+Scenes (1): Real Car 8
+Keywords (10): real, car, map, bump, floor, glass, mirror, gloss, parallax, tex
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/269b0c8bfe82bb2a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=911#911
+Asset Store search: https://assetstore.unity.com/search?q=Real%20Car%208
+
+## #912 Realistic Car Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 226.4 MB | Date: 2024-10-08 | Render pipelines: Not marked
+Summary: 30 prefabs, 30 3D models, 1 scenes, 90 textures, 151 materials. Pipeline: Not marked. Installs to: Assets/Realistic Car Pack
+Contains: 30 prefabs, 30 3D models, 1 scenes, 90 textures, 151 materials
+Installs to: Assets/Realistic Car Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Realistic Car Pack
+Package files: Realistic Car Pack v1.0.unitypackage (226.4 MB, 2024-10-08)
+Prefabs (1): car_11
+3D models (1): car_29
+Scenes (1): SimpleScene
+Keywords (9): car, realistic, wheel, glass, light, ground, lidht, simple, ligt
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/db05fa22bf6f0152.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=912#912
+Asset Store search: https://assetstore.unity.com/search?q=Realistic%20Car%20Pack
+
+## #913 Ship Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.21 | Size: 100.5 MB | Date: 2019-05-14 | Render pipelines: Not marked
+Summary: 15 prefabs, 9 3D models, 1 scenes, 2 scripts, 41 textures, 35 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/ship_pack_Unity5
+Contains: 15 prefabs, 9 3D models, 1 scenes, 2 scripts, 41 textures, 35 materials, 1 shaders, 2 docs
+Installs to: Assets/ship_pack_Unity5
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Ship Pack
+Package files: Ship Pack v1.21.unitypackage (100.5 MB, 2019-05-14)
+Prefabs (15): Tower_royal, line_ship_pirate, island, d_brig_pirate, Cutter_Royal, d_s_r, Cutter_Pirate, line_ship_royal, Brig_royal, Tower_pirate, Brig_pirate, d_brig_royal, d_s_p, d_line_pirate, d_line_royal
+3D models (9): Royal_tower, Pirate_tower, smallPirate, island, m_pirate, b_destroyed, sm_destroyed, Big_ship_pirate, m_destroyed
+Scenes (1): demo
+Keywords (49): ship, ships, royal, pirate, small, big, sails, medium, fleet, towers, island, sunny, sail, type, skyboxes, tower, destroyed, logo, flag, dest, line, brig, rock, stone, destroy, extra, gal, pitare, cutter, skybox, foam, pirates, cutout, cull, off, left, down, guide, houses, back, info, right, destoy, rope, royald, follow, front, ropes, controller
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c06f5c5a35f1240e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=913#913
+Asset Store search: https://assetstore.unity.com/search?q=Ship%20Pack
+
+## #914 ShipYacht Collection 1
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 45.2 MB | Date: 2019-11-12 | Render pipelines: Not marked
+Summary: 13 prefabs, 1 3D models, 1 scenes, 24 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Assets_Yacht_Set1
+Contains: 13 prefabs, 1 3D models, 1 scenes, 24 textures, 2 materials
+Installs to: Assets/Assets_Yacht_Set1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/ShipYacht Collection 1
+Package files: Ship - Yacht Collection 1.rar (45.2 MB, 2019-11-12)
+Prefabs (1): yacht-12
+3D models (1): yacht_set1
+Scenes (1): scene
+Keywords (12): yacht, previews, gooseman, store, mac, yachts, antennas, medium, large, web, playe, small
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c1dea6d7a4573f47.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=914#914
+Asset Store search: https://assetstore.unity.com/search?q=ShipYacht%20Collection%201
+
+## #915 Stylized Spaceships Mega Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 181.2 MB | Date: 2024-09-20 | Render pipelines: Not marked
+Summary: 15 prefabs, 17 3D models, 1 scenes, 72 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/LowlyPoly
+Contains: 15 prefabs, 17 3D models, 1 scenes, 72 textures, 16 materials
+Installs to: Assets/LowlyPoly
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Stylized Spaceships Mega Pack
+Package files: Stylized Spaceships Mega Pack v1.0.unitypackage (181.2 MB, 2024-09-20)
+Prefabs (2): Spaceship_4_pt2, Spaceship_13
+3D models (4): Spaceship_13, Scale_Vertical, Spaceship_4_pt2, Scale_Plane
+Scenes (1): Spaceship_Mega_Pack
+Keywords (11): spaceship, mega, lowly, roughtness, metalness, emissive, organization, scale, grid, vertical, plane
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a45ac887fa757bf5.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=915#915
+Asset Store search: https://assetstore.unity.com/search?q=Stylized%20Spaceships%20Mega%20Pack
+
+## #916 Traffic Cars
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 203.9 MB | Date: 2018-09-27 | Render pipelines: Not marked
+Summary: 17 prefabs, 17 3D models, 1 scenes, 57 textures, 40 materials. Pipeline: Not marked. Installs to: Assets/Traffic Cars
+Contains: 17 prefabs, 17 3D models, 1 scenes, 57 textures, 40 materials, 1 docs
+Installs to: Assets/Traffic Cars
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Traffic Cars
+Package files: TrafficCarsv1.0 High Poly.unitypackage (203.9 MB, 2018-09-27)
+Prefabs (3): TRAFFIC Car 009, TRAFFIC Wagon 001, TRAFFIC Ambulance 001
+3D models (3): TRAFFIC_001, TRAFFIC_Wagon001, TRAFFIC_Ambulance
+Scenes (1): Traffic Cars
+Keywords (23): traffic, cars, car, wagon, body, spec, parts, ambulance, glass, ground, targhe, lightmap, comp, light, black, reflection, probe, nrm, diff, signs, skybox, lighting, rest
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/78fc71a1d98911e8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=916#916
+Asset Store search: https://assetstore.unity.com/search?q=Traffic%20Cars
+
+## #917 Unlock classic car #04
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 17.1 MB | Date: 2021-06-24 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 24 textures, 21 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 24 textures, 21 materials, 1 shaders, 3 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock classic car #04
+Package files: Unlock classic car 04 v1.0.unitypackage (17.1 MB, 2021-06-24)
+Prefabs (3): U_CC04, frontGroundFlares, rearGroundFlares
+3D models (2): U_CC04, BackGround
+Scenes (1): Scene_U_CC04
+Keywords (41): unlock, cars, shdr, shared, projectors, car, leather, ground, brown, details, flare, projector, paint, lights, interior, wood, wheels, transp, fabric, wheel, red, black, shadow, flares, back, glass, gauges, components, mirror, light, front, sky, box, rear, windows, studio, www, unityassetcollection, com, chrome, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/aabe21453962374b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=917#917
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20classic%20car%20#04
+
+## #918 Unlock hypercar 02
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 16.8 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 25 textures, 25 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 25 textures, 25 materials, 1 shaders, 2 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock hypercar 02
+Package files: Unlock hypercar 02 v1.0.unitypackage (16.8 MB, 2020-10-28)
+Prefabs (3): U_HC02, frontGroundFlares, rearGroundFlares
+3D models (2): BackGround, U_HC02
+Scenes (1): Scene_U_HC02
+Keywords (44): unlock, cars, shdr, shared, projectors, ground, car, details, top, lights, roof, flare, projector, black, outside, plastic, panel, carbonfiber, wheel, inside, interior, change, transp, red, wheels, shadow, light, flares, back, paint, lambert, components, mirror, windows, soft, front, sky, box, glass, rear, studio, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/89bfcbe050a6cbcd.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=918#918
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20hypercar%2002
+
+## #919 Unlock muscle car #01 SI 2018
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 18.9 MB | Date: 2021-06-24 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 30 textures, 31 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 30 textures, 31 materials, 1 shaders, 2 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock muscle car #01 SI 2018
+Package files: Unlock muscle car 01 SI 2018 v1.0.unitypackage (18.9 MB, 2021-06-24)
+Prefabs (3): U_MC01_SI, frontGroundFlares, rearGroundFlares
+3D models (2): U_MC01_SI, BackGround
+Scenes (1): Scene_U_MC01_SI
+Keywords (51): unlock, cars, shdr, shared, interior, projectors, ground, panel, car, lights, rotor, spc, plastic, steering, wheel, flare, projector, tire, transp, cardetails, carbonfiber, back, red, wheels, chrome, bottom, shadow, seat, detail, windows, rear, gpsscreen, front, flares, body, components, light, view, lens, sky, box, studio, carbody, speedometer, screen, www, unityassetcollection, com, wind, mirrors, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1d2e8797a8966a8c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=919#919
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20muscle%20car%20#01%20SI%202018
+
+## #920 Unlock muscle car #04
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 22.3 MB | Date: 2021-06-24 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 43 textures, 36 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 43 textures, 36 materials, 1 shaders, 2 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock muscle car #04
+Package files: Unlock muscle car 04 v1.0.unitypackage (22.3 MB, 2021-06-24)
+Prefabs (3): U_MC04, frontGroundFlares, rearGroundFlares
+3D models (2): U_MC04, BackGround
+Scenes (1): Scene_U_MC04
+Keywords (54): unlock, cars, shdr, car, paint, shared, black, skins, projectors, ground, leather, wheels, steering, wheel, detail, back, red, lights, details, orange, yellow, flare, projector, white, carbonfiber, cardetails, green, grill, seam, grey, plastic, panel, multimedia, screen, transp, light, interior, shadow, rear, flares, components, glass, chrome, pyellow, view, front, sky, box, studio, windows, www, unityassetcollection, com, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/51d53e4062c5e106.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=920#920
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20muscle%20car%20#04
+
+## #921 Unlock muscle car 02 SI
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 13.0 MB | Date: 2021-06-24 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 23 textures, 22 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 23 textures, 22 materials, 1 shaders, 2 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock muscle car 02 SI
+Package files: Unlock muscle car 02 SI v1.0.unitypackage (13.0 MB, 2021-06-24)
+Prefabs (3): U_MC02_SI, frontGroundFlares, rearGroundFlares
+3D models (2): U_MC02_SI, BackGround
+Scenes (1): Scene_U_MC02_SI
+Keywords (42): unlock, cars, shdr, shared, body, car, projectors, ground, dif, flare, red, projector, lights, tire, bottom, carbonfiber, cardetails, black, rotor, interior, wheel, blue, rear, shadow, white, flares, back, shine, components, view, mirror, light, glass, front, sky, box, windows, studio, www, unityassetcollection, com, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d33d1bbf495928ea.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=921#921
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20muscle%20car%2002%20SI
+
+## #922 Unlock Muscle car 03 SI v1.0
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 10.5 MB | Date: 2021-06-24 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 20 textures, 27 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 20 textures, 27 materials, 1 shaders, 2 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock Muscle car 03 SI v1.0
+Package files: Unlock Muscle car 03 SI v1.0.unitypackage (10.5 MB, 2021-06-24)
+Prefabs (3): frontGroundFlares, rearGroundFlares, U_MC03_SI
+3D models (2): BackGround, U_MC03_SI
+Scenes (1): Scene_U_MC03_SI
+Keywords (44): unlock, cars, shared, shdr, projectors, ground, carbdoy, car, dif, flare, projector, lambert, black, carbon, fiber, tire, grille, rotor, bottom, lights, calipers, interior, red, shadow, light, wheel, flares, back, yellow, brake, components, chrome, glass, blue, front, sky, box, rear, studio, dsrt, windows, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f4971f4fdaf3c3d6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=922#922
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20Muscle%20car%2003%20SI
+
+## #923 Unlock race car 01 SI
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 9.2 MB | Date: 2021-06-25 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 23 textures, 21 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 23 textures, 21 materials, 1 shaders, 2 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock race car 01 SI
+Package files: Unlock race car 01 SI v1.0.unitypackage (9.2 MB, 2021-06-25)
+Prefabs (3): U_RC01_SI, frontGroundFlares, rearGroundFlares
+3D models (2): U_RC01_SI, BackGround
+Scenes (1): Scene_U_RC01_SI
+Keywords (44): unlock, cars, shdr, shared, exterior, projectors, ground, brake, car, carpaint, flare, projector, tire, allen, head, black, details, rotor, caliper, red, chrome, parts, interior, shadow, glass, windows, flares, back, race, wheel, calipers, components, mirror, light, front, sky, box, rear, studio, lights, www, unityassetcollection, com, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8c047b5537db84b2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=923#923
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20race%20car%2001%20SI
+
+## #924 Unlock sports car 05 SI
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 8.4 MB | Date: 2021-06-24 | Render pipelines: Not marked
+Summary: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 18 textures, 21 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+Contains: 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 18 textures, 21 materials, 1 shaders, 2 docs
+Installs to: Assets/Unlock_Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Unlock sports car 05 SI
+Package files: Unlock sports car 05 SI v1.0.unitypackage (8.4 MB, 2021-06-24)
+Prefabs (3): U_SC05_SI, frontGroundFlares, rearGroundFlares
+3D models (2): U_SC05_SI, BackGround
+Scenes (1): Scene_U_SC05_SI
+Keywords (39): unlock, cars, shared, shdr, projectors, ground, car, flare, projector, lights, rotor, carbon, fiber, calipers, grille, tire, interior, light, red, shadow, rear, paint, flares, back, wheel, windows, glass, black, chrome, components, view, front, sky, box, studio, www, unityassetcollection, com, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4f8227e60ab03986.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=924#924
+Asset Store search: https://assetstore.unity.com/search?q=Unlock%20sports%20car%2005%20SI
+
+NEXT PAGE (38 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-38.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

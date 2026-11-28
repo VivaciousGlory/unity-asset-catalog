@@ -1,0 +1,433 @@
+# Unity Asset Catalog: full details, page 20 of 43
+Assets #475 to #499 (1070 assets in total).
+
+## #475 Night City
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0.1 | Size: 45.5 MB | Date: 2019-08-05 | Render pipelines: Not marked
+Summary: 85 prefabs, 85 3D models, 29 textures, 18 materials. Pipeline: Not marked. Installs to: Assets/City Night
+Contains: 85 prefabs, 85 3D models, 29 textures, 18 materials
+Installs to: Assets/City Night
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Night City
+Package files: City Night v1.0.1.unitypackage (45.5 MB, 2019-08-05)
+Prefabs (18): Light 3, AC 2, House 5, Banner 7, Part 3, Road Block 6, Road 1, Lamp 3, Post box, Barrel, Bill Board, Cone, Benches, Over Bridge, Phone Booth, Barrier, Fence, Waiting Room
+3D models (18): S9, M1, Building_14, Block_6, Benches, Light_1, Fence_1, V, Banner_3, AC_3, road_2, Shop_3, Phone_Booth, Billboard, Lamp_1, Post, Over_bridge, Wait
+Keywords (36): city, night, banner, house, add, modular, building, part, block, road, norm, light, lamp, barrier, shop, cone, postbox, benches, fence, post, phone, booth, barrel, crashbarrel, traffic, over, bridge, diff, box, bill, board, billboard, nrm, wait, waiting, room
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/08321800af43d967.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=475#475
+Asset Store search: https://assetstore.unity.com/search?q=Night%20City
+
+## #476 Off-road Rally Racing Road #2 Mountain Track
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 78.3 MB | Date: 2018-02-16 | Render pipelines: Not marked
+Summary: 9 prefabs, 29 3D models, 2 scenes, 93 textures, 37 materials. Pipeline: Not marked. Installs to: Assets/OffroadTracks
+Contains: 9 prefabs, 29 3D models, 2 scenes, 93 textures, 37 materials
+Installs to: Assets/OffroadTracks
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Off-road Rally Racing Road #2 Mountain Track
+Package files: Off-road Rally Racing Tracks Pack.unitypackage (78.3 MB, 2018-02-16)
+Prefabs (5): props_wheels_03, props_limit, OffroadTrack_01, props_stick, props_cone
+3D models (25): offroad_02, props_wheels_04, props_limit, Rock_10_LOD3, Rock_05_LOD3, Rock_11_LOD3, Rock_20_LOD3, Rock_03_LOD3, Rock_09_LOD3, Rock_06_LOD3, Rock_02_LOD3, Rock_14_LOD3, Rock_12_LOD3, Rock_19_LOD3, Rock_04_LOD3, props_stick, Rock_13_LOD3, Rock_07_LOD3, Rock_17_LOD3, Rock_18_LOD3, Rock_16_LOD3, props_cone, Rock_01_LOD3, Rock_15_LOD3, Rock_08_LOD3
+Scenes (2): OffroadTrack_01_Demo, OffroadTrack_02_Demo
+Keywords (18): rock, offroad, tracks, rocks, props, heights, diff, tree, wheels, tread, dirt, track, limit, cone, norm, stick, moss, water
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/773d686e90cf5774.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=476#476
+Asset Store search: https://assetstore.unity.com/search?q=Off-road%20Rally%20Racing%20Road%20#2%20Mountain%20Track
+
+## #477 Old Town
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 765.9 MB | Date: 2023-06-05 | Render pipelines: Not marked
+Summary: 168 prefabs, 167 3D models, 4 scenes, 1 scripts, 7 animations, 202 textures, 70 materials, 12 shaders. Pipeline: Not marked. Installs to: Assets/Old Town
+Contains: 168 prefabs, 167 3D models, 4 scenes, 1 scripts, 7 animations, 202 textures, 70 materials, 12 shaders, 1 docs
+Installs to: Assets/Old Town
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Old Town
+Package files: Old Town v1.0.unitypackage (765.9 MB, 2023-06-05)
+Prefabs (80): PlanterCube_C, TrafficLight, ChainlinkPost_Spline, PatioFurniture_Chair, PatioFurniture_UmbrellaDown, FireEscapeLadder_3, Awnming_C, RailingA_Corner, SpotLight_Pivot, Building_A_LedgeMid_Corner_A, Building_A_Bottom_Straight_A, BannersSmall_A, Bench, TramLines_Clamp_A, Tree_A, Building_A_Bottom_Door_Ext_A, Tree_B_Lights, Building_B_LedgeTop_Corner_A, Steps_Small, Building_C_LedgeTop_Corner_A, FireHydrant, Pipe_Extrusion, Road_Large, Building_C_Mid_Straight_B, Building_B_Mid_Straight_A, BikeRackLarge, Tree_C_Lights, PotLight, Building_C_Bottom_Straight_A, Wall_Mounted_Light, Sign_Nonentry, Road_Small, ManholeCover, StoreSIgn_LargeBanner, Sidewalk_Extra, Building_A_Bottom_Straight_Ext_A, Building_B_Mid_Straight_Cap_A, Building_B_Bottom_Corner_Ext_A, RailingA_Straight, Building_A_Door_Ext_A, PatioFurniture_Table, Building_B_Bottom_Cap_A, Building_A_Mid_Corner_B, Building_A_Bottom_Cap_A, Sidewalk_Corner, Building_A_LedgeTop_Straight_A, FireEscape, Building_B_Bottom_Straight_A, Building_C_Mid_Straight_Ext_A, SpotLight, Sign_Street_Evergreen, Building_B_LedgeTop_Cap_A, Building_A_LedgeTop_Cap_A, Building_B_Bottom_Door_Ext_A, TreeGrate, Sign_Stop, Building_B_Bottom_Corner_A, Tree_C, FireEscapeLadder_3_5, StoreSign_LedgeDecal, ... (+20 more)
+3D models (60): BannersSmall_A, Building_A_Bottom_Cap_A, Building_B_Bottom_Corner_A, Sidewalk_Large, Building_A_Bottom_Door_A, Building_C_Mid_Cap_A, Sidewalk_Corner_Large, Building_C_LedgeTop_Cap_A, Building_B_LedgeBottom_A, StoreSign_WindowDecal, Building_B_Bottom_Straight_Ext_A, Manhole, Bush_A, Sidewalk_Corner, Building_A_Door_Ext_A, Building_A_Mid_Straight_A, BannersLarge_C, RailingA_Corner, StoreSign_Closed, Shape_Cube, TramLines_Clamp_A, Crosswalk_Small, Tree_C, Tree_B_Lights, Tree_C_Lights, Building_C_Mid_Straight_Ext_A, Wall_Mounted_Light, RailingB_Corner, Building_A_Mid_Straight_Ext_A, Building_A_Mid_Straight_B, PatioFurniture_Chair, Sidewalk_Taper, Building_C_LedgeTop_Corner_A, Building_B_Bottom_Door_A, TramLines_Clamp_B, Building_A_LedgeTop_Cap_A, Sign_Street_Evergreen, Road_Large, Building_C_Mid_Corner_A, Building_B_Bottom_Cap_A, Building_C_Bottom_Straight_Ext_A, FireEscapeLadder_3_5, ChainlinkPost_Triple, BikeRackSmall, ManholeCover, Building_C_Bottom_Corner_Ext_A, Awnming_B, Building_B_door_Ext_A, FireEscapeLadder_2_5, Building_A_Bottom_Straight_A, Sign_Stop, PatioFurniture_Table, Building_B_Bottom_Door_Ext_A, Sign_Nonentry, RailingA_Straight, PlanterCube_B, Stairs_1m, BannersLarge_B, Building_B_LedgeTop_A, Bench
+Scenes (4): DemoNight, DemoAutumn, DemoDay, DemoWinter
+Keywords (60): old, town, building, buildings, props, bottom, straight, mid, corner, exterior, ext, sign, inst, store, ledge, sidewalk, light, large, branch, cap, small, brick, tree, signs, top, roads, street, banners, door, plaster, fire, planter, post, wood, metal, concrete, spot, winter, road, patio, furniture, escape, ground, lights, stairs, chainlink, railing, short, cube, grunge, lut, leaves, lamp, traffic, manhole, steps, bush, extra, autumn, bench
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/84055d616dd95137.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=477#477
+Asset Store search: https://assetstore.unity.com/search?q=Old%20Town
+
+## #478 PB Medieval Villages 1
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.4 | Size: 3.0 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 59 prefabs, 1 scenes. Pipeline: Not marked. Installs to: Assets/3DForge
+Contains: 59 prefabs, 1 scenes, 1 docs
+Installs to: Assets/3DForge
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/PB Medieval Villages 1
+Package files: PB Medieval Villages 1 v1.4.unitypackage (3.0 MB, 2023-06-23)
+Prefabs (5): PB_MedVil_Shop04, PB_MedVil_Village06, PB_MedVil_Blocks13, PB_MedVil1_House01, PB_MedVil_Market06
+Scenes (1): MedievalVillage_Gaia
+Keywords (18): blueprints, med, vil, villages, dforge, premium, medieval, vek, blocks, village, houses, house, shops, shop, markets, market, info, gaia
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6520f226fd4c4637.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=478#478
+Asset Store search: https://assetstore.unity.com/search?q=PB%20Medieval%20Villages%201
+
+## #479 Pirates Island
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 571.6 MB | Date: 2023-10-10 | Render pipelines: Not marked
+Summary: 388 prefabs, 256 3D models, 3 scenes, 73 scripts, 10 animations, 237 textures, 80 materials, 76 shaders. Pipeline: Not marked. Installs to: Assets/Pirates Island
+Contains: 388 prefabs, 256 3D models, 3 scenes, 73 scripts, 10 animations, 237 textures, 80 materials, 76 shaders
+Installs to: Assets/Pirates Island
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Pirates Island
+Package files: Pirates Island.unitypackage (571.6 MB, 2023-10-10)
+Prefabs (80): Rope4, Mast_LOD1, Lamp1A_LOD2, Pier3, Ladder, Chest2C, House2, Barrel2, Tree4B, Rope1_LOD1, Fishnet2_LOD1, Boat2, Tree3A, Barrier2, House5_LOD1, WoodStairs3_LOD1, Rock2B, WoodStairs4, Tower1, Pier_Stairs2_LOD1, Stall2_LOD1, WoodStairs2_LOD1, Flag, Chest3_LOD1, Shed7, BananaTree, Fishnet2, Cliff1B, Chest3C, Coconut, Garbage3, Boat_BaseStand_LOD1, Chest2, Lamp1B, House3_LOD1, Fence3, Pier2_LOD2, Cliff1A, Platform2, Rock3B, Palisade3_LOD2, Shed6_LOD1, Rope4_LOD1, Fence1C_LOD1, Platform2_LOD1, Scaff2_LOD1, House9_LOD1, Galleon_LODed, Scaff3, Chest1B, Stall4, Rock6A_LOD1, Lamp1A, Fence2A, PalmTree3, Boat1_LOD1, Fence2A_LOD1, Stall1_LOD1, Pole1, Cliff1F, ... (+20 more)
+3D models (60): Platform3, Shed4_LOD1, Shed4, Shed8_LOD2, Shell2, Fishnet3_LOD2, Rock5A, Pier2_LOD2, House3, Garbage2_LOd1, Boat2_LOD2, Small_Stone3, Shed1_LOD1, Fence1C_LOD1, Fishnet2_LOD1, Rock2B, Rope2_LOD1, Rock6A, Garbage3, Pier_Stairs1, Pier3_LOD1, WoodStairs4, Human_scale, Scaff4_LOD2, Fence2A_LOD1, Platform2_LOD1, Stall3, Boat3, Barrel2_LOD2, Fence1A_LOD1, Chest3_LOD1, Lamp1A, House6_LOD1, Scaff3, Pier2, Cliff1C, House11_LOD2, Cliff1D, Rock2A_LOD1, Garbage3_LOD1, Pier_Stairs2_LOD1, Fence1B_LOD1, Stall4_LOD1, Barrier2_LOD1, Fence1B, Rope2, Rock3C_LOD1, House7_LOD1, Rock3, Lamp1B, Mast_LOD1, Rock5C_LOD1, Rock3B_LOD1, Palisade3_LOD2, Tower2_LOD2, Cliff1E, Shed6_LOD1, Stall1_LOD1, Fishnet2, Ladder_LOD1
+Scenes (3): Testscene, Demo1_sunset, Demo1
+Keywords (60): pirates, island, origin, only, sources, water, nature, rock, house, tree, wood, nmp, branch, shed, stairs, pier, fence, chest, ground, ship, boat, palm, character, camera, scaff, platform, basic, skybox, fishnet, palisade, flares, rope, garbage, stall, bloom, blur, cliff, controllers, depth, barrel, field, lamp, translucency, gloss, tower, shadow, simple, bush, pole, cliffs, correction, noise, antialiasing, barrier, anim, lens, trans, bark, spec, roof
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/93494ebb029ff63b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=479#479
+Asset Store search: https://assetstore.unity.com/search?q=Pirates%20Island
+
+## #480 POLYGON Farm - Low Poly 3D Art by Synty
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.2 | Size: 26.9 MB | Date: 2023-10-10 | Render pipelines: Not marked
+Summary: 497 prefabs, 499 3D models, 1 scenes, 21 textures, 29 materials. Pipeline: Not marked. Installs to: Assets/PolygonFarm
+Contains: 497 prefabs, 499 3D models, 1 scenes, 21 textures, 29 materials
+Installs to: Assets/PolygonFarm
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/POLYGON Farm - Low Poly 3D Art by Synty
+Package files: POLYGON Farm - Low Poly 3D Art by Synty v1.2.unitypackage (26.9 MB, 2023-10-10)
+Prefabs (80): SM_Prop_Plant_Bush_02_M, SM_Prop_Rubbish_01, SM_Env_Road_Dirt_Corner_02, SM_Chr_Attach_Glasses_01, SM_Generic_Ground_Flat_01, SM_Prop_GrainBag_Open_02, SM_Prop_Sign_Strawberries_01, SM_Chr_Farmer_Female_01, SM_Generic_Ground_Hill_03, SM_Env_Flowers_03, SM_Env_Road_Gravel_Corner_01, SM_Prop_SignPost_01, SM_Prop_Power_Pole_01, SM_Prop_Fence_Wood_Gate_01, SM_Prop_Beehive_04, FX_Sprayer, SM_Prop_Fence_Fancy_Pole_03, SM_Prop_Box_Apricot_01, SM_Env_Lillypads_02, SM_Prop_Fence_Wire_01, SM_Prop_Bush_Round_Row_01, SM_Prop_Broccoli_01_L, SM_Prop_Watermelon_01_M, SM_Prop_Chilli_01_L, SM_Generic_Small_Rocks_05, SM_Prop_Pepper_01_S, SM_Prop_Plant_Bush_03_S, SM_Prop_Hay_Bale_Square_02_Green, SM_Prop_Plant_Ground_03_S, SM_Prop_Orange_01, SM_Prop_Fence_Fancy_Pole_Spike_02, SM_Prop_Sign_Cucumbers_01, SM_Env_Tree_Stump_03, SM_Env_Road_Gravel_Swerve_01, SM_Prop_Sprinkler_01, SM_Prop_Onion_01_Group, SM_Env_Dirt_Skirt_01, SM_Prop_Beetroot_01_S, SM_Prop_Plum_01, SM_Env_Tree_Pear_Grown_01, SM_Prop_Can_02, SM_Env_Pond_01, SM_Prop_Apricot_01, SM_Env_Dirt_Rows_Center_01, SM_Prop_Cucumber_01_Group, SM_Bld_ConcreteBase_01, FX_Vehicle_Dust_01, SM_Env_Road_Dirt_Swerve_01, SM_Env_Dirt_Rows_Skirt_01, SM_Prop_Weathervane_02, SM_Prop_Sign_Fruit_01, SM_Prop_Hay_Bale_Square_03_Green, SM_Prop_Pepper_01_Group, SM_Env_Tree_Apricot_Grown_01, SM_Prop_Sign_Apples_01, SM_Prop_Barrel_01, SM_Env_Dirt_Rows_01, SM_Prop_Pepper_01_M, SM_Prop_Sign_Squash_01, SM_Env_Road_Gravel_Straight_01, ... (+20 more)
+3D models (60): SM_Prop_SeedPacket_02, SM_Bld_Farmhouse_02_Collision, SM_Env_Flowers_01, SM_Prop_Rubbish_08, SM_Prop_Plant_Wheat_Optimised_01, SM_Prop_Plant_Bush_02_M, SM_Prop_Broccoli_01_L, SM_Prop_LetterBox_Generic_01, SM_Prop_Sign_Cucumbers_01, SM_Bld_Greenhouse_Large_01, SM_Prop_Squash_Butternut_01, SM_Env_Road_Gravel_Swerve_02, SM_Env_Tree_Plum_Grown_01, SM_Generic_Grass_Patch_01, SM_Prop_Lettuce_01_S, SM_Veh_Attach_Trailer_Cage_01, SM_Prop_Tool_Hayfork_01, SM_Prop_Sign_Potatoes_01, FX_Wheat_Location, SM_Gerneric_Grass_Patch_02, SM_Env_Road_Dirt_End_02, SM_Prop_Beetroot_01_S, SM_Env_Tree_Stump_01, SM_Prop_Tool_Hoe_01, SM_Env_Road_Gravel_Intersection_01, SM_Prop_Asparagus_01_Single, SM_Prop_ClothesLine_02, SM_Generic_Ground_02, SM_Prop_Beehive_02, SM_Prop_Plant_Ground_01_S, SM_Env_Tree_Peach_Grown_01, SM_Prop_Sign_Cheeries_01, SM_Prop_Wheelbarrow_Metal_01, SM_Generic_Mountains_Snow_01, SM_Env_Dirt_Rows_End_Bottom_01, SM_Prop_Plum_01, SM_Prop_Lettuce_01_L, SM_Prop_Pumpkin_White_01_S, SM_Prop_PlasticBin_01, SM_Prop_Cabbage_01_S, SM_Env_Road_Dirt_Corner_01, SM_Prop_Fence_Painted_Pole_01, SM_Prop_Tool_Bucket_01, SM_Prop_Barrel_Half_01, SM_Env_Lillypads_02, SM_Veh_Attach_Baler_01, SM_Prop_Sprinkler_Hose_01, SM_Prop_Sign_Peaches_01, SM_Prop_Sign_Squash_01, SM_Prop_Eggplant_01_S, SM_Prop_Plant_Potato_01_S, SM_Prop_Fence_Wood_Gate_01, SM_Prop_Chilli_01_M, SM_Env_Tree_Lemon_Grown_01, SM_Env_Road_GrassEdge_02, SM_Prop_Spinkler_01, SM_Prop_LetterBox_01, SM_Prop_Pumpkin_01, SM_Prop_Plant_Corn_01, Characters
+Scenes (1): Demo
+Keywords (60): farm, polygon, convex, prop, collision, env, plants, props, generic, plant, tree, fence, box, ground, group, environments, road, bld, dirt, sign, attach, wheat, letter, hay, rubbish, bush, pole, wood, grown, pumpkin, veh, bale, chr, fancy, round, gravel, squash, rows, pile, grass, apple, potato, square, corn, apricot, green, cherry, eggplant, chilli, beehive, wire, end, small, pepper, onion, cucumber, buildings, strawberry, carrot, peach
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c935007a015ccbd6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=480#480
+Asset Store search: https://assetstore.unity.com/search?q=POLYGON%20Farm%20-%20Low%20Poly%203D%20Art%20by%20Synty
+
+## #481 Pure Nature 2 Mountains
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 1.0 GB | Date: 2024-10-08 | Render pipelines: Built-in, URP
+Summary: 71 prefabs, 64 3D models, 2 scenes, 3 scripts, 175 textures, 75 materials, 7 shaders. Pipeline: Built-in / URP. Installs to: Assets/PureMountain
+Contains: 71 prefabs, 64 3D models, 2 scenes, 3 scripts, 175 textures, 75 materials, 7 shaders, 1 docs
+Installs to: Assets/PureMountain
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Pure Nature 2 Mountains
+Package files: Pure_Nature_2_Mountains_v1.0.unitypackage (1027.1 MB, 2024-10-08)
+Prefabs (28): Pebble3, Cliff5, Grass1, DaisyBlue, Fir6, Pine5, Stone5, Spruce4, Berries, Boulder1, Branchs, Fern2, GrassMountain3, Mountain1, Bush3, Reeds, Stone1b, WaterFall, Gorse1, Carot1, Environment Manager, Sorrel, WaterStream, Daisy, Lupin1, Stone3b, Stone2b, Stone4b
+3D models (21): Stone5, Pine2, Pebble2, Grass4, GrassMountain4, Cliff8, Sorrel, Carot1, Lupin1, Spruce3, Gorse1, Bush1, Mountain1, Fern1, Fir2, WaterFall01, Daisy, Boulder3, Stream, Reeds, Berries
+Scenes (2): Scene_Mountain, Scene_Prefabs
+Keywords (60): mountain, pure, trees, pine, spruce, fir, rocks, plants, impostor, bush, cliff, grass, water, surfaces, imp, leaves, mountains, stone, trunk, mud, clouds, daisy, carot, layers, gravel, gorse, fern, lupin, pebble, sorrel, boulder, reflection, probe, dev, berries, reeds, boulders, stones, branchs, shrub, waterfall, noise, blue, environment, manager, sky, ocean, lighting, foam, vegetation, fall, stream, rock, detail, checker, variation, yellow, wheat, pink, post
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/24b7331155d01159.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=481#481
+Asset Store search: https://assetstore.unity.com/search?q=Pure%20Nature%202%20Mountains
+
+## #482 Race Tracks - Environments Props
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 389.5 MB | Date: 2023-07-10 | Render pipelines: Not marked
+Summary: 79 prefabs, 36 3D models, 9 scenes, 92 textures, 50 materials, 7 shaders. Pipeline: Not marked. Installs to: Assets/RaceTracksPack
+Contains: 79 prefabs, 36 3D models, 9 scenes, 92 textures, 50 materials, 7 shaders, 1 docs
+Installs to: Assets/RaceTracksPack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Race Tracks - Environments Props
+Package files: Race Tracks - Environments Props.unitypackage (389.5 MB, 2023-07-10)
+Prefabs (22): Tree8, Tree_G(Clone), Rock3, Tree_I(Clone), Sign Board Right, Tree3_LOD, Tree_C(Clone), Ferns, Bush1, Antenna, Street Light, Tree_H(Clone), Speed Limit, Sign Board Left, Ferns_LOD, Cactus, Cone, Tree_E(Clone), Barrier, Tree16_Snow, Tree_A(Clone), Bush1_LOD
+3D models (27): tree15, Cactus_01, Bush1, Rock3, Plant_09, Track_A_03, OceanPlane, LP_Alpha_Trees, Track_C_01, tree14B, Track_D_01, Track_B_colliders, Palm1_backface, Palm4_backface, Palm2_backface, Props_01, Track_B_01, LP_Alpha_Cross_Trees, Cactus_01_LOD1, tree14A, Ferns1, Track_D_colliders, Track_A_colliders, Track_C_colliders, Palm7_backface, Palm3, Palm5_backface
+Scenes (9): Track_A Day, Track_D_Final, Track_A, Track_E_Final, Props, Track_E_Optimized, Track_C_LQ, Track_B_Final, Track_C_HQ
+Keywords (60): race, tracks, track, tree, props, prefebs, trees, shaded, colliders, snow, alpha, plants, palm, rock, rocks, ferns, smoothness, others, bush, road, cactus, barrier, clone, profiles, grass, bark, bridge, depth, ver, water, stone, backface, sky, sand, checker, plant, ground, asphalt, sub, painter, part, transparency, patches, final, terrain, wind, waves, desert, day, sign, board, double, sided, stones, buildings, painted, snowy, side, wall, yellow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f75ec86e2c8284f7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=482#482
+Asset Store search: https://assetstore.unity.com/search?q=Race%20Tracks%20-%20Environments%20Props
+
+## #483 RaceTrack Pack 01
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.06 | Size: 561.7 MB | Date: 2023-06-03 | Render pipelines: Not marked
+Summary: 353 prefabs, 135 3D models, 1 scenes, 2 animations, 185 textures, 113 materials. Pipeline: Not marked. Installs to: Assets/HereVR Race Scene
+Contains: 353 prefabs, 135 3D models, 1 scenes, 2 animations, 185 textures, 113 materials, 2 docs
+Installs to: Assets/HereVR Race Scene
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/RaceTrack Pack 01
+Package files: RaceTrack Pack 01- HereVR Race Scene v1.06.unitypackage (561.7 MB, 2023-06-03)
+Prefabs (80): HVR BG SkyScr 05+, HVR Tree V01 T02 C01, RT LINE V01 T06 V1 SNAP, RT LINE V01 T03 H2 SNAP, RT BillB V02E C01, HVR Tree V01 T10 C02, RT PlantMOB V08 DS, RT Prop AD V01B C03, RT BillB V02A C02, HVR Tree V02 T03 C02, Mountain V02, RT LINE V01 T04 V2 SNAP, RT Dust V01, HVR Tree V01 T06 C02, RT MainB V01 C01, RT HairP V01 T01 QRT SNAP, HVR Bush V01 T04 C02, HVR Bush V01 T05 C01, HVR Tree V02 T01 C02, RT BillB V02D C01, HVR AirBal V01 C02, RT PlantMOB V08, RT Trib V01 T02 HI C03, HVR Tree V01 T03 C02, HVR Bush V01 T09 C02, RT Prop Podium V01 C01, RT CHIC V01 T04 V1 SNAP, HVR Bush V01 T02 C02, HVR Tree V01 T08 C02, HVR Bush V01 T08 C01, RT Trib V01 T01 HI C03, HVR Bush V01 T07 C02, RT Trib V01 T03 HI C02, RT Pit Line V01 T03 V1 SNAP, RT LINE V01 T03 V1 SNAP, HVR Tree V01 T04 C01, RT LINE V01 T08 H1 SNAP, Rock V04 C01, HVR Tree V02 T05 C02, RT CHIC V01 T04 V2 SNAP, RT Prop AD V01A C02, HVR Bush V01 T03 C02, RT CHIC V01 T03 H1 SNAP, RT PARK V01 T01 QRB SNAP, HVR Tree V01 T05 C01, HVR Bush V01 T06 C01, Rock V02 C01, RT CHIC V01 T04 H1 SNAP, HVR BG SkyScr 06+, RT+ V01 T01 V2, HVR Tree V02 T04 C02, HVR BG SkyScr 09+, RT Trib V01 T04 HI C02, Mountain V05S, RT LINE V01 T06 H1 SNAP, RT PARK V01 T01 QLT SNAP, RT Pit Line V01 T02 H1 SNAP, RT Pit Line V01 T03 V2 SNAP, RT LINE V01 T07 H2 SNAP, RT+ V02 T01 H1, ... (+20 more)
+3D models (60): HVR BG SkyScr 06+, HVR BG SkyScr 02+, RT CHIC V01 T01, RT MainB Corridor V01, RT Seats V01 C01A, HVR AirBal V01 C03, HVR BG SkyScr 01+, RT ParkIs V01, RT Prop Podium V01, RT Seats V01 C01C, RT BillB V01B, RT GrandS V01, RT+ V01 T02, Mountain V05S, RT Smallforest, RT Prop AD V01A, RT PlantMOB V04, Mountain V02, RT Seats V01 C01D, RT Prop AD V02B, HVR BG SkyScr 07+, RT CFENCE V01 T01, HVR BG SkyScr 04+, RT PG Island, RT Tribunes V01 T01, RT ENV SPBuilding Wind, RT PlantMOB V06 DS, RT PARK V01 T02 Right SNAP, HVR BG SkyScr 08+, RT PlantMOB V02 DS, RT GrandS ADD V01, RT ADN V04 C01, HVR BG SkyScr 05+, RT BillB V01A, RT PlantMOB for GrandS V01 DS, RT Prop AD V02A, RT PlantMOB V01 DS, RT ENV SPBuilding01, RT Humans4Grand V01 LOW, RT PARK V01 T02 Bottom SNAP, RT Prop AD V01B, RT PlantMOB V03 DS, RT ADN V03 C02, RT PARK V01 T02 Top SNAP, HVR BG SkyScr 15+, RT Pit Line V01 T02, RT MainB CorrCol V01, RT LINE V01 T04 SNAP, RT Track Signs V01, RT LINE V01 T02 SNAP, RT PARK V01 T02 Left SNAP, HVR BG SkyScr 11+, RT PlantMOB for PI V05 DS, RT Humans4Trib V01 T01 LOW, RT BigFlags Mob 02, RT PlantMOB V08 DS, RT LINE V01 T01 SNAP, RT TURN V01 T02 QRT SNAP, RT PlantMOB for PI V01, RT Prop START V01
+Scenes (1): Demo and Inventory 1.06 U5 BETA
+Keywords (60): race, track, here, nature, eco, hvr, tree, snap, bush, line, parts, sky, props, micro, skyscrapers, mob, park, plant, billboard, buildings, scrapers, environment, parking, mountains, bill, tribunes, pit, prop, area, scr, air, mobile, bump, adn, grand, chic, res, ground, media, holders, etc, ambulance, turn, trib, bgm, balloons, start, chicane, gift, rocks, grass, flags, plants, seats, extras, plus, tyre, walls, bark, mountain
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3afa602f42d62862.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=483#483
+Asset Store search: https://assetstore.unity.com/search?q=RaceTrack%20Pack%2001
+
+## #484 Resort Town
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 190.3 MB | Date: 2023-06-10 | Render pipelines: Not marked
+Summary: 128 prefabs, 160 3D models, 2 scenes, 1 animations, 84 textures, 75 materials. Pipeline: Not marked. Installs to: Assets/ResortTown
+Contains: 128 prefabs, 160 3D models, 2 scenes, 1 animations, 84 textures, 75 materials
+Installs to: Assets/ResortTown
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Resort Town
+Package files: Resort Town.unitypackage (190.3 MB, 2023-06-10)
+Prefabs (66): Sidewalk_half, Sidewalk_corner_5, Lighter, Trash_can, Chair, Clumb_6, Shutter_3_2, Cone, Awning_2_2, Road_half, Building_7, Cup, Trash_bag, Road_Pillar_2, Airing_4, Bush_2, Shutter_2_2, Awning_1, Building_5_1, Shutter_4_1, Bottle, Solar_panel, Sign_pizza, Chalk_board, Block, Building_10_1, Sign_coffee_house, Border_4, Wall_clumb, Palm_3, Awning_3_2, Grass, Sign_open, Box, Motorbike Yellow, Building_9_1, Sign_hotel_1, Motorbike Pizza, Ice_Cream_Cart, Antenna, Awning_1_1, Bin, Border_half, Hydrant, Can, Building_6_1, Car Red, Road_3, Building_8_1, Sidewalk_2, Shutter_1_2, Fence_1, Building_10_1_2, Table, Traffic_Light 1, Motorbike Blue, Bench, Clumb_empty_2, Car Green, Pizza_Box, ... (+6 more)
+3D models (60): Building_1, Cup, Door_4, Pizza_Box, Ice_Cream_Cart, Fencing, Awning, Plinth_2_outer_corner, Sidewalk, Shutter_1_2, Road_half_2, Shutter_4_2, Border_3, Shutter_2_1, Window_4_2, Decor_2_outside_corner, Airing_1, Shutter_3_1, Palm_5, Border_4_1, Clumb_2, Stairs_2, Wall, Bush_2, Hydrant, Window_2_1, Fence_2, Decor_4_inside_corner, Decor_3_outer_corner, Wall_clumb, Decor_3, Sign_3, Wall_d_2, Wall_fourth, Pedestrian_Red, Newspaper, Red, Window_1_2, Decor_4_outer_corner_small, Wall_w_3, Pillar_1, Road_Pillar, Hatch, Plinth_1, Sidewalk_corner_7, Border_half, Sign_open, Mailbox, Road, Solar_panel, Cone, Sign_hotel_2, Grass, Decor_4_outer_corner, Sign_pizza, Motorbike_1, Window_3_2, Wall_half_1, Decor_2_inside_corner, Sign_coffee_house
+Scenes (2): Preview, Day_scene
+Keywords (60): resort, town, parts, props, building, walls, buildings, ground, plants, corner, vehicles, sidewalk, road, wall, clumb, light, shutter, border, decor, plinth, awning, sky, sign, half, airing, palm, outer, trash, car, brick, pillar, window, signboards, asphalt, green, pizza, red, preview, box, fence, bush, inside, awnings, motorbike, motobike, ice, cream, cart, board, small, grass, lighter, can, chair, door, traffic, bag, umbrella, table, hydrant
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6a2671d83c02d493.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=484#484
+Asset Store search: https://assetstore.unity.com/search?q=Resort%20Town
+
+## #485 River Valley - Level
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0.4 | Size: 126.3 MB | Date: 2024-09-24 | Render pipelines: URP
+Summary: 1 scenes, 38 textures, 4 materials. Pipeline: URP. Installs to: Assets/NatureManufacture Assets
+Contains: 1 scenes, 38 textures, 4 materials, 1 docs
+Installs to: Assets/NatureManufacture Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/River Valley - Level
+Package files: River Valley - Level v1.0.4.rar (126.3 MB, 2024-09-24)
+Scenes (1): River Valley Scene
+Keywords (22): river, valley, nature, manufacture, reflection, probe, lightmap, comp, dir, support, packs, light, terrain, ram, lighting, setup, lake, post, process, global, culling, skybox
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5e6382ea39a932ca.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=485#485
+Asset Store search: https://assetstore.unity.com/search?q=River%20Valley%20-%20Level
+
+## #486 Rocky Hills Terrain Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.5 | Size: 555.0 MB | Date: 2021-06-25 | Render pipelines: Not marked
+Summary: 10 3D models, 2 scenes, 1 scripts, 41 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Quantum Theory
+Contains: 10 3D models, 2 scenes, 1 scripts, 41 textures, 12 materials, 1 docs
+Installs to: Assets/Quantum Theory
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Rocky Hills Terrain Pack
+Package files: Rocky Hills Terrain Pack v1.5.unitypackage (555.0 MB, 2021-06-25)
+3D models (10): Mesh_HighLands_J, Mesh_HighLands_G, Mesh_HighLands_A, Mesh_HighLands_C, Mesh_HighLands_H, Mesh_HighLands_E, Mesh_HighLands_D, Mesh_HighLands_F, Mesh_HighLands_B, Mesh_HighLands_I
+Scenes (2): Quantum Highlands - Unity Terrain Example, Quantum Highlands - Example
+Keywords (21): quantum, highlands, theory, high, lands, splat, map, sky, simple, grass, terrain, rock, displacement, maps, replace, splatmap, back, front, right, down, left
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8bbff0d09d3e8173.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=486#486
+Asset Store search: https://assetstore.unity.com/search?q=Rocky%20Hills%20Terrain%20Pack
+
+## #487 RockyDesert
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.2 | Size: 594.9 MB | Date: 2023-10-23 | Render pipelines: Not marked
+Summary: 14 prefabs, 49 3D models, 1 scenes, 25 textures, 10 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/RockyDesert
+Contains: 14 prefabs, 49 3D models, 1 scenes, 25 textures, 10 materials, 3 shaders, 1 docs
+Installs to: Assets/RockyDesert
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/RockyDesert
+Package files: RockyDesert v1.2.unitypackage (594.9 MB, 2023-10-23)
+Prefabs (8): SM_Rock_Side-A2, SM_Small_Rock_B2, SM_Small_Rock_2, SM_RockSide_A1, SM_Tree_A, SM_DeadGrass_A2, SM_Tree_B, SM_Tree_1
+3D models (22): SM_Small_Rock_4_LOD1, SM_DeadGrass_A_LOD3, SM_Small_Rock_1_LOD2, SM_DeadGrass_A1_LOD2, SM_RockSide_A1_LOD2, SM_DeadGrass_A2, SM_Small_Rock_2_LOD1, SM_DeadGrass_A2_LOD3, SM_Small_Rock_B3, SM_Rock_Side-A2, SM_Small_Rock_B2_LOD1, SM_Tree_A_Col, SM_RockSide_A1, SM_Small_Rock_2, SM_Small_Rock_3_LOD3, SM_Tree_A, SM_Tree_B_Сol, SM_Rock_Side-A2_LOD3, SM_Tree_1_Col, SM_Sky, SM_Tree_B, SM_Tree_1
+Scenes (1): Demo
+Keywords (28): rocky, desert, rock, small, dead, side, grass, terrain, tree, sand, maps, alb, bark, cliff, surface, clouds, profiles, sky, col, keywords, propdata, rocks, transition, bfe, master, post, process, profile
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d16646f38d6be6d9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=487#487
+Asset Store search: https://assetstore.unity.com/search?q=RockyDesert
+
+## #488 RPGFPS Game Assets for PCMobile (Industrial
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 3.0 | Size: 361.6 MB | Date: 2021-05-07 | Render pipelines: Not marked
+Summary: 201 prefabs, 55 3D models, 3 scenes, 51 textures, 44 materials. Pipeline: Not marked. Installs to: Assets/RPG_FPS_game_assets_industrial
+Contains: 201 prefabs, 55 3D models, 3 scenes, 51 textures, 44 materials
+Installs to: Assets/RPG_FPS_game_assets_industrial
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/RPGFPS Game Assets for PCMobile (Industrial
+Package files: RPGFPS Game Assets for PCMobile (Industrial Set v3.0).unitypackage (361.6 MB, 2021-05-07)
+Prefabs (80): Fan_v1_2, Oil_tank_v2, UNIConcrete_fence_v1_c1, Hangar_v5_1_TP10, Support_set_v1_bridge3_B1, Concrete_fence_v1_c3, Hangar_v5_3, Road_set_v1_road_up_1m_LD, Pipes_set_v1_bend_s, UNIConcrete_wall_v1_W_end_3, Support_set_v1_bridge1_S1, Hangar_v3_outbuilding_2, Dust_v1, Cargo_container_v1_LD1doorL, Cargo_container_v1_LD1close, Support_set_v1_bridge2_5, UNIConcrete_wall_v1_W_3, Road_block_v1, Barrel_v1_LD2, Hangar_v6_4, Cargo_container_v1_LD2close, Road_set_v1_road_up_1m_HD, Palet_v1_set, Road_set_v1_s_tile_2, Cargo_container_v1_LD2open, Support_set_v1_railing1_3, Hangar_v2_7, Support_set_v1_bridge3_1, Support_set_v1_bridge2_S1, Concrete_fence_v1_s2, Concrete_fence_v1_L1, Bags_on_pallet_v1_1, Support_set_v1_railing3_1, Support_set_v1_bridge1_3, Palet_v1_single, Concrete_fence_v2_L, Hangar_v4, Support_set_v1_railing2_1, UNIConcrete_fence_v1_end, Hangar_v3_basic, Electric_box_v2, Concrete_fence_v1_wall_set_v2, Pipes_set_v1_H_set_v1, Pipes_set_v1_support, Pipes_set_v1_vent_1, Pipes_set_v1_bend_d_H1, Hangar_v2_outbuilding, Generator_v1, Road_set_v1_s_floor, Pipes_set_v1_bend_d, Support_set_v1_bridge1_E1, Hangar_v5_1_EP2, Barrel_v3_single, Conditioner_v1, Pipes_set_v1_U_set_v1, Road_set_v1_b_bend_3, Road_set_v1_road_up_3m_LD, Pipes_set_v1_tile_s2, UNIConcrete_wall_v1_S_R_1, Support_set_v1_support1_v, ... (+20 more)
+3D models (26): Hangar_v6_3, Support_set_v1_railing2, UNIConcrete_fence_v1, Hangar_v7, Hangar_v2_2, Hangar_v5_5, Support_set_v1_bridge1, Barrel_v3, Electric_box_v1, Concrete_fence_v2, Road_set_v1, Hangar_v2_outbuildings, Dumpsters_v1, Wooden_box_v1, Fan_v1_1, Cargo_container_v1, Pipes_set_v1, UNIFloor_elevation_set_v1, Road_block_v1, Bags_on_pallet_v1_2, Industrial_pipe_v1, Oil_tank_v1, Support_set_v1_supports_v, Conditioner_v1, Generator_v1, Palet_v1
+Scenes (2): Assets_showcase_scene, Map_v1
+Keywords (60): industrial, rpg, fps, game, hangar, support, props, hangars, buildings, road, concrete, pipes, fences, sets, box, uniconcrete, fence, electric, roads, wall, elevation, barrel, pipe, cargo, container, oil, bridge, barrels, floor, unifloor, tank, dumpsters, containers, palets, wooden, fan, dust, bags, pallet, tanks, map, smoke, railing, palet, asphalt, block, boxes, skybox, generator, conditioner, walls, fans, bend, lattice, tile, conditioners, blocks, skyboxes, generators, end
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d4c998b1645c6779.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=488#488
+Asset Store search: https://assetstore.unity.com/search?q=RPGFPS%20Game%20Assets%20for%20PCMobile%20(Industrial
+
+## #489 Rust Shooting Environment
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 938.9 MB | Date: 2023-06-15 | Render pipelines: Not marked
+Summary: 35 prefabs, 4 3D models, 3 scenes, 107 textures, 47 materials. Pipeline: Not marked. Installs to: Assets/Rust Shooting Pack
+Contains: 35 prefabs, 4 3D models, 3 scenes, 107 textures, 47 materials
+Installs to: Assets/Rust Shooting Pack, Assets/FPS Shooting Environment, Assets/Scenes
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Rust Shooting Environment
+Package files: rust shooting environment.unitypackage (938.9 MB, 2023-06-15)
+Prefabs (31): Tank 02, Barrier 1, Metal barrel 1, Cement Palate, Exterior Light, Oil tank 2, Electric box, Generator, Stairs, Tankey, Tyre a, Wooden Palate a, Plastic Barrel 1, Water Gallon, FogLively, Machine  1, Cube, Big Barrier, Wooden Palate, Tyre, Wood Crate, Wood Box, Out Stand, Cargo container v1a, grasspatches, Cargo container v1b, Crates , Cargo container v1, Crates a, Wood Crate a, gastank
+3D models (4): Exterior Light, Env Structure, All Props, grasspatches
+Scenes (3): Day Light Demo, Night Light Demo, SampleScene
+Keywords (60): shooting, rust, light, lightmap, comp, day, night, reflection, probe, metal, tank, cargo, container, terrain, skybox, barrel, wood, barrier, crate, oil, machine, big, sand, planks, sheet, plastic, grass, exterior, water, gallon, layer, profiles, lighting, crane, col, palate, generator, tyre, post, lut, alpha, mapped, barbed, foot, surface, concrete, industrial, prop, box, barriers, hdri, guard, wooden, fps, environment, cloud, soft, pipes, shutter, bags
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6ad7d4d29070f2f1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=489#489
+Asset Store search: https://assetstore.unity.com/search?q=Rust%20Shooting%20Environment
+
+## #490 Shopping Mall Pro
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.1 | Size: 98.2 MB | Date: 2021-05-06 | Render pipelines: Not marked
+Summary: 17 prefabs, 23 3D models, 1 scenes, 4 scripts, 64 textures, 79 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Shopping_Mall_Pro
+Contains: 17 prefabs, 23 3D models, 1 scenes, 4 scripts, 64 textures, 79 materials, 2 shaders, 2 docs
+Installs to: Assets/Shopping_Mall_Pro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Shopping Mall Pro
+Package files: Shopping Mall Pro v1.1.unitypackage (98.2 MB, 2021-05-06)
+Prefabs (2): Tree_15, VisSky
+3D models (23): contrail, colmesh, floor, gelaender, sun_flare, muelleimer, schaukelpferde, laternen, moon, skydome, blumenkuebel, ceiling, clouds, deckenlampen, aufbau, trees, treppen, bg_gebaeude, pfeiler, ueberdachungen, stars, walls, sitzbaenke
+Scenes (1): main_scene
+Keywords (60): shopping, mall, dobjects, sky, vis, walls, schaufensterfront, schaufenster, tree, metal, beton, treppen, blumenkuebel, gebaeude, baum, spielplatz, gelaender, building, steinboden, colmesh, hauswand, oben, ast, aufbau, ceiling, contrail, floor, schaukelpferde, saeulen, muelleimer, ueberdachungen, moon, stars, clouds, sitzbaenke, deckenlampen, leaves, cloud, trees, flare, laternen, leuchtmittel, wand, betonkante, baumstamm, bedachung, pfeiler, treppe, glass, gradient, holzbretter, lampen, sun, leuchtstoffroehre, seiten, fensterscheiben, blumenkasten, tanne, skydome, dreck
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/aa96329ee802e495.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=490#490
+Asset Store search: https://assetstore.unity.com/search?q=Shopping%20Mall%20Pro
+
+## #491 Simpligon Universe - Low Poly Assets
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0.2 | Size: 117.8 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 1828 prefabs, 2170 3D models, 45 textures, 48 materials. Pipeline: Not marked. Installs to: Assets/Simpligon Universe
+Contains: 1828 prefabs, 2170 3D models, 45 textures, 48 materials
+Installs to: Assets/Simpligon Universe
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Simpligon Universe - Low Poly Assets
+Package files: Simpligon Universe - Low Poly Assets v1.0.2.zip (117.8 MB, 2024-09-23)
+Prefabs (80): SM_Props_Interior_Shop_Light_WallLight_01, SM_Bldg_City_High-Rise_04_Mid_01, SM_Props_Roof_Vent_Set_02, SM_Props_Interior_SuperMarket_Item_Food_Taco, SM_Envr_Nature_Farm_Plant_Corn_Small, SM_Envr_Nature_Tree_Large_Dead_02, SM_Props_Street_Bollard, SK_Char_Attachment_Beard_06, SM_Train_Subway_Station_Wall_Track_01, SM_Props_Interior_SuperMarket_Item_Market_19, SM_Props_Interior_House_Room_Wardbrobe_02, SM_Bldg_Farm_House_02, SM_Envr_Road_Props_Barrier_01, SM_Envr_Nature_Farm_Plant_Eggplant, SM_Envr_Road_Suburb_Sidewalk_Floor_Concrete, SM_Envr_Nature_Tree_Large_04, SM_Props_Interior_Shop_Restaurant_Table_03, SM_Props_Interior_SuperMarket_Item_Bar_08, SM_Vehicle_Land_Airport_BoardingStairs, SM_Props_Interior_SuperMarket_Item_Food_Bread_05, SM_Props_Roof_Vent_AC_Unit_04, SM_Envr_Road_Road_04, SM_Envr_Nature_Farm_Vegetable_Potato_01, SM_Props_Interior_Generic_Office_File_Large_03, SM_Envr_Road_Road_Crosswalk, SM_Props_Interior_House_Room_Shelf_Decorative_04, SM_Props_Interior_House_Kitchen_Sink, SM_Bldg_City_High-Rise_03_Top, SM_Props_Street_Sidewalk_Shed_Corner, SM_Props_Interior_Generic_Hospital_Bed, SM_Bldg_City_High-Rise_01_Cornice_01, SM_Props_Interior_Shop_Restaurant_IceCreamMachine, SM_Bldg_City_High-Rise_Modern_03_Base_01, SM_Bldg_Suburb_House_09, SM_Props_City_Beach_Pier_Floor_02, SM_Envr_Nature_Rock_05, SM_Props_Interior_House_Generic_Chair_02, SM_Bldg_City_Airport_SecurityCheck_Passenger, SM_Props_Industrial_Pipe_Double_Straight, SM_Envr_Road_Props_TrafficSignal_Small, SM_Props_Farm_Bucket_Wood_02, SM_Bldg_Farm_Stall_01, SM_Bldg_City_Apartment_T1_3Floor_01, SM_Props_Sign_Logo_Icon_OneBank, SM_Props_Interior_Shop_Restaurant_Kitchen_Items_Fork, SM_Props_Sign_Shop_NameBoard_Large, SM_Props_Sign_Interior_Beverages, SM_Bldg_City_High-Rise_04_Top, SM_Props_Farm_Tool_Axe_02, SM_Props_Sign_Interior_Snacks, SM_Props_Interior_Generic_Office_Table_Conference, SM_Envr_Road_Sidewalk_Half, SM_Props_Interior_Generic_Office_Chair_03, SM_Bldg_City_Generic_03, SM_Envr_Road_Sidewalk_Floor_03, SM_Props_Interior_Shop_Light_CeilingLight_01, SK_Char_Labour_Female, SM_Props_Sign_Logo_Preset_AmazeFresh, SM_Props_Farm_GrainBag_Open, SM_Bldg_City_Industrial_02, ... (+20 more)
+3D models (60): SM_Props_Interior_Shop_Restaurant_SelfOrder_Kiosk_02, SM_Envr_Road_Sidewalk_Floor_01, SM_Bldg_City_Shop_01, SM_Bldg_City_High-Rise_Modern_Static_03_Lift_Collider, SM_Props_Billboard_02_Collider, SM_Envr_Nature_Cliff_01, SM_Props_Interior_House_Room_Lamp_01, SM_Props_City_Beach_Outhouse, SM_Envr_Road_Road_Center_01, SM_Props_Street_Garbage_Pile_02, SM_Props_Farm_Hay_Bale_Circle, SM_Envr_Nature_Plant_Bush_03, SM_Props_City_PlayGround_Equipment_SandPool, SM_Props_Interior_SuperMarket_Item_Food_Pack_02, SM_Envr_Nature_Farm_DirtRoad_02, SM_Props_City_Beach_Surfboard, SM_Vehicle_Land_Farm_FrontEndLoader, SM_Props_Farm_Entrance_02, SM_Envr_Nature_Terrain_Ground_Sand, SM_Envr_Road_Flyover_01, SM_Envr_Nature_Tree_Large_Dead_02_Collider, SM_Envr_Nature_Terrain_Ground_08, SM_Props_Industrial_Tank_04_Collider, SM_Bldg_Suburb_House_02_Collider, SM_Envr_Canal_Floor_06, SM_Props_Interior_SuperMarket_Fridge_Small_Preset_01, SM_Props_Farm_Wheelbarrow_Wood, SM_Bldg_Suburb_House_09_Collider, SM_Bldg_City_High-Rise_Modern_01_Roof_Collider, SM_Props_Interior_Generic_Office_File_Large_03, SM_Envr_Nature_Tree_Large_02_Collider, SM_Props_Farm_Fence_Square_T1_Rail, SM_Props_Sign_Logo_Background, SM_Bldg_City_Commercial_08_Mid, SM_Envr_Nature_Plant_Root_02, SM_Props_Street_Barrier_03, SM_Envr_Nature_Plant_Bush_05_Collider, SM_Props_Interior_House_Room_TV_Stand_02, SM_Bldg_City_Industrial_Warehouse_02, SM_Bldg_City_Commercial_08_Roof, SM_Props_Farm_Tool_Showel, SM_Props_City_Beach_Chair_04, SM_Envr_Nature_Plant_Lilypad, SM_Props_Interior_SuperMarket_Item_Food_Cake_Piece_04, SM_Props_City_PlayGround_Equipment_MerryGoRound_Chair_Collider, SM_Envr_Seawall_01, SM_Envr_Nature_Farm_DirtRoad_Intersection_01, SM_Envr_Nature_Tree_Pine_Large_03_Collider, SM_Props_Interior_House_Room_Shelf_Decorative_02, SM_Props_Interior_SuperMarket_Item_Market_18, SM_Props_Sign_Logo_Font_M, SM_Envr_Road_Sidewalk_04, SM_Props_Roof_Chimney_06, SM_Props_Farm_FuelTank, SM_Props_Sign_Logo_Font_P, SM_Envr_Nature_Plant_06, SM_Props_Interior_Shop_Electronic_Product_Box_01, SM_Bldg_City_High-Rise_01_Cornice_03, SM_Props_Sign_Logo_Preset_GrandPlaza, SM_Vehicle_Land_PickupTruck
+Keywords (60): simpligon, universe, props, city, interior, nature, collider, envr, interiors, environment, shop, farm, road, generic, bldg, convex, hull, buildings, market, sign, vehicle, house, signs, super, land, supermarket, item, train, industrial, plant, preset, tree, restaurant, suburb, food, char, high, rise, logo, sidewalk, large, attachment, airport, kitchen, ground, room, system, corner, desert, roof, terrain, beach, mid, character, floor, light, street, station, font, water
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/24bccccb55d52eb9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=491#491
+Asset Store search: https://assetstore.unity.com/search?q=Simpligon%20Universe%20-%20Low%20Poly%20Assets
+
+## #492 Slum Environment - Mega Pack (PC Mobile)
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 826.9 MB | Date: 2023-10-11 | Render pipelines: HDRP
+Summary: 84 prefabs, 84 3D models, 2 scenes, 139 textures, 12 materials. Pipeline: HDRP. Installs to: Assets/Slum Environment - Mega Pack
+Contains: 84 prefabs, 84 3D models, 2 scenes, 139 textures, 12 materials, 1 docs
+Installs to: Assets/Slum Environment - Mega Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Slum Environment - Mega Pack (PC Mobile)
+Package files: Slum Environment - Mega Pack (PC Mobile) v1.0.unitypackage (826.9 MB, 2023-10-11)
+Prefabs (52): Hut Cloth Type 2, Deformed Bike, Garbage Hut, Toilet Hut Type 1, Hanging Cloth Type 4, Broken Shade Algae, Roof Piece Type 4, Horizontal Ladder, Ladder Type 2, Cloth Line Preset, Toilet Hut, Modular Hut, Big Hut, BrokenShade, Bucket, Stacked Toilet Hut, Fast Bike, Broken Angular Concrete, Garbage Bags, Mod Hut Type 2, Mod Hut Basic, Stacked Boxes, Bungalow Hut Pink, Wires, Construction Building, Pole Light, Wooden Planks, Bungalow Hut Yellow, BraokenShadeRusted, Factory Hut, SlumWarehouse, Broken Pillar, SmallHut, Storage Fac, Wooden Stacks, Cart, BrokenShadeDeformed, BrokenShadeSquare, HutStack, Surrounding Walls, AC, Electric Pole, Garbage Land Fill, Destroyed Car, Bulldozer, Tyres, Covered Boxes, DoubleStoreyHut, Auto, Broken Concrete, Covered Box, Blue Hut
+3D models (55): Toilet Hut Type 1, BrokenShadeSquare, Electric Pole, Roof Piece Type 4, Ladder Type 3, DoubleStoreyHut, Mod Hut Type 2, Cloth Line Preset, Multi Hut Variant, BrokenShade, Hanging Cloth Type 4, Tyres, SmallHut, BrokenShadeDeformed, Broken Pillar, Fast Bike, Big Hut, Broken Concrete, Covered Boxes, BigHutCloth, Mod Hut Basic, Deformed Bike, Garbage Hut, Hut Cloth Type 7, Bucket, Broken Angular Concrete, Blue Hut, Wooden Stacks, Construction Building, Wooden Planks, Destroyed Car, Toilet Hut, Broken Shade Algae, Horizontal Ladder, SlumEnvironmentModel, Bungalow Hut Yellow, Bulldozer, BraokenShadeRusted, Cart, Bungalow Hut Pink, Stacked Toilet Hut, Wires, Covered Box, Garbage Bags, Pole Light, Factory Hut, Auto, Surrounding Walls, Modular Hut, Garbage Land Fill, Storage Fac, SlumWarehouse, AC, Stacked Boxes, HutStack
+Scenes (2): Slum Environment Day, Slum Environment Night
+Keywords (60): slum, environment, mega, hut, type, cloth, copy, hanging, roof, huts, mod, ladder, door, broken, garbage, piece, night, window, shade, doors, preview, toilet, wood, ind, cart, bungalow, box, pole, ground, building, stacked, light, deformed, bike, lightmap, comp, details, steel, construction, worn, air, conditioner, concrete, covered, boxes, wall, wooden, yellow, sky, root, elements, plate, auto, windows, big, rusted, blue, pink, crate, stair
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d5106d3ddf1dabf1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=492#492
+Asset Store search: https://assetstore.unity.com/search?q=Slum%20Environment%20-%20Mega%20Pack%20(PC%20Mobile)
+
+## #493 Small City 3
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 321.5 MB | Date: 2021-05-24 | Render pipelines: Not marked
+Summary: 60 prefabs, 74 3D models, 1 scenes, 2 animations, 129 textures, 53 materials. Pipeline: Not marked. Installs to: Assets/city3
+Contains: 60 prefabs, 74 3D models, 1 scenes, 2 animations, 129 textures, 53 materials
+Installs to: Assets/city3
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Small City 3
+Package files: Small City 3 v1.0.unitypackage (321.5 MB, 2021-05-24)
+Prefabs (33): SC3H7, fenceGate1, mailbox, poster, fencePole1, adver1, signinfosmall, tree_03_a (1), BAseTree, bench, fenceSide2, barrier_metal, roadcone, barrier_smallwooden, awning, SC3Tower, barrier_wooden, dumpsterrolloff, barrier_concrete, fenceGateHolder, lantern, grass_02, ivy03_lod1, trashcan, ec_sewer, ec_road (10), pillar, c4_bin, dumpster, fenceSideSmall, lightpole, ElectricBox, tree_02_a (1)
+3D models (40): ec_road_crossing, leave2, fencePole2, tree_02_a, fenceSideSmall, ElectricBox, fenceGate1, SC3H6, barrier_smallwooden, adver1, bench, ec_road_t, fenceSide, awning, ivy03_lod1, lightpole, fenceGateHolder, lantern, c4_bin, mailbox, SC3Tower, grass_01, roadcone, pillar, trashcan, barrier_concrete, dumpsterrolloff, BAseTree, ivy16_lod2, ec_road, dumpster, tree_03_a, lantern_wall, barrier_metal, ec_sewer, ec_road_curve, leavesALL, poster, signinfosmall, barrier_wooden
+Scenes (1): SmallCity3
+Keywords (60): city, props, vegetation, houses, fence, adver, grass, electric, box, leaves, awning, ivy, bark, gate, pole, barrier, side, leave, wood, tree, metal, spec, cobbles, textil, bin, sewer, road, mailbox, trashcan, dumpsterrolloff, branch, atention, roadcone, awningbody, windows, small, clima, roofs, concrete, alb, signs, holder, soil, dumpstersmall, reliefs, plank, barrierconcrete, walkway, barriermetal, lantern, metalbase, streetlight, barrierconstruction, brick, old, dirty, barrierwooden, nrm, roof, smallwooden
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/65fb8bb370e6e3de.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=493#493
+Asset Store search: https://assetstore.unity.com/search?q=Small%20City%203
+
+## #494 Small Medieval Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 312.9 MB | Date: 2024-09-18 | Render pipelines: Not marked
+Summary: 20 prefabs, 23 3D models, 1 scripts, 12 animations, 11 audio clips, 56 textures, 68 materials. Pipeline: Not marked. Installs to: Assets/Medieval Pack
+Contains: 20 prefabs, 23 3D models, 1 scripts, 12 animations, 11 audio clips, 56 textures, 68 materials, 1 docs
+Installs to: Assets/Medieval Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Small Medieval Pack
+Package files: Small Medieval Pack v1.0.zip (312.9 MB, 2024-09-18)
+Prefabs (20): Boat, Axe, Stump, StumpAndAxe, Barrel, WaterMill, Wheel, House1, SmokePath, Pirs, Cart, Hourse_house, Box, BigBag, BidgePart, Bench1, Bridge, Plant, Bucket, StreetLamp
+3D models (23): Street_Lamp, Stump_and_Axe, boat, BigBag, Bucket, House1_grp, barrel, Pirs, Fence_End, SmokePath, Fence_Part, Decks, plant1, Cart, Box, WaterMill, stairs, barrel_gpr, Bridge, Drinker, Bench1, Deck, hourse_house
+Audio clips (2): Bird8, WaterSound
+Keywords (60): medieval, house, cube, mill, bird, hourse, wood, floor, camera, plank, boat, barrel, stump, smoke, path, axe, planks, bridge, bucket, deck, fence, wall, dark, box, bare, door, street, stone, stairs, big, bag, nonemat, ship, water, cloth, bench, movie, wheel, hand, drinker, plant, roof, lamp, glass, small, walls, grass, very, track, pirs, skybox, cart, part, wheele, decks, metal, woodfloor, window, kolona, ceiling
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/05637cb8d9fc4b85.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=494#494
+Asset Store search: https://assetstore.unity.com/search?q=Small%20Medieval%20Pack
+
+## #495 Snow Winter Environment
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 549.7 MB | Date: 2016-08-18 | Render pipelines: Not marked
+Summary: 24 prefabs, 32 3D models, 1 scenes, 176 textures, 33 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/WinterEnviorment
+Contains: 24 prefabs, 32 3D models, 1 scenes, 176 textures, 33 materials, 1 shaders
+Installs to: Assets/WinterEnviorment
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Snow Winter Environment
+Package files: Snow Winter Enviorment Final.unitypackage (549.7 MB, 2016-08-18)
+Prefabs (9): Tree_10B, Tree_13, Bush_1, Tree_18B, Rock_small1, Tree_6B, Tree_7B, Environment, Tree_11B
+3D models (24): Staits1F, Rock1_LOD, Staits1C, Trunk3, Staits1E, Stairs1A, Rock1, Staits1B, Staits1F_LOD, Rock6C, Rock_small2, Staits1C_LOD, Trunk1_LOD, Staits1B_LOD, Staits1E_LOD, Staits1D, Rock6D_LOD, Trunk3_LOD, Stairs1A_LOD, Trunk2_LOD, Rock6B, Rock6A, Staits1D_LOD, Rock6D
+Scenes (1): Demo Valley
+Keywords (36): winter, nature, enviorment, trees, tree, origin, branch, rock, nmp, gloss, skybox, shadow, translucency, ground, trunk, grass, staits, trans, bark, stairs, small, bush, detail, spec, rotten, road, hill, clouds, valley, rocks, fog, terrain, light, environment, blend, lane
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/149d72477270f97f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=495#495
+Asset Store search: https://assetstore.unity.com/search?q=Snow%20Winter%20Environment
+
+## #496 Soccer Players & Stadium Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 76.9 MB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 50 prefabs, 121 3D models, 3 scenes, 10 scripts, 71 animations, 226 textures, 306 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/Soccer_Players_Stadiums
+Contains: 50 prefabs, 121 3D models, 3 scenes, 10 scripts, 71 animations, 226 textures, 306 materials, 5 shaders
+Installs to: Assets/Soccer_Players_Stadiums
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Soccer Players & Stadium Pack
+Package files: Soccer_Players_&_Stadiums_Pack_vSoccer_Players_&_Stadiums_Pack.unitypackage (76.9 MB, 2023-06-26)
+Prefabs (11): model_B_010, model_R_000_GK, model_R_016, st_ball_030, st_040_stadium_all, st_goal_01_a, st_goal_00_b, st_goal_01_b, model_B_000_GK, st_041_stadium_all, st_goal_00_a
+3D models (60): st_041_add, 3D_infront, 3D_45_out, model_001, 3D_trick_01_elastico, st_041_stadium, 3D_GK_sidecatch_mid, 3D_GK_punch_mid, 3D_GK_sidecatch_up, 3D_falling, st_041_people, hair_014, 3D_GK_down_catch, st_041_security, 3D_180_turn, 3D_GK_punch_side_down, 3D_GK_punch_down, 3D_inside, st_040_add, st_040_stadium, 3D_jump_head, st_040_people, 3D_GK_kick, 3D_sidehead, 3D_45_in, 3D_135_out, 3D_tackle_s, 3D_turnshot_r, 3D_GK_under_throw, 3D_dribble_run_lp, 3D_wall, 3D_dribble_dash_lp, 3D_GK_wakeup_noball, st_ball_000, 3D_back_head_start, st_goal_00_b, 3D_guard, 3D_trap_bust, st_goal_01_a, 3D_GK_wakeup, 3D_diving_header, 3D_guts, 3D_jump_insidehead, 3D_GK_bear, 3D_fk_kamae, 3D_trick_02_scissors, st_goal_00_a, 3D_GK_punch_side_up, 3D_walk, 3D_short_pass, 3D_outside, 3D_throw_in, 3D_run, 3D_kamae, 3D_stand, 3D_90_in, PlayerBaseModel_h, st_041_light, 3D_GK_kamae, st_040_line
+Scenes (3): Soccer_Stadium_Daytime, Soccer_Stadium_Night, Soccer_Animation_Scene
+Keywords (60): soccer, players, stadiums, bundle, player, hair, stadium, num, controller, skin, team, right, left, goal, skins, hairs, ball, people, numbers, banner, glove, sock, shoe, sky, alpha, avater, masking, line, post, net, uniform, lightmap, add, security, stand, punch, sign, flag, box, back, field, gloves, socks, down, wakeup, out, trick, sidecatch, mid, labels, side, shoes, jump, head, throw, run, trap, kamae, light, front
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/38e7c378cc8a41ab.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=496#496
+Asset Store search: https://assetstore.unity.com/search?q=Soccer%20Players%20&%20Stadium%20Pack
+
+## #497 The processing plant
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 1.1 GB | Date: 2021-05-05 | Render pipelines: Not marked
+Summary: 83 prefabs, 84 3D models, 2 scenes, 394 textures, 108 materials. Pipeline: Not marked. Installs to: Assets/The processing plant
+Contains: 83 prefabs, 84 3D models, 2 scenes, 394 textures, 108 materials
+Installs to: Assets/The processing plant
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/The processing plant
+Package files: The processing plant v1.0.unitypackage (1098.8 MB, 2021-05-05)
+Prefabs (80): tower2_prefab, building16_2_prefab, building43_prefab, building6_prefab, tower1_prefab, building39_prefab, building14_prefab, building27_prefab, building18_prefab, building52_3_prefab, building29_1_prefab, building52_prefab, road_T_prefab, building48_prefab, building4_prefab, building45_prefab, building12_prefab, road_plan_prefab, crane_prefab, building31_1_prefab, silos2_prefab, building40_prefab, road_turn_prefab, metal4_prefab, building30_prefab, building50_prefab, road_1_prefab, road_3_prefab, metal5_prefab, building41_prefab, building52_2_prefab, road_6_prefab, building16_prefab, metall_prefab, building23_prefab, building25_prefab, building28_prefab, building15_prefab, building33_prefab, building29_prefab, building48_2_prefab, building22_prefab, building24_prefab, building32_prefab, building13_prefab, metal3_prefab, building20_prefab, building53_prefab, building26_prefab, building38_prefab, building47_prefab, building11_prefab, building9_prefab, building31_prefab, building3_prefab, building37_prefab, building10_prefab, building35_prefab, metal2_prefab, building11_2_prefab, ... (+20 more)
+3D models (24): building14, mez_podgotovka, metal4, tower1, 40_2, silos2, building36_2, building52_3, roadTurn, building11_2, metall1, building29_1, road_1, building48_2, building16_2, crane, building28_1, building31_1, building51_2, road_T, test1, road_plan, building15_2, silo_1
+Scenes (1): Demo
+Keywords (38): processing, plant, building, lightmap, comp, lightmaps, light, dir, road, metal, silo, crane, construction, terrain, reflection, probe, silos, boiler, room, metall, tower, brown, mud, window, mez, storage, dry, nor, plan, turn, leaves, diff, lighting, koteln, podgotovka, culling, wiese, tiled
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/507a5081e8d0bc97.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=497#497
+Asset Store search: https://assetstore.unity.com/search?q=The%20processing%20plant
+
+## #498 Theme Park Animated
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 1.2 GB | Date: 2022-05-24 | Render pipelines: Not marked
+Summary: 37 prefabs, 46 3D models, 17 scenes, 187 scripts, 13 animations, 29 audio clips, 443 textures, 204 materials, 74 shaders. Pipeline: Not marked. Installs to: Assets/Plugins
+Contains: 37 prefabs, 46 3D models, 17 scenes, 187 scripts, 13 animations, 29 audio clips, 443 textures, 204 materials, 74 shaders
+Installs to: Assets/Plugins, Assets/Nature Pack 2, Assets/HorroCastle
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Theme Park Animated
+Package files: Theme Park - Animated v1.0.unitypackage (1192.9 MB, 2022-05-24)
+Prefabs (22): CardboardMain, BackToMainMenu, Tree2, Sounds 1, RootObject, ExitButton, CardboardAdapter, CardboardManager, Wipeout, CardboardHead, _LevelSelection, CardboardReticle, Wheel 1, EventSystem, Claw, MainMenuCanvas, GameObject, CardboardAudioRoom, RC Sounds, CardboardAudioSource, Space, Cursor
+3D models (40): Galaxy, EnvironmentB, Zombie02B, EnterPrise03, TeaCupAnimated02, Zombie08Animated, StaticObjects02, TroikaAnimated02, TrainAnim, CarLowPoly06, ElectricChair, TrebuchetAnimated02, CliffHangerAnimated02, Space, Castle03, Zealous, Zombie03Posed, Claw, swingsAnim, Environment02, Trigger, Button, Park, Doors03, Zombie, CastleAssets, OctopusLowpolyFullAnimated4, Wipeout, TrumbleBugAnimated2, Zombie07Animated, WindseekerِAnimated02, CircularRideAnim, Swings, Windseeker, Train02, TeacupAnim, Park04Static, Car02, AirPlaneAnimated02, DrivingWheel
+Scenes (17): Teacup, Airplane, HorroCastle, BumperCars, Wipeout, Windseeker, CliffHanger, Trebuchet, SplashScreen, TrumbleBug, TheClaw, Wheel, RollerCoaster, Octopus, MainMenu, Troika, Enterprise
+Audio clips (15): nmh_scream1, Train 1, s5, Wind, lidcreak, 347391__wilhelmsqueek__stone-on-stone-st, ElectricShock, CreakyWood, woscream4, MetalCreaks, olo-zombie-1, creaky_door_3, 366096__benjaminharveydesign__dragon-death, 111044__cyberkineticfilms__zombie-group-2-small, walkandgrunt
+Keywords (60): google, nature, cardboard, sdk, dialogs, castle, horro, hud, teacup, only, sources, car, park, zombie, trees, plane, air, tree, bumper, octopus, water, wheel, button, zombies, rotate, instructions, animated, trebuchet, branch, wipeout, bug, trumble, static, roller, input, android, platform, level, wall, claw, coaster, light, bloom, map, windseeker, blur, cross, transparency, hanger, troika, environment, floor, flares, characters, skybox, enterprise, cliff, field, depth, arrow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1f266bd022e30050.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=498#498
+Asset Store search: https://assetstore.unity.com/search?q=Theme%20Park%20Animated
+
+## #499 Tiki Island
+Hard drive: Office Assets Hard Disk
+Category: Environment > Outdoor Worlds | Folder group: Themed
+Version: - | Size: 799.6 MB | Date: 2023-06-02 | Render pipelines: Not marked
+Summary: 43 prefabs, 37 3D models, 4 scenes, 74 scripts, 4 animations, 2 audio clips, 354 textures, 48 materials, 76 shaders. Pipeline: Not marked. Installs to: Assets/Tiki-Village
+Contains: 43 prefabs, 37 3D models, 4 scenes, 74 scripts, 4 animations, 2 audio clips, 354 textures, 48 materials, 76 shaders
+Installs to: Assets/Tiki-Village, Assets/Standard Assets, Assets/tropical rocks
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Outdoor Worlds/Tiki Island
+Package files: tiki_island.unitypackage (799.6 MB, 2023-06-02)
+Prefabs (23): leaves_prefab, Tree 12, tree1_prefab, Palm_Tree2_prefab 1, small_palm_prefab, flower_prefab, bush_prefab, bush2_prefab, Fern_prefab, First Person Controller, Rock_004, rock_002 1, Nighttime Water, Bush3_prefab, Water4Example (Advanced), Water4Example (Simple), Palm_Tree1_prefab, Daylight Simple Water, tree2_prefab, Nighttime Simple Water, Banana_Tree1_prefab, Daylight Water, Palm_Tree3_prefab
+3D models (26): dock5, round_hut, rock_008_LOD, rock_008, rock_001_LOD, ocean_plane, rock_003_LOD, rock_003big, Water Plane, statue, shelf, rock_011_LOD, rock_002_LOD, boat, hut1, platform, firepit, fishnet, weavefenceLOD, tower, weavefence, bank, chair, shack, box, dock_hut
+Scenes (4): Assets_Scene_Standard, Tropical_Terrain_Pro, Tropical_Terrain_Standard, Assets_Scene_Pro
+Audio clips (2): CoastAmbience_60sec_wind, JungleAmbience_60sec
+Keywords (60): tiki, village, palms, tree, only, sources, water, tropical, terrain, rocks, rock, leaf, translucency, gloss, shadow, basic, flares, lightmap, bloom, blur, depth, beach, ground, palm, field, sunset, reed, simple, wood, dock, grass, palmwood, correction, noise, antialiasing, far, near, banana, flower, character, skybox, lens, maps, contrast, controllers, motion, branch, sand, camera, weavefence, fern, plane, white, fishnet, diff, statue, grain, stretch, bark, planks
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9b4b8d529dacaf3d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=499#499
+Asset Store search: https://assetstore.unity.com/search?q=Tiki%20Island
+
+NEXT PAGE (21 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-21.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

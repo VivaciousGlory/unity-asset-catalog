@@ -1,0 +1,431 @@
+# Unity Asset Catalog: full details, page 22 of 43
+Assets #525 to #549 (1070 assets in total).
+
+## #525 Interior - Low Poly Asset Pack by ithappy
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 1.0 | Size: 35.4 MB | Date: 2023-07-19 | Render pipelines: Not marked
+Summary: 1580 prefabs, 1580 3D models, 2 scenes, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/Interior_1
+Contains: 1580 prefabs, 1580 3D models, 2 scenes, 1 textures, 1 materials, 2 docs
+Installs to: Assets/Interior_1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Interior - Low Poly Asset Pack by ithappy
+Package files: Interior - Low Poly Asset Pack by ithappy v1.0 .unitypackage (35.4 MB, 2023-07-19)
+Prefabs (39): shop_095, wall_015, office_table_003, Walls_066, tv_wall_008, carpet_009, musical_instrument_010, kitchen_chair_032, prop_082, lounge_chair_002, picture_033, bed_005, entertainment_016, kitchen_item_006, bathroom_item_026, Partitions_060, Curtains_015, coffee_table_001, sofa_022, window_031, kitchen_table_020, Stairs_018, armchair_008, warehouse_009, shelf_070, electronics_020, toy_006, Frame, training_item_019, closet_033, floor_015, office_chair_001, ottoman_012, door_025, clothes_032, lamp_003, flower_016, for_kids_001, low_poly_interior.447
+3D models (39): flower_001, closet_006, shop_099, office_table_006, Walls_091, kitchen_item_012, Curtains_021, prop_060, Stairs_092, lamp_003, entertainment_015, tv_wall_014, musical_instrument_010, shelf_025, Partitions_003, kitchen_table_008, toy_013, bathroom_item_031, picture_010, window_026, door_002, kitchen_chair_017, bed_005, training_item_009, sofa_002, floor_013, clothes_036, wall_003, warehouse_010, carpet_014, lounge_chair_009, office_chair_011, ottoman_002, armchair_016, coffee_table_014, electronics_016, frame, for_kids_005, low_poly_interior.447
+Scenes (2): Demonstration, Overview
+Keywords (44): interior, walls, item, kitchen, partitions, stairs, prop, shop, table, chair, shelf, picture, office, wall, clothes, bathroom, warehouse, electronics, flower, closet, window, toy, lamp, entertainment, sofa, curtains, training, door, coffee, carpet, lounge, armchair, musical, instrument, floor, bed, ottoman, kids, frame, www, unityassetcollection, com, demonstration, overview
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/52a61d6b57531705.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=525#525
+Asset Store search: https://assetstore.unity.com/search?q=Interior%20-%20Low%20Poly%20Asset%20Pack%20by%20ithappy
+
+## #526 Japanese Apartment
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 1.0 | Size: 590.2 MB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 163 prefabs, 96 3D models, 1 scenes, 325 textures, 158 materials. Pipeline: Not marked. Installs to: Assets/JP_Apartment
+Contains: 163 prefabs, 96 3D models, 1 scenes, 325 textures, 158 materials, 1 docs
+Installs to: Assets/JP_Apartment
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Japanese Apartment
+Package files: Japanese Apatment v1.0.unitypackage (590.2 MB, 2023-06-26)
+Prefabs (80): cabinet01_2, book01_1_2, lamp03, pillow01_2_3, shelf02, kitchen-cabinet03, outlet01, blanket01_3, table01_1, chair01_4, door01, curtain01_2, pot02, table02_3, sideboard01_2, painting02_1, door04_shelf_2, plant01_2, washing-machine01_pan, remote-control02, microwave01, bathtub01_shelf, sink02, lamp03_on, lamp02_on, cup01_2, pillow03_1, plant02_2, book01_2_1, plant02, donuts01_2, microwave01_on, pillow01_1_2, shampoo01_1, bottle01_2_2, cabinet02_1, coffee-pot01_2, range-hood01_on, lamp01_on_night, box02_1, window02, stove01_on, clock01_2, mirror02, remote-control01_A_on, faucet01, basket01_1, range-hood01, lamp01_on, bottle01_1_1, lamp04_on, door03_1, painting01_1, drain01, switch01, door04_1, hdd-recoder01, chair02_1, stove01, plate01, ... (+20 more)
+3D models (60): chair02, cabinet01, door04, remote-control01_B, painting02_1, table03, fridge01, basket01, washing-machine01_pan, hdd-recoder01, cup01, pillow01_2, remote-control03, clock01, book01_3, stove01, pillow03, outlet01, door02_closer, vent01, sink01, plant02, range-hood01, kitchen-cabinet01, apartment01, bottle01_1, lamp06, window01, toilet-paper-holder01, microwave01, ac01, mirror03, blanket01, door04_shelf, box03, donuts01_2, bathtub01, towel01, rug01, curtain01_box, bathtub01_water, bed01, painting01_1, shelf01, plate01, drain01, sideboard01, shoe-cabinet02, pot01, faucet01, shower01, door04_bar, curtain01, tv01, washing-machine01, bathtub01_shelf, shampoo01, remote-control01_A, toilet01, apartment01_shadow
+Scenes (1): Apartment
+Keywords (60): apartment, mtl, nrm, lamp, cabinet, door, pillow, remote, control, chair, table, ilm, pot, box, kitchen, mirror, shelf, cup, rug, washing, machine, floor, painting, window, book, wall, plant, curtain, coffee, toilet, sink, blanket, fridge, sideboard, shoe, bathtub, bottle, donuts, reflection, probe, shampoo, stove, basket, clock, microwave, range, hood, closer, bed, drain, shower, hdd, recoder, paper, holder, pan, outlet, glass, faucet, vent
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d26e6a116c540a28.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=526#526
+Asset Store search: https://assetstore.unity.com/search?q=Japanese%20Apartment
+
+## #527 Japanese Castle - Modular Set v2.1
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 2.1 | Size: 249.1 MB | Date: 2021-05-11 | Render pipelines: Not marked
+Summary: 29 prefabs, 22 3D models, 1 scenes, 72 scripts, 4 animations, 236 textures, 75 materials, 74 shaders. Pipeline: Not marked. Installs to: Assets/Himeji Castle
+Contains: 29 prefabs, 22 3D models, 1 scenes, 72 scripts, 4 animations, 236 textures, 75 materials, 74 shaders, 3 docs
+Installs to: Assets/Himeji Castle
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Japanese Castle - Modular Set v2.1
+Package files: Japanese Castle - Modular Set v2.1.unitypackage (249.1 MB, 2021-05-11)
+Prefabs (28): explosion, Sparks, Light Snow, Fluffy Smoke, Smoke Trail, Fire1, Dust Storm, Fluffy Smoke Large, Soap Bubbles, Water Fountain, small flames, Blob Shadow Projector, First Person Controller, Blob Light Projector, Flame, Tree_orange, WaterFall, Tree, Water Surface Splash, Water4Example (Advanced), Water4Example (Simple), Sparkle Rising, BigTree, large flames, Small explosion, Grid Projector, Detailed Smoke, Fireworks
+3D models (16): wall_corner_high_006, Main_castle_base001, flag_01, wall_corner_004, Outpost_typeB, Main_castle_flags001, ocean_plane, Outpost_typeA, castle_prebuilt, wall_middle_high_002, wall_end_high_002, Main_castle_buildings001, wall_end_01, wall_middle_01, Main_castle_buildings_roofs001, building_connection_01
+Scenes (1): Japanese_Castle
+Keywords (60): castle, himeji, sources, only, japanese, modular, water, skyboxes, tree, sunny, creator, terrain, overcast, flares, roof, wall, character, light, pieces, spec, smoke, projectors, front, controllers, blur, lightmap, bloom, depth, moon, shine, starry, night, dawn, dusk, palm, field, eerie, trees, grass, big, flame, glass, skybox, antialiasing, correction, bark, noise, right, back, camera, left, contrast, down, refraction, corner, fascia, far, window, near, fire
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4dc6f4bc3db0ea9d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=527#527
+Asset Store search: https://assetstore.unity.com/search?q=Japanese%20Castle%20-%20Modular%20Set
+
+## #528 Japanese Onsen
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 1.2 | Size: 233.4 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: No Unity assets listed. Pipeline: Not marked
+Contains: 2 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Japanese Onsen
+Package files: Japanese Onsen v1.2.zip (233.4 MB, 2024-09-26)
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/458ffabc3bfb00fa.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=528#528
+Asset Store search: https://assetstore.unity.com/search?q=Japanese%20Onsen
+
+## #529 Kitchen Collection 2
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 159.8 MB | Date: 2020-11-10 | Render pipelines: Not marked
+Summary: 73 prefabs, 73 3D models, 2 scenes, 1 scripts, 89 textures, 79 materials. Pipeline: Not marked. Installs to: Assets/Kitchen Collection 2
+Contains: 73 prefabs, 73 3D models, 2 scenes, 1 scripts, 89 textures, 79 materials, 1 docs
+Installs to: Assets/Kitchen Collection 2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Kitchen Collection 2
+Package files: Kitchen Collection 2.unitypackage (159.8 MB, 2020-11-10)
+Prefabs (57): Wall 2, Floor, Bin, Knife, Fridge, Roses, Glass 1, Books, Sideboard, Dishwasher, Picture 3, Exhaust hood, Table, Stool, Kitchen Furniture 1, Vase 2, Utensil 1, Led lamp, Lemon, Carpet, Apple, Switch, Sink, Ceiling lamp, Feeder, Hotplate, Napkin, Curtain, Column, Window, Fork, Cloth, Cup 1, Utensils, Chopping board, Microwave, Plant 2, Dish rack, Cat, Pictures, Lamp 1, Tomato, Dishes, Chair, Jar, Clock, Tiles, Spoon, Apricot, Oven, Ceiling, Recipes, Door, Milk, Fruit platter, Bottle, Tap
+3D models (57): Napkin, Plant 2, Tiles, Dishes, Door, Glass 2, Oven, Cup 1, Column, Knife, Feeder, Wall 4, Apple, Sink, Milk, Lamp 1, Carpet, Books, Utensil 2, Clock, Recipes, Stool, Switch, Picture 1, Cloth, Apricot, Fruit platter, Utensils, Dishwasher, Window, Vase 2, Kitchen Furniture 1, Chair, Tomato, Led lamp, Dish rack, Chopping board, Spoon, Ceiling lamp, Sideboard, Ceiling, Exhaust hood, Bin, Fridge, Roses, Floor, Microwave, Jar, Table, Bottle, Lemon 2, Cat, Fork, Tap, Hotplate, Pictures, Curtain
+Scenes (1): Demo
+Keywords (60): kitchen, wood, vase, wall, lemon, glass, lamp, leaf, fabric, tiles, picture, plant, door, furniture, ceiling, pictures, milk, floor, feeder, microwave, exhaust, hood, cat, apricot, cup, napkin, switch, bin, knife, dishes, tomato, books, fridge, oven, dishwasher, carpet, terrain, apple, recipes, utensil, plastic, hotplate, clock, cloth, window, roses, metal, sink, dish, land, led, light, utensils, fork, spoon, tap, straw, sideboard, column, white
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/21fe507dd6213052.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=529#529
+Asset Store search: https://assetstore.unity.com/search?q=Kitchen%20Collection%202
+
+## #530 LitteGirlsRoom-1.0
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 54.8 MB | Date: 2016-01-28 | Render pipelines: Not marked
+Summary: 63 prefabs, 15 3D models, 2 scenes, 94 scripts, 1 animations, 6 audio clips, 51 textures, 69 materials, 75 shaders. Pipeline: Not marked. Installs to: Assets/Standard Assets
+Contains: 63 prefabs, 15 3D models, 2 scenes, 94 scripts, 1 animations, 6 audio clips, 51 textures, 69 materials, 75 shaders, 5 docs
+Installs to: Assets/Standard Assets, Assets/Little Girl Room, Assets/Editor
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/LitteGirlsRoom-1.0
+Package files: LittleGirlRoom.unitypackage (54.8 MB, 2016-01-28)
+Prefabs (52): Wall 3, Lamp 1, Structure, Chair, RollerBall, Plant 2, Floor, Blanket, Backpack, MobileTiltControlRig, switch, ThirdPersonController, Trunk, MobileAircraftControls, Pencils, Pillow 2 (1), Shoes, Books, Elephant, GridProjector, Bed, ceiling, DualTouchControls, Teddy 3, Pillow 1, Bedside table, balcony floor, Giraffe, AIThirdPersonController, BlobShadowProjector, BlobLightProjector, Terrain, Box, RigidBodyFPSController, Pillow 1 (1), Table 1, FPSController, Wardrobe, House, Hanger, Picture 2, balcony door, Doll 2, MobileSingleStickControl, Railing, FramerateCounter, Shelving, Clothes, paper1, CarTiltControls, Door, Heart
+3D models (15): HumanoidRunTurnSharp, LowPolySphere, Ethan, HumanoidJumpAndFall, HumanoidIdleJumpUp, HumanoidIdle, HumanoidMidAir, RollerBall, HumanoidRun, HumanoidWalkTurn, HumanoidRunTurn, HumanoidStandTurn, HumanoidWalkTurnSharp, HumanoidWalk, HumanoidCrouch
+Scenes (2): TessellationSample, LittleGirlRoomDemo
+Audio clips (3): Footstep04, Land, Jump
+Keywords (60): girl, little, room, characters, person, character, input, platform, cross, third, flares, light, toon, ball, roller, bloom, first, blur, projectors, fabric, depth, tessellation, field, shading, button, glass, wall, humanoid, correction, noise, antialiasing, pillow, contrast, refraction, lamp, motion, physics, door, mobile, projector, teddy, sunny, cookies, paper, camera, wood, grain, control, picture, box, stretch, flare, lit, turn, plant, table, guidelines, tilt, floor, ethan
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c6b867b05cf5c693.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=530#530
+Asset Store search: https://assetstore.unity.com/search?q=LitteGirlsRoom-
+
+## #531 Low Poly House 1
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 1.0 | Size: 27.0 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 190 prefabs, 3 3D models, 1 scenes, 36 textures, 20 materials. Pipeline: Not marked. Installs to: Assets/Low Poly House
+Contains: 190 prefabs, 3 3D models, 1 scenes, 36 textures, 20 materials
+Installs to: Assets/Low Poly House
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Low Poly House 1
+Package files: Low Poly House 1 v1.0.unitypackage (27.0 MB, 2023-11-16)
+Prefabs (80): Television, Kitchen Furniture 5, Towel 1, Gas Stove, Shelf 1, Toothbrush.001, Trash Can 2, Stair pool, Cushion 3, Birch_02, Sofa, Guarden Fence, Knife Holder, Spraypaint.002, Box 2, Wrench, Lamp 4, Plant 2 , Plant 3, Toilet Paper, Bed, Apple, Niche, Bottle Of Wine 1, Coat Hanger, Glass 1, Storage 2, Salt Holder, Spraypaint, Guarden Door, Mower, Paper Towel Holder, Mouse, Book.002, Office Chair, Printer, Controller, Cardboard 1, Shower, Shear, Postman, Vase 1, House Structure, Soap, Bat, Computer, Salt, Knife 1, Fence Pillar, Garden Table, Suction Cup, Mug, Lamp 3 , Shampoo 2 , Orange, Perfume 4, Drainer, Barbecue, Carpet 3, Mailbox, ... (+20 more)
+3D models (3): House Furnitures, House Structure, rock_06
+Scenes (1): Demo House
+Keywords (60): house, furnitures, vegetations, birchs, birch, bushes, bush, furniture, plant, holder, gloss, cardboard, tiles, kitchen, towel, shelf, glass, translucency, shadow, cushion, spraypaint, rock, lamp, book, computer, perfume, toothbrush, can, knife, box, paper, storage, chair, vase, table, shampoo, carpet, pan, leaves, trash, grass, pool, barck, guarden, fence, toilet, bottle, wine, salt, office, panel, structure, soap, bat, screen, garden, mirror, bowl, coffee, workshop
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d14536b8bd94d950.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=531#531
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20House%201
+
+## #532 Modern Apartment
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 1.1 GB | Date: 2019-01-12 | Render pipelines: Not marked
+Summary: 72 prefabs, 72 3D models, 1 scenes, 324 textures, 123 materials. Pipeline: Not marked. Installs to: Assets/Apartment
+Contains: 72 prefabs, 72 3D models, 1 scenes, 324 textures, 123 materials
+Installs to: Assets/Apartment
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Modern Apartment
+Package files: Modern Apartment.unitypackage (1151.1 MB, 2019-01-12)
+Prefabs (66): WineGlassFull, WineBottleCap, TableCloth, KitchenCabinet (1), Barstool, WashingMachine, DoorLock, HangLamp, WineRack, Hook, WallDoor, DoorComplete, VaseFilled, SpotLight, Tv, TvTable, Fridge, WineBottle, Apple02, BathingOil, Wall, Sink, DoorFrame, Wine, Lamp03, Vase, DoorOccupied, GlassDoor, Mirror, WineBottleComplete, TowelRail, Couch, WaterStop, Toothpaste, Painting 2, Toothbrush, WineRackFull, Orange, FoldedTowel (1), FruitBowl, CoffeeTable, Towel (2), KitchenCounter, OrangeHalf, FrontDoorFrame, Bathtub, Door, StorageRack, Glass, Clock, PlasticContainer, DoorHandle, BathroomCabinet, BathroomFaucet, Chair, Floor, WineGlass (7), Stick, KitchenBar, Box 1, ... (+6 more)
+3D models (60): NightStand, BathroomCabinet, DoorHandle, CuttingBoard, Hook, BathingOil, Toothpaste, Shower, LaundryBasket, Handsoap, FrontDoor, FoldedTowel, Clock, WaterTap, DoorFrame, TableCloth, Wardrobe, Orange, RemoteControl, Apple, Toothbrush, ToiletPaper, Sink, CoffeeMachine, Lamp03, Door, Kitchen, WallDoor02, SpotLight, Couch, Wok, Wall, Toilet, Fridge, KitchenCounter, FruitBowl, BathroomFaucet, WineRack, WashingMachine, Towel, KitchenBar, KitchenCabinet, TvTable, CoffeeTable, StorageRack, FrontDoorFrame, ClockRadio, Vase, Box, Tv, DiningTable, TowelRail, Barstool, Chair, PlasticContainer, ShoeCloset, Stairs, Pillows, Glass, Wine
+Scenes (1): Apartment
+Keywords (60): apartment, transparency, smoothness, door, kitchen, wall, table, rack, lamp, frame, wine, toilet, towel, glass, bathroom, cabinet, machine, front, vase, paper, terrain, shower, floor, plastic, light, container, bed, coffee, bar, walls, wardrobe, clock, spot, counter, tile, apple, orange, cloth, oil, handle, chair, folded, couch, fridge, sink, remote, faucet, fruit, bowl, stairs, cutting, board, laundry, basket, window, holder, wok, painting, shoe, closet
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dccff1624f7cbf2c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=532#532
+Asset Store search: https://assetstore.unity.com/search?q=Modern%20Apartment
+
+## #533 Modern Home 3
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 1020.7 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 157 prefabs, 167 3D models, 1 scenes, 45 scripts, 1 animations, 6 audio clips, 236 textures, 189 materials. Pipeline: Not marked. Installs to: Assets/Modern Homes
+Contains: 157 prefabs, 167 3D models, 1 scenes, 45 scripts, 1 animations, 6 audio clips, 236 textures, 189 materials, 6 docs
+Installs to: Assets/Modern Homes
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Modern Home 3
+Package files: Modern Home 3.unitypackage (1020.7 MB, 2020-10-28)
+Prefabs (80): Kitchen_Platform_1, MasterBed_Backwall, DeckSet_Chair1, GuestBedroom_BackwallPainting, BedSet_10, StudyTable, BrownDrapes2, SquareCommode, TvUnitSet10, TerraceDeck_Umbrella, RollerBall, SofaChairSet9_Sofa, DiningSet3_Chair, LivingRoom_SideCurtains2, WineBottles, SofaChairSet9_Chair1, MasterBedroom_GlassTable, BlueDrapes1, TvUnitSet_Table2, Shelf, Bedroom4_BathroomCurtain, SofaChairSet7_LegRest, PointLight_1, MasterBedroom_BathroomWalls, MobileTiltControlRig, Office_Pad2, DishRack_1, SofaChairSet9_Carpet, Fruit_Plate, ThirdPersonController, Painting_13, LoungeRoom_Curtains_4, Lamp_26, Bedroom3_WashBasin, Fan_2, SofaChairSet7_Sofa, MobileAircraftControls, Tissue 1, KitchenStool, Bedroom3_Wardrobe, GuestBedroom_Washbasin, Bar_Shelf, Bar_Table_Glass, DualTouchControls, OfficeBookShelf, Bedroom3_Backwall, Bedroom4_Wardrobe, DiningSet3_Table, LivingRoom_CurtainWood_2, Terrace_TallBush 2, KitchenFruitPlate, DeckSet_Table2, Napkin, GuestBedroom_BathroomCurtains, SofaChairSet8_Sofa, SofaChairSet8_Chair2, Terrace_LongGreenBush_2, LivingRoom_CenterCurtains1, Bedroom3_BathroomCurtains, Bedroom4_BathroomFloorWalls, ... (+20 more)
+3D models (60): Office_Blind, PointLight_2, SofaChairSet11, Lamp_26, AC, Fan, Painting_13, Kitchen_GasStove, WineBottles, Bedroom4_BathroomCurtain, Bar_Shelf, Deck_HangingPlant, HumanoidRunTurnSharp, Bluray, R_Speaker, LoungeRoom_Curtains_4, LivingRoomPlant, Ethan, Terrace_SmallGreenBush, Kitchen_Toaster, Flush_Button, MasterBedroom_WashBasin, Terrace_TallBush, Tap, Magazines1, Fruit_Plate, GuestRoom_TVUnit, KitchenFruitPlate, DrawingRoom_DecorWall, HumanoidJumpAndFall, KitchenStool, Bathroom_GlassShelf, MasterBedroom_GlassTable, TvUnitSet14, Bedroom4_BathroomMirror, KitchenSet_1, Kitchen_SinkMetal, Office_Pad2, DishRack_2, Granite, LivingRoom_SideCurtains3, Napkin, LivingRoom_CenterCurtains1, W450_LOD0, GuestBedroomCurtains, BedSet_9, KitchenChoppingBoard, HumanoidIdleJumpUp, Bedroom4_FalseCeiling, Bathroom_FloorWalls2, MasterBed_Backwall, LivingRoom_BackWall, Dustbin, OfficeBookShelf, MasterBedroom_BathroomWalls, Bathroom_Mirror, GuestBedroom_Wardrobe, MasterBedroomBlind, OfficeChair, Remote
+Scenes (1): Modern Home 3
+Audio clips (3): Footstep04, Land, Jump
+Keywords (60): modern, homes, home, bedroom, room, comp, living, kitchen, master, characters, guest, person, lounge, character, platform, chair, input, curtains, terrace, bathroom, cross, drawing, bed, office, deck, wood, bump, walls, third, sofa, table, reflection, ball, floor, plants, pillow, lamp, roller, wall, light, first, unit, exterior, button, units, bush, white, wardrobe, side, tables, cushion, carpet, blue, shelf, lambert, stuff, furniture, props, basin, sofas
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8ea05e1f4c5ec065.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=533#533
+Asset Store search: https://assetstore.unity.com/search?q=Modern%20Home%203
+
+## #534 Modern Interior Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 35.9 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 36 prefabs, 51 3D models, 1 scenes, 46 textures, 46 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Modern Interior Pack
+Contains: 36 prefabs, 51 3D models, 1 scenes, 46 textures, 46 materials, 1 shaders
+Installs to: Assets/Modern Interior Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Modern Interior Pack
+Package files: Modern Interior Pack.unitypackage (35.9 MB, 2023-06-23)
+Prefabs (26): table001, pillow001, blinders_open, chair001, cabinet001, couch002, airco, flower001, light_floor_002, fruitbowl001, blinders, dimmer, couch001_corner, door001, planter002, carpet001, vase003, light_wall_001, book001, glass001, light_ceiling_001_chrome, light_ceiling_003, table_bar, door_border, pillar, light_ceiling_001_porcelain
+3D models (38): light_ceiling_003, couch002, pillar, blinders_open, painting001a, vase003, television001, cabinet001, carpet002, book001, blinders, socket_power, glass002, table001, rocks, halogen_lamp, plant001a, couch001_corner, light_wall_001, planter002, chair001, light_floor_001, flower001, dimmer, room, cup, table_bar, room_borders, door001, plant001b, tv_table001b, tv_table001a, airco, staircase001, door_border, fruitbowl001, pillow001, painting001b
+Scenes (1): room_example
+Keywords (60): modern, interior, couches, lights, tables, table, couch, light, nature, cabinets, norm, cabinet, vase, doors, room, door, floor, wall, ceramic, glass, carpet, book, black, blinders, planter, ceiling, pillow, painting, chairs, fruitbowl, airco, plant, plaster, halogen, lamp, metal, border, bar, white, cushion, chair, chrome, flower, rim, concrete, wood, pillar, open, lightmap, far, red, ligh, sockets, dimmer, corner, brushed, stairs, porcelain, television, cubemap
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/14ed06dfaa0d8498.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=534#534
+Asset Store search: https://assetstore.unity.com/search?q=Modern%20Interior%20Pack
+
+## #535 Modern Neighborhood House Blue Dot Studios part1
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 1.0 | Size: 2.0 GB | Date: 2023-07-10 | Render pipelines: URP
+Summary: 181 prefabs, 176 3D models, 5 animations, 1 audio clips, 302 textures, 72 materials, 1 shaders. Pipeline: URP. Installs to: Assets/Blue Dot Studios
+Contains: 181 prefabs, 176 3D models, 5 animations, 1 audio clips, 302 textures, 72 materials, 1 shaders, 1 docs
+Installs to: Assets/Blue Dot Studios
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Modern Neighborhood House Blue Dot Studios part1
+Package files: Modern Neighborhood House Blue Dot Studios v1.0.part1.rar (2048.0 MB, 2023-07-10)
+Prefabs (80): Tree_C, Plate_Set_02, Rug_03, Workroom_Shelf, Table_Kids, GardenSet_A_Corner01_B, Vase_XL, FlipFlop, Plant_Pot_11, Picnic_Table, Book_Set_06, GardenSet_A_Corner01_Walnut, Decor_Set_07, Sidetable_B, Pouf, Traffic_Sign_B, Toilet_Brush, Street_Bin_XL, Bedroom_Cabinet_B, Window_C, Side_Table, Box, Garden_Light_03, Beer_Bottle, Tree_D, Pavement_G, GardenSet_A_Table01_Oak, Door_Glass, Ceiling_05, Garden_Hedge_Low_Oak_Complete, Frames_Kids, Road_A, Garden_Lounge_Bench, Bath_Decor_01, Mailbox, Chair_01, Oven, Pot_S, GardenSet_B_Table02_Oak, Street_Light, Candle_vase, Pavement_B, Garden_Bench_Steel, Tree_Billboard_E, Workdesk_Full, Entrance_Cabinet, House_V5, Bush_17, Towel_Warmer, Garden_Fence_Road, Ceiling_Light_01, Pot_Cap_B, Road_D, Window_Corner, Book_Set_01_Color, Street_Light_Wall, GardenSet_C_Bench, Kitchen_Island, Double_Bed, Road_C, ... (+20 more)
+3D models (60): iMac, Street_Bin_XL, Street_Sign_Collider, Door_Entrance, Ceiling_07, Sidetable_B, Bathtub, Entrance_Console_Collider, Garden_Fence_A, Road_C, Boxes, Bufet, Ground_Collider, Kitchen_Island, Glass_Wine, Wall_Light_04, Plant_Pot_09, Garden_Lounge_Pot, Window_E, Decor_Set_19, Coffee_Table_M_Collider, Bush_01_Collider, Corner_Sofa_A, Garden_Bench_Collider, GardenSet_A_Pouf, Stairs, Bush_16, Tree_D, Mailbox, Garden_Chair_02_Collider, Outdoor_Lattern_S, Road_A, Bush_02_Collider, Sunbed_Collider, Pavement_E, Pillow_007_Collider, Pillow_008_Collider, Book_Set_05, Kitchen_Cabinet_Tall, Rosemary, Picnic_Table, Decor_Object_Circle, Sidetable_A_Collider, Pillow_010_Collider, Spot_A, Garden_Rectangle_02, Frame_Kids, Office_Chair_Collider, Window_C, Garden_Fence_A_Corner, GardenSet_A_Single_Collider, Ceiling_Light_03, Garden_Lounge_Floor, Pot_Cap_B, Garden_Table_M, Pastry_Collider, GardenSet_A_Corner02, Garden_Light_04, Pavement_A, Bush_03_Collider
+Audio clips (1): Bird_Singing
+Keywords (60): house, blue, dot, studios, modern, neighborhood, garden, transparency, smoothness, decor, collider, colliders, kitchen, mnh, table, day, outdoor, wall, accessories, furniture, pot, chair, floor, cabinet, lights, ceiling, plant, tree, street, light, bush, corner, book, glass, bed, reflection, probe, plants, lightmap, comp, bathroom, entrance, car, books, frame, bench, sofa, road, room, trees, rug, window, oak, pavement, console, black, wood, lounge, coffee, childroom
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b40ad710b58ecafb.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=535#535
+Asset Store search: https://assetstore.unity.com/search?q=Modern%20Neighborhood%20House%20Blue%20Dot%20Studios%20part1
+
+## #536 Modern Town Mega Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 2.1 GB | Date: 2019-05-15 | Render pipelines: Not marked
+Summary: 505 prefabs, 521 3D models, 529 textures, 513 materials. Pipeline: Not marked. Installs to: Assets/Modern Homes Mega Pack
+Contains: 505 prefabs, 521 3D models, 529 textures, 513 materials, 1 docs
+Installs to: Assets/Modern Homes Mega Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Modern Town Mega Pack
+Package files: Modern Town Mega Pack.unitypackage (2180.2 MB, 2019-05-15)
+Prefabs (80): Kidszone_Lamp_1, DrawingRoom_Lamp, LoungeRoomCurtains3_L, LoungeRoom_Curtain_R, LivingRoom_BackWall, Napkin, Kitchen_3_Chimney_Metal, Painting_3, GamesRoom_Monopoly, LobbyChair, LoungeRoom_FC_1, DeckSet_Chair1, LivingroomCurtain1_L, CoffeeShop_Cake, YogaRoom_YogaMat_1, GroceryProducts_3, StudyTable, FileStack_3, MainDoor, SeeSaw_2, PartyHall_Table, SofaChairSet4_Sofa, Jacuzzi_Mirror, CurtainSet_3, WindowFrame_7, TerraceDeck_Umbrella, WindowFrame_8_Window, SofaChairSet9_Sofa, Tubelight, Totlot_Velate2_Roundabout_2, PartyHall_BackWall_1, DiningSet3_Chair, Dustbin, SofaChairSet3_LegRest, TvUnitSet3, WineBottles, GamesRoom_Light, Barbeque_Corner, CoffeeShop_Tray_2, Kitchen_2_Toaster, Lamp_3, CoffeeShop_SliceCake1, StoneBench, WR_Glasswalls, SofaChairSet9_Chair1, Lobby_Reception_Chair, Tissue, Pillow_5, MasterBedroom_SmallLamp, Ball3, L_Speaker, FrogRocks, Broom_Chair, DishRack, BlueDrapes1, StoreRoom_MetalRack1, Magazine_15, TvUnitSet_Table2, Kidszone_Door_1, LoungeRoom_WhiteWalls, ... (+20 more)
+3D models (60): Pillow_14, GroceryProducts_12, Office_Blind, Bedroom2_Curtains2_L, FileStack_7, SofaChairSet11, Lamp_26, AC, WaitingRoom_Desk, Bedroom2_Curtains2_R, Magazines1, AdminRoom_Laptop, CoffeeShop_Menu_1, LayoutWalls_Totlot, BedSet_1, MultiPH_FalseCeiling, Kitchen_GasStove, WR_LGlassdoor, Totlot_MarbleBench_3, GuestBedroom_Wardrobe, CurtainSet_14, Kidszone_Chair, Kitchen_Chimney, TvUnitSet3, Bedroom4_BathroomCurtain, SofaChairSet10_Umbrella, Bar_Shelf, MassageRoom1, TotlotPlants, Painting_2, GroceryStoreTable, MasterBedroom_SmallLamp, LoungeRoom_Painting_1, GladesText, MulltiPH_Carpet, TableTennis_Board_1, R_Speaker, LoungeRoom_Curtains_4, LivingRoomPlant, YogaRoom_light_2, Magazine_Open_2, LivingRoom_FalseCeiling, Billiards_WallMounted_StickStand, WindowFrame_7, LoungeRoom_Carpet, SofaChairSet11_Chair1, MasterBedroom_FalseCeiling, Flush_Button, LoungeRoom_PropsPots2, CoffeeShop_FalseCeiling, DeckSeating, Totlot_WallLights, LoungeRoom_Blind_2, Table, GuestBedroom_Puffy2, GamesRoom_Monopoly, LoungeCenterTable, Totlot_PoolBond_Sidetiles, Jacuzzi_Walls1, Fan
+Keywords (60): modern, homes, mega, home, clubhouse, room, furniture, bedroom, rooms, kitchen, fbxs, totlot, lounge, master, guest, curtains, chair, props, walls, house, comp, living, drawing, shop, pillow, coffee, bump, sofa, table, floor, wood, bathroom, reflection, carpet, pillows, bed, all, lamp, admin, wall, uvmap, curtain, hall, kids, lamps, grocery, painting, map, ceiling, party, deck, store, lobby, window, probes, games, yoga, hdr, white, glass
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fe260c7f110d8c4d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=536#536
+Asset Store search: https://assetstore.unity.com/search?q=Modern%20Town%20Mega%20Pack
+
+## #537 Modular Old House
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 838.4 MB | Date: 2023-06-02 | Render pipelines: Not marked
+Summary: 392 prefabs, 49 3D models, 3 scenes, 1 scripts, 39 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Modular_House
+Contains: 392 prefabs, 49 3D models, 3 scenes, 1 scripts, 39 textures, 14 materials
+Installs to: Assets/Modular_House
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Modular Old House
+Package files: Modular Old House.unitypackage (838.4 MB, 2023-06-02)
+Prefabs (80): V_st_0093_C, V_st_0081_4, V_st_0011_2, V_st_0131_W2, Fence_2, Roof_end_003, V_st_0081_D, V_st_0026_2, V_st_0113_C3, V_st_0061_W2, Roof_p_0021, N_st3_0023_C, Porch_wall_001, V_st_0111_4, V_st_0101_W, N_st3_0011_2, Plank_b_01, V_st_0073_C, N_st1_0026, V_st_0136_2, V_st_0062_4, V_st_0121_D, V_st_0111_W2, V_st_0023_С, V_st_0011_W, V_st_0051_D, N_st1_wind_1, N_st2_0016_2, N_st2_0023_C2, V_st_0021_3, N_st3_0016_2, Plank_v02, V_st_0112, V_st_0123_C, Plank_009, V_st_0091_W2, Window_v006, C_b_001_2, V_st_0031_4, Support_03, V_st_0041_3, N_st2_0013_С2, V_st_0031_W, V_st_0093_С2, V_st_0033_C, V_st_0106_2, V_st_0133_C2, N_st3_0011_W2, Roof_h_0013_5, N_st3_0021, N_st3_0021_W2, V_st_0053_С, N_st2_0024, Roof_h_0011_13, N_st3_0013_C2, V_st_0071_W2, V_st_0041_W, V_st_0061_D, V_st_0076_2, Porch_0011_E, ... (+20 more)
+3D models (18): V_st_fireplace, Floor_01, N_st3_0010, Plank_v02, V_st_0141, Window_v003, V_st2_0010, Porch_wall_010, Probs_01, Ground, Door_v06, N_st2_0010, N_st1_wind_1, Roof_01, Seiling_01, N_st1_0020, Plank_b_01, Stairs_Porch_01
+Scenes (3): House_demo_Scene, All_object_sc, House_v01
+Keywords (32): house, modular, moduls, walls, roof, porch, door, wind, probs, plank, seiling, ground, floor, window, norm, railing, spec, stairs, centr, end, fence, wall, manual, support, nail, instructions, fireplace, glass, all, tumb, open, clamp
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/31973b95d1ca469b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=537#537
+Asset Store search: https://assetstore.unity.com/search?q=Modular%20Old%20House
+
+## #538 Old Family House
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 2.0 | Size: 92.1 MB | Date: 2021-01-28 | Render pipelines: Not marked
+Summary: 23 prefabs, 28 3D models, 1 scenes, 1 scripts, 82 textures, 66 materials. Pipeline: Not marked. Installs to: Assets/House1
+Contains: 23 prefabs, 28 3D models, 1 scenes, 1 scripts, 82 textures, 66 materials, 1 docs
+Installs to: Assets/House1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Old Family House
+Package files: Old Family House v2.0.unitypackage (92.1 MB, 2021-01-28)
+Prefabs (16): House1_Painting1, Base, House1_Bed2, House1_Couch1, House1_Table5, House1FullLightsNight, House1_Chair1, House1_Cupboard1, House1_TissueBox1, House1Full, House1_1_Table4, House1_Bowl1, House1_Computer, House1_BedStand1, 1HouseControl, House1_Shelf1
+3D models (21): House1_Bedroom3Window, House1_Table2, House1_Bed2, House1_Couch1, House1_TissueBox1, House1_Painting1, House1_Bowl1, BedroomShelf, KitchenCupboard, House1_Shelf1, House1_Bathroom1Window, House1_Computer, House1_GarageDoor, House1_Cupboard1, House1_BedStand1, House1_1, House1_DeskLamp1, House1_Bedroom2Window, House1_Chair1, BookShelf, House1_1_Table4
+Scenes (1): House1Level
+Keywords (60): house, level, lightmap, furniture, bed, painting, wood, table, far, chair, light, tile, comp, reflection, img, probe, bricks, tissue, glass, tex, box, dir, decor, nor, door, curtain, ground, computer, shelf, items, bedroom, window, bathroom, marble, garage, crome, couch, presets, cupboard, tiles, black, spray, off, control, keyboard, wall, grunge, dirty, stone, toilet, roll, plain, bowl, blanket, vent, pillow, matress, air, cooler, clean
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/34e044780065d14e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=538#538
+Asset Store search: https://assetstore.unity.com/search?q=Old%20Family%20House
+
+## #539 Residential HOuses Low poly 3d Model
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 429.5 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 107 prefabs, 147 3D models, 2 scenes, 67 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/Residential Buildings Pack
+Contains: 107 prefabs, 147 3D models, 2 scenes, 67 textures, 22 materials, 1 docs
+Installs to: Assets/Residential Buildings Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Residential HOuses Low poly 3d Model
+Package files: Residential Houses Low-poly 3D model.unitypackage (429.5 MB, 2023-06-23)
+Prefabs (49): Trashcan4_LOD, House_A_4, House_B_4, Road_Driveway, Trashcan5_LOD, Plant3, Trashcan6_LOD, Garage_E5, Mailbox1, House_C_5, Garage_C1, Garage_A6, Trashcan2_LOD, Road_narrower_left_marking, Driveway4, Road_Turn, House_E_6, Garage_B2, House_D_4, Streetlight, Road_Marking, Road_Turn_Marking, Garage_D4, Road_int_3, Road_End, Road_narrower_right_marking, porchlight, Chapel, Road_int_3_Marking, Streetlight_Double, Road_narrower_right, Fence1, Trashcan8_LOD, Trashcan, Trashcan1_LOD, Road_Driveway_marking_Double, Lightpost, Road_Driveway_marking, Road_Wide_Marking, Garage_B7_D5, Trashcan3_LOD, ManholeCover, Garage_A5-B1, Trashcan7_LOD, Road_narrower_left, Road, Firehydrant, Road_Wide, Road_int_4_Marking
+3D models (58): Trashcan4_LOD, House_A_3, CE6, Garage_A3, DC4, Road_narrower_right, Road_int_4_Marking, House_B_1, Road_Turn, House_C_2, Plant4, Garage_D2, Garage_C2, Trashcan7, CA1, Road_Marking, Road_narrower_right_marking, Mailbox1, Chapel, CB2, Trashcan3_LOD, Trashcan7_LOD, Garage_A5-B1, CC4, Road_narrower_left, Driveway3, Lightpost, Garage_E3, COL_Chapel, House_E_3, Garage_B3, Road_Turn_Marking, Fence1, House_D_3, Streetlight, Road_int_3_Marking, Road, Road_End, Road_Driveway_marking_Double, Road_int_3, Streetlight_Double, Road_Wide_Marking, Trashcan6_LOD, CE3-4, Trashcan2_LOD, Trashcan5_LOD, COL_Garages_Double, Road_narrower_left_marking, Trashcan8_LOD, Trashcan1_LOD, Road_Wide, Garage_B7_D5, porchlight, Road_Driveway_marking, ManholeCover, Firehydrant, COL_Garages_Single, Road_Driveway
+Scenes (2): Demo, Demo_Night
+Keywords (58): buildings, residential, imports, road, house, garage, props, colliders, trashcan, marking, driveway, miscellaneous, walls, nrm, terrain, mailbox, suburban, garbage, cans, porchlight, plant, narrower, int, lightpost, mailboxes, trashcans, side, doors, roofs, double, right, turn, left, streetlight, fence, wide, chapel, plants, col, grass, gravel, rocks, darkmud, glass, end, night, off, garages, sky, manhole, cover, firehydrant, asphalt, residentials, post, process, emissive, single
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f68e8b9bce116003.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=539#539
+Asset Store search: https://assetstore.unity.com/search?q=Residential%20HOuses%20Low%20poly%203d%20Model
+
+## #540 Soviet Kitchen
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 1.0 | Size: 172.3 MB | Date: 2024-03-31 | Render pipelines: Not marked
+Summary: 98 prefabs, 211 3D models, 1 scenes, 115 textures, 26 materials. Pipeline: Not marked. Installs to: Assets/Soviet Retro Kitchen
+Contains: 98 prefabs, 211 3D models, 1 scenes, 115 textures, 26 materials
+Installs to: Assets/Soviet Retro Kitchen
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Soviet Kitchen
+Package files: Soviet Kitchen v1.0.unitypackage (172.3 MB, 2024-03-31)
+Prefabs (29): SM_Dishes_10, SM_Knife_02, SM_Shelf_04, SM_Wall_04, SM_Cutlery_01_01, SM_Fridge, SM_Table_01, SM_Mixer_01, SM_Poster_02, SM_Cutlery_03_04, SM_KitchenTool_12, SM_Switch_01, SM_Lamp_01, SM_Toster_01, SM_Cutlery_02_01, SM_Ceilling_01, SM_Rag_01, SM_Mop_01, SM_Can_01, SM_BigShelf, SM_Wall_04_Door, SM_Floor_01, SM_Chair_01, SM_Teapot_01, SM_Stand, SM_Door_01, SM_Stove, SM_Tumba_01, SM_MicStove_01
+3D models (60): SM_Dishes_08, SM_KitchenTool_03, SM_Shelf_02_Door_01_Collider, SM_Switch_02, SM_Shelf_06, SM_Poster_01, SM_MicStove_01_Button_03, SM_Cutlery_02_04, SM_Shelf_06_Door_01_Collider, SM_Wall_03_Collider, SM_Wall_02, SM_Shelf_08_Collider, SM_Shelf_01_Door_02_Collider, SM_Teapot_01, SM_KitchenTool_01_Collider, SM_KitchenTool_06_Collider, SM_KitchenTool_14_Collider, SM_BigShelf_01_Door_02, SM_Tumba_01, SM_MicStove_01_Wheel_01_Collider, SM_Lamp_01_04_Collider, SM_MicStove_01, SM_Shelf_09_Collider, SM_Teapot_01_Collider, SM_KitchenTool_04_Collider, SM_Cutlery_01_06, SM_KitchenTool_13_Collider, SM_Shelf_03_Door_02_Collider, SM_Shelf_03_Collider, SM_KitchenTool_10_Collider, SM_KitchenTool_15_Collider, SM_KitchenTool_09_Collider, SM_Table_01, SM_Shelf_05_Door_01_Collider, SM_Chair_01, SM_Shelf_06_Collider, SM_KitchenTool_18_Collider, SM_KitchenTool_12_Collider, SM_Shelf_05_Door_01, SM_Shelf_03_Door_02, SM_Knife_01, SM_Door_Collider, SM_Shelf_05_Collider, SM_Teapot_01_Cap_01_Collider, SM_Toster_01_Button_03_Collider, SM_Button_Collider, SM_Toster_01_Collider, SM_Mop_01_Collider, SM_Toster_01_Button_01_Collider, SM_Shelf_07_Collider, SM_KitchenTool_03_Collider, SM_Door_01_Lock_01_Collider, SM_Door, SM_Mixer_01_Collider, SM_Mop_01, SM_Cutlery_03_01, SM_Cap_Collider, SM_Door_01_Collider, SM_Teapot_01_Button_01, SM_KitchenTool_17_Collider
+Scenes (1): DemoScene
+Keywords (49): kitchen, soviet, retro, shelf, tex, dishes, cutlery, collider, stove, door, walls, mic, knifes, toster, lamps, big, teapot, switches, posters, fridge, rags, mixer, chair, mop, wall, tumba, table, button, floor, can, celling, knife, windows, environment, lamp, doors, switch, poster, cap, rag, stand, wheel, profiles, ceilling, lock, direct, switchers, camera, profile
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/47a7cfbb4906fccb.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=540#540
+Asset Store search: https://assetstore.unity.com/search?q=Soviet%20Kitchen
+
+## #541 TMs Living Room Interior Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: 1.02 | Size: 188.0 MB | Date: 2023-09-15 | Render pipelines: Not marked
+Summary: 51 prefabs, 1 3D models, 1 scenes, 70 textures, 76 materials. Pipeline: Not marked. Installs to: Assets/TM's Living Room Interior
+Contains: 51 prefabs, 1 3D models, 1 scenes, 70 textures, 76 materials, 1 docs
+Installs to: Assets/TM's Living Room Interior
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/TMs Living Room Interior Pack
+Package files: TMs Living Room Interior Pack v1.02.unitypackage (188.0 MB, 2023-09-15)
+Prefabs (48): Kitchen_Box, Lamp_Small, Sink, Ceiling, Ottoman, Kitchen_Table, Lamp_Decoration_Large, Lamp_Decoration, Book_1, Door, Floor_Lamp, Shelves, Wall's, Pillow_White, Bottle, Armchair, MainRoomFloor, Mirror, BackDoor, Kettle, Pillow_Dark, Column, Salt, EntryBack, Decoration, Sofa, Firewood, Kitchen_Lamp, Firewood_Stand, Carpet, Entry_door, Lamp_Small.001, Table_Lamp, Lamp_Ico, Window_Wall, Plant, Chimney, Dishes, Cup, CorridorPlinth.002, Table, Sofa_Small, Cup_Large, Stool, WindowLarge, Porch, Table_Small, Chair
+3D models (1): TM's_Living_room_interior
+Scenes (1): Scene
+Keywords (60): room, living, interior, lamp, white, wood, metal, table, floor, kitchen, books, map, bark, armchair, firewood, small, sofa, carpet, window, rgh, ottoman, marble, book, leaves, leather, pillow, nrm, polymer, plastic, door, decoration, fabric, lightmap, comp, glass, walls, stool, shelves, large, cup, titanium, scuffed, displacement, wall, panorama, mirror, ico, chimney, reflection, probe, stand, box, light, sink, ceiling, shadowmask, mid, top, back, kettle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/df31a433f0148d8d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=541#541
+Asset Store search: https://assetstore.unity.com/search?q=TMs%20Living%20Room%20Interior%20Pack
+
+## #542 Villa Archviz
+Hard drive: Office Assets Hard Disk
+Category: Environment > Residential | Folder group: Themed
+Version: - | Size: 1.3 GB | Date: 2021-05-07 | Render pipelines: Not marked
+Summary: 153 prefabs, 156 3D models, 4 scenes, 143 scripts, 2 animations, 6 audio clips, 610 textures, 386 materials, 102 shaders. Pipeline: Not marked. Installs to: Assets/Villa_Archviz
+Contains: 153 prefabs, 156 3D models, 4 scenes, 143 scripts, 2 animations, 6 audio clips, 610 textures, 386 materials, 102 shaders, 6 docs
+Installs to: Assets/Villa_Archviz
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Residential/Villa Archviz
+Package files: Villa Archviz.unitypackage (1366.7 MB, 2021-05-07)
+Prefabs (80): floorlight1, tablelamp1, picture002_05, plant12, item9, droplight4, chair3, sofa08_table, Alocasia1, sphere_pot, bedroom_wall, picture001_01, RollerBall, rocks_02, cross_pot (1), MobileTiltControlRig, BarCounter, desk, CameraCanvas, ThirdPersonController, picture003_05, PlantsB1, Philodendron2, pot (5), Orange_palm3, MobileAircraftControls, Kentia_palm2, GridProjector, sofa8, bottle1, DualTouchControls, triangle_pot, photoframe (1), square_pot, teatable6, cylinder_pot (1), Licuala, AIThirdPersonController, artwork2, curtain1, BlobShadowProjector, sink, BlobLightProjector, sofa08_1, hedge, RigidBodyFPSController, sink_mirror, booksprefab, Table9, FPSController, mirror, MultipurposeCameraRig, diningtable, bath1, FreeLookCameraRig, CctvCamera, kitchen, TV2, Sun_Day_Direct, sofa32_1, ... (+20 more)
+3D models (60): bottle3, chair6, floor_stair1, wall_stair1, sofa7, HumanoidRunTurnSharp, PlantsB1, Orange_palm3, Table9, plant9b, LowPolySphere, photoframe, Ethan, teatable1, Tablelamp9, curtain1, spotlight1, railing, window, HumanoidJumpAndFall, sofa08_ground, Airconditioner1, artwork2, Ceriman2, bookself1, droplight7, shrub, schefflera1, roof, Hemisphere_Mesh, chair_bar, desk, triangle_pot, Alocasia2, HumanoidIdleJumpUp, WaterPlane, bed01, Cabinet_Cloth, parviflora, cylinder_tall_pot, Cannabis, boiler, kitchen, sphere_pot, toilet, Philodendron2_1, Frame9, Licuala, item3, pool, cross_pot, Shelf, plant15, TV2, bedroom_wall, HumanoidIdle, HumanoidMidAir, diningchair, stair_ground, RollerBall
+Scenes (4): Villa_Tps, Villa_sample1, TessellationSample, Villa
+Audio clips (3): Footstep04, Land, Jump
+Keywords (60): villa, archviz, sofa, plants, environment, tree, speed, light, photo, frame, broadleaf, desktop, palm, conifer, cinematic, water, house, structure, chair, table, photoframe, book, characters, works, beta, terrain, caustics, person, kitchen, cabinet, grass, character, bed, ground, input, platform, cross, wood, droplight, sky, third, item, wall, bloom, field, dynamic, depth, flares, cover, houseplants, alpha, pot, secondary, reflection, primary, mobile, teatable, aliasing, picture, branches
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/edb553e4575ca743.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=542#542
+Asset Store search: https://assetstore.unity.com/search?q=Villa%20Archviz
+
+## #543 Cartoon Town Materials Pack
+Hard drive: Office Assets Hard Disk
+Category: Materials | Folder group: Themed
+Version: 1.0 | Size: 404.9 MB | Date: 2024-10-03 | Render pipelines: Not marked
+Summary: 1 scenes, 131 textures, 52 materials. Pipeline: Not marked. Installs to: Assets/CartoonTownMaterialPack
+Contains: 1 scenes, 131 textures, 52 materials
+Installs to: Assets/CartoonTownMaterialPack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Materials/Cartoon Town Materials Pack
+Package files: Cartoon Town Materials Pack v1.0.rar (404.9 MB, 2024-10-03)
+Scenes (1): Demo
+Keywords (29): town, nhance, toon, cartoon, wall, tile, painted, wood, window, concrete, brick, floor, metal, mobile, stone, basecolor, frame, red, kitchen, pattern, small, old, asphalt, plate, cracked, paving, block, blocks, rust
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b3caa736776073ff.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=543#543
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Town%20Materials%20Pack
+
+## #544 200l metal barrel with substance
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 31.0 MB | Date: 2023-10-06 | Render pipelines: Not marked
+Summary: 3 prefabs, 3 3D models, 1 scenes. Pipeline: Not marked. Installs to: Assets/Assets
+Contains: 3 prefabs, 3 3D models, 1 scenes
+Installs to: Assets/Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/200l metal barrel with substance
+Package files: 200l metal barrel with substance v1.0.unitypackage (31.0 MB, 2023-10-06)
+Prefabs (1): metal_barrel2
+3D models (1): metal_barrel_low2
+Scenes (1): Demo
+Keywords (2): metal, barrel
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/38521242fa19cd0e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=544#544
+Asset Store search: https://assetstore.unity.com/search?q=200l%20metal%20barrel%20with%20substance
+
+## #545 3D Balls Collection
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 22.0 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 10 prefabs, 9 3D models, 1 scenes, 28 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Balls
+Contains: 10 prefabs, 9 3D models, 1 scenes, 28 textures, 10 materials, 2 docs
+Installs to: Assets/Balls
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/3D Balls Collection
+Package files: 3D Balls Collection v1.0.unitypackage (22.0 MB, 2023-11-16)
+Prefabs (9): Beachball_2, Golfball, Soccerball, Football, Dodgeball, Basketball, Tennisball, Volleyball, Baseball
+3D models (9): Soccerball, Beachball, Tennisball, Baseball, Volleyball, Basketball, Golfball, Dodgeball, Football
+Scenes (1): Balls_Main
+Keywords (15): balls, normalmap, beachball, soccerball, baseball, basketball, dodgeball, tennisball, football, volleyball, golfball, description, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5527f0e0fa284f8a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=545#545
+Asset Store search: https://assetstore.unity.com/search?q=3D%20Balls%20Collection
+
+## #546 6 Old Light Sources v2.0
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 2.0 | Size: 19.9 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 6 3D models, 1 scenes, 21 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Light_Sources
+Contains: 6 3D models, 1 scenes, 21 textures, 7 materials, 1 docs
+Installs to: Assets/Light_Sources
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/6 Old Light Sources v2.0
+Package files: 6 Old Light Sources v2.0.unitypackage (19.9 MB, 2024-09-26)
+3D models (6): Medieval_oil_lamp_B, medieval_brazer, Medieval_oil_lamp_A, Medieval_tourch, Medieval_candlestick_A, Medieval_candlestick_B
+Scenes (1): Lights
+Keywords (12): light, sources, medieval, candlestick, oil, lamp, tourch, brazier, candle, notes, brazer, lights
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6d2f4b0f77fabb7c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=546#546
+Asset Store search: https://assetstore.unity.com/search?q=6%20Old%20Light%20Sources
+
+## #547 80s Electronics Model Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 58.5 MB | Date: 2019-02-28 | Render pipelines: Not marked
+Summary: 4 prefabs, 4 3D models, 11 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/80s Electronics Model Pack
+Contains: 4 prefabs, 4 3D models, 11 textures, 3 materials
+Installs to: Assets/80s Electronics Model Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/80s Electronics Model Pack
+Package files: 80s Electronics Model Pack.unitypackage (58.5 MB, 2019-02-28)
+Prefabs (3): Multimeter, WallTerminal, Diskette2
+3D models (3): WallTerminal, Diskette2, Multimeter
+Keywords (7): electronics, wall, terminal, diskette, multimeter, emissive, metalness
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b8b9a48d9b6de9c2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=547#547
+Asset Store search: https://assetstore.unity.com/search?q=80s%20Electronics%20Model%20Pack
+
+## #548 30 Low Poly Guns Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: - | Size: 45.4 MB | Date: 2022-03-07 | Render pipelines: Not marked
+Summary: 91 prefabs, 40 3D models, 3 scripts, 22 audio clips, 64 textures, 33 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Mobile Guns Pack
+Contains: 91 prefabs, 40 3D models, 3 scripts, 22 audio clips, 64 textures, 33 materials, 53 docs
+Installs to: Assets/Low Poly Mobile Guns Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/30 Low Poly Guns Pack
+Package files: 30 Low Poly Guns Pack.unitypackage (45.4 MB, 2022-03-07)
+Prefabs (80): 1_SC Assault Rifle, 500 M-gun (Prefab), Snub-Nosed 38 (Prefab), 1_500 M-gun, 357 M-gun (Prefab), Kalash (Prefab), SDV Sniper Rifle, 1_SVD Sniper Rifle, 1_Czech Machine Pistol, 10mm Pistol (Prefab), Model 37 Shotgun (Prefab), Model 10 Submachinegun, 9mm Heavy Pistol (Prefab), Kalash, Model 16 Assault Rifle, 1_MG5 Submachinegun, 50 Automatic Pistol, Mg5 Submachinegun (Prefab), 1_44 M-gun, 1_French Assault Rifle, Model 16 Assault Rifle (Prefab), 9mm Heavy Pistol, SVD Sniper Rifle (Prefab), 1_Snub-Nosed 38, 1_Model 82 Heavy Sniper, 1_Kalash, French Assault Rifle, 1_Model 16 Assault Rifle, 1_45 Automatic Pistol, 1_M500P Shotgun, 45 Automatic Pistol (Prefab), AGU Assault Rifle (Prefab), Model 700 Rifle (Prefab), BM4 Shotgun (Prefab), 1_Model 10 Submachinegun, Model 870 Shotgun, Czech Machine Pistol Extended, 1_10mm Pistol, Model 82 Heavy Sniper (Prefab), 45 Automatic Pistol, 38 Revolver (Prefab), 44 M-gun (Prefab), Field Rifle (Prefab), Model 500 Protector Shotgun, MG5 Submachinegun, Field Rifle, 9mm Automatic Pistol (Prefab), 12 Gauge Automatic Shotgun, U-Z Submachinegun, 1_Model 870 Shotgun, U-Z Submachinegun (Prefab), SC Assault Rifle (Prefab), 50 Automatic Pistol (Prefab), 9mm Automatic Pistol, 500 M-gun Revolver, 38 Revolver, 1_12 Gauge Automatic Shotgun, 1_UMG Submachinegun, Model 82 Heavy Sniper Rifle, 1_357 M-gun, ... (+20 more)
+3D models (31): Cowboy Rifle, 45 Automatic Pistol, Model 37 Shotgun, Czech Machine Pistol 61-608, 44 M-gun Revolver, MG5 Submachinegun, Model 500 Protector Shotgun, 50 Automatic Pistol, U-Z Machinegun, Snub-nosed .38 Revolver, Kalash, Field Rifle, 9mm Heavy Pistol, Czech Machine Pistol 61-608-Extended, SDV Sniper Rifle, AGU Assault Rifle, 9mm Automatic Pistol, UMG Submachinegun, 10mm Pistol, SC Assault Rifle, 12 Gauge Automatic Shotgun, BM4 Shotgun, Model 870 Shotgun, 38 Revolver, 500 M-gun Revolver, Model 16 Assault Rifle, Model 10 Submachinegun, French Assault Rifle, 357 M-gun Revolver, Model 700 Rifle, Model 82 Heavy Sniper
+Audio clips (16): Revolver-Reloading-1, Rifle-Shooting-2, Shotgun-Shooting-3, Pistol-Shooting-3, Wield-1, Rifle-Reload-1, Pistol_Shooting-2, AssaultRifle-Shooting-1, Subachinegun-Reload-1, Pistol-Reloading, Unwield-1, Shotgun-Reload-1, Rifle-Reloading-2, Submachinegun-Shooting-1, Dry-Fire, Revolver-Shooting-2
+Keywords (49): guns, mobile, ufps, compatible, rifle, pistol, shotgun, automatic, submachinegun, assault, gun, revolver, zoom, sniper, heavy, agu, snub, nosed, gauge, cowboy, czech, machine, kalash, umg, special, french, shooting, protector, field, reload, run, svd, assalut, sdv, machinegun, crouch, golden, reloading, reloader, extended, nomal, fpshotgun, wield, subachinegun, fprifle, unwield, dry, fire, crosshair
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/322c0f54854dae62.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=548#548
+Asset Store search: https://assetstore.unity.com/search?q=30%20Low%20Poly%20Guns%20Pack
+
+## #549 Animated FPS Weapons Pack (Part 1)
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: 1.2.3 | Size: 158.3 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 50 prefabs, 193 3D models, 1 scenes, 24 scripts, 8 animations, 55 audio clips, 104 textures, 48 materials. Pipeline: Not marked. Installs to: Assets/Animated FPS Weapons Part 1
+Contains: 50 prefabs, 193 3D models, 1 scenes, 24 scripts, 8 animations, 55 audio clips, 104 textures, 48 materials, 1 docs
+Installs to: Assets/Animated FPS Weapons Part 1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/Animated FPS Weapons Pack (Part 1)
+Package files: Animated FPS Weapons Pack (Part 1) v1.2.3.unitypackage (158.3 MB, 2024-09-26)
+Prefabs (43): Sniper Ammo Box, Assault Rifle, Hands, CameraHolder, Sniper Rifle, ShotgunBulletHoles, Semi-Automatic Pistol, Combat Shotgun, AR_Brass, Pistol Ammo Box, Impact, Semi-Automatic Pistol Mobile, SG Ammo Box, Cracked Wooden Crate, CS Ammo Box, BulletHole, Combat Shotgun Mobile, WeaponSmoke, Grenade-Mobile, Shoulder-Launched Missile, Submachine Gun, GPMG_Brass, Hands (Mobile), SAP_Brass, Grenade, General-Purpose Machine Gun, Sniper Rifle Mobile, Player, GPMG Ammo Box, GrenadeExplosion, General-Purpose Machine Gun Mobile, RocketProjectile, Assault Rifle Mobile, Submachine Gun Mobile, Light, Wooden Crate, RocketProjectile_Mobile, SG_Brass, ProjectileExplosion, AR Ammo Box, ShotgunImpact, Shoulder-Launched Missile Mobile, SLM Ammo Box
+3D models (60): 13_@ZoomAutomaticFireLoop, 17_@GrenadeThrow, 09_@Dryfire, 22_@AlternateEndReload, SG_Ammo_Box, 20_@Jump, 15_@AlternatePutaway, Unarmed@Idle, 14_@GrenadeThrow, 11_@ZoomIdle, Grenade_Mobile, 14_@AltToAltFrom, 06_@Fire, 02_@Putaway, 21_@AlternateReloadLoop, 10_@ZoomIdle, 12_@ZoomMove, 01_@Select, 04_@Move, CameraHolder, 07_@Reload, 08_@EmptyReload, 26_@AlternateZoomMove, 19_@ZoomCrouch, 10_@MeleeAttack, 16_@AlternateZoomSingleFire, Sniper_Rifle, Combat_Shotgun, Grenade, AR_Ammo_Box, 06_@AutomaticFireLoop, Shoulder-Launched_Missile_Mobile, Submachine_Gun_Mobile, GPMG_Ammo_Box, Unarmed@Jump, 18_@Crouch, 09_@EndReload, 29_@AlternateGrenadeThrow, 03_@Idle, General-Purpose_Machine_Gun_Mobile, 27_@AlternateZoomFire, 16_@Jump, Semi-Automatic_Pistol_Mobile, 15_@Crouch, Submachine_Gun, 07_@StartReload, plane, Unarmed@EmptyAnimation, Hands_Mobile, 05_@Run, 16_@AlternateIdle, Sniper_Rifle_Mobile, Unarmed@MeleeAttack, 13_@GrenadeThrow, 10_@Dryfire, Assault_Rifle, 17_@AlternateMove, Hands, General-Purpose_Machine_Gun, 13_@ZoomFire
+Scenes (1): DemoScene
+Audio clips (21): slide, explosion_01, putaway, reload, fire, concrete02, flap@part2, reload@part3, jump, metal03, zoom, projectile, dryfire, cock, retrieve, bolt@part2, melee, switch, throw, removing_safety_pin, crouch
+Keywords (60): weapons, part, animated, fps, ammo, gun, rifle, pickable, items, shotgun, combat, boxes, sniper, automatic, pistol, general, purpose, machine, box, mobile, submachine, assault, semi, reload, shoulder, launched, missile, zoom, muzzle, fire, grenade, unarmed, alternate, brasses, brass, flashes, crouch, flash, idle, move, projectile, concrete, collimator, footsteps, sky, throw, gpmg, loop, jump, metal, melee, dryfire, putaway, animators, wooden, crate, attack, run, smoke, surface
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/14d25683048335ca.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=549#549
+Asset Store search: https://assetstore.unity.com/search?q=Animated%20FPS%20Weapons%20Pack%20(Part%201)
+
+NEXT PAGE (23 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-23.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

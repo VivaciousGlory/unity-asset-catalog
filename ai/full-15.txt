@@ -1,0 +1,438 @@
+# Unity Asset Catalog: full details, page 15 of 43
+Assets #350 to #374 (1070 assets in total).
+
+## #350 Coffee House Kit
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 3.0 | Size: 266.4 MB | Date: 2024-10-04 | Render pipelines: Not marked
+Summary: 401 prefabs, 31 3D models, 7 scenes, 9 scripts, 18 animations, 153 textures, 135 materials. Pipeline: Not marked. Installs to: Assets/Soja Exiles
+Contains: 401 prefabs, 31 3D models, 7 scenes, 9 scripts, 18 animations, 153 textures, 135 materials, 4 docs
+Installs to: Assets/Soja Exiles
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Coffee House Kit
+Package files: Coffee Shop Props and Modular Build Kit v3.0.unitypackage (266.4 MB, 2024-10-04)
+Prefabs (80): Picture Frame Large 03, Tea Cup Mini 01 , Int_C&T_CW_Stairs_03, int_C&T_01_pillar_2x2, Cup Coffee Standard 01 Filled Coffee With Milk, Cup Coffee Espresso 02 Filled Latte 01, Tri Tray 03, Ext_C&T_02_Corner_02, Ext_C&T_01_Corner_01, IntExt_C&T_02_BrickGlass_Tall_02, Cup Coffee Large 01 Filled Latte, Counter Tall, Tea Pot Mini 01, Int_Frame_01, Cup Coffee Espresso Basic Filled Latte 02, Tea Cup 02 - Filled, Cup Coffee Standard Basic Empty, POS System Stand, int_C&T_01_pillar_1x1, IntExt_C&T_01_BrickGlass_04, Ext_C&T_01_Wall_01, Int_C&T_01_Wall_Double_01, Container Empty, Int_C&T_01_Wall_02, IntExt_C&T_02_BrickGlassDoors_04, Seat Coffee Long, Wall Menu Coffee Large_01, Tea Cup 03, Glass Container Large Beans 01, Tea Cup Mini 02, Tea Cup 03 - Filled, Int_C&T_01_Wall_Window_01, Base Scene, Glass Container Small Beans 02, Int_C&T_05_Ceiling_01, Can Coffee Tall Chrome, Int_Molding_Wall_02, Cup Coffee Espresso 02 Filled Black Coffee, Buliding FloorPlane, Creamer Base_02, Side Table Tall_LW, Spoon, Int_C&T_AM_Rail_03, Trash Can, IntExt_C&T_BasicWindow_04, Int_C&T_LW_Stairs_02, Can Coffee Chrome, Cup Coffee Espresso 02 Empty, Cup Coffee Large 02 Filled Latte, Base Room Scene, IntExt_C&T_02_Pillar_02, Int_C&T_04_Floor_01, IntExt_C&T_01_Pillar_01, Wall Sign Soja Large_02, IntExt_C&T_02_BrickGlass_03, Int_C&T_CW_Rail_01, Cup Coffee Large 02 Empty, Floor Sign Logo, Int_C&T_LW_Rail_04, Picture Frame 04, ... (+20 more)
+3D models (22): Table, lighting, Build Kit Interior - 04, Build Kit Interior - 01 - Tall, Wall Shelf, Build Kit Exterior, Tea Props, Build Kit Interior Updated_01, Coffee props, Build Kit Interior - 03 - Tall, Build Kit C&T, Special Wall Display, Coffee Cups, Coffee Machine, Coffee House Furniture, Coffee Signs & Electronics, Build Kit Interior - 04 - Tall, Tea Furniture, office chair, Build Kit Interior - 05 - Tall, shop props, stairs
+Scenes (7): Demo 5 Structure 5, Props Furniture and Textures Demo, Demo 2 Structure 2, Demo 3 Structure 3, Demo 4 Structure 4, Demo 6 Structure 6, Demo 1 Structure 1
+Keywords (60): coffee, tea, soja, exiles, props, int, ext, cups, bulid, signs, interiors, basic, glass, wall, brick, cup, walls, menu, pictures, doors, filled, furniture, large, frames, into, picture, sets, stairs, espresso, empty, liquid, frame, interior, build, sign, small, wood, floor, tall, containers, rails, windows, light, black, pillar, exteriors, ceiling, counter, mini, corner, window, fire, milk, latte, plate, display, exterior, dark, lighting, cool
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/12fc068ba4406857.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=350#350
+Asset Store search: https://assetstore.unity.com/search?q=Coffee%20House%20Kit
+
+## #351 Coworking office
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 410.3 MB | Date: 2023-10-09 | Render pipelines: Built-in
+Summary: 82 prefabs, 83 3D models, 3 scenes, 80 scripts, 187 textures, 131 materials, 39 shaders. Pipeline: Built-in. Installs to: Assets/Coworking office
+Contains: 82 prefabs, 83 3D models, 3 scenes, 80 scripts, 187 textures, 131 materials, 39 shaders, 3 docs
+Installs to: Assets/Coworking office
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Coworking office
+Package files: Coworking office v1.0.unitypackage (410.3 MB, 2023-10-09)
+Prefabs (55): Sheets, Cabinet with drawings, Folder 4, Book 4, Tablet, Cabinet, Table, Pencil 1, Disposable cup, Pen 2, Exit picture, Stool, landline phone, Wall 1, Chair 3, Tupperware, Wicker box, Air conditioner, Door 2, Switch, Plant, Round table, Waste bin, Desk, Travel mug, Coffee maker, Newton´s cradle, Partition wall 2, Round couch, Lamp, Phone, Paper cup, Sofa 1, Water cooler, Shelf, Microwave oven, Pencil holder, Air refresher, Building 1, Memo notes, Office chair, Armchair, Screen, Fridge, Ceiling lamp, Floor, Socket, Laptop, Kitchen roll, Whiteboard, Vending machine, Box, Ceiling, Tray, Bottle
+3D models (56): Door 2, WheelMovecs, Table, Ceiling, Pencil 1, Laptop, Paper cup, Plant, Whiteboard, Partition wall 2, Book 4, Cabinet, Shelf, Air refresher, Lamp, Building 2, Bottle, Air conditioner, Pen, Tupperware 2, Vending machine, Wall 2, Tablet, Screen, Kitchen roll, Disposable cup, Sofa 2, Armchair, Pencil holder, Travel mug, Switch, Newton´s cradle, Box, Microwave oven, Chair 3, Water cooler, Tray, Folder 3, Memo notes, Sheets, Office chair, Ceiling lamp, Round couch, Round table, Coffee maker, Waste bin, Floor, Fridge, Exit picture, Cabinet with drawings, landline phone, Socket, Desk, Wicker box, Stool, Phone
+Scenes (2): Demo, ExampleScene
+Keywords (60): office, coworking, post, processing, bluenoise, ldr, lll, motion, chair, wall, plant, table, custom, metal, utilities, components, component, wood, cabinet, book, black, monitors, door, plastic, sofa, round, pencil, lut, cup, phone, spectral, laptop, pen, pot, screen, box, luts, coffee, maker, building, debug, legs, lamp, air, attributes, tupperware, ceiling, bottle, eye, shelf, fabric, sheets, whiteboard, depth, field, microwave, picture, space, reflection, blue
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c4997aca059a970d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=351#351
+Asset Store search: https://assetstore.unity.com/search?q=Coworking%20office
+
+## #352 Cozy Cafe Bar
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 78.0 MB | Date: 2021-05-07 | Render pipelines: Not marked
+Summary: 119 prefabs, 73 3D models, 1 scenes, 189 textures, 139 materials. Pipeline: Not marked. Installs to: Assets/Cafe
+Contains: 119 prefabs, 73 3D models, 1 scenes, 189 textures, 139 materials
+Installs to: Assets/Cafe
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Cozy Cafe Bar
+Package files: Cozy Cafe Bar.unitypackage (78.0 MB, 2021-05-07)
+Prefabs (80): Pooltable Ball Black, Drinkshelf, Wineglass, Door InSide Manager, Magazine Red, Ceiling 620x420 Plaster, Cafe - full building, Pooltable, HandDryer, Wall 40x350 Concrete, Archivebox Green, Shelves Bar, Pooltable Ball Yellow, Pooltable Ball Purple, Can Yellow Purple, Floor 600x400 Toilet, Bar Lamp, Pooltable Ball White Blue, Soap Dispenser, Newspaper, Toilet, Door Wall 400x350 Concrete Stucco, Beerglass, Pooltable Ball Green, Bottle Liquer Green, Pooltable Ball White Yellow, Whiteboard, Couch, Toilet Lamp, Door Wall 800x350 Ceramic Stucco, Door Entrance, Desk Chair, Pooltable Ball White Red, Pooltable Ball White Purple, Drawer, Doorstep, Wall 1940x350 Stucco Concrete, Door InSide Toilet Male, Table Large, Pooltable Ball White Red Dark, Pooltable Ball White, Wall 300x350 Stucco Concrete, Bar Long, Barstool, Box, Bottle Wine Red, Wall 600x350 Stucco Concrete, Floor 380x640 Cafe, Archivebox Blue, Door InSide Bathroom, Bottle Liquer Red, Floor 800x320 Cafe, Bar Closet, Wall 600x350 Ceramic Concrete, Emergency Door, Cutting Board, Pooltable Ball Orange, Knife, Exitsign, Door InSide Toilet Female, ... (+20 more)
+3D models (60): Table_80x160x70, Bottle_Cleaner, Heating_Pipe_Ground, Door_indoor, Bottle_Red_Wine, Bar_Tap, Couch, Can, Archivebox, Slats, Bottle_Liquer, Shelve_260, Refrigerator, Storagerack, Pooltable_Ball_Single, Knife, Desk_Lamp, Drawer, Door_Entrance, Toilet_Lamp, Plane_50x50_ground, Heating, Bread, Bar_Long, Bottle_Beer, Pooltable, Roof, Plant, Bottle_spirit, Desk_Chair, Tube_Lamp, Dart, Desktop_PC, Pooltable Cue, Dart_Back, Door_Frame, Rack, Bar_Closet, Bar_Stool, Toilet_Paper, Kitchen_Table, Bottle_White_Wine, Doorstep, Magazine, Wineglass, Cutting_Board, Bar_Lamp, Speaker_Cabin, Beerglass, Exitsign, Espresso, Hand_Dryer, Window_Frame, Pooltable_Ball_Double, Whiteboard, Box, Toiletsign, Soap_Dispenser, Keyboard_PC, Desk
+Scenes (1): Cafe Scene
+Keywords (60): cafe, components, furniture, buidling, wall, transparency, bottles, table, building, bottle, smoothness, door, pool, pooltable, stucco, ball, bar, lamps, toilet, concrete, red, floor, lamp, heating, ceramic, darts, white, espresso, green, liquer, desk, side, window, chair, yellow, wine, dart, box, ceiling, kitchen, board, magazine, blue, label, frame, can, top, beer, entrance, rack, ground, toiletsign, archivebox, wood, large, long, slats, metal, smooth, fountain
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ac3cea62c389db21.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=352#352
+Asset Store search: https://assetstore.unity.com/search?q=Cozy%20Cafe%20Bar
+
+## #353 Easy Elevator
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 31.2 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 6 prefabs, 15 3D models, 1 scenes, 6 scripts, 51 textures, 19 materials. Pipeline: Not marked. Installs to: Assets/Easy Elevator
+Contains: 6 prefabs, 15 3D models, 1 scenes, 6 scripts, 51 textures, 19 materials, 4 docs
+Installs to: Assets/Easy Elevator
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Easy Elevator
+Package files: Easy Elevator.unitypackage (31.2 MB, 2023-10-09)
+Prefabs (6): ElevHallFrameGroupPREFAB_V2, ElevatorScriptedPREFAB_V2, ElevatorPREFAB, LEVEL, ElevHallFrameScriptedPREFAB_V2, ElevHallFramePREFAB
+3D models (5): ElevatorV2, L, B, stairs, floor
+Scenes (1): Demo Scene
+Keywords (39): elevator, easy, elev, ledpanel, btn, light, hall, frame, smoothness, details, pot, scripted, doors, trigger, non, stairs, illumination, control, floor, walls, clear, ground, accent, info, controller, baseboards, group, highlight, ceiling, num, floors, instructions, follow, read, call, level, second, cam, red
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a3f66ccab83a2be0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=353#353
+Asset Store search: https://assetstore.unity.com/search?q=Easy%20Elevator
+
+## #354 French Pub Interior
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 285.3 MB | Date: 2023-07-03 | Render pipelines: Built-in
+Summary: 31 prefabs, 5 3D models, 4 scenes, 118 scripts, 325 textures, 149 materials, 116 shaders. Pipeline: Built-in. Installs to: Assets/French_Pub
+Contains: 31 prefabs, 5 3D models, 4 scenes, 118 scripts, 325 textures, 149 materials, 116 shaders, 4 docs
+Installs to: Assets/French_Pub
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/French Pub Interior
+Package files: French Pub Interior.unitypackage (285.3 MB, 2023-07-03)
+Prefabs (29): Reflection_Probes, GridProjector, pub_01_cupcoffee_01, murs_lm_beast, pub_01_leather_sofa, pub_01_vehicules, pub, Mirror, BlobShadowProjector, BlobLightProjector, pub_01_littletable_01, pub_01_pastrydish, CALIBRAGE_lights_bar, pub_01_menu_01, pub_01_tel_01, pub_01_tabouret_salle_02, pub_01_tas_assiette_01, Light_system, CALIBRAGE_pub_01_luminaire_03, lights2, pub_01_table_basse_01, pub_01_tv_01, pub_01_fruitdish, Lampe_poutres, pub_01_scooter, lampe_bar, pub_01_bar_01, pub_01_pouffe_01, CALIBRAGE_poutre
+3D models (5): WheelMovecs, LowPolySphere, french_pub, french_pub_trucks, walls_lm_baking
+Scenes (4): pub_05_daytime, TessellationSample, ExampleScene, pub_05_nighttime
+Keywords (60): pub, french, post, processing, enlighten, bar, skyboxes, bluenoise, ldr, lll, lightmap, light, sunny, nighttime, motion, comp, daytime, flares, overcast, reflection, toon, blur, bloom, depth, custom, field, utilities, projectors, components, component, far, tessellation, shading, glass, moon, shine, starry, night, dawn, dusk, metal, eerie, monitors, probe, antialiasing, golf, lens, dir, skybox, lut, cuir, scooter, noise, lights, bois, screen, right, back, spectral, nmap
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c2ec85441bac1215.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=354#354
+Asset Store search: https://assetstore.unity.com/search?q=French%20Pub%20Interior
+
+## #355 Gallery - Showroom Environment
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 182.8 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 39 prefabs, 12 3D models, 2 scenes, 17 textures, 25 materials. Pipeline: Not marked. Installs to: Assets/gallery
+Contains: 39 prefabs, 12 3D models, 2 scenes, 17 textures, 25 materials
+Installs to: Assets/gallery
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Gallery - Showroom Environment
+Package files: Gallery - Showroom Environment v1.0.unitypackage (182.8 MB, 2023-11-02)
+Prefabs (13): chair_1, painting_2, Cube_2, stand_6, lamps, knife_4, man_1, cylinder_4, Sphere, interior, guardrail, text, light
+3D models (11): painting, cylinder_4, egg, text, light, object, interior, guardrail, stand, lamps, column
+Scenes (2): object, gallery
+Keywords (33): gallery, painting, stand, column, cube, light, floor, cylinder, knife, transparency, smoothness, lamps, text, metal, reflection, probe, interior, white, guardrail, chair, red, lighting, glass, chrome, black, egg, man, rope, sphere, gold, green, wall, blue
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/36c8c72ff33d9d71.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=355#355
+Asset Store search: https://assetstore.unity.com/search?q=Gallery%20-%20Showroom%20Environment
+
+## #356 Garage Man Cave
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 21.4 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 89 prefabs, 88 3D models, 2 scenes, 3 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/GARAGE
+Contains: 89 prefabs, 88 3D models, 2 scenes, 3 textures, 4 materials, 1 docs
+Installs to: Assets/GARAGE
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Garage Man Cave
+Package files: Garage Man Cave v1.0.unitypackage (21.4 MB, 2023-12-06)
+Prefabs (38): PREF_props_paperbox_05, PREF_props_chair_03, PREF_props_book_shelf_01, PREF_props_poster_02, PREF_props_ventilation_02, PREF_props_pallet_01, PREF_props_money_06, PREF_props_bottle_02, PREF_pit_01, PREF_props_battery_01, PREF_props_book_06, PREF_props_shelf_01, PREF_props_toolchest_02, PREF_stairs_02, PREF_props_barbell_01, PREF_props_carjack_01, PREF_DEMO_GARAGE, PREF_props_tv_table_01, PREF_props_punch_bag_01, PREF_props_money_box_01, PREF_props_exer_bike_01, PREF_props_money_more_01, PREF_props_pipe_01, PREF_props_tv_01, PREF_props_sofa_01, PREF_floor_01, PREF_props_top_lamp_02, PREF_door_02, PREF_wall_04, PREF_props_tires_02, PREF_props_carcreeper_01, PREF_props_wire_01, PREF_props_wheel_rim_01, PREF_ceiling_01, PREF_props_speaker_01, PREF_props_table_01, PREF_props_darts_01, PREF_props_engine_hoist_01
+3D models (37): mesh_props_paperbox_03, mesh_props_tires_02, mesh_props_book_03, mesh_props_poster_06, mesh_props_toolchest_02, mesh_stairs_02, mesh_props_chair_01, mesh_props_tv_table_01, mesh_props_exer_bike_01, mesh_props_ventilation_04, mesh_floor_01, mesh_door_01, mesh_props_book_shelf_01, mesh_props_pallet_01, mesh_props_wheel_rim_02, mesh_props_shelf_01, mesh_props_money_04, mesh_wall_02, mesh_props_bottle_03, mesh_props_battery_01, mesh_props_barbell_03, mesh_props_money_more_01, mesh_props_top_lamp_02, mesh_props_carcreeper_01, mesh_props_money_box_01, mesh_pit_01, mesh_props_wire_01, mesh_props_carjack_01, mesh_props_engine_hoist_01, mesh_props_pipe_01, mesh_ceiling_01, mesh_props_speaker_01, mesh_props_darts_01, mesh_props_table_01, mesh_props_tv_01, mesh_props_punch_bag_01, mesh_props_sofa_01
+Scenes (2): Garage_prefabs_01, Garage_demo_01
+Keywords (50): garage, props, pref, money, book, ventilation, paperbox, poster, shelf, wall, tires, chair, toolchest, bottle, barbell, stairs, table, door, wheel, rim, top, lamp, light, lightmap, comp, pallet, exer, bike, floor, pit, battery, carjack, more, punch, bag, box, carcreeper, pipe, sofa, wire, engine, hoist, ceiling, speaker, darts, tex, how, add, video, lighting
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b1f95db0ec4f2bd7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=356#356
+Asset Store search: https://assetstore.unity.com/search?q=Garage%20Man%20Cave
+
+## #357 Garage and Showroom Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 418.6 MB | Date: 2021-04-05 | Render pipelines: Not marked
+Summary: 3 3D models, 7 scenes, 14 animations, 132 textures, 105 materials. Pipeline: Not marked. Installs to: Assets/Garage Pack
+Contains: 3 3D models, 7 scenes, 14 animations, 132 textures, 105 materials, 1 docs
+Installs to: Assets/Garage Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Garage_and_Showroom_Pack
+Package files: Garage_and_Showroom_Pack.unitypackage (418.6 MB, 2021-04-05)
+3D models (3): Garages,A_B_C_D_01, Garages_E_F_01, Garage_Final_01
+Scenes (7): Garage_C_SI, Garage_E, Garage_G, Garage_F, Garage_A_SI, Garage_D_SI, Garage_B_SI
+Keywords (60): garage, lightmap, comp, map, copy, vray, light, dir, complete, walls, ceiling, stage, metal, self, illumination, lighting, hexagonal, reflection, probe, ground, camera, neon, round, gate, dirty, sides, cabinet, view, props, structure, road, reflective, painted, machine, hands, concrete, plastic, avray, engine, radsky, asphalt, coloumn, fixture, garages, furniture, post, processing, profile, rounded, sky, non, lit, glass, wooden, small, conc, car, gloss, rubber, name
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5663b7edab7049b5.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=357#357
+Asset Store search: https://assetstore.unity.com/search?q=Garage%20and%20Showroom%20Pack
+
+## #358 Gun Store and Shooting Range
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 54.4 MB | Date: 2023-05-12 | Render pipelines: Not marked
+Summary: 32 prefabs, 30 3D models, 1 scenes, 329 textures, 27 materials. Pipeline: Not marked. Installs to: Assets/GunShop_and_Range
+Contains: 32 prefabs, 30 3D models, 1 scenes, 329 textures, 27 materials
+Installs to: Assets/GunShop_and_Range
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Gun Store and Shooting Range
+Package files: Gun Store and Shooting Range v1.0.unitypackage (54.4 MB, 2023-05-12)
+Prefabs (21): Prop_Shelf_Rack, M15, Prop_ElecBox_03b, AK74U, Sign_5, Pipe_01, Prop_Cabinet, MP5, Shotgun, Prop_Cieling_01, Vent, Prop_ElecBox_03, Interior_Shell, Exterior, XM25, Prop_Locker_01, M15_2, Target_1, Sign_Big, Prop_Gate, Prop_Light_01
+3D models (20): Prop_ElecBox_1, Sign_4, AK74U, Vent_2, Interior, Exterior, Sign_Big, Target_1, MP5, Shotgun, Prop_ElecBox_03b, XM25, M15, Prop_Cieling_01, Prop_Shelf_Rack, Prop_Gate, Pipe_01, Prop_Locker_01, Prop_Cabinet, Prop_Light_01
+Scenes (1): GunStore
+Keywords (57): gun, shop, range, store, lightmap, comp, level, light, dir, guns, prop, sign, elec, box, vent, getty, grill, locker, bricks, target, metal, block, wood, plank, carrier, floor, black, shotgun, aircon, pipes, wall, white, vents, glass, brick, electric, shelf, rack, interior, pipe, cabinet, concrete, exterior, big, cieling, signs, shot, gate, yellow, reflection, probe, pips, red, shell, grey, lighting, copy
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/bb0df5e122796739.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=358#358
+Asset Store search: https://assetstore.unity.com/search?q=Gun%20Store%20and%20Shooting%20Range
+
+## #359 HE Abandoned Hospital
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.3 | Size: 589.6 MB | Date: 2020-09-10 | Render pipelines: Not marked
+Summary: 134 prefabs, 9 3D models, 1 scenes, 11 scripts, 7 animations, 10 audio clips, 53 textures, 34 materials, 19 shaders. Pipeline: Not marked. Installs to: Assets/HorrorEnvironment_Hospital
+Contains: 134 prefabs, 9 3D models, 1 scenes, 11 scripts, 7 animations, 10 audio clips, 53 textures, 34 materials, 19 shaders
+Installs to: Assets/HorrorEnvironment_Hospital, Assets/Standard Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/HE Abandoned Hospital
+Package files: HE - Abandoned Hospital v1.3.unitypackage (589.6 MB, 2020-09-10)
+Prefabs (80): roundCeiling_cross, medicine_small_E, liftShaft_D, shower, roundCeiling, morgue_sink, medicine_big_A, toilet_flushBox, medicine_shelf, elevator_jamb, doors_jamb_C, toilet_B, pillar_B, medicine_small_A, medicine_mid_C, wallB_window_B, pictureFrame_B, operating_lamp_B_R, heater_elbow, medicine_small_B, ms_2, elevator_switch, morgue_sink_B, operating_lamp_A_R, medicine_box_E, morgue_bath, medicine_tiny_C, medicine_box_C, medicine_box_B, elevator_B, pictureFrame_A, rubberFloorPlane_B, wallA_transition_Wide, medicine_box_A, stairsHall, pipe_B, wallA_half, medicine_tiny_E, pipe_C, lamp_B, floorPlane_stair, pillar_A, chair_A, medicine_box_H, rubberFloorPlane_A, bench, sink, toilet_C, wallA_window_B, morgue_bed, cupboard_B, wall_tiny_B, glassPlane, liftShaft_B, medicine_big_D, heater_A, wallA_half_window_A, medicine_tiny_A, bed_C_empty, cupboard_A, ... (+20 more)
+3D models (9): hospital_lamps, hospital_heaterAndPipes, medicines, hospital_segments, hospital_furniture, operating_furniture, hospital_furniture_COLLIDERS, hospital_segments_COLLIDERS, hospital_decals
+Scenes (1): Hespital_EXAMPLE
+Audio clips (5): HA_ambience, HA_track, HA_beat, HA_piano, foot_sfx
+Keywords (60): hospital, horror, environment, props, brushes, medicines, doors, medicine, only, sources, elevator, wall, floor, furniture, box, decals, tiles, flares, picture, bed, walls, floors, bloom, tiny, decal, ceiling, lamps, glass, round, shower, morgue, toilet, jamb, window, operating, heater, plane, small, big, pipes, noise, mid, curtain, lift, shaft, light, medical, lamp, rubber, pipe, cupboard, trigger, enter, rim, dummy, sink, edges, bars, fake, transition
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/723fe669482b5ae7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=359#359
+Asset Store search: https://assetstore.unity.com/search?q=HE%20Abandoned%20Hospital
+
+## #360 Hospital Medical Office Kit
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 3.2 | Size: 236.4 MB | Date: 2023-03-27 | Render pipelines: Not marked
+Summary: 341 prefabs, 28 3D models, 4 scenes, 13 scripts, 27 animations, 186 textures, 172 materials. Pipeline: Not marked. Installs to: Assets/Soja Exiles
+Contains: 341 prefabs, 28 3D models, 4 scenes, 13 scripts, 27 animations, 186 textures, 172 materials
+Installs to: Assets/Soja Exiles
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Hospital Medical Office Kit
+Package files: Hospital Medical Office Kit v3.2.unitypackage (236.4 MB, 2023-03-27)
+Prefabs (80): IntExt_MD_Window_01_01, Picture Frame_MD_01_05, Ext_MD_Fence_02_01.L, Picture Frame_MD_02_05, Pamphlet Single_MD_01_10, Stair Rail_MD_01_01.L, Stair Rail_MD_02_01.R, Monitor_MD_02_01, Int_MD_01_Wall_01, BoneDrill_Grip, Counter_MD_02_04, Computer_MD_01, Ext_MD_Fence_03_01.L, TissueBox_MD_01_02, Cabinet_MD_01_03, Int_Pillar_2x2, Table Lamp_MD_02_01, IntExt_MD_Door_01_01, Int_MD_03_Ceiling_03, Plant_MD_01_01, Trash_MD_01, Magazine_09, MedBox_03_02, Hospital_Curtain_01, Int_MD_03_Wall_05, Base Scene, Int_MD_02_Wall_04, Side Table_MD_02_01, Pamphlet Wall Multiple_02_01_Setup, FileCabinate_03_03, Moulding Crown_MD_01_03, Int_Pillar_3x3, Buliding FloorPlane, Ext_MD_01_Roof_01, PillBottle_MD_04, Poster_02, Chair_MD_01_03, Tabel Pad, Med Cabinate_MD_02_Setup_01, Pamphlet_01, Base Room Scene, Canopy_MD_01, Sanitizer Dispenser_MD_01, Ext_MD_01_Wall_03, OperatingTable_MD_01, E-Pad_MD_01, Ext_MD_Floor_01_01, Ext_MD_01_Pillar_01, Door Frame_MD_01_01, TissueBox_MD_02_02, Ext_MD_WindowDetail_01_01, Grate_MD, Room Table_MD_04_01, SpJar_MD_03, Door Frame_MD_02, MedBox_01_01, Int_MD_01_Wall_Double_02, Diploma, Int_MD_01_Floor_01, Int_MD_01_Corner_01, ... (+20 more)
+3D models (19): Table, Props_MD_03, Office_MD, Build Kit Interior - 04, Lights_MD_02, Counters_MD, Build Kit Interior - 01 - Tall, Build Kit Exterior, Equipment_MD_02, Build Kit Interior Updated_01, Build Kit Interior - 03 - Tall, Enviro_MD_01, Molding_MD_01, Build Kit Interior - 04 - Tall, office chair, Build Kit Interior - 05 - Tall, Medical Screen, diagnostics, stairs
+Scenes (1): Structure_03
+Keywords (60): soja, exiles, hospital, medical, office, modular, build, props, int, basic, pamphlet, walls, furniture, interiors, doors, fabric, ext, frames, paintings, mag, wall, meds, painting, counters, box, exteriors, pamphlets, med, chair, magazine, ceiling, windows, rail, table, seating, fire, counter, frame, stairs, lamp, tissue, angled, posters, cabinets, wood, bottle, curtain, poster, magazines, floor, picture, drawer, tables, rack, stand, single, pillar, flooring, cabinate, filler
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/664d2351790898fc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=360#360
+Asset Store search: https://assetstore.unity.com/search?q=Hospital%20Medical%20Office%20Kit
+
+## #361 HQ PBR Retro Office Environment
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 1.1 GB | Date: 2021-05-10 | Render pipelines: Not marked
+Summary: 429 prefabs, 113 3D models, 3 scenes, 499 textures, 234 materials. Pipeline: Not marked. Installs to: Assets/HQ PBR
+Contains: 429 prefabs, 113 3D models, 3 scenes, 499 textures, 234 materials
+Installs to: Assets/HQ PBR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/HQ PBR Retro Office Environment
+Package files: HQ PBR Retro Office Environment v1.0.unitypackage (1141.1 MB, 2021-05-10)
+Prefabs (80): bookshelf_standing_tall_a_01_set, shelf_wall_a_01, cubical_wall_1.5m_b_01, paper_sheet_h_01, alarm_clock_a_01, modular_wall_1m_a_01, cubical_partition_1m_c_01_yellow, floor_01_trim_01, staircase_banister_posts_01, pillar_small_01, cubical_partition_1m_a_01_yellow, cardboard_box_a_01_clutter, film_reel_set_01, cubical_wall_1.5m_a_01_yellow, cubical_wall_1.5m_c_01_slate, cubical_wall_1.5m_a_01, desk_steel_e_01, window_frame_divider_a_01, plastic_bin_a_01, table_conference_a_01_legs, level_01_floor_01, office_window_blinds_b_01, cubical_partition_1.5m_c_01_aqua, level_02_ceiling_02, paper_news_a_01, bulletin_chart_a_01, table_conference_c_01, whiskey_glass_a_01_empty, paper_ticket_a_01, executive_chair_c_01, tape_recorder_a_01, table_wall_a_01, desk_steel_b_01, table_legs_a_01, window_frame_angle_a_01, passport_b_01, table_conference_b_01, modular_wall_1m_a_01_slate, cubical_partition_1m_b_01_yellow, cigar_a_01, cubical_partition_1.5m_b_01_aqua, coffee_table_a_01, office_window_blinds_e_01, office_window_blinds_a_01, elevator_a_01, phone_red_a_01, level_02_wall_04, lamp_floor_modern_a_01, ceiling_light_square_a_01, cubical_wall_1m_d_01, door_handle_lock, modular_wall_1.5m_c_01_yellow, bulletin_paper_e_01, drain_mat_a_01, molded_chair_e_01, bulletin_paper_c_01, office_window_frame_b_01, table_drafting_a_01_set, desk_radio_a_01, bulletin_tape_a_01, ... (+20 more)
+3D models (60): retro_office_master_02, small_pedestal_a_01, table_kit_master_01, camera_a_01, typewriter_a_01, desk_steel_a_01, radiator_heater_a_01, chair_computer_b_01, vending_machine_a_01, stereo_boom_box_a_01, coffee_table_a_01, trashbag_a_01, stage_light_a_01, whiskey_glass_a_01, alarm_clock_a_01, structural_pillars_master_01, book_pile_g_01, office_filing_cabinets_master, rubber_gloves_a_01, window_exterior_set, light_can_a_01, knoll_loveseat_a_01, bathroom_sink_a_01, scissors_a_01, paper_clutter_master, elevator_a_01, medicine_bottle_a_01, video_camera_a_01, decal_vent_a_01, knoll_chair_a_01, book_pile_b_01, office_water_cooler_a_01, staircase_master_01, cafeteria_buffet_a_01, passport_a_01, cardboard_box_simple_01_open, microfilm_viewer_a_01, molded_chair_a_01, finger_scans_master, goldfish_a_01, projector_reel_a_01, shelf_wall_a_01, executive_chair_a_01, light_board_a_01, retro_office_staircase_master_01, guestbook_leger_a_01, computer_old_a_01, hqpbr_sign_a_01, baseboard_heater_a_01, evidence_bag_a_01, veg_planter_pot_a_01, paper_envelope_b_01, computer_old_b_01, decal_signs_warning_master, cardboard_box_01, chair_computer_a_01, retro_lamp_a_01, computer_command_console_a_01, light_hanging_a_01, phone_red_a_01
+Scenes (3): HQPBR_Retro_Office, HQ PBR Retro Office PROPS, HQ PBR Technology Pack
+Keywords (60): office, retro, pbr, decal, diff, paper, norm, wall, chair, metal, knoll, table, box, cubical, light, fabric, computer, desk, wood, hqpbr, papers, steel, cardboard, veg, lamp, floor, console, ceiling, bulletin, news, window, plastic, peace, lily, envelope, partition, reflection, probe, reel, typewriter, modular, command, passport, old, leather, postit, glass, yellow, book, red, elevator, pile, sign, camera, hardwood, master, can, blinds, bottle, heater
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6b3e2910b40bbbce.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=361#361
+Asset Store search: https://assetstore.unity.com/search?q=HQ%20PBR%20Retro%20Office%20Environment
+
+## #362 HQ Shooting Range
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.2 | Size: 51.0 MB | Date: 2023-06-09 | Render pipelines: Not marked
+Summary: 20 prefabs, 25 3D models, 2 scenes, 29 textures, 27 materials. Pipeline: Not marked. Installs to: Assets/HQ Shooting Range
+Contains: 20 prefabs, 25 3D models, 2 scenes, 29 textures, 27 materials, 1 docs
+Installs to: Assets/HQ Shooting Range
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/HQ Shooting Range
+Package files: HQ Shooting Range v1.2.unitypackage (51.0 MB, 2023-06-09)
+Prefabs (9): Target 3, Tumblr_2, Gun Desk, Door, Rails 3, Metall Partition, Table, Shooting Range, Cupboard
+3D models (13): Target 4, Cupboard door right, Tumblr_2, Rails 2, Cupboard, Door Frame, Door, Ceiling_1, Room, Table, Gun Desk, Metall Partition, Cupboard door left
+Scenes (2): Shooting Range, OverviewMap
+Keywords (54): shooting, range, target, rails, lightmap, comp, plain, light, dir, cupboard, door, painted, metal, reflection, probe, ceiling, tiles, tumblr, black, overview, map, floor, chrome, grid, glass, paper, gun, desk, wood, lighting, concrete, metall, partition, post, processing, plaster, table, steel, window, rubber, right, plastic, walls, polished, white, frame, how, activate, room, profile, grey, digits, metalness, left
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e2f404491490d363.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=362#362
+Asset Store search: https://assetstore.unity.com/search?q=HQ%20Shooting%20Range
+
+## #363 HQ Western Saloon v1.0
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 887.7 MB | Date: 2021-05-06 | Render pipelines: Not marked
+Summary: 100 prefabs, 94 3D models, 1 scenes, 104 scripts, 4 animations, 7 audio clips, 225 textures, 92 materials, 24 shaders. Pipeline: Not marked. Installs to: Assets/WesternSaloon
+Contains: 100 prefabs, 94 3D models, 1 scenes, 104 scripts, 4 animations, 7 audio clips, 225 textures, 92 materials, 24 shaders, 1 docs
+Installs to: Assets/WesternSaloon, Assets/Standard Assets, Assets/Editor
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/HQ Western Saloon v1.0
+Package files: HQ Western Saloon v1.0.unitypackage (887.7 MB, 2021-05-06)
+Prefabs (80): Plank04, DustBig, Window_high, PlayingCards02, BottleBigOpaque, PianoStool, BarrelSmall_empty, WaterTrough, Wheel, OilLamp_reflector, PlayingCard03, Table01, Door_saloon, StrawBriquette, RopeDynamic, Rack_withClothes, BottleFlask, Bush, Chair01, DustSmall, Spittoon, Tumbleweed, Mountain01, Glass, OilLamp, Flame, FurnaceSmall_longTube, Fence, Crate_closed, BottleStamped, Chandelier, BottleTallOpaque, Jacket, HitchingPost, PictureLillie, BarrelSmall_solid, Dice, BottleTall, Fire, DoorwayCurtains, Stone02, CandleBurning, Poster_wanted, DoorText, Planks, Rope_hanging, CurtainsValanceB, BottleBig, WoodenMugNew, SaloonText, RopeDynamic_beamHitching, Hook, Piano, WoodenMugOld, CandleBunch, Crate_open, CurtainsValanceA, Door13, CandlestickCandle, Bar, ... (+20 more)
+3D models (60): Crate_closed, DoorwayCurtains, CurtainsValanceA, Ceiling, Piano, Saloon_interior, Stone02, Table01, TreeStump, RopeDynamic_beamHitching, Spittoon, CurtainsB, StrawBriquette, BarrelSmall_empty, Floor, Hat, Chain, Rack_withClothes, Candle, Mountain01, BarrelSmall_solid, WoodenMug, Wheel, BottleTall, Chair01, Chandelier, Plank03, FurnaceSmall, InteriorCollider, BarrelSmall_corn, OilLamp_reflector, Glass, BottleStamped, Jacket, MetalCup, CandlestickCandle, Window_small, Saloon_base, Door15, Room03, Hook, Rack, Rope_hanging, Window_high, Candlestick, Poster_wanted, FurnaceSmall_longTube, Bush, CurtainsA, Fence, CaseBottle, GlassMug, CeramicWhiskeyBottle, Door_saloon, CurtainsValanceB, PlayingCards, Picture, Crate_open, WoodenBarrel, Rope_loop
+Scenes (1): Saloon_demoScene
+Audio clips (7): Wind, door_open, Fire, slide_in, slide_out, door_locked, door_close
+Keywords (60): saloon, western, obejcts, bottles, mtl, door, curtains, bottle, small, wooden, barrel, input, platform, window, glass, fire, cross, furnace, lamp, crate, water, oil, floor, candlestick, bar, mug, stone, trough, hitching, post, chair, playing, piano, rack, spittoon, doorway, bush, wheel, lace, tree, stump, table, interior, picture, wagon, dust, ceiling, cards, bloom, signboard, big, plank, antialiasing, straw, cameras, stones, mountains, ground, rope, candle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ae234001f440e074.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=363#363
+Asset Store search: https://assetstore.unity.com/search?q=HQ%20Western%20Saloon
+
+## #364 Japanese School Corridor
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.1 | Size: 72.4 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 53 prefabs, 37 3D models, 1 scenes, 3 scripts, 45 textures, 38 materials. Pipeline: Not marked. Installs to: Assets/JP_School corridor
+Contains: 53 prefabs, 37 3D models, 1 scenes, 3 scripts, 45 textures, 38 materials
+Installs to: Assets/JP_School corridor, Assets/Standard Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Japanese School Corridor
+Package files: Japanese School Corridor Set v1.1.unitypackage (72.4 MB, 2020-10-28)
+Prefabs (32): sign01, door02_2, fireplug01_alarm_on, fireplug01_alarm_off, plate01_1-1, door02_panel, plate01, corridor01_pillar, plate01_2-3, sink01_B, locker01_door0, First Person Controller, plate01_3-4, door02_board, sink01_E, window01, fireplug01_plug, sink01_F, locker01_open, fireplug01_pipe, sign01_3on, corridor01_wall2, sign01_3, locker01_close, door01, sink01_A, corridor01_stair1, plate01_sample, sink01_D, sign01_2on, sink01_C, sign01_1on
+3D models (27): sink01_1, plate01, sink01_wall3, sign01_2, corridor01_wall3, window01, sink01_wall1_2, CORRIDOR01, fireplug01_alarm2, locker01_close, sink01_tap, sign01_3on, sink01_wall2_2, sign01_1on, corridor01_stair1, door02_1, locker01_open, door02_board, fireplug01_plug, sign01, fireplug01_pipe, door01, sign01_2on, sink01_wall3_2, door02_panel, locker01_door0, corridor01_pillar
+Scenes (1): School Corridor
+Keywords (36): corridor, school, plate, door, sink, wall, sign, nrm, fireplug, locker, window, character, stair, alarm, controllers, sources, tile, panel, floor, pillar, controller, close, board, glass, plug, open, pipe, off, lamp, mouse, look, motor, first, person, tap, fpsinput
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c761d074de7d0d33.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=364#364
+Asset Store search: https://assetstore.unity.com/search?q=Japanese%20School%20Corridor
+
+## #365 Japanese School Infirmary Scene
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 398.1 MB | Date: 2023-06-15 | Render pipelines: Not marked
+Summary: 32 prefabs, 44 3D models, 1 scenes, 102 textures, 50 materials. Pipeline: Not marked. Installs to: Assets/Nimikko_JapaneseSchool_Infirmary
+Contains: 32 prefabs, 44 3D models, 1 scenes, 102 textures, 50 materials
+Installs to: Assets/Nimikko_JapaneseSchool_Infirmary
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Japanese School Infirmary Scene
+Package files: Japanese School Infirmary Scene.unitypackage (398.1 MB, 2023-06-15)
+Prefabs (27): SM_Table_01_180, SM_Calendar, SM_Shelf_100x50_Glass, SM_Partition_01, SM_Book_01, SM_Shelf_100x100_Glass_Open_Full, SM_Blanket_01, SM_CurtainHolder_01, SM_Notebook_01, SM_Binder_2, SM_CoatHanger_01, SM_Table_Round, SM_Shelf_100x100_Glass_Open, SM_Curtains_01, SM_Stool_01, SM_Trash_3L, SM_WaterBowl_01, SM_BlindsVertical_Open, SM_Trash_5L, SM_AirConditioner_01, SM_BlindsVertical_Left, SM_Book_01_1, SM_InfirmaryBed_01, SM_Sofa_150, SM_Trash_8L, SM_Shelf_100x50_Solid, SM_Clock
+3D models (41): SM_Shelf_100x100_Open, SM_WaterBowl_01, SM_Shelf_100x100_Glass_Open, SM_Intercom, SM_Calendar, SM_CurtainHolder_01, SM_Trash_8L, SM_Shelf_100x100_Solid_Open, SM_Pillow_01, SM_Stool_01, SM_Phone, SM_Curtains_02, SM_Binder, SM_Window_300, SM_Shelf_100x50_Open, SM_Blanket_01, SM_Shelf_100x50_Solid, SM_Shelf_100x50_Glass, SM_BlindsVertical_Open, SM_CoatHanger_01, SM_Trash_5L, SM_LevelMesh, SM_Book_01, SM_BlindsVertical_Left, SM_OfficeChair_01, SM_Shelf_100x100_Glass_Open_Full, SM_CeilingLight_01, SM_AirConditioner_01, SM_Clock, SM_Table_01_180, SM_Table_Round, SM_Shelf_100x100_Solid, SM_Partition_01, SM_Trash_3L, SM_InfirmaryBed_01, SM_Sofa_150, SM_PlasticChair_01, SM_Laptop_01, SM_Desk_140x70, SM_Shelf_100x100_Glass, SM_Notebook_01
+Scenes (1): NursesRoom
+Keywords (60): infirmary, nimikko, japanese, school, masks, metal, fabric, table, shelf, open, book, ceiling, binder, wall, chair, floor, trash, surface, painted, aluminium, glass, plastic, vertical, calendar, water, bowl, round, curtain, stool, notebook, window, coat, hanger, nurses, room, bed, clock, sofa, laptop, white, granite, air, conditioner, intercom, light, holder, phone, desk, office, blinds, solid, partition, shelves, curtains, frames, blue, wooden, worn, lockers, cushion
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/88a7ded66c8507ab.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=365#365
+Asset Store search: https://assetstore.unity.com/search?q=Japanese%20School%20Infirmary%20Scene
+
+## #366 Japanese School Pool Clean Dirty
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.1 | Size: 385.4 MB | Date: 2022-02-21 | Render pipelines: Not marked
+Summary: 118 prefabs, 53 3D models, 2 scenes, 4 scripts, 87 textures, 49 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/JP_School pool
+Contains: 118 prefabs, 53 3D models, 2 scenes, 4 scripts, 87 textures, 49 materials, 1 shaders
+Installs to: Assets/JP_School pool, Assets/Standard Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Japanese School Pool Clean Dirty
+Package files: Japanese School Pool Clean  Dirty Set v1.1.unitypackage (385.4 MB, 2022-02-21)
+Prefabs (77): door01_1, fence02_concrete2, fence01_clean, pipe01_dirty, plant01, pallet01_2, gutter01_gutter_dirty, fence02_clean1, awning01_dirty1, gutter01_lid1_dirty, clubhouse01_clean2, shower01_clean_pipe02, clubhouse01_dirty2, floor01_clean3, shoes01_red2, stairs01_clean, shower01_clean_shower, shelf01_wood1, lamp01_dirty_on, stairs01_clean_step1, pool01_pool_dirty, shower01_clean_wall, floor01_dirty1, floor01_mossy2, fence03_stairs_dirty, lamp01_dirty_off, stairs01_dirty_step2, fence03_stairs_clean, First Person Controller, lock01_dirty, stairs01_prefab_clean, shower01_dirty_pipe01, gate02_dirty, ladder01_short_dirty, fence01_dirty, shoes01_blue2, pool01_pool_clean, sink01_dirty1, gutter01_gutter_clean, shoes01_gray1, ladder01_long_clean, window01_2, pool01_sewer_dirty, sink01_clean1, shoes01_lightblue1, ladder01_long_dirty, gate02_clean, lamp01_clean_on, shelf01_white2, gutter01_lid1_clean, clubhouse01_fence_dirty, stairs01_dirty, gate01_dirty, fence03_dirty, awning01_clean1, Daylight Simple Water, shower01_dirty_shower, gate01_clean, shoes01_green1, pipe01_clean, ... (+17 more)
+3D models (33): stairs01, shower01_shower, pallet01_2, gate02, awning01_1, chair_bench01, shower01_pipe04, floor01_2, lock01, ladder01_1, clubhouse01_2, shelf01_1, fence03_stairs, fence03, sink01_2, door01, gutter01_lid1, fence02_1, shoes01_1, shower01_wall, pool01_pool, lamp01_dirty, pool01_manhole, gutter01_gutter, lamp01_clean, clubhouse01_fence, stairs01_step3, window01, plant01, pipe01, Water Plane, shower01, pool01_sewer
+Scenes (2): School Pool, School Pool_dirty
+Keywords (60): pool, school, dirty, clean, fence, shower, floor, nrm, water, shoes, wall, stairs, gutter, sources, pipe, basic, skyboxes, sunny, dawn, dusk, awning, shelf, sink, lamp, clubhouse, step, pallet, door, simple, window, gate, lid, ladder, blue, chair, bench, net, character, mossy, plant, gray, green, red, controllers, off, lock, glass, manhole, sewer, concrete, skybox, wood, nighttime, nightgradient, controller, short, long, front, right, lightblue
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/24e1d2bdf135fcb3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=366#366
+Asset Store search: https://assetstore.unity.com/search?q=Japanese%20School%20Pool%20Clean%20Dirty
+
+## #367 Library Reading Room
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 1.1 GB | Date: 2020-10-28 | Render pipelines: Built-in
+Summary: 52 prefabs, 11 3D models, 3 scenes, 81 scripts, 201 textures, 48 materials, 39 shaders. Pipeline: Built-in. Installs to: Assets/ReadingRoom
+Contains: 52 prefabs, 11 3D models, 3 scenes, 81 scripts, 201 textures, 48 materials, 39 shaders, 4 docs
+Installs to: Assets/ReadingRoom
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Library Reading Room
+Package files: library_reading_room.unitypackage (1154.1 MB, 2020-10-28)
+Prefabs (46): DwnKolon s, WallCorn outs, picture, lamphldr, book 5, Ceiling top 1x1, Ceiling top direct, Ceiling corn hold, Ceiling corn out short, carpet end, Floor 2x1, WallPlank2, Window, Ceiling top corn, Ceiling direct, Ceiling direct 0.5 B, DoorWall, Door, Wall 0.5, DwnCab cut, WallPart, Floor 1x1, DemoRoom prefab, Ceiling corn out, WallCorn ins, UpKolon, Ceiling direct 0.5 A, DwnKolon, UpCab, demoUIcanvas, DwnCabHldr, Wall, carpet tile, UpCabGlass, Ladder, DwnCabGlass, LampBig, DwnWallCab, DoorWall long, gold book, Wall no plint, chair, stol, DwnCabGlass cut, Ceiling top corn out, DwnCab
+3D models (11): WheelMovecs, gold book, Ladder Carp Hldr, chair, carpet, picture, ladder collider, book, allmesh, stol, lamphldr
+Scenes (3): DemoScene, ExampleScene, DemoSceneNight
+Keywords (60): room, reading, post, processing, bluenoise, ldr, lll, book, map, motion, wall, ceiling, custom, utilities, carpet, components, component, cabinet, dwn, door, glass, monitors, libr, lamp, reflection, lut, box, stand, spectral, lens, dirt, ladder, luts, lib, cab, debug, window, corn, floor, attributes, plaster, white, night, lustra, picture, chair, eye, stol, gldbookstand, probe, depth, field, kolonna, top, screen, space, adaptation, kolonn, grading, end
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6792ba24bd047042.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=367#367
+Asset Store search: https://assetstore.unity.com/search?q=Library%20Reading%20Room
+
+## #368 Low Poly Office Interiors
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.01 | Size: 57.9 MB | Date: 2024-09-20 | Render pipelines: Not marked
+Summary: 523 prefabs, 589 3D models, 2 scenes, 2 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/LowPolyOfficeInterior
+Contains: 523 prefabs, 589 3D models, 2 scenes, 2 textures, 10 materials, 2 docs
+Installs to: Assets/LowPolyOfficeInterior
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Low Poly Office Interiors
+Package files: Low Poly Office Interiors v1.01.unitypackage (57.9 MB, 2024-09-20)
+Prefabs (80): PingPong_01_2, Wall4_12, Office_02, Kitchen_05R, Wall2_11, Sandwich_01, Roof_04, Kitchen_06L, CleaningCart_01, Book_05, KitchenProps_08, RestroomProps_02, Stickers_02, Shelf1_C1, KitchenCorner_01, Curtains3_C2, LetterTray_02, Wall5_11, Vase_02, Pc2_C1, Plate_06, Pool_01_1, Box_01, Floor2_01, Wine_01, Pizza_01, Cup2_C5, Kitchen_04R, Sink_01, Storage3_C2, StairsPart_02, BinBath_01, Consolle_01_1, Desk3_C3, Ruler_02, Socket6_C2, Kitchen_06R, Shelf2_C1, PC_Keyboard_01, Knife_01, TV_01, Chair_01, Wineglass_01, CornerDesk1_C2, Chart_02, Desk2_C1, Bin_02, Plant_06, Kitchen_02L, Roofbuilding_02, Wall3_10, AirConditioner_02, Socket2_C1, StreetDoorFrame_01, Lunchbox_01, Drawer1_C3, Shelf4_C2, Armchair2_C2, FireExtinguisher_02, BagChair_01, ... (+20 more)
+3D models (60): TV_05, Door_05, Storage1_C1, GlassPartition_01_1, Wall1_08, Partition1_04, Plumbing1_C2_01, Pie_01, Toilet_03, Roof_04, GlassPartition_02_1, Wok_01, KitchenProps_08, Shelf3_C1, Ceiling3_02, Plate_05, Armchair2_C2, BagChair_03, Wall2_03, Socket2_C2, Socket4_C2, SideTable2_C1, Wall3_13, Desk3_C1_01, Shelf2_C3, Notebook1_C1, Kitchen_01, Fruits_plate_01, Paper_01, DeskLamp_02, Chair_03, Storage2_C1, Frame_06, Door1_C3, Sofa2_C1, Floor7_02, DoorFrame_01, Socket3_C1, Ceiling5_02, Cup3_C3, Spoon_01, Curtains3_C3, Ceiling1_02, Marker_01, Kettle1_C1_01, MagazineFile_01, SideTable1_C2, Ruler_02, Pc1_C2, Sink1_C2, ClothesRack2_C2_01, Roofbuilding_01, Doc_10, RestroomCabin1_C1_01, Wall4_02, RestroomProps_03, PingPong_01_2, Sofa3_C1, Clock_02_2, Cup1_C5
+Scenes (2): LowPolyOffice_Overview, LowPolyOffice_Demo
+Keywords (60): office, interior, int, props, ext, kitchen, furniture, walls, wall, floor, food, restroom, curtains, cup, ceiling, door, desk, shelf, chair, stairs, frame, roof, table, storage, book, socket, doors, plate, plants, doc, box, partition, bag, plant, side, clothes, rack, work, painting, corner, sofa, cabinet, case, windows, cleaning, glass, bin, drawer, refrigerator, armchair, notebook, lamp, sink, kettle, cabin, wineglass, clock, street, window, sign
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b0ce0e7896d6566b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=368#368
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Office%20Interiors
+
+## #369 Lowpoly Pack Sci-Fi Station
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 8.3 MB | Date: 2024-05-29 | Render pipelines: URP
+Summary: 104 prefabs, 104 3D models, 6 scenes, 2 scripts, 13 animations, 4 textures, 17 materials, 2 shaders. Pipeline: URP. Installs to: Assets/ZerinLabs_lowpolyPack_SciFi
+Contains: 104 prefabs, 104 3D models, 6 scenes, 2 scripts, 13 animations, 4 textures, 17 materials, 2 shaders, 2 docs
+Installs to: Assets/ZerinLabs_lowpolyPack_SciFi
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Lowpoly_Pack_Sci-Fi_Station
+Package files: Lowpoly_Pack_Sci-Fi_Station_v1.2.zip (8.3 MB, 2024-05-29)
+Prefabs (80): wallRamp_pillar, wallRamp_trim, wallCurveIn, ceiling_edge, wallDouble_C, floorTile_A_doubleRamp, deco_ceilingLight_small, deco_pipe_curve_U, deco_generator, deco_pipe_curve_L, wallAngleStraightIn, stairsCover_short, wallAngleStraightOut_pillar, floorTile_deck_X, deco_handrailStairs_long_B, deco_pipe_pillar, deco_handrail_straight, wallAngleStraightIn_small, ceiling_angleOut_small_noEdge, ceiling_edge_noEdge, ceiling_closed, ceiling_angleOut_noEdge, ceiling_flat_T, floorTile_deck_closed, floorTile_B_double, wallDoor_double, deco_handrail_angle45, deco_crate_big, wallAngleStraightOut, deco_handrailStairs_short_A, ceiling_flat_X, floorTile_C_doubleRamp, ceiling_edgeHalf, floorTile_B_single, doorSingle_bottom, ceiling_angleOut_small, wallEnd, wallSingle_A, floorTile_corner_B, deco_tank, wallRamp_R, floorTile_A_double, floorTile_deck_I, wallDouble_B, wallDoor_double_end, wallRamp_L, deco_engine, ceiling_straight, wallDouble_A, ceiling_curveOut, floorTile_B_singleRamp, ceiling_curveIn, doorDouble_bottom, floorTile_edge_angleOut, floorTile_corner_A, deco_pipe_straight, deco_handrailStairs_long_A, floorTile_deck_T, doorDouble_top, deco_crate_small, ... (+20 more)
+3D models (60): ceiling_flat_tile, doorSingle_bottom, floorTile_B_single, wallDouble_B, floorTile_B_double, wallDoor_double, floorTile_edge_straight, wallRamp_straight, wallCurveOut_A, ceiling_edgeHalf, deco_pipe_curve_L, wallDoor_double_end, stairsCover_long, deco_handrail_angle45, floorTile_A_doubleRamp, floorTile_edge_angleIn, ceiling_curveIn, ceiling_closed, deco_pipe_curve_D, deco_pipe_curve_U, wallAngleStraightOut, floorTile_edge_angleOut, floorTile_deck_X, deco_crate_small, deco_barrel, deco_handrailStairs_short_A, wallDoor_single, deco_engine, floorTile_deck_I, floorTile_A_double, deco_handrailStairs_short_B, wallCurveOut_C, wallRamp_R, deco_handrailStairs_long_B, deco_pipe_wallConnector, deco_handrail_shortened_L, floorTile_corner_A, ceiling_curveOut_noEdge, deco_ceilingLight_small, floorTile_corner_B, deco_vent, deco_ceilingLight, floorTile_C_single, deco_handrail_shortened_R, ceiling_flat_T, deco_pipe_straight, ceiling_edge, deco_handrailStairs_long_A, deco_tank, doorDouble_top, stairs_long, deco_pipe_curve_R, wallAngleStraightIn, ceiling_angleOut_small_noEdge, floorTile_C_double, floorTile_B_singleRamp, floorTile_C_doubleRamp, wallSingle_A, wallAngleStraightIn_small, stairsCover_short
+Scenes (6): scn_sciFiPack_demoSceneTopDown, scn_sciFiPack_demoScene_URP, scn_sciFiPack_demoSceneTopDown_URP, scn_sciFiPack_demoScene, scn_sciFiPack_pieces, scn_sciFiPack_pieces_URP
+Keywords (60): sci, zerin, labs, deco, ceiling, tile, wall, floor, angle, edge, double, out, ramp, single, curve, straight, door, handrail, stairs, pipe, deck, top, flat, small, long, timeline, scn, tml, cam, pillar, col, short, bottom, light, half, end, down, grid, post, cover, closed, aux, crate, flares, corner, shortened, pieces, rendering, ini, process, flare, lamp, emissive, trim, generator, solid, help, snap, barrel, engine
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/19cccd3c97f92160.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=369#369
+Asset Store search: https://assetstore.unity.com/search?q=Lowpoly%20Pack%20Sci-Fi%20Station
+
+## #370 Megapoly.Art - Warehouse Pack 1
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: 1.0 | Size: 5.7 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 105 prefabs, 104 3D models, 1 scenes, 1 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/Megapoly.Art
+Contains: 105 prefabs, 104 3D models, 1 scenes, 1 textures, 8 materials, 1 docs
+Installs to: Assets/Megapoly.Art
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Megapoly.Art - Warehouse Pack 1
+Package files: Megapoly.Art - Warehouse Pack 1.0.rar (5.7 MB, 2024-09-23)
+Prefabs (73): korkuluk_B, Kepenk duvar_5B_pencereli, box4, Fire_Box, Penceresiz duvar, raf_3, Wall_door_2, korkuluk_B_rampa_B, Electrical_Box, stacker_1, korkuluk_L, Kepenk duvar_6B, conveyor_XRay, warning_light, weighing, Power_box_long, Yuksek_Zemin_rampa, conveyor_4, pallet_jack, uyari, Floor, Lighting, Pencereli duvar_A, Kepenk duvar_4A, Board, steel frame_3, Wall, Pencereli duvar_B, Kepenk duvar_5A, Kepenk duvar_2A, etiket_7, Truck_cargo_trailer, Air Condition, korkuluk_K_Mer, Kepenk duvar_3A, kasa1, stairs, Sewage_Rectangle, Power_box, Kepenk duvar_1A_pencereli, korkuluk_B_rampa, Kepenk duvar_5B, Sewage_Round, Cone, Wall_door_emergency, palet, Kepenk duvar_6A, Kepenk duvar_3A_pencereli, forklift1, Closet, korkuluk_K, van, panel_trolley, Air_Duct, conveyor_control, Barrier, telescopic_handler, Penceresiz duvar_tek_renk, Fire_Extinguisher, Power_box_big, ... (+13 more)
+3D models (60): uyari3, hand_trolley, raf_6, cctv, forklift1, box3, Barrel, korkuluk_L, van, conveyor_2, Kepenk duvar_4A, etiket_5, Kepenk duvar_1A, Sewage_Rectangle, Kepenk duvar_5A, conveyor_lights, Air_Duct, Shelves, Fire_Extinguisher, Yuksek_Zemin_rampa, Wall, Kepenk duvar_4B, Air Condition, Cone, stacker_2, warning_light, korkuluk_B_rampa_B, Penceresiz duvar_tek_renk, Closet, Sewage_Round, Kepenk duvar_3B, Pencereli duvar_A, pallet_jack, korkuluk_L_Mer, korkuluk_K_Mer, Kepenk duvar_1A_pencereli, Kepenk duvar_2A, Kepenk duvar_3A, Clock, panel_trolley, Penceresiz duvar, Power_box_long, Fire_Box, stairs, Wall_door_1, Power_box_big, Kepenk duvar_6A, korkuluk_B_rampa, conveyor_XRay, kasa1, Kepenk duvar_5B, Board, Truck_van_trailer, palet, Wall_door_emergency, Pencereli duvar_B, Power_box, conveyor_control, Barrier, korkuluk_B
+Scenes (1): demo
+Keywords (60): warehouse, megapoly, duvar, kepenk, box, raf, conveyor, korkuluk, etiket, pencereli, uyari, wall, door, rampa, power, trolley, fire, penceresiz, forklift, stacker, sewage, air, steel, frame, mer, kasa, yellow, barrel, van, glass, hand, cctv, electrical, xray, rectangle, white, warning, light, weighing, lights, duct, long, yuksek, zemin, shelves, extinguisher, pallet, jack, floor, lighting, condition, cone, board, tek, renk, closet, round, truck, trailer, stairs
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c77e9beffe2270de.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=370#370
+Asset Store search: https://assetstore.unity.com/search?q=Megapoly.Art%20-%20Warehouse%20Pack%201
+
+## #371 Military Barracks
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 91.4 MB | Date: 2023-06-21 | Render pipelines: Built-in
+Summary: 32 prefabs, 32 3D models, 3 scenes, 80 scripts, 118 textures, 42 materials, 39 shaders. Pipeline: Built-in. Installs to: Assets/Military Barracks
+Contains: 32 prefabs, 32 3D models, 3 scenes, 80 scripts, 118 textures, 42 materials, 39 shaders, 3 docs
+Installs to: Assets/Military Barracks
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Military Barracks
+Package files: Military_Barracks_v1.1.unitypackage (91.4 MB, 2023-06-21)
+Prefabs (26): Window, Ammo box, Wall 1, Photos, Boots, Box, Ceiling, Ceiling structure, Canteen bottle, Lockers, Weapon 2, ammunition, Hat 1, Bench, Switch, Towel, Beer, Pillow, Door, Helmet, Lamp, Poster 2, Backpack, Column, Bed, Medical kit
+3D models (26): Backpack, Photos, Weapon, Bench, Door, Column, Wall 3, Lamp, Hat 2, Helmet, Medical kit, Boots, Poster 2, Ceiling, Bed, Pillow, Lockers, Box, Towel, ammunition, Beer, Switch, Ammo box, Ceiling structure, Canteen bottle, Window
+Scenes (2): ExampleScene, Demo
+Keywords (60): military, barracks, post, processing, bluenoise, ldr, lll, motion, components, component, custom, utilities, monitors, weapon, lut, spectral, box, ceiling, luts, wall, debug, bottle, attributes, eye, lockers, window, depth, field, helmet, screen, space, reflection, boots, adaptation, door, grading, lamp, canteen, blur, monitor, ambient, towel, poster, attribute, bloom, backpack, ammo, photos, fog, fabric, grain, trackball, property, drawers, histogram, hat, medical, ammunition, views, pillow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a002908b4197fee3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=371#371
+Asset Store search: https://assetstore.unity.com/search?q=Military%20Barracks
+
+## #372 Mobile Garage Vol 2
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 234.4 MB | Date: 2022-10-26 | Render pipelines: Not marked
+Summary: 40 prefabs, 1 3D models, 1 scenes, 16 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Garage
+Contains: 40 prefabs, 1 3D models, 1 scenes, 16 textures, 12 materials
+Installs to: Assets/Garage
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Mobile Garage Vol 2
+Package files: Mobile Garage Vol 2.unitypackage (234.4 MB, 2022-10-26)
+Prefabs (40): bin, Garage, car_repair, electric_box, light_a, toolbox_C, beer, wrek_car, reck_a, Sun Shafts, hanging_light, tire_b, toolbox_b, chair, petrol_tank, table, photo_d, barrel, paper_box, cone, photo_a, photo_c, vent, gas_pipe, photo_b, Dust, generator, dirt, fire_extingusher, electric_box_b, sofa, tire_a, toolbox_a, fire_hydrant, air_duct, wall_reck, no2 fill, nitro, wall_light, pallet
+3D models (1): Garage
+Scenes (1): Garage
+Keywords (59): garage, lightmap, light, car, floor, comp, photo, dust, box, toolbox, sun, props, electric, skybox, day, reck, shafts, tire, outdoor, window, glass, dir, fire, wall, bin, lighting, repair, beer, wrek, hanging, chair, petrol, tank, table, dealer, cubemap, barrel, blue, glow, paper, cone, shaft, vent, gas, pipe, generator, dirt, name, reflection, probe, extingusher, sofa, rusty, hydrant, air, duct, fill, nitro, pallet
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/eb4f5c282096d0c1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=372#372
+Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Garage%20Vol%202
+
+## #373 Mobile Horror Hospital level pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 281.2 MB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 48 prefabs, 20 3D models, 2 scenes, 132 textures, 34 materials. Pipeline: Not marked. Installs to: Assets/Hospital_level_pack
+Contains: 48 prefabs, 20 3D models, 2 scenes, 132 textures, 34 materials
+Installs to: Assets/Hospital_level_pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Mobile Horror Hospital level pack
+Package files: Mobile Horror Hospital level pack.unitypackage (281.2 MB, 2023-06-26)
+Prefabs (32): Shower_2, wooden_partition_1, Morgue_wall_1, Hospital_pils, flat_ark_door, Metal table_2, door, Partition, boiler, Bench, Floor_2, mattress, commode_3, Hospital_celling, Hospital_wall_1, Ark_door, wall_ark_1, flight_of_stairs, Hospital_wall_window, bedside_table, Bed, Bathroom_wall_1, Pillar_2, Wardrobe, Chair_2, Celling_1, stand, Vault, Prop, Surgical_table, Hospital_floor, floor_lamp
+3D models (18): Hospital_floor_prop, Surgical_table, Bathroom_wall, flight_of_stairs, Morgue_prop, Hospital_wall, Furniture_3, Hospital_wall_door, Prop, Celling_Floor, Morgue_wall, mattress, Hospital_wall_prop, Hospital_ark_pils, Shower, Pillars, Hospital_wall_window, Hospital_celling_floor
+Scenes (2): Hospital_scene, test_scene
+Keywords (43): hospital, level, floor, morgue, wall, flight, stairs, prop, smoothness, transparency, celling, furniture, bathroom, ark, table, door, shower, pils, mattress, window, surgical, props, extras, pilars, partition, wooden, metal, commode, pillar, pillars, name, chair, flat, boiler, hospiral, loor, bench, bedside, bed, wardrobe, stand, vault, lamp
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e76f9e8988bad0c0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=373#373
+Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Horror%20Hospital%20level%20pack
+
+## #374 Modern Laboratory
+Hard drive: Office Assets Hard Disk
+Category: Environment > Indoor Worlds | Folder group: Themed
+Version: - | Size: 1.2 GB | Date: 2023-07-03 | Render pipelines: HDRP, URP
+Summary: 314 prefabs, 268 3D models, 2 scenes, 1 scripts, 454 textures, 102 materials. Pipeline: HDRP / URP. Installs to: Assets/Laboratory
+Contains: 314 prefabs, 268 3D models, 2 scenes, 1 scripts, 454 textures, 102 materials, 1 docs
+Installs to: Assets/Laboratory
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Indoor Worlds/Modern Laboratory
+Package files: Modern Laboratory.unitypackage (1275.6 MB, 2023-07-03)
+Prefabs (80): CeilingLamp01, WallBench01, Shelf01c, PlasticCrate01b_Green Variant, SinkBenchPart02, OpticSlate01, Pipe02Curve01, Pipe03Curve01b, Cupboard02, Optic02b, Pipe01Curve02c, Pipe01Fitting01h, CeilingGridUpRight, Pipe03d, PlasticCrate01_Black Variant, Pipe01e, Pipe03Curve01c, UnderBench01, Wastebin02, WallBenchPart01b, PlasticBottle02_Red Variant, Wall02CornerInt, GloveBox, Wall01Door, VivariumSlate01, Incubator01, Pipe03, PlasticCrate01c_Yellow Variant, PlasticCrate01b_Blue Variant, UnderBench01d, Pipe03Fitting01, Centrifuge02, WallBenchPart04, ServerRack01, Wall01cTop, Suspension01Cable, CeilingGridPannelRight, Pipe02d, Bench01, Pipe01Curve02d, Desk03_Blood Variant, Wall03CornerExt, Microscope01, Alien02, Wall02cDoor, Wall04b, WasteBag01b Variant, WasteBag01b, Wall03CornerIntTop, PlasticCrate02b_Green, Shelf01b, Wall01, Pipe03e, CeilingGridPannelUpRight, UltraSonicCleaner01, Machinery02, Pipe01Curve01, Shelf01, Bioreactor01, Pipe03Curve01, ... (+20 more)
+3D models (60): Pipe01Fitting01g, Desk01c, Pipe03Curve01, Pipe01Curve02c, OpticSlate02, CeilingGridUp, Wall02WindowCornerExt, FloorBorder01b, Unit01, Desk03c, ServerBay04, Pipe01Base01c, MetalPlate01, Bench01c, Larva02, Wall02CornerIntTop, Pipe02Fitting01, Cupboard01, Centrifuge01, Wall01CornerExtTop, SinkBench01c, CeilingGridPannelUp, Pipe01Curve01f, Pipe03, Wall01CornerIntTop, Door01, Wall02bWindow, Wall02Top, Machinery01, Pipe03Fitting01, Egg03, Wall02cDoor, Pipe01f, CeilingGridRight, UltraSonicCleaner01, Wall02CornerExt, Wall02cTop, UnderBench02c, UnderBench01d, ServerRack01, CeilingGridUpRight, Pipe03c, Pipe01Curve02d, VivariumBox01Filling02, Door01b, Fridge01, Bioreactor01, CeilingGridPannelUpRight, Wall03CornerExt, WallBenchPart02, Pipe02b, Bench01d, Pipe01Fitting01f, Wall02Window02CornerInt, UnderBench01b, LaserBeam, CeilingLamp02, Pipe01e, UnderBench01c, Wall03bDoor
+Scenes (2): Scene_Prefabs, Scene_Laboratory
+Keywords (60): laboratory, props, wall, architecture, furniture, plastic, lightmap, comp, hardware, bench, crate, pipes, pipe, surfaces, organic, map, light, shadowmask, dir, floor, desk, ceiling, bottle, supplies, larva, egg, centrifuge, waste, grid, variant, optics, laptop, alien, corner, incubator, door, server, fitting, under, tiles, curve, vivarium, top, bag, sink, window, part, green, bin, optic, red, cabinet, ext, int, cleaner, bioreactor, microscope, cupboard, wastebin, lino
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a56d1724df16a3d0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=374#374
+Asset Store search: https://assetstore.unity.com/search?q=Modern%20Laboratory
+
+NEXT PAGE (16 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-16.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

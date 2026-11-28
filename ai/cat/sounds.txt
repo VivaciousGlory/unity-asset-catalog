@@ -1,0 +1,36 @@
+# Unity Asset Catalog: category "Sounds" (23 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#851 Action Game Soundtrack v1.3 | Sounds | v1.3 | 33.8 MB | Office Assets Hard Disk | Not marked | 10 audio clips. Pipeline: Not marked. Installs to: Assets/Action Soundtrack Pack
+#852 Animal Full Pack Sound Fx | Sounds | v2.0 | 5.0 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 2 scenes, 6 scripts, 148 audio clips, 2 textures. Pipeline: Not marked
+#853 Cartoony Background Music | Sounds | - | 2.8 MB | Office Assets Hard Disk | Not marked | 1 audio clips. Pipeline: Not marked. Installs to: Assets/Music
+#854 Coin Sound Effects Pack 1 | Sounds | v1.0 | 525 KB | Office Assets Hard Disk | Not marked | 10 audio clips. Pipeline: Not marked. Installs to: Assets/Coin Sound Effects Pack 1
+#855 Cute Game Sounds | Sounds | v1.0 | 15.5 MB | Office Assets Hard Disk | Not marked | 144 audio clips. Pipeline: Not marked
+#856 Discovery Exploration Music Batch | Sounds | v1.0 | 58.7 MB | Office Assets Hard Disk | Not marked | 3 audio clips. Pipeline: Not marked. Installs to: Assets/Discovery Cinematic Music Pack
+#857 Electronic Puzzle Music - Platypus Patrol 1.1 | Sounds | - | 335.2 MB | Office Assets Hard Disk | Not marked | 10 audio clips. Pipeline: Not marked. Installs to: Assets/Electronic Puzzle Music
+#858 Emotional Fantasy Music Samples Pack | Sounds | v1.0 | 1.3 GB | Office Assets Hard Disk | Not marked | 190 audio clips. Pipeline: Not marked
+#859 Epic - Dramatic Music Pack v1.5 | Sounds | v1.5 | 382.1 MB | Office Assets Hard Disk | Not marked | 24 audio clips. Pipeline: Not marked. Installs to: Assets/Epic Trailer Pack
+#860 Everloop - Nonlinear Soundtrack v1.5 | Sounds | - | 220.1 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 3 scenes, 11 scripts, 1 animations, 38 audio clips, 81 textures. Pipeline: Not marked. Installs to: Assets/Everloop
+#861 Farm Music Pack | Sounds | v1.0 | 70.1 MB | Office Assets Hard Disk | Not marked | 16 audio clips. Pipeline: Not marked. Installs to: Assets/Farm Music Pack
+#862 Footsteps Pack 2 v1.0 | Sounds | v1.0 | 95.6 MB | Office Assets Hard Disk | Not marked | 2260 audio clips. Pipeline: Not marked. Installs to: Assets/Sounds
+#863 Galactic Adventure Music Pack 1 v2.0 | Sounds | - | 338.8 MB | Office Assets Hard Disk | Not marked | 35 audio clips. Pipeline: Not marked. Installs to: Assets/Galactic Adventure Music Pack 1
+#864 Game Voice Control Offline speech recognition | Sounds | v2.0 | 110.1 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 3 scenes, 7 scripts. Pipeline: Not marked. Installs to: Assets/StreamingAssets
+#865 Gun Explosion Sounds | Sounds | v1.0 | 110.6 MB | Office Assets Hard Disk | Not marked | 540 audio clips. Pipeline: Not marked. Installs to: Assets/Gun & Explosion Sounds
+#866 Realistic Engine Sounds - Plus | Sounds | v1.11 | 67.3 MB | Office Assets Hard Disk | Not marked | 120 prefabs, 2 scenes, 15 scripts, 311 audio clips, 1 textures. Pipeline: Not marked. Installs to: Assets/RealisticEngineSound
+#867 Rewards Loots - Sound Effects | Sounds | v1.0 | 50.4 MB | Office Assets Hard Disk | Not marked | 229 audio clips. Pipeline: Not marked. Installs to: Assets/RewardsAndLootsSoundEffects
+#868 Ultimate Games Music Collection | Sounds | - | 1.9 GB | Office Assets Hard Disk | Not marked | 257 audio clips. Pipeline: Not marked. Installs to: Assets/Ultimate Game Music Collection
+#869 Universal Sound FX | Sounds | v1.4 | 866.2 MB | Office Assets Hard Disk | URP | 5018 audio clips. Pipeline: URP. Installs to: Assets/Universal Sound FX
+#870 Water Sounds Pack | Sounds | v1.0 | 254.1 MB | Office Assets Hard Disk | Not marked | 168 audio clips. Pipeline: Not marked. Installs to: Assets/Water Sounds
+#956 ALT Electronic Dance Music Pack | Sounds | - | 347.9 MB | Office Assets Hard Disk | Not marked | 29 audio clips. Pipeline: Not marked. Installs to: Assets/ALT. Electronic Dance Music Pack
+#962 Casual Mobile Music and Sounds Pack | Sounds | - | 343.4 MB | Office Assets Hard Disk | Not marked | 99 audio clips. Pipeline: Not marked. Installs to: Assets/Casual & Mobile Music and Sounds Pack - Vol 1
+#1033 Runner Games Sound Effects and Music Pack Vol 1 v2 0 | Sounds | - | 78.9 MB | Office Assets Hard Disk | Not marked | 140 audio clips, 1 textures. Pipeline: Not marked. Installs to: Assets/Runner Games Sound Effects and Music Pack Vol.1
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

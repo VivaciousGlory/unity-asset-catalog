@@ -1,0 +1,422 @@
+# Unity Asset Catalog: full details, page 12 of 43
+Assets #275 to #299 (1070 assets in total).
+
+## #275 Sky jump
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 2.2 | Size: 3.5 MB | Date: 2019-01-29 | Render pipelines: Not marked
+Summary: 47 prefabs, 31 3D models, 2 scenes, 30 scripts, 19 animations, 8 audio clips, 78 textures, 40 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/_SkyJump
+Contains: 47 prefabs, 31 3D models, 2 scenes, 30 scripts, 19 animations, 8 audio clips, 78 textures, 40 materials, 2 shaders, 1 docs
+Installs to: Assets/_SkyJump
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Sky jump
+Package files: Sky Jump 2.2.unitypackage (3.5 MB, 2019-01-29)
+Prefabs (15): Plane03, DailyRewardController, CameraBackground, ScoreManager, Utilities, CoinManager, CoinPack, Coin Particle System, Spawner, Coin, ShareUI, SoundManager, PremiumFeatures, CharacterManager, AppInfo
+3D models (31): Elf, Cube, Juwee, Fass, Green, Candy, Penguin, Freed, Doop, Masty, Dave, Piggy, Princess, God, Hyper, Ray, Ren, Zuu, Zack, Chuck, Sly, Ban, Tygis, Scott, Wass, Bunny, Loo, John, Ron, Kii, Kurt
+Scenes (2): Main, CharacterSelection
+Audio clips (8): tick, rewarded, button, failed, wrong, jump 2, fcoin, sound-score
+Keywords (60): jump, sky, game, characters, propeties, human, cube, pet, character, box, anim, manager, premium, features, services, plane, bunny, ray, scott, tygis, juwee, masty, freed, sly, fass, zuu, candy, chuck, ren, john, piggy, elf, controller, loo, doop, wass, dave, green, princess, kurt, score, ban, zack, penguin, hyper, god, ron, kii, player, reward, properties, coin, planes, button, vertical, gradient, uicontroller, fonts, app, share
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/82e729495fec0a6f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=275#275
+Asset Store search: https://assetstore.unity.com/search?q=Sky%20jump
+
+## #276 Slot-Machine-Casino-Game
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 189.5 MB | Date: 2021-05-08 | Render pipelines: Built-in
+Summary: 51 prefabs, 20 scenes, 202 scripts, 7 animations, 31 audio clips, 826 textures, 256 materials. Pipeline: Built-in
+Contains: 51 prefabs, 20 scenes, 202 scripts, 7 animations, 31 audio clips, 826 textures, 256 materials, 14 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Slot-Machine-Casino-Game
+Package files: Slot Machine - Casino Game.rar (189.5 MB, 2021-05-08)
+Prefabs (49): Chartboost, Tersure_Canvas , Wheel_Canvas, Canvas, FreeSpinIndication, Game GUI, GUI Camera, Highlight Box, LeadrboardPrefab, Level Particles, Coin Particles 1, Free Spin Particles, Joker Laugh, 2X Win Popup, 3X Win Popup, 4X Win Popup, 5X Win Popup, BigWinPrefeb, BonusPrefeb, FreeSpinPrefeb, JackPotPrefeb, MegaWinPrefeb, RankUp Popup, Special Win Prefeb, Store Screen, Casino Pay Table Screen, Casino Theme Slot Item, Casino Theme, Egypt PayTable Screen, Egypt Theme Slot Item, Egypt Theme, Farm PayTable Screen, Farm Theme Slot Item, Farm Theme, Retro Paytable Screen, Retro Slot Item, Retro Theme, Candy Vegas Paytable, Candy Vegas Slot Item, Vegas Theme, Witch Pay Table Screen, Witch Theme Slot Item, Witch Theme, Zombie Pay Table Screen, Zombie Slot Item, Zombie Theme, Tutorial Game Play, PromoCodeServer, Ad Settings
+Scenes (20): ChartboostExample, JPCSExample, WheelGame, ExampleScene, IABTestScene, CasinoBonusGame, EgyptBonusGame, Gambling, Game Play, Login, Main Menu, Splash, Casino Theme, Egypt Theme, Farm Theme, Retro Theme, Vegas Theme, Witch Theme, Zombie Theme, ZombieBonusGame
+Audio clips (30): Button Click, Column Stop Sound, Main Menu Music, 3x Plus, Big Win, Bonus Card, Bonus Popup Sound, Daily Reward, Cow, Hen, Pig, Sheep, Free Spin, Game Play Music, General Win, Instruction Change, Jackpot, Level Up, loose, Magin Spin Button Sound, Max Line Button Sound, Multiplier, scatter, Slot Item Effect Sound, Spinning Sound, spin_stop, Drip, Ka-Ching, spin, stop2
+Keywords (60): slot, library, metadata, cache, android, google, res, play, services, lib, theme, themes, all, values, drawable, game, facebook, strings, button, xml, item, btn, signin, bonus, pay, table, com, farm, text, selection, light, zombie, menu, dark, plus, casino, egipt, egypt, booth, location, gui, hdpi, xhdpi, grid, witch, paytable, retro, chartboost, vegas, mini, mdpi, gambling, screen, buttons, pressed, wallet, xxhdpi, items, candy, reskin
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e1199b7d0d505775.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=276#276
+Asset Store search: https://assetstore.unity.com/search?q=Slot-Machine-Casino-Game
+
+## #277 Soccer Project
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.3 | Size: 39.3 MB | Date: 2019-05-10 | Render pipelines: Not marked
+Summary: 18 prefabs, 33 3D models, 8 scenes, 33 scripts, 32 textures, 21 materials, 9 shaders. Pipeline: Not marked. Installs to: Assets/Soccer Project
+Contains: 18 prefabs, 33 3D models, 8 scenes, 33 scripts, 32 textures, 21 materials, 9 shaders, 2 docs
+Installs to: Assets/Soccer Project
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Soccer Project
+Package files: Soccer Project v1.3.unitypackage (39.3 MB, 2019-05-10)
+Prefabs (18): HUD_Game, First Person Controls, Single Joystick, Player_Calvo, GoalKeeper, First Person Tilt Controls, Dual TouchPads, Dual Joysticks, Ball, Goal, Stadium, Player Relative Controls, Roll A Ball, Camera Relative Controls, Single TouchPad, TapToMove Controls, 2D Side Scroller, Oponent_Calvo
+3D models (33): player, player@fight, goal, player@backwards, player@goalkeeper_clear_right_up, player@turn, player@saque_banda, Skybox, player@goalkeeper_strafe_left, stadium, player@goalkeeper_strafe_right, player@running_ball, player@pass, player@starting_ball, player@tackle, player@jump_backwards_bucle, player_crest, player@goalkeeper_rest, player@saque_esquina, player@set_ball, player@starting, player@goalkeeper_get_ball_front, soccer_ball, player@goalkeeper_clear_right_down, player@shoot, player@goalkeeper_throw_out, shadows, player@goalkeeper_clear_left_up, player@goalkeeper_clear_left_down, player@goalkeeper_catch_ball, player@jump_backwards, player@rest, player@running
+Scenes (8): SidescrollSetup, Select_Team, FirstPersonTilt, CameraRelativeSetup, PlayerRelativeSetup, FirstPersonSetup, Football_Match, TapControlSetup
+Keywords (60): soccer, project, mobile, player, control, ball, goalkeeper, lightmap, hud, goal, setups, manager, joystick, shield, relative, vertex, setup, first, person, controls, camera, jump, colored, football, match, clear, keeper, miscellaneous, red, backwards, right, left, tap, blue, green, score, down, valla, publicitaria, portero, bar, sombras, team, sidescroll, game, field, saque, banda, skybox, single, strafe, calvo, tilt, select, stadium, dual, touch, culled, running, yellow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d93bb8c82ad10e5f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=277#277
+Asset Store search: https://assetstore.unity.com/search?q=Soccer%20Project
+
+## #278 Space Combat Kit
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 2.9.1 | Size: 452.0 MB | Date: 2024-09-25 | Render pipelines: URP
+Summary: 182 prefabs, 50 3D models, 10 scenes, 481 scripts, 10 animations, 46 audio clips, 213 textures, 123 materials, 18 shaders. Pipeline: URP. Installs to: Assets/SpaceCombatKit
+Contains: 182 prefabs, 50 3D models, 10 scenes, 481 scripts, 10 animations, 46 audio clips, 213 textures, 123 materials, 18 shaders, 10 docs
+Installs to: Assets/SpaceCombatKit
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Space Combat Kit
+Package files: Space Combat Kit v2.9.1.rar (452.0 MB, 2024-09-25)
+Prefabs (80): ShieldGeneratorModuleBlue, 2DRadarWidget_Ship, FirstPersonCharacter, Explosion_Grounded_Electrical_Debris, MenuButton, StaticAirTarget, Weapon_Gun_Turret_Beam_Pulsed, DetonatingExplosions_CapitalShip, XBoxControls_Stick_R_AllDirections, Hologram_CapitalShip, SpaceFighter_Template, FlybyParticleMesh, MainMenuOption, InteriorRendering, Projectile_Energy_14m, Hologram_EnemyBase, PlayerLoadoutSpawner, Background, 2DRadarWidget_Objective, SpaceFighter_Heavy_Hologram, HitEffect_Gun_Projectile, Explosion_Long, XBoxControls_Stick_R_Press, Weapon_Turret_Missile, 2DRadarWidget_Triangle, Menus_InputSystem_SCK, XBoxControls_DPad_AllDirections, Weapon_Gun_Rifle, XBoxControls_DPad_Horizontal, ObjectivesUI, SCK_LoadoutItem_Gun_Projectile_Twin, XBoxControls_Trigger_R, AutoTurret_Enemy_Beam, SpaceFighter_Heavy, GameStateManager, Ship_Interior, EnemyPilot_SpaceFighter, DirectionalThruster, Explosion_Tiny, XBoxControls_ButtonB, TextMeshPro - Prefab 1, Vehicle_Turret_Gun_Beam_Constant, Audio_Gun, Exhaust_Jetpack, Vehicle_Turret_Gun_Beam_Pulsed, CapitalShip_LightSegment, 2DRadar, Player_InputSystem_SCK, TriggerGroupsMenuTriggerItem, ModuleMountItem, Projectile_Energy_6m, Fireball 1, TutorialMessages, FlyByParticles, WeaponUnit_Missile, AutoTurret_Enemy_Gun_Beam_Constant, SpaceshipExhaust_Round, ExplosionDebris, ObjectiveUIController, TargetBoxObjective, ... (+20 more)
+3D models (45): Explosion_Debris2, Orb, Spacefighter_Wing, Ship_CockpitCollider, Missile, Debris2, EnemyBase_ForceField_Collider, SpaceStation, TurretBase, Planet, Asteroid2, TwoWayVFXCards_Long, CapitalShip_Hull, Lattice, SphereSmooth, EnemyBase_ForceField, Ship_LandingGear, Weapon_Beam_Constant, SpaceFighter_Shield, Ship_Ramp, CapitalShip_Bridge, Weapon_Beam_Pulsed, Rifle, EnemyBase_Mine, Ship, SpaceFighter_Engine_Exhaust, Light, CapitalShip_Engine, SpaceFighterShield_Collider, ThrusterCone, SpaceFighter_Hologram, Asteroid_Enterable, SpaceFighter_Fin, Spacefighter_Greeble, Weapon_Gun_EnergyProjectile, EnemyBase, SpaceFighter_Engine, FlybyParticleMesh, Turret, Crate, OrbShield, CapitalShip_ShieldGenerator, SpaceStation_LandingPad, SpaceFighter_Fuselage, ThreeWayVFXCards
+Scenes (10): SCK_CapitalShips, SCK_ShipInteriors, SCK_MainMenu, SCK_Loadout, DemoScene, SCK_Basics_Weapons, SCK_EnemyWaves, SCK_MobileControls, SCK_SpaceCombat, SCK_Basics_Flying
+Audio clips (30): Radar_Alarm, Weapon_Begin, Explosion_Small, SuccessBig, Footstep, RocksFall, Blaster, LaserBurn, EnergyHit, Radar_Locking, BoostEnd_Clunk, Beep2, Explosion_Electrical, EnergyWeapon_Heavy, LaserBegin, Ambience_Hangar, ButtonClick, EnergyWeapon, Collision_Metallic, BoostStart, EngineRumble_High, MissionComplete, BoostEnd_Fade, Equip, Radar_Locked, Pickup, Explosion_Large, Tone, Landing_Metal, Laser_Loop
+Keywords (60): combat, space, vehicle, system, systems, weapons, input, utilities, text, dependencies, ship, vehicles, controls, radar, uvcframework, controller, hud, camera, extras, general, loadout, energy, projectile, missile, menu, beam, gun, xbox, fighter, interior, explosions, weapon, enemy, health, manager, hudradar, characters, target, capital, explosion, mobile, asteroid, game, character, turret, station, fonts, item, trigger, engines, module, planet, sdf, menus, sck, resource, state, debris, exhaust, environment
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6a2ed4ea6e09addd.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=278#278
+Asset Store search: https://assetstore.unity.com/search?q=Space%20Combat%20Kit
+
+## #279 Squid Game
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 34.7 MB | Date: 2022-02-21 | Render pipelines: Not marked
+Summary: 1 scripts. Pipeline: Not marked. Installs to: Assets/GoogleMobileAds
+Contains: 1 scripts
+Installs to: Assets/GoogleMobileAds
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Squid Game
+Package files: squidgame 3d.rar (34.7 MB, 2022-02-21)
+Keywords (6): google, mobile, ads, gley, admob, patch
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3750d9a5de7b7d5b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=279#279
+Asset Store search: https://assetstore.unity.com/search?q=Squid%20Game
+
+## #280 Tangle it
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.0 | Size: 96.4 MB | Date: 2024-07-31 | Render pipelines: Not marked
+Summary: 247 prefabs, 301 3D models, 59 scenes, 23 scripts, 8 animations, 7 audio clips, 564 textures, 52 materials, 14 shaders. Pipeline: Not marked
+Contains: 247 prefabs, 301 3D models, 59 scenes, 23 scripts, 8 animations, 7 audio clips, 564 textures, 52 materials, 14 shaders, 9 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Tangle it
+Package files: Tangle it v1.0.rar (96.4 MB, 2024-07-31)
+Prefabs (80): Ceiling, Door, Floor_Carpet_Black, Floor_Carpet_Blue 1, Floor_Carpet_Tiles, Floor_Carpet_White, Floor_Vinyl, Floor_Wood, Prop_Bar_Bench, Prop_Bar_Stool, Prop_BathEmpty, Prop_BathFull, Prop_BathMat_Blue, Prop_BathMat_Red, Prop_BathroomCabinet_Brown, Prop_BathroomCabinet_White, Prop_BathroomLight, Prop_Big_Chair_01, Prop_Big_Clock, Prop_Bonzai, Prop_Books_01, Prop_BunkBed_Blue, Prop_BunkBed_Pink, Prop_Bunny_Ear, Prop_Candle_01, Prop_Chair_01, Prop_Chest_01, Prop_Computer_Case, Prop_Computer_Keyboard, Prop_Computer_Mouse, Prop_Computer_Screen, Prop_Couch_01, Prop_Cupboards, Prop_Cupboards_Black, Prop_Cupboards_Red, Prop_Cupboard_01, Prop_Cupboard_Blue, Prop_Curtains_Blue, Prop_Curtains_Red, Prop_Cushion_01, Prop_Desk_01, Prop_Desk_Lamp, Prop_DoubleBed_Blue, Prop_DoubleBed_Grey, Prop_DoubleBed_Pink, Prop_Draw_01, Prop_Dresser_01, Prop_Dryer, Prop_Fireplace_01, Prop_Flower_Pot_01, Prop_Food_Bowl_01, Prop_Foot_Rest_01, Prop_Fork_01, Prop_Fridge_01, Prop_FruitBowl, Prop_Game_01, Prop_Game_Console, Prop_Game_Pad, Prop_Gravy_Boat, Prop_Insect_Frame_01, ... (+20 more)
+3D models (60): Ceiling, Door, Floor_Carpet_Black, Floor_Carpet_Blue, Floor_Carpet_Grey, Floor_Carpet_Tiles, Floor_Carpet_White, Floor_Vinyl, Floor_Wood, Prop_Bar_Bench, Prop_Bar_Stool, Prop_BathEmpty, Prop_BathFull, Prop_BathMat_Blue, Prop_BathMat_Red, Prop_BathroomCabinet_Brown, Prop_BathroomCabinet_White, Prop_BathroomLight, Prop_Big_Chair_01, Prop_Big_Clock, Prop_Bonzai, Prop_Books_01, Prop_BunkBed_Blue, Prop_BunkBed_Pink, Prop_Bunny_Ear, Prop_Candle_01, Prop_Chair_01, Prop_Chest_01, Prop_Computer_Case, Prop_Computer_Keyboard, Prop_Computer_Mouse, Prop_Computer_Screen, Prop_Couch_01, Prop_Cupboards, Prop_Cupboards_Black, Prop_Cupboards_Red, Prop_Cupboard_01, Prop_Cupboard_Blue, Prop_Curtains_Blue, Prop_Curtains_Red, Prop_Cushion_01, Prop_Desk_01, Prop_Desk_Chair, Prop_Desk_Lamp, Prop_DoubleBead_Blue, Prop_DoubleBead_Grey3, Prop_DoubleBead_Pink6, Prop_Draw_01, Prop_Dresser_01, Prop_Dryer, Prop_Fireplace_01, Prop_Flower_Pot_01, Prop_Food_Bowl_01, Prop_Foot_Rest_01, Prop_Fork_01, Prop_Fridge_01, Prop_FruitBowl, Prop_Game_01, Prop_Game_Console, Prop_Game_Pad
+Scenes (10): Demo, SampleScene, level1, levelloader, Game, GameConfig, 01 - Simple Rope, 02 - Lamp, 03 - Rope with coil, 04 - Breakable ropes
+Audio clips (7): buttonClickyDown, explosion, Fall.Race_3.1, LevelComplete, Pop (6), Soft-lounge-background-track, win (1)
+Keywords (60): mobile, gui, hyper, casual, simple, interiors, houses, environments, prop, items, game, menu, ultimate, white, rope, wall, emojis, blue, buttons, level, levels, button, yellow, home, screens, outline, green, potion, text, background, additional, machine, red, purple, lamp, win, shelf, bag, diamonds, table, artwork, grey, chair, small, stars, door, promo, bar, window, gift, prize, chest, couch, key, progress, open, big, sword, pub, floor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/af1c84e75ccef273.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=280#280
+Asset Store search: https://assetstore.unity.com/search?q=Tangle%20it
+
+## #281 Tap To Richest
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 71.9 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 41 scripts. Pipeline: Not marked. Installs to: Assets/PlayMaker Custom Actions
+Contains: 41 scripts
+Installs to: Assets/PlayMaker Custom Actions
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Tap To Richest
+Package files: Tap To Richest.zip (71.9 MB, 2021-05-08)
+Keywords (34): text, play, maker, custom, actions, dtoolkit, get, pixel, perfect, scale, inline, styling, gradient, font, max, chars, properties, colors, make, anchor, events, available, resume, dtext, frame, rate, pause, commit, watch, stop, playing, num, drawn, characters
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cd9692e3127d7507.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=281#281
+Asset Store search: https://assetstore.unity.com/search?q=Tap%20To%20Richest
+
+## #282 Top Burger v1.1
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.1 | Size: 117.9 MB | Date: 2021-05-08 | Render pipelines: Built-in
+Summary: 43 prefabs, 4 scenes, 81 scripts, 159 animations, 25 audio clips, 51 textures, 5 materials. Pipeline: Built-in
+Contains: 43 prefabs, 4 scenes, 81 scripts, 159 animations, 25 audio clips, 51 textures, 5 materials, 6 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Top Burger v1.1
+Package files: Top Burger v1.1.zip (117.9 MB, 2021-05-08)
+Prefabs (39): AddTimeHolder, CharacterHolder, ChefChampionshipMenu, CustomerTimer, FakeLoading, GoalHolder, IceHolder 1, LevelGenerator, LevelsChooseHolder, LoadingHolder, Panel, LoseHolder, ParticleGlow, DailyReward, PopUpDialog, PopUpDoubleCoins, PopUpGameOver, PopUpGoal 1, PopUpInterstitial, PopUpLevelComplete, PopUpMessage, PopUpPause, PopUpRate, PopUpSettings, PopUpUnlocked, TabButton, PowerUps, SelectedHolder, ShopHolder, TextHolder, TipsHolder 1 1 1, TipsHolder 1, TipsHolderOld, TipsTutorialHolder, Unlocked, WinHolder, WorldChooseHolder, WorldChooserMenu, ArrowTips
+Scenes (4): GamePlay, LoadingGamePlayScene, MainScene, Splash
+Audio clips (25): Boost, ButtonClick, ClockRinging, Coins, CustomerArrival, CustomerHappyDeparting, CustomerMad, CustomerMadDeparting, GameplayMode, Ingredient, LoadingArrival, LoadingDeparting, LockedItem, Lose, MenuMusic, NoMoney, PowerUp, SideFood, SpecialOffer, TimeCountDown, TipsCollect, UnlockNewItem, Win, WorldChosse, WrongIngredient
+Keywords (60): library, cache, metadata, ads, menu, google, mobile, anim, gameplay, character, burger, controller, android, pop, championship, characters, arriving, client, idle, holder, chef, platforms, loading, template, api, departing, manager, tips, popups, play, level, reward, screen, ogg, project, home, services, goal, video, daily, popup, game, bbd, csharp, arrival, customer, body, native, ice, food, resolver, headers, bda, coins, world, adf, delivery, button, interstitial, win
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5be6b38c65a3c54d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=282#282
+Asset Store search: https://assetstore.unity.com/search?q=Top%20Burger
+
+## #283 Toy Box Blast Mania
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 109.8 MB | Date: 2021-05-08 | Render pipelines: Built-in
+Summary: 198 prefabs, 5 scenes, 220 scripts, 33 animations, 41 audio clips, 364 textures, 14 materials, 5 shaders. Pipeline: Built-in
+Contains: 198 prefabs, 5 scenes, 220 scripts, 33 animations, 41 audio clips, 364 textures, 14 materials, 5 shaders, 11 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Toy Box Blast Mania
+Package files: Toy Box Blast Mania.rar (109.8 MB, 2021-05-08)
+Prefabs (80): Chartboost, OpenIABEventManager, BGSoundFX, Configure, CoreData, Init, MapLoader, Level, SFXManager, SpawnSystem, Blue Bomb Explosion, Blue Striped, Bluebox Explosion, Booster Active, breakable Explosion, GlowStars, Green Bomb Explosion, Green Striped, Greenbox Explosion, Moves Ring, Orange Bomb Explosion, Orange Striped, Orangebox Explosion, Purple Bomb Explosion, Purple Striped, Purplebox Explosion, Red Bomb Explosion, Red Striped, Redbox Explosion, StarExplode, toymine Explosion, Yellow Bomb Explosion, Yellow Striped, Yellowbox Explosion, OnTopUICamera, UICamera, Canvas Additional, Canvas Setting, Canvas, breakable, column_row, generic_bomb, generic_cross, lego_box_1, lego_box_generic, Locked, rocket_1, rocket_generic, toymine_1, toy_1, toy_box, waffle_1, bluebox, blue_bomb, blue_column, blue_cross, blue_row, colorcone, greenbox, green_bomb, ... (+20 more)
+Scenes (5): ChartboostExample, Map, Menu, Play, TestScene
+Audio clips (30): Bomb, BombExplode, CageExplode, ChocolateExplode, Collectible Explode, CollectTarget, ColRowBreaker, ColRowBreakerExplode, Column Booster, Drop, amazing, excellent, great, Gingerbread, GingerbreadExplode, ItemCrush, MarshmallowExplode, Oven Booster, Rainbow Booster, Rainbow, RainbowExplode, RockCandyExplode, Row Booster, Single Booster, Tap, tapbck, Click, CoinAdd, CoinPay, Completed
+Keywords (60): toy, box, blast, library, cache, metadata, levels, fyber, doll, play, items, json, sdk, ads, chartboost, top, bottom, map, right, lib, left, google, general, mobile, android, collectable, tile, bevel, corner, xcode, collectible, layer, popup, tiles, border, open, plugin, itemsimg, iab, anim, openiab, stripe, services, controller, bomb, booster, third, party, platforms, cfxm, stripes, assemblies, client, bcc, add, aad, ddc, row, api, eaf
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fa941576a4e45140.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=283#283
+Asset Store search: https://assetstore.unity.com/search?q=Toy%20Box%20Blast%20Mania
+
+## #284 Track Roller Coaster Rail Keypoint Basic Editor v6.0
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 6.0 | Size: 2.9 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 6 prefabs, 5 3D models, 5 scenes, 10 scripts, 11 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/Tracks Roller Coaster rail Editor
+Contains: 6 prefabs, 5 3D models, 5 scenes, 10 scripts, 11 textures, 22 materials, 2 docs
+Installs to: Assets/Tracks Roller Coaster rail Editor
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Track Roller Coaster Rail Keypoint Basic Editor v6.0
+Package files: Track Roller Coaster Rail Keypoint Basic Editor v6.0.unitypackage (2.9 MB, 2021-05-08)
+Prefabs (6): bezierPoint, seat, railPoint, ground, point, fragment
+3D models (5): rail, cube, seat, point, rollerCoaster
+Scenes (5): 00-SimpleScene, 02-Rolling, 01-Rollercoaster, 01-RollerCoasterBezier, 00-StartingScene
+Keywords (60): roller, coaster, rail, tracks, manager, bezier, axis, point, ground, cube, skybox, deformer, coasterfollower, seat, input, square, chart, red, circle, fragment, nav, areas, simple, protoptype, cross, hair, physics, dsettings, rend, cluster, block, planes, build, mouse, look, rolling, quality, white, transparent, preset, prototype, time, rollercoaster, blue, green, rotation, sphere, glasses, adv, vfxmanager, black, dynamics, connect, yellow, starting, cardboard, croshair, setatexture, project, name
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b861c5128a273e6a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=284#284
+Asset Store search: https://assetstore.unity.com/search?q=Track%20Roller%20Coaster%20Rail%20Keypoint%20Basic%20Editor
+
+## #285 Traffic IO
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 177.2 MB | Date: 2023-07-06 | Render pipelines: Built-in
+Summary: 350 prefabs, 326 3D models, 10 scenes, 491 scripts, 15 audio clips, 304 textures, 115 materials, 65 shaders. Pipeline: Built-in
+Contains: 350 prefabs, 326 3D models, 10 scenes, 491 scripts, 15 audio clips, 304 textures, 115 materials, 65 shaders, 49 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Traffic IO
+Package files: Traffic IO.zip (177.2 MB, 2023-07-06)
+Prefabs (80): FX_Rain, FX_Steam, SM_Bld_Apartment_01, SM_Bld_Apartment_Corner_01, SM_Bld_Apartment_Door_01, SM_Bld_Apartment_Door_Corner_01, SM_Bld_Apartment_Roof_01, SM_Bld_Apartment_Roof_Corner_01, SM_Bld_Apartment_Stack_01, SM_Bld_Apartment_Stairs_01, SM_Bld_Apartment_Stairs_Corner_01, SM_Bld_Apartment_Stairs_Planter_01, SM_Bld_CityHall_01, SM_Bld_Cover_01, SM_Bld_FireEscape_01, SM_Bld_OfficeOctagon_01, SM_Bld_OfficeOctagon_Base_01, SM_Bld_OfficeOctagon_Floor_01, SM_Bld_OfficeOctagon_Roof_01, SM_Bld_OfficeOld_Large_01, SM_Bld_OfficeOld_Large_Base_01, SM_Bld_OfficeOld_Large_Floor_01, SM_Bld_OfficeOld_Large_Roof_01, SM_Bld_OfficeOld_Small_01, SM_Bld_OfficeOld_Small_Base_01, SM_Bld_OfficeOld_Small_Floor_01, SM_Bld_OfficeOld_Small_Roof_01, SM_Bld_OfficeRound_01, SM_Bld_OfficeRound_Base_01, SM_Bld_OfficeRound_Roof_01, SM_Bld_OfficeSquare_01, SM_Bld_OfficeSquare_Base_01, SM_Bld_OfficeSquare_Roof_01, SM_Bld_Roof_Access_01, SM_Bld_Shop_01, SM_Bld_Shop_Corner_01, SM_Bld_Shop_Cover_01, SM_Bld_Spire_01, SM_Bld_Station_01, SM_Prop_Water_Tower_01, Character_BusinessMan_Shirt_01, Character_BusinessMan_Suit_01, Character_BusinessWoman_01, Character_Female_Coat_01, Character_Female_Jacket_01, Character_Female_Police_01, Character_Male_Hoodie_01, Character_Male_Jacket_01, Character_Male_Police_01, SM_Env_Bridge_Edge_01, SM_Env_Bridge_Pillar_01, SM_Env_Bridge_Support_01, SM_Env_Bridge_Underside_01, SM_Env_Bridge_Wall_01, SM_Env_Cloud_01, SM_Env_Fence_01, SM_Env_Fence_End_01, SM_Env_Flower_01, SM_Env_GrassPath_Corner_01, SM_Env_GrassPath_Junction_01, ... (+20 more)
+3D models (60): GroundPlane, Characters, SM_Bld_Apartment_01, SM_Bld_Apartment_Corner_01, SM_Bld_Apartment_Door_01, SM_Bld_Apartment_Door_Corner_01, SM_Bld_Apartment_Roof_01, SM_Bld_Apartment_Roof_Corner_01, SM_Bld_Apartment_Stack_01, SM_Bld_Apartment_Stairs_01, SM_Bld_Apartment_Stairs_Corner_01, SM_Bld_Apartment_Stairs_Planter_01, SM_Bld_CityHall_01, SM_Bld_Cover_01, SM_Bld_FireEscape_01, SM_Bld_OfficeOctagon_01, SM_Bld_OfficeOctagon_Base_01, SM_Bld_OfficeOctagon_Floor_01, SM_Bld_OfficeOctagon_Roof_01, SM_Bld_OfficeOld_Large_01, SM_Bld_OfficeOld_Large_Base_01, SM_Bld_OfficeOld_Large_Floor_01, SM_Bld_OfficeOld_Large_Roof_01, SM_Bld_OfficeOld_Small_01, SM_Bld_OfficeOld_Small_Base_01, SM_Bld_OfficeOld_Small_Floor_01, SM_Bld_OfficeOld_Small_Roof_01, SM_Bld_OfficeRound_01, SM_Bld_OfficeRound_Base_01, SM_Bld_OfficeRound_Roof_01, SM_Bld_OfficeSquare_01, SM_Bld_OfficeSquare_Base_01, SM_Bld_OfficeSquare_Roof_01, SM_Bld_Roof_Access_01, SM_Bld_Shop_01, SM_Bld_Shop_Corner_01, SM_Bld_Shop_Cover_01, SM_Bld_Spire_01, SM_Bld_Station_01, SM_Env_Bridge_Edge_01, SM_Env_Bridge_Pillar_01, SM_Env_Bridge_Support_01, SM_Env_Bridge_Underside_01, SM_Env_Bridge_Wall_01, SM_Env_Cloud_01, SM_Env_Fence_01, SM_Env_Fence_End_01, SM_Env_Flower_01, SM_Env_GrassPath_Corner_01, SM_Env_GrassPath_Junction_01, SM_Env_GrassPath_Straight_01, SM_Env_GrassPath_T_01, SM_Env_Grass_01, SM_Env_Ocean_Tile_01, SM_Env_Path_Corner_01, SM_Env_Path_Junction_01, SM_Env_Path_Straight_01, SM_Env_Path_T_01, SM_Env_Road_01, SM_Env_Road_Arrow_01
+Scenes (10): DemoScene, Demo, Endless, Leaderboard, MainMenu, OptionsMenu, 0010_Volumes, 0011_Weight, 0012_Intersect, 0013_Priority
+Audio clips (3): boom, horn01, TrafficSound
+Keywords (60): library, cache, metadata, city, polygon, com, prop, post, processing, postprocessing, meshs, cylinder, android, props, bld, manager, ldr, lll, env, tests, player, analytics, cube, sign, ads, engine, google, blue, buildings, mobile, cloudy, crown, noise, bluenoise, collab, environments, services, sources, farland, skies, office, apartment, shop, managed, large, corner, sidewalk, skyboxes, builtins, road, proxy, light, sdf, api, roof, aff, client, androidx, module, aaf
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b5dca3dd2af61e6a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=285#285
+Asset Store search: https://assetstore.unity.com/search?q=Traffic%20IO
+
+## #286 Twist The Ball
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.1.4 | Size: 1.5 MB | Date: 2019-10-30 | Render pipelines: Not marked
+Summary: 8 prefabs, 4 3D models, 3 scenes, 20 scripts, 2 audio clips, 22 textures, 7 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/TwistTheBall-PlatformJumper
+Contains: 8 prefabs, 4 3D models, 3 scenes, 20 scripts, 2 audio clips, 22 textures, 7 materials, 5 shaders, 1 docs
+Installs to: Assets/TwistTheBall-PlatformJumper, Assets/Scenes
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Twist The Ball
+Package files: Twist The Ball - Platform Jumper v1.1.4.unitypackage (1.5 MB, 2019-10-30)
+Prefabs (8): SoundManager, PlatformPrefab, CanvasMoreGame, Canvas, RateUsManager, GameManager, PlayerParent, InputTouch
+3D models (4): cube rounded, cube rounded - 320 faces, cube rounded - 226 faces, cube rounded - 554 faces
+Scenes (3): PlatformJumper, EditorSample, SampleScene
+Audio clips (2): SoundFail, SoundJump
+Keywords (60): platform, jumper, twist, ball, popup, toon, btn, shading, manager, basic, cube, lit, rounded, input, outline, canvas, game, player, rate, faces, more, shadow, share, touch, open, games, nav, areas, moregames, fake, screenshot, dgchecker, sphere, codedescription, move, forward, prefs, manifest, physics, dsettings, welcome, gif, mono, behaviour, helper, cluster, ads, very, simple, vsrate, autorun, build, question, sans, titre, fail, destroyer, quality, preset, square
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a4ef08c8cb5be5cf.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=286#286
+Asset Store search: https://assetstore.unity.com/search?q=Twist%20The%20Ball
+
+## #287 Unblock puzzle with AI
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: 1.0.3 | Size: 963 KB | Date: 2021-11-30 | Render pipelines: Not marked
+Summary: 4 scenes, 16 scripts, 34 textures. Pipeline: Not marked. Installs to: Assets/UnblockMe
+Contains: 4 scenes, 16 scripts, 34 textures, 1 docs
+Installs to: Assets/UnblockMe
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Unblock puzzle with AI
+Package files: Unblock puzzle with AI (Solution Algorithm) v1.0.3.unitypackage (0.9 MB, 2021-11-30)
+Scenes (3): UnblockMeCar, UnblockMe1, Home
+Keywords (60): unblock, theme, game, logic, easy, touch, manager, block, car, home, player, board, hardbtn, hint, arrow, screen, controller, hover, mediumbtn, input, documents, nav, areas, solving, undobtn, arlrdbd, reloadbtn, transimg, finger, movement, network, physics, dsettings, homebtnhover, hintbtnhover, undobtnhover, extensions, homebtn, build, border, vert, easybtn, hori, quality, solution, move, gesture, moveslbl, pop, time, orientation, puzzle, dynamics, reloadbtnhover, button, hintbtn, hoverbtn, level, clear, project
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d80cc4c0c3bb9fa3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=287#287
+Asset Store search: https://assetstore.unity.com/search?q=Unblock%20puzzle%20with%20AI
+
+## #288 Water Sort Puzzle
+Hard drive: Office Assets Hard Disk
+Category: Complete Games | Folder group: Themed
+Version: - | Size: 16.2 MB | Date: 2024-09-13 | Render pipelines: Not marked
+Summary: 8 prefabs, 3 scenes, 138 scripts, 7 animations, 5 audio clips, 61 textures, 2 materials. Pipeline: Not marked
+Contains: 8 prefabs, 3 scenes, 138 scripts, 7 animations, 5 audio clips, 61 textures, 2 materials, 3 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Complete Games/Water Sort Puzzle
+Package files: Water Sort Puzzle.rar (16.2 MB, 2024-09-13)
+Prefabs (8): Canvas, MainMenuPanel, BgEffect, Holder, LevelTileUI, Liquid, WinEffect, IconCreator
+Scenes (3): Loading, Main, MainMenu
+Audio clips (5): Correct, Epic, pop_sound_effect, push_sound_effect, water
+Keywords (60): ads, google, mobile, android, client, api, platforms, androidx, roboto, udp, project, aar, panel, fonts, manager, play, button, level, lifecycle, game, loader, event, com, gms, services, water, menu, native, custom, video, analytics, ttf, store, status, args, template, interstitial, based, rewarded, btn, difficulty, cache, loading, italic, request, configuration, liquid, levels, anim, reward, initialization, info, dummy, gadurequest, app, debug, show, toast, generator, extensions
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c689ea52ad147ab4.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=288#288
+Asset Store search: https://assetstore.unity.com/search?q=Water%20Sort%20Puzzle
+
+## #289 53 Low-poly Skyscrapers (Day & Night)
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 2.0 | Size: 18.1 MB | Date: 2021-05-10 | Render pipelines: Not marked
+Summary: 2 3D models, 2 scenes, 19 textures, 27 materials. Pipeline: Not marked. Installs to: Assets/Skyscrapers
+Contains: 2 3D models, 2 scenes, 19 textures, 27 materials
+Installs to: Assets/Skyscrapers
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/53 Low-poly Skyscrapers (Day & Night)
+Package files: 53 Low-poly Skyscrs daynight v2.0.unitypackage (18.1 MB, 2021-05-10)
+3D models (2): Skyscrapers_night, Skyscrapers
+Scenes (2): day, night
+Keywords (13): skyscrapers, max, night, skyboxes, sky, roofresutarenpuk, terrain, skies, day, hdrsky, sunset, cloudy, toned
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5a7baf208f3b0a8f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=289#289
+Asset Store search: https://assetstore.unity.com/search?q=53%20Low-poly%20Skyscrapers%20(Day%20&%20Night)
+
+## #290 Extreme Road Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 1.1 | Size: 143.3 MB | Date: 2023-06-26 | Render pipelines: Not marked
+Summary: 142 3D models, 1 scenes, 202 textures, 115 materials. Pipeline: Not marked. Installs to: Assets/Extreme Road Pack
+Contains: 142 3D models, 1 scenes, 202 textures, 115 materials, 1 docs
+Installs to: Assets/Extreme Road Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Extreme Road Pack
+Package files: Extreme Road Pack v1.1.unitypackage (143.3 MB, 2023-06-26)
+3D models (60): Road3_Corner_A, Crater_11, Road3_Half_T_E, Road2_Part_08_A, Road3_T_E, Road3_StraightHalf_F, CrashBarrierBroken, Tiles, Road3_Half_T_A, sheet7, StreetRubble_3, Road2_Part_07_A, Road_Crater, Road2_Part_03_C, Highway_Road_Part_06, Road_Tunnel_01, Road3_Straight_F, CrashBarrier, Damaged_Road_Part_02, Road3_StraightHalf_E, Road2_Part_05_A, GasStation_2, Road3_T_C, Rubble2, Road3_StraightHalf_C, Road3_Corner_E, Road3_StraightHalf_B, Road3_Turn_C, Road3_Corner_D, Road3_T_D, CarWash, Road1_Part_02, Road3_T_A, Road2_Part_10_A, Bridge_01, Road2_Part_07_D, Subway_Entrance, Road3_Straight_C, Road3_Turn_Large_D, Road2_Part_11, Road2_Part_09_B, Road3_Turn_A, Road3_StraightHalf_D, Road3_Turn_E, Garage, Road3_T_B, Tram, Road3_StraightHalf_A, Road2_Part_05_B, Road3_Straight_B, Road3_Turn_F, Road2_Part_07_B, Highway_Pillar, Road3_Turn_D, Road3_Turn_Large_A, BusStation_Building, Road2_Part_04_B, Road2_Part_10_B, HighWay_Damaged_02, Road3_Turn_Large_B
+Scenes (1): Extreme_Road_Pack_Example_Scene
+Keywords (60): road, extreme, roads, buildings, small, nml, part, rubble, damaged, crater, bridges, highways, station, gas, detail, way, sheets, highway, tunnels, maps, half, high, bridge, straight, sheet, tram, turn, dirt, floor, building, trottoir, bus, wall, tile, footway, cracks, fence, store, front, stone, metal, broken, corner, pipe, street, dirty, large, streetrubble, train, crash, concrete, pillar, contract, subway, entrance, tiles, barrier, gratehole, gevel, walls
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/748dd662f0faa6f4.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=290#290
+Asset Store search: https://assetstore.unity.com/search?q=Extreme%20Road%20Pack
+
+## #291 Extreme Street Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 1.3 | Size: 66.0 MB | Date: 2023-10-23 | Render pipelines: Not marked
+Summary: 95 3D models, 1 scenes, 97 textures, 58 materials. Pipeline: Not marked. Installs to: Assets/Extreme Street Pack
+Contains: 95 3D models, 1 scenes, 97 textures, 58 materials, 1 docs
+Installs to: Assets/Extreme Street Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Extreme Street Pack
+Package files: Extreme Street Pack v1.3.unitypackage (66.0 MB, 2023-10-23)
+3D models (39): Model_Streetlight_02_Large, Model_Ride, Model_TrashCan, Model_StreetSign_06, Model_Garbage_Bag_02, Model_RoadSign_01, Model_TireSwing_01, Model_Container_02, Model_BillBoard_03, Model_Bicycle, Model_NewsPole, Model_Streetlight_05, Model_Statue_02, Model_Electric_Box_06, Model_GoAround_02, Model_Bus_Stop, Model_PhoneBooth, Model_Streetlight_02_Small, Model_PhoneBooth_Wrecked, Model_Barricade_01, Model_NewspaperStand_01, Model_FireHydrant_03, Model_HotDogStand_02, Model_OutdoorToilet, Model_Mailbox_03, Model_Slide_02, Model_SOSColum_Wrecked, Model_StreetPoleSigns_01, Model_Parking_meter, Model_Garbage_Disposal_03, Model_TrafficLight_01, Model_NewsPaper_Box_02, Model_Pillon, Model_Swing_02, Mode_ConcreteRoadblock, Model_Fusebox, Model_PayPhone, Model_SOSColum, Model_Bus_Stop_Damaged
+Scenes (1): Extreme_Street_Props_Example_Scene
+Keywords (60): street, extreme, signs, nml, box, trash, cans, electric, mailboxes, props, lights, fire, sign, detail, maps, play, garbage, boxes, hydrant, billboard, barricade, traffic, disposal, wrecked, statue, container, news, pole, maint, stand, hydrants, tile, barricades, vendors, phonebooth, mailbox, highway, bill, board, mail, streetlights, bus, stop, billboards, soscolumn, phone, metal, bag, trafficsigns, road, paper, contract, light, streetlight, lee, concretepieces, hotdog, swing, concrete, roadblock
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/767388e2a0a809ed.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=291#291
+Asset Store search: https://assetstore.unity.com/search?q=Extreme%20Street%20Pack
+
+## #292 Garden Decorations
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: - | Size: 349.0 MB | Date: 2022-02-04 | Render pipelines: Not marked
+Summary: 101 prefabs, 54 3D models, 1 scenes, 126 textures, 67 materials. Pipeline: Not marked. Installs to: Assets/Garden Decorations
+Contains: 101 prefabs, 54 3D models, 1 scenes, 126 textures, 67 materials
+Installs to: Assets/Garden Decorations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Garden Decorations
+Package files: Garden_Decorations_v1.3.unitypackage (349.0 MB, 2022-02-04)
+Prefabs (64): pool_divingBoard, garden_gnome_E, garden_gnome_B, hedge_01_2m, garden_gnome_C5, hedge_shape_D, swimRing_B2, garden_gnome_F3, pavingRock_E, pavingRock_A, flower_bed_i, flower_bed_a, garden_gnome_A2, pool01_A, garden_gnome_F3_noFlower, pool01_A_big, flower_bed_h, grill, pavingRock_C, loungeChair, garden_gnome_F2_noFlower, umbrellaWhite, garden_gnome_G3, pavingRock_D, flower_bed_e, pool01_B, umbrellaBeige, flower_bed_g, flower_bed_c, umbrellaGreen, hedge_shape_E, hedge_02_2m, beachBall_A, umbrellaRed, garden_gnome_D5, garden_gnome_F5_noFlower, flower_bed_d, flower_bed_b, statue_a, hedge_03_corner, hedge_03_arch, beachBall_B, pool_ladder, arbor_bench_b, hedge_shape_A, hedge_01_corner, umbrellaBlue, arbor_bench_a, swimRing_A2, flower_bed_f, flower_bed_j, statue_b, pool01_B_big, garden_gnome_F4_noFlower, hedge_shape_B, hedge_shape_C, umbrellaOrange, pavingRock_B, garden_gnome_F6_noFlower, shed, ... (+4 more)
+3D models (54): hedge_02_corner, flower_bed_b, hedge_03_2m, pool_ladder, hedge_01_2m, garden_gnome_C, loungeChair, flower_bed_f, hedge_shape_D, grill, flower_bed_g, flower_bed_j, flower_bed_i, hedge_shape_E, hedge_03_arch, hedge_shape_A, garden_gnome_B, column, flower_bed_h, flower_bed_c, pavingRock_A, garden_gnome_D, hedge_02_2m, pavingRock_E, garden_gnome_E, garden_gnome_F, swimRing_B, umbrella, pool01_B_big, pavingRock_B, pavingRock_C, garden_gnome_A, pool01_B, statue_a, pool01_A, garden_gnome_F_noFlower, pool01_A_big, flower_bed_d, beachBall_A, flower_bed_a, pavingRock_D, shed, arbor_bench_a, pool_divingBoard, garden_gnome_G, hedge_shape_C, hedge_01_corner, hedge_03_corner, flower_bed_e, swimRing_A, beachBall_B, statue_b, hedge_shape_B, arbor_bench_b
+Scenes (1): GardenDecorations Scene
+Keywords (60): garden, decorations, pool, update, gnomes, gnome, flower, column, hedges, hedge, shed, grill, beds, benches, tile, bed, smoothness, umbrella, abcd, statues, swim, ring, paving, shape, rock, arbor, bench, wood, beach, ball, edge, gravel, board, corner, marble, ladder, lounge, chair, leaves, light, grass, inner, red, big, interior, variations, rocks, statue, outter, exterior, diving, brick, concrete, beige, lattice, green, orange, blue, dinving, ground
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6129368da122d22c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=292#292
+Asset Store search: https://assetstore.unity.com/search?q=Garden%20Decorations
+
+## #293 Highway Construction Set
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: - | Size: 69.7 MB | Date: 2019-04-04 | Render pipelines: Not marked
+Summary: 59 prefabs, 6 3D models, 15 textures, 24 materials. Pipeline: Not marked. Installs to: Assets/Highway_contruction_set
+Contains: 59 prefabs, 6 3D models, 15 textures, 24 materials
+Installs to: Assets/Highway_contruction_set
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Highway Construction Set
+Package files: Highway Construction Set.unitypackage (69.7 MB, 2019-04-04)
+Prefabs (58): style1_2lanes_exits, style2_3lanes_curve_15degrees, style2_2lanes_exits, style1_2lanes_middlepart_signs, style3_2lanes_parkingspace, style3_3lanes_parkingspace, style1_3lanes_parkingspace, style2_fade_2_to_3lanes, fade_style1_style2_2lanes, style3_3lanes_curve_15degrees, signbridge_double_lightsign_2lanes, style1_fade_2_to_3lanes, signbridge_double_sign_3lanes, exit_sign, style1_2lanes_base, signbridge_double_sign_2lanes, style1_3lanes_curve_30degrees, style3_3lanes_exits, style1_3lanes_exits, style1_2lanes_curve_15degrees, limitation_post, exit_sign_300m, fade_style2_style3_3lanes, signbridge_single_sign_2lanes, style3_2lanes_curve_30degrees, style2_2lanes_parkingspace, parking_sign_01, style1_3lanes_curve_15degrees, fade_style2_style3_2lanes, style3_3anes_base, style2_2lanes_base, 2_to_3_lanes_sign_100m, style3_2lanes_exits, style2_3lanes_parkingspace, 2_to_3_lanes_sign, style1_3lanes_middlepart_signs, style2_3lanes_curve_30degrees, signbridge_single_lightsign_3lanes, style1_2lanes_curve_30degrees, style3_2lanes_base, style1_2lanes_parkingspace, style3_fade_2_to_3lanes, style1_3anes_base, signbridge_single_lightsign_2lanes, style3_3lanes_curve_30degrees, signbridge_double_lightsign_3anes, fade_style1_style2_3lanes, style2_2lanes_curve_15degrees, style3_2lanes_curve_15degrees, exit_sign_200m, signbridge_single_sign_3lanes, style2_3lanes_exits, fade_style1_style3_3lanes, warning_sign, fade_style1_style3_2lanes, style2_3anes_base, style2_2lanes_curve_30degrees, exit_sign_100m
+3D models (5): signs, modules_colmesh, modules_details_lod0, sign_bridges, modules
+Keywords (44): highway, contruction, modules, style, lanes, dobjects, signs, sign, curve, degrees, metal, fade, bridges, signbridge, schilder, boden, exits, front, parkingspace, fahrbahn, double, lightsign, exit, details, leitplanke, single, anes, colmesh, middlepart, asphalt, parking, bordsteinkante, wiese, limitation, post, illum, fahrbahnmarkierung, markierung, betonbloecke, beton, betonplatten, mitte, concrete, warning
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d7d72c23f5e27c82.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=293#293
+Asset Store search: https://assetstore.unity.com/search?q=Highway%20Construction%20Set
+
+## #294 Mobile Buildings Pack (17 in 1)
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 1.1 | Size: 68.1 MB | Date: 2021-05-05 | Render pipelines: Not marked
+Summary: 17 prefabs, 1 3D models, 1 scenes, 39 textures, 18 materials. Pipeline: Not marked. Installs to: Assets/Mobile Buldings Pack
+Contains: 17 prefabs, 1 3D models, 1 scenes, 39 textures, 18 materials
+Installs to: Assets/Mobile Buldings Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Mobile Buildings Pack (17 in 1)
+Package files: Mobile Buildings Pack 17 in 1 v1.1.unitypackage (68.1 MB, 2021-05-05)
+Prefabs (1): Building 1
+3D models (1): building pack
+Scenes (1): scene
+Keywords (4): mobile, buldings, building, ground
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/390c513ac6db0e6b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=294#294
+Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Buildings%20Pack%20(17%20in%201)
+
+## #295 Office Buildings Set
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 1.0 | Size: 39.6 MB | Date: 2023-09-19 | Render pipelines: Not marked
+Summary: 6 3D models, 3 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Building_01
+Contains: 6 3D models, 3 textures, 3 materials
+Installs to: Assets/Building_01
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Office Buildings Set
+Package files: Office Buildings Set v1.0.unitypackage (39.6 MB, 2023-09-19)
+3D models (1): Building_01-6
+Keywords (5): building, diifuse, night, bump, glass
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d31a28726d6f0ecc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=295#295
+Asset Store search: https://assetstore.unity.com/search?q=Office%20Buildings%20Set
+
+## #296 Office Toilets
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 1.0 | Size: 68.4 MB | Date: 2021-12-21 | Render pipelines: Not marked
+Summary: 31 prefabs, 32 3D models, 3 scenes, 94 scripts, 1 animations, 6 audio clips, 67 textures, 55 materials, 75 shaders. Pipeline: Not marked. Installs to: Assets/Office toilets
+Contains: 31 prefabs, 32 3D models, 3 scenes, 94 scripts, 1 animations, 6 audio clips, 67 textures, 55 materials, 75 shaders, 6 docs
+Installs to: Assets/Office toilets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Office Toilets
+Package files: Office Toilets v1.0.unitypackage (68.4 MB, 2021-12-21)
+Prefabs (31): RollerBall, toilet, MobileTiltControlRig, ThirdPersonController, MobileAircraftControls, toilets panels, GridProjector, DualTouchControls, basket, mirror lamp, bathroom furniture, AIThirdPersonController, switch, BlobShadowProjector, Paper holder, BlobLightProjector, dirty paper, poster, RigidBodyFPSController, ceiling D, wc (3), FPSController, toilet 2 (1), mirror, Door 1, mop, MobileSingleStickControl, FramerateCounter, Vending paper, pail, CarTiltControls
+3D models (31): door wall, HumanoidRunTurnSharp, LowPolySphere, Ethan, ceiling D, HumanoidJumpAndFall, basket, HumanoidIdleJumpUp, pail, toilet, HumanoidIdle, HumanoidMidAir, mop, mirror, RollerBall, HumanoidRun, wc, HumanoidWalkTurn, HumanoidRunTurn, HumanoidStandTurn, Vending paper, mirror lamp, HumanoidWalkTurnSharp, switch, HumanoidWalk, toilets panels, HumanoidCrouch, Door 1, dirty paper, bathroom furniture, Paper holder
+Scenes (2): TessellationSample, Demo
+Audio clips (3): Footstep04, Land, Jump
+Keywords (60): toilets, office, characters, person, character, input, platform, cross, third, flares, light, toon, ball, roller, bloom, first, blur, projectors, depth, tessellation, field, shading, button, glass, humanoid, correction, noise, antialiasing, wood, paper, physics, contrast, refraction, motion, mobile, projector, cookies, camera, grain, control, stretch, flare, lit, turn, floor, guidelines, tilt, ethan, ceiling, controller, sun, cookie, mirror, mop, screen, door, wall, white, switch, curves
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a041f077d8a1a16b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=296#296
+Asset Store search: https://assetstore.unity.com/search?q=Office%20Toilets
+
+## #297 Old Railroads Tracks
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: - | Size: 65.3 MB | Date: 2016-02-04 | Render pipelines: Not marked
+Summary: 29 prefabs, 29 3D models, 14 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/old_railroads_track
+Contains: 29 prefabs, 29 3D models, 14 textures, 8 materials
+Installs to: Assets/old_railroads_track
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Old Railroads Tracks
+Package files: Old Railroads Tracks.unitypackage (65.3 MB, 2016-02-04)
+Prefabs (22): track_right45_wood, cart2, power_pole1, track_viaduct3_wood, power_pole._track2, platform1, track_left1_wood, track_straigh_wood_right1, track_straigh2_wood, track_end_wood, track_fork2_left_wood, track_viaduct_wood, lantern1, track_straigh45_wood, track_right1_wood, track_viaduct2_wood, track_left45_wood, bench_old, track_fork2_right_wood, track_fork1_wood, track_straigh_wood_left1, track_straigh_wood
+3D models (22): platform2, track_left1_wood, track_left45_wood, track_fork2_right_wood, power_pole._track2, track_viaduct2_wood, cart3, track_straigh_wood, track_viaduct3_wood, track_straigh_wood_right1, track_right1_wood, bench_old, track_right45_wood, track_end_wood, track_straigh2_wood, power_pole2, track_straigh_wood_left1, track_fork2_left_wood, track_straigh45_wood, track_viaduct_wood, lantern1, track_fork1_wood
+Keywords (18): track, old, railroads, wood, platform, power, pole, straigh, right, left, cart, viaduct, fork, lantern, ground, rails, end, bench
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3e17964aa8af4771.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=297#297
+Asset Store search: https://assetstore.unity.com/search?q=Old%20Railroads%20Tracks
+
+## #298 Skatepark Builder
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 1.3 | Size: 324.9 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 62 prefabs, 65 3D models, 2 scenes, 17 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Skatepark Builder
+Contains: 62 prefabs, 65 3D models, 2 scenes, 17 textures, 13 materials
+Installs to: Assets/Skatepark Builder
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Skatepark Builder
+Package files: Skatepark Builder 1.3.rar (324.9 MB, 2024-09-23)
+Prefabs (58): Center_Ramp, Rail_Mini_Concrete, Halfpipe_Mini, Ground_Plane_Concrete, Funbox_1_Wood, Pyramid_Quater_Concrete, Pipe_Wood, Quaterpipe_Mini_Corner_Outer_Mini_Wood, Box_Angled_Concrete, Funbox_3, Box_Mini_Angled_Concrete, Pyramid_Quater_Wood, Pyramid_Full_Wood, Rail_Concrete, Box_Mini_Angled_Wood, Halfpipe, Steps_Mini_Concrete, Steps_Concrete, Quaterpipe_Corner_Outer_2_Wood, Box_Mini_Concrete, Funbox_3_Wood, Steps_Wood, Quaterpipe_Corner_Outer_1_Concrete, Funbox_5_Wood, Quaterpipe_Corner_Outer_2_Concrete, Pyramid_Half_Wood, Steps_Mini_Wood, Funbox_4_Wood, Rail_Angled_Concrete, Quaterpipe_Corner_Outer_1_Wood, Rail_Mini_Wood, Box_Concrete, Bowl, Quaterpipe_Wood, Spine_Wood, Spine_Mini_Wood, Quaterpipe_Corner_Inner_Concrete, Rail_Wood, Box_Wood, Spine_Concrete, Quaterpipe_Concrete, Pipe, Center_Ramp_Wood, Box_Mini_Wood, Pyramid_Full_Concrete, Rail_Angled_Wood, Spine_Mini_Concrete, Quaterpipe_Mini_Concrete, Quaterpipe_Corner_Inner_Wood, Funbox_2_Wood, Halfpipe_Wood, Pyramid_Half_Concrete, Ground_Plane_Wood, Box_Angled_Wood, Quaterpipe_Mini_Wood, Quaterpipe_Mini_Corner_Outer_Mini_Concrete, Halfpipe_Mini_Wood, Bowl_Wood
+3D models (54): Spine_Mini_Collider, Rail_Angled_LOD0, Spine_Mini_LOD1, Box_Mini_Collider, Quaterpipe_Corner_Outer_2_LOD0, Box_Angled_Collider, Quaterpipe_Corner_Inner_Collider, Quaterpipe_Corner_Outer_1_LOD0, Quaterpipe_Mini_Corner_Outer_Collider, Quaterpipe_Mini_Corner_Outer_LOD0, Rail_Collider, Quaterpipe_Collider, Rail_Mini_LOD0, Spine_LOD0, Pyramid_Half_Grind, Box_Mini_Angled, Pyramid_Full, Box_Mini, Quaterpipe_LOD0, Box_Mini_Angled_Collider, Quaterpipe_Mini_LOD0, Rail_Angled_Collider, Quaterpipe_Corner_Inner_LOD0, Steps_Mini_Collider, Spine_Grind, Quaterpipe_Corner_Outer_1_Collider, Quaterpipe_Corner_Inner_Grind, Pyramid_Quater_Collider, Pyramid_Half_Collider, Box_Angled, Pyramid_Quater, Box_Collider, Rail_LOD1, Quaterpipe_Mini_Collider, Quaterpipe_Grind, Box_Grind, Quaterpipe_Corner_Outer_2_Collider, Box, Steps_Collider, Spine_Mini_Grind, Quaterpipe_Mini_Grind, Box_Angled_Grind, Quaterpipe_Mini_Corner_Outer_Grind, Box_Mini_Angled_Grind, Steps, Pyramid_Quater_Grind, Pyramid_Full_Collider, Spine_Collider, Ground_Plane, Quaterpipe_Corner_Outer_1_Grind, Quaterpipe_Corner_Outer_2_Grind, Steps_Mini, Rail_Mini_Collider, Pyramid_Half
+Scenes (2): Demo Prefabs, Demo Skatepark
+Keywords (34): skatepark, builder, colliders, wood, mini, quaterpipe, concrete, corner, grind, collider, groups, outer, box, rail, angled, pyramid, spine, ground, funbox, boxes, plane, ramps, steps, inner, none, gloss, quater, half, metalness, halfpipe, center, ramp, pipe, bowl
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/65a55699cc6c42c3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=298#298
+Asset Store search: https://assetstore.unity.com/search?q=Skatepark%20Builder
+
+## #299 Skyscrapers 1
+Hard drive: Office Assets Hard Disk
+Category: Environment > Environment Props | Folder group: Themed
+Version: 1.0 | Size: 85.1 MB | Date: 2023-06-10 | Render pipelines: Not marked
+Summary: 31 prefabs, 19 3D models, 2 scenes, 42 textures, 25 materials. Pipeline: Not marked. Installs to: Assets/SkyScrapers
+Contains: 31 prefabs, 19 3D models, 2 scenes, 42 textures, 25 materials
+Installs to: Assets/SkyScrapers
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment/Environment Props/Skyscrapers 1
+Package files: Skyscrapers 1 v1.0.unitypackage (85.1 MB, 2023-06-10)
+Prefabs (15): Complex9, AntennaThrone, SkyScraper_Basic_10Floor, SkyScraper2 (1), SkyScraper_Basic_5Floor (1), SkyScraper3, antenna2, SkyScraper_Basic_20FloorHalf, AntennaSimple (1), SkyScraper_Basic_5FloorHalf, SkyScraper_Basic_20Floor, SkyScraper_Basic_15Floor, SkyScraper3 (1), SkyScraper_Basic_10FloorHalf, SkyScraper_Basic_15FloorHalf
+3D models (12): antenna4, SkyScraper_Basic_5FloorHalf, SkyScraper_Basic_10Floor, SkyScraper_Basic_10FloorHalf, SkyScraper_Basic_5Floor, SkyScraper_Basic_15FloorHalf, AntennaThrone, SkyScraper, SkyScraper_Basic_15Floor, SkyScraper_Basic_20FloorHalf, SkyScraper_Basic_20Floor, AntennaSimple
+Scenes (2): Listed, Scene
+Keywords (27): sky, scrapers, antenna, scraper, glass, basic, floor, complex, half, emissive, opacity, top, side, blue, windows, con, city, lights, red, throne, scrper, metal, simple, gree, listed, tlo, night
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3b5a1499cb2f97b1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=299#299
+Asset Store search: https://assetstore.unity.com/search?q=Skyscrapers%201
+
+NEXT PAGE (13 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-13.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

@@ -1,0 +1,415 @@
+# Unity Asset Catalog: full details, page 3 of 43
+Assets #50 to #74 (1070 assets in total).
+
+## #50 Anime Dance Challenge Mocap Pack 3
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0.1 | Size: 20.0 MB | Date: 2025-01-03 | Render pipelines: Not marked
+Summary: 2 prefabs, 2 3D models, 1 scenes, 24 animations, 2 textures, 23 materials. Pipeline: Not marked. Installs to: Assets/06_AnimeDanceChallenge03
+Contains: 2 prefabs, 2 3D models, 1 scenes, 24 animations, 2 textures, 23 materials
+Installs to: Assets/06_AnimeDanceChallenge03
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Anime Dance Challenge Mocap Pack 3
+Package files: Anime Dance Challenge Mocap Pack 3 v1.0.1.zip (20.0 MB, 2025-01-03)
+Prefabs (2): SKM_ADORI1.0_xtg_0925 1, UNITY_SKM_Asooni_1207
+3D models (2): UNITY_SKM_Asooni_1207, SKM_ADORI1.0_xtg_0925
+Scenes (1): AnimeDanceDemo
+Keywords (46): dance, anime, challenge, characters, asooni, controllers, man, shoes, mother, children, skm, hair, toca, buri, tee, adori, light, ver, your, treasure, box, sad, cat, line, xtg, pants, ppyeyong, zerotwo, sweet, pepper, pin, sign, internet, yamero, loli, god, bini, nail, strap, eearing, mann, floor, hat, socks, bottom, body
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f986afadf8eff63d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=50#50
+Asset Store search: https://assetstore.unity.com/search?q=Anime%20Dance%20Challenge%20Mocap%20Pack%203
+
+## #51 Anime Dance Challenge V2
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 2 | Size: 34.0 MB | Date: 2025-01-03 | Render pipelines: Not marked
+Summary: 1 prefabs, 1 3D models, 1 scenes, 20 animations, 1 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/30_Anime2
+Contains: 1 prefabs, 1 3D models, 1 scenes, 20 animations, 1 textures, 5 materials
+Installs to: Assets/30_Anime2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Anime Dance Challenge V2
+Package files: Anime Dance Challenge V2 v1.0.zip (34.0 MB, 2025-01-03)
+Prefabs (1): UNITY_SKM_ADORI2.0_xtg_0925
+3D models (1): UNITY_SKM_ADORI2.0_xtg_0925
+Scenes (1): Anime2Demo
+Keywords (27): anime, controllers, character, adori, challenge, pai, dance, nico, miku, marine, untaka, conan, fatal, skm, xtg, ill, you, catcher, shikanoko, getters, supadopa, skin, eyelash, tex, hair, brow, floor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/df62c56c04f3107b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=51#51
+Asset Store search: https://assetstore.unity.com/search?q=Anime%20Dance%20Challenge%20V2
+
+## #52 ANIMSET CAMPFIRE
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 143.6 MB | Date: 2023-10-06 | Render pipelines: Not marked
+Summary: 1 prefabs, 29 3D models, 15 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 1 prefabs, 29 3D models, 15 textures, 5 materials, 3 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ANIMSET CAMPFIRE
+Package files: ANIMSET CAMPFIRE v1.0.unitypackage (143.6 MB, 2023-10-06)
+Prefabs (1): Campfire
+3D models (29): Humanoid@SitToRestCampfire, Humanoid@IdleKneelToStandCampfire, Humanoid@LighterLightCampfire, Protof-Actor@CampfireAnimset, Humanoid@KneelToSitCampfire, Humanoid@KneelToStandCampfire, Humanoid@IdleRestCampfire, Humanoid@IdleKneelToIdleGrillSkewerCampfire, Humanoid@IdleSleepToStandCampfire, Humanoid@IdleKneelCampfire, Humanoid@FlintstonesLightCampfire, Humanoid@KneelEatSkewerCampfire, Humanoid@IdleLayDownCampfire, Humanoid@IdleGrillSkewerCampfire, Humanoid@MatchesLightCampfire, Humanoid@StickLightCampfire, Humanoid@KneelTossLogCampfire, Humanoid@IdleSitToIdleLayDownCampfire, SM_Skewer, Humanoid@StandToKneelCampfire, Humanoid@IdleSitToIdleKneelCampfire, Humanoid@IdleSleepCampfire, Humanoid@IdleSitCampfire, Humanoid@SitTossLogCampfire, Humanoid@IdleLayDownToIdleSitCampfire, SK_Protof-Actor, SM_Campfire, Humanoid@StandToSleepCampfire, Humanoid@IdleSit2Campfire
+Keywords (38): campfire, protofactor, ultimate, animset, humanoid, idle, prop, protof, actor, character, kneel, sit, skewer, average, human, stand, eye, smoothness, light, sleep, lay, down, rest, grill, toss, log, www, unityassetcollection, com, lighter, flames, list, emissive, flintstones, flame, eat, matches, stick
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2f71212f3b5c7735.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=52#52
+Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20CAMPFIRE
+
+## #53 ANIMSET CLIMBING
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.5 | Size: 136.5 MB | Date: 2023-10-06 | Render pipelines: Not marked
+Summary: 77 3D models, 7 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 77 3D models, 7 textures, 2 materials, 2 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ANIMSET CLIMBING
+Package files: ANIMSET CLIMBING v1.5.unitypackage (136.5 MB, 2023-10-06)
+3D models (60): Humanoid@WallClimbUpLeft_RM, Humanoid@WallClimbDownLeft_RM, Humanoid@WallClimbDownRight_RM, Humanoid@WallJumpRight, Humanoid@LandingHeavy, Humanoid@WallClimbDown, Humanoid@EnterWallBottom_RM, Humanoid@EnterLadderTopUnarmed_RM, Humanoid@IdlePrepareJumpOppositeWallRightToIdleWallClimb, Humanoid@WallClimbRight, Humanoid@WallClimbDownLeft, Humanoid@WallJumpLeft_RM, Humanoid@JumpOppositeWallRight_RM, Humanoid@EnterLadderTopUnarmed, Humanoid@JumpOppositeWallLeft_RM, Humanoid@ClimbDownLadder, Humanoid@GoToPrepareJumpOppositeWallLeft, Humanoid@WallJumpUp_RM, Humanoid@ClimbUp1MeterObstacleUnarmed, Humanoid@EnterLadderBottomUnarmed, Humanoid@ClimbDownLadder_RM, Humanoid@IdleBreatheLadder2, Humanoid@WallJumpUp, Humanoid@IdleLookAroundWallClimb, Humanoid@LandingMedium, Humanoid@WallClimbUpLeft, Humanoid@ClimbUpHalfMeterObstacleLeftUnarmed_RM, Humanoid@WallClimbLeft_RM, Humanoid@ExitWallTop_RM, Humanoid@IdlePrepareJumpOppositeWallRight, Humanoid@EnterWallTop, Humanoid@ClimbUpHalfMeterObstacleRightUnarmed_RM, Humanoid@JumpToApex, Humanoid@ExitLadderBottomUnarmed, Humanoid@ExitWallTop, Humanoid@ExitWallBottom, Humanoid@ClimbUpLadder_RM, Humanoid@ExitLadderTopUnarmed_RM, Humanoid@FallingUnarmed, Humanoid@Falling, Humanoid@WallClimbUp, Humanoid@WallJumpRight_RM, Humanoid@WallClimbUpRight, Humanoid@IdleBreathe, Humanoid@ClimbUpLadder, Humanoid@ClimbUp1MeterObstacleUnarmed_RM, Humanoid@LandingLight, Humanoid@GoToPrepareJumpOppositeWallRight, Humanoid@ClimbUp2MetersObstacleUnarmed_RM, Humanoid@ClimbUpHalfMeterObstacleRightUnarmed, Humanoid@WallClimbRight_RM, Humanoid@WallClimbDown_RM, Humanoid@WallJumpDown_RM, Humanoid@ClimbUpHalfMeterObstacleLeftUnarmed, Humanoid@IdleWallClimb, Humanoid@IdlePrepareJumpOppositeWallLeft, Humanoid@WallClimbLeft, Humanoid@WallJumpLeft, Humanoid@ExitLadderTopUnarmed, Protof-Actor@ClimbingAnimset
+Keywords (46): protofactor, ultimate, climbing, animset, motions, humanoid, wall, climb, jump, unarmed, protof, actor, left, right, character, ladder, idle, down, opposite, enter, exit, bottom, top, obstacle, prepare, meter, average, human, eye, half, landing, breathe, falling, smoothness, meters, heavy, www, unityassetcollection, com, look, around, medium, apex, light, drop, from
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6575133ac4faf9f9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=53#53
+Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20CLIMBING
+
+## #54 ANIMSET FENCING
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.5 | Size: 159.1 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 117 3D models, 11 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 117 3D models, 11 textures, 3 materials, 3 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ANIMSET FENCING
+Package files: ANIMSET FENCING v1.5.unitypackage (159.1 MB, 2023-10-09)
+3D models (60): Humanoid@Attack1BLeapForwardFencing, Humanoid@WalkBackwardsFencing_RM, Humanoid@Attack1BLeapForwardFencing_RM, SM_FencingSword, Humanoid@CrouchBackwardsLeftFencing_RM, Humanoid@RunBackwardsFencing_RM, Humanoid@DeathRight, Humanoid@Attack5ForwardFencing_RM, Humanoid@Attack2LeapForwardFencing, Humanoid@Attack1ELeapForwardFencing, Humanoid@IdleCrouchFencing, Humanoid@Attack5ForwardFencing, Humanoid@WalkForwardLeftFencing_RM, Humanoid@Attack4Fencing_RM, Protof-Actor@FencingAnimset, Humanoid@Attack2LeapForwardFencing_RM, Humanoid@CrouchBackwardsFencing, Humanoid@WalkForwardRightFencing_RM, Humanoid@WalkForwardFencing, Humanoid@Attack3HitComboFencing, Humanoid@CrouchForwardLeftFencing, Humanoid@CrouchBackwardsLeftFencing, Humanoid@Attack1CLeapForwardFencing_RM, Humanoid@Attack4LowForwardFencing, Humanoid@RunRightFencing, Humanoid@Attack5LeapForwardFencing_RM, Humanoid@Attack4LowForwardFencing_RM, Humanoid@Attack4LeapForwardFencing, Humanoid@CrouchRightFencing, Humanoid@DeathLeft, Humanoid@ParryRightFencing, Humanoid@Attack7ForwardFencing_RM, Humanoid@CrouchForwardRightFencing, Humanoid@Attack1ALeapForwardFencing_RM, Humanoid@CrouchRightFencing_RM, Humanoid@Attack2HitComboFencing, Humanoid@Attack1ALeapForwardFencing, Humanoid@Attack1AForwardFencing_RM, Humanoid@RunLeftFencing, Humanoid@RunBackwardsRightFencing_RM, Humanoid@ParryLowFencing, Humanoid@WalkRightFencing, Humanoid@RunBackwardsFencing, Humanoid@ParryLeftFencing, Humanoid@RunForwardRightFencing_RM, Humanoid@Attack1AForwardFencing, Humanoid@Attack3HitComboFencing_RM, Humanoid@Attack1CLeapForwardFencing, Humanoid@WalkBackwardsLeftFencing, Humanoid@GetHitBackHeavyFencing, Humanoid@WalkBackwardsRightFencing, Humanoid@Attack3ForwardFencing_RM, Humanoid@RunBackwardsLeftFencing_RM, Humanoid@ParryHighFencing, Humanoid@RunForwardLeftFencing, Humanoid@Attack3Fencing, Humanoid@RunBackwardsRightFencing, Humanoid@Attack5LeapForwardFencing, Humanoid@IdleCombatFencing, Humanoid@GetHitBackFencing
+Keywords (49): fencing, protofactor, ultimate, animset, humanoid, forward, attack, left, right, backwards, crouch, walk, protof, actor, run, hit, character, get, prop, sword, leap, heavy, average, human, idle, back, eye, death, combo, parry, front, smoothness, bleap, eleap, cleap, aleap, aforward, dleap, www, unityassetcollection, com, high, combat, list, draw, look, around, breathe, put
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fd7fa5aaae5f8ffe.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=54#54
+Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20FENCING
+
+## #55 ANIMSET MINIGUN
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.5 | Size: 182.8 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 191 3D models, 11 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 191 3D models, 11 textures, 4 materials, 3 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ANIMSET MINIGUN
+Package files: ANIMSET MINIGUN v1.5.unitypackage (182.8 MB, 2023-10-09)
+3D models (60): Humanoid@RunForwardLeftAimingMinigun, Humanoid@GetHitBackHeavyMinigun, Humanoid@StrafeRightTakeCoverCrouchingMinigun, Humanoid@LandingMediumMinigun, Humanoid@GetHitLeftLightMinigun, Humanoid@ClimbUp1MeterObstacleMinigun_RM, Humanoid@CrouchIdleTakeCoverMinigun, Humanoid@RunBackwardsAimingMinigun, Humanoid@RunBackwardsLeftAimingMinigun_RM, Humanoid@PutBackMinigun, Humanoid@TakeCoverThrowGrenadeRightStandingMinigun, Humanoid@GoBackToCoverLeftCrouchingMinigun, Humanoid@GoToPeekLeftTakeCoverStandingMinigun, Humanoid@RunForwardRightAimingMinigun, Humanoid@GetBackUpBack, Humanoid@RunLeftAimingMinigun, Humanoid@CrouchLeftAimingMinigun_RM, Humanoid@ClimbUpHalfMeterObstacleRightMinigun, Humanoid@ClimbUpHalfMeterObstacleLeftMinigun, Humanoid@PeekLeftToIdleTakeCoverCrouchingMinigun, Humanoid@IdlePeekLeftTakeCoverCrouchingMinigun, Humanoid@GoOutOfCoverRightCrouchingMinigun_RM, Humanoid@MeleeAttackCombo1Minigun, Humanoid@PeekRightToIdleTakeCoverStandingMinigun, Humanoid@FallingMinigun, Humanoid@TakeCoverThrowGrenadeRightCrouchingMinigun, Humanoid@WalkBackwardsMinigun, Humanoid@RunForwardMinigun, Humanoid@CrouchBackwardsMinigun_RM, Humanoid@RunBackwardsLeftAimingMinigun, Humanoid@ReloadMinigun, Humanoid@CrouchBackwardsAimingMinigun_RM, Humanoid@GoToPeekRightTakeCoverCrouchingMinigun, Humanoid@GetHitLeftHeavyMinigun, Humanoid@ShootMinigun, Humanoid@LandingLightMinigun, Humanoid@PeekRightToIdleTakeCoverCrouchingMinigun, Humanoid@GoToTakeCoverStandingMinigun, Humanoid@IdleLookAroundHoldMinigun, Humanoid@CrouchLeftAimingMinigun, Humanoid@CrouchBackwardsMinigun, Humanoid@CrouchForwardAimingMinigun, Humanoid@GetHitBackHeavyMinigun_RM, Humanoid@MeleeAttackBMinigun, Humanoid@IdleAimGrenadeMinigun, Humanoid@CrouchForwardAimingMinigun_RM, Humanoid@StrafeLeftTakeCoverCrouchingMinigun_RM, Humanoid@DeadFront, Humanoid@GoBackToCoverRightCrouchingMinigun, Humanoid@RunForwardLeftAimingMinigun_RM, Humanoid@GoToTakeCoverStandingMinigun_RM, Humanoid@MeleeAttackAMinigun, Humanoid@WalkRightAimingMinigun, SM_Minigun, Humanoid@GoToPeekRightTakeCoverStandingMinigun, Humanoid@GetHitRightLightMinigun, Humanoid@IdleHoldMinigun, Protof-Actor@MinigunAnimset, Humanoid@Pass1MeterObstacleRightMinigun_RM, Humanoid@GetHitRightHeavyMinigun
+Keywords (60): minigun, protofactor, ultimate, animset, motions, humanoid, left, right, cover, aiming, take, forward, crouch, crouching, standing, backwards, idle, walk, back, run, get, protof, actor, character, prop, hit, obstacle, peek, grenade, meter, heavy, throw, melee, attack, strafe, climb, out, dodge, front, light, average, human, eye, half, combo, aim, dead, pass, death, landing, smoothness, shoot, look, around, hold, bminigun, cminigun, sprint, meters, medium
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a0c3d72f4cac9537.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=55#55
+Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20MINIGUN
+
+## #56 ANIMSET PUSH PULL CUBE
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 139.8 MB | Date: 2023-10-30 | Render pipelines: Not marked
+Summary: 26 3D models, 11 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 26 3D models, 11 textures, 3 materials, 3 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ANIMSET PUSH PULL CUBE
+Package files: ANIMSET PUSH PULL CUBE v1.0.unitypackage (139.8 MB, 2023-10-30)
+3D models (22): Humanoid@PushCubeForwardRight_RM, Humanoid@PushCube2_RM, Humanoid@PushCubeLeft_RM, Humanoid@PushCubeRight_RM, Humanoid@PullCubeBackwardsLeft_RM, Humanoid@PushCubeForwardRight, Humanoid@PullCubeBackwardsLeft, Humanoid@PullCube_RM, Humanoid@PushCubeLeft, Humanoid@PushCubeRight, Humanoid@PullCube, Humanoid@PushCube1, Protof-Actor@CubePushPullAnimset, Humanoid@PushCubeIdle1, Humanoid@PushCubeForwardLeft, Humanoid@PushCubeForwardLeft_RM, SM_WoodenBoxProp, Humanoid@PushCube1_RM, Humanoid@PullCubeBackwardsRight, SK_Protof-Actor, Humanoid@PullCubeBackwardsRight_RM, Humanoid@PushCube3_RM
+Keywords (27): cube, push, protofactor, ultimate, pull, animset, motions, humanoid, protof, actor, prop, character, right, left, average, human, forward, eye, backwards, smoothness, idle, www, unityassetcollection, com, list, wooden, box
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8d5352d16f31c9e2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=56#56
+Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20PUSH%20PULL%20CUBE
+
+## #57 ANIMSET SHOTGUN
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.5 | Size: 181.6 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 186 3D models, 11 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 186 3D models, 11 textures, 9 materials, 3 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ANIMSET SHOTGUN
+Package files: ANIMSET SHOTGUN v1.5.unitypackage (181.6 MB, 2023-10-09)
+3D models (60): Humanoid@StrafeRightTakeCoverCrouchingShotgun_RM, Humanoid@StrafeRightTakeCoverStandingShotgun_RM, Humanoid@SprintForwardShotgun_RM, Humanoid@DeadRight, Humanoid@CrouchForwardAimingShotgun_RM, Humanoid@GetBackUpBack, Humanoid@RunForwardRightAimingShotgun, SM_ShotgunProp, Humanoid@CrouchForwardRightAimingShotgun_RM, Humanoid@CrouchBackwardsRightAimingShotgun_RM, Humanoid@GetBackUpRight, Humanoid@CrouchForwardLeftAimingShotgun, Humanoid@GetHitFrontLightShotgun, Humanoid@RunForwardRightAimingShotgun_RM, Humanoid@LandingMediumShotgun, Humanoid@WalkForwardShotgun_RM, Humanoid@CrouchRightAimingShotgun, Humanoid@IdleUnderCoverStanding, Humanoid@DeathLeftShotgun, Humanoid@RunForwardLeftAimingShotgun, Humanoid@GetBackUpFront, Humanoid@ShootCrouchingShotgun, Humanoid@GoBackToCoverRightStandingShotgun_RM, Humanoid@RunBackwardsAimingShotgun_RM, Humanoid@WalkLeftAimingShotgun_RM, Humanoid@GetBackUpLeft, Humanoid@GoToTakeCoverStandingShotgun, Humanoid@GoToPeekRightTakeCoverCrouchingShotgun, Humanoid@GoOutOfCoverRightCrouchingShotgun_RM, Humanoid@MeleeAttackBShotgun, Humanoid@CrouchForwardRightAimingShotgun, Humanoid@RunForwardAimingShotgun_RM, Humanoid@SprintForwardShotgun, Humanoid@WalkBackwardsLeftAimingShotgun_RM, Humanoid@CrouchIdleTakeCoverShotgun, Humanoid@ThrowAimedGrenadeStandingShotgun, Humanoid@GetHitLeftHeavyShotgun, Humanoid@DodgeBackwardsShotgun_RM, Humanoid@CrouchRightAimingShotgun_RM, Humanoid@TakeCoverThrowGrenadeRightStandingShotgun, Humanoid@DodgeBackwardsShotgun, Humanoid@RunBackwardsRightAimingShotgun, Humanoid@CrouchBackwardsLeftAimingShotgun_RM, Humanoid@GetHitRightLightShotgun, Humanoid@PutBackShotgun, Humanoid@DeadBack, Humanoid@GoToTakeCoverStandingShotgun_RM, Humanoid@CrouchForwardShotgun_RM, Humanoid@WalkForwardLeftAimingShotgun, Humanoid@PeekRightToIdleTakeCoverCrouchingShotgun, Humanoid@GoToPeekLeftTakeCoverStandingShotgun, Humanoid@GoBackToCoverLeftStandingShotgun_RM, Humanoid@StrafeLeftTakeCoverCrouchingShotgun_RM, Humanoid@GoToPeekLeftTakeCoverCrouchingShotgun, Humanoid@WalkBackwardsRightAimingShotgun, Humanoid@GoOutOfCoverLeftStandingShotgun, Humanoid@GetHitRightHeavyShotgun_RM, Humanoid@PeekLeftToIdleTakeCoverStandingShotgun, Humanoid@GoOutOfCoverLeftCrouchingShotgun, Humanoid@WalkForwardAimingShotgun_RM
+Keywords (60): shotgun, protofactor, ultimate, animset, motions, humanoid, right, cover, left, aiming, take, forward, crouch, crouching, standing, backwards, idle, walk, back, run, protof, actor, get, prop, character, hit, peek, obstacle, grenade, meter, throw, heavy, strafe, out, dodge, climb, front, average, human, eye, light, melee, attack, dead, death, aim, pass, half, landing, smoothness, sprint, shoot, ashotgun, combo, look, around, hold, meters, medium, under
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f0a2fd3bd21c690e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=57#57
+Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20SHOTGUN
+
+## #58 ANIMSET TWO HANDED GUN
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.5 | Size: 172.7 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 185 3D models, 11 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+Contains: 185 3D models, 11 textures, 4 materials, 3 docs
+Installs to: Assets/PROTOFACTOR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/ANIMSET TWO HANDED GUN
+Package files: ANIMSET TWO HANDED GUN v1.5.unitypackage (172.7 MB, 2023-10-09)
+3D models (60): Humanoid@GetHitRightHeavy2HandedGun_RM, Humanoid@ShootSecondaryCrouching2HandedGun, Humanoid@WalkLeftAiming2HandedGun_RM, Humanoid@CrouchGoToTakeCoverCrouching2HandedGun_RM, Humanoid@MeleeAttackCombo2HandedGun, Humanoid@ThrowGrenade2Crouching2HandedGun, Humanoid@DodgeBackwards2HandedGun_RM, Humanoid@CrouchForwardAiming2HandedGun, Humanoid@GetBackUpFrontUnarmed, Humanoid@WalkBackwardsLeftAiming2HandedGun, Humanoid@CrouchBackwards2HandedGun_RM, Humanoid@GetHitFrontHeavy2HandedGun_RM, Humanoid@DeathBack2HandedGun, Humanoid@DeathFront2HandedGun, Humanoid@WalkRightAiming2HandedGun, Humanoid@GetHitFrontHeavy2HandedGun, Humanoid@GoOutOfCoverRightStanding2HandedGun_RM, Humanoid@CrouchIdleTakeCoverToIdle2HandedGun, Humanoid@IdleToTakeCoverCrouching2HandedGun, Humanoid@Pass1MeterObstacleLeft2HandedGun, Humanoid@MeleeAttackA2HandedGun, SM_GunProp, Humanoid@GoBackToCoverLeftCrouching2HandedGun_RM, Humanoid@GetHitRightLight2HandedGun, Humanoid@StrafeRightTakeCoverCrouching2HandedGun, Humanoid@DodgeForward2HandedGun, Humanoid@CrouchBackwardsLeftAiming2HandedGun_RM, Humanoid@DodgeForward2HandedGun_RM, Humanoid@RunBackwardsLeftAiming2HandedGun, Humanoid@TakeCoverThrowGrenadeRightCrouching2HandedGun, Humanoid@RunRightAiming2HandedGun, Humanoid@CrouchLeftAiming2HandedGun_RM, Humanoid@WalkForwardLeftAiming2HandedGun_RM, Humanoid@Pass1MeterObstacleRight2HandedGun, Humanoid@Falling2HandedGun, Humanoid@CrouchForward2HandedGun, Humanoid@StrafeLeftTakeCoverCrouching2HandedGun_RM, Humanoid@RunBackwardsRightAiming2HandedGun_RM, Humanoid@CrouchBackwards2HandedGun, Humanoid@RunForwardRightAiming2HandedGun, Humanoid@WalkForwardRightAiming2HandedGun_RM, Humanoid@PeekRightToIdleTakeCoverStanding2HandedGun, Protof-Actor@2HandedGunAnimset, Humanoid@CrouchBackwardsRightAiming2HandedGun_RM, Humanoid@WalkForward2HandedGun, Humanoid@CrouchForwardLeftAiming2HandedGun_RM, Humanoid@WalkBackwardsAiming2HandedGun_RM, Humanoid@WalkLeftAiming2HandedGun, Humanoid@ShootPrimaryCrouching2HandedGun, Humanoid@IdleUnarmed, Humanoid@RunBackwardsAiming2HandedGun, Humanoid@Pass1MeterObstacleLeft2HandedGun_RM, Humanoid@CrouchRightAiming2HandedGun_RM, Humanoid@RunRightAiming2HandedGun_RM, Humanoid@SprintForward2HandedGun, Humanoid@TakeCoverThrowGrenadeLeftCrouching2HandedGun, Humanoid@DeadLeft, Humanoid@IdleAimGrenade2HandedGun, Humanoid@GoToTakeCoverStanding2HandedGun, Humanoid@CrouchBackwardsRightAiming2HandedGun
+Keywords (60): gun, handed, protofactor, ultimate, animset, motions, humanoid, right, left, cover, aiming, take, crouching, crouch, forward, standing, idle, backwards, back, prop, walk, run, get, protof, actor, character, hit, obstacle, peek, grenade, meter, heavy, throw, dodge, out, strafe, climb, front, unarmed, average, human, light, shoot, eye, death, pass, dead, aim, half, melee, attack, smoothness, landing, secondary, primary, sprint, meters, look, around, hold
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dc8fc0d88c23b17c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=58#58
+Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20TWO%20HANDED%20GUN
+
+## #59 Asylum NPC Animations
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 51.3 MB | Date: 2024-12-31 | Render pipelines: Not marked
+Summary: 1 prefabs, 59 3D models, 1 scenes, 2 scripts, 55 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/AsylumNPCAnimations
+Contains: 1 prefabs, 59 3D models, 1 scenes, 2 scripts, 55 animations, 6 materials, 1 docs
+Installs to: Assets/AsylumNPCAnimations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Asylum NPC Animations
+Package files: Asylum NPC Animations 1.0.zip (51.3 MB, 2024-12-31)
+Prefabs (1): Armature
+3D models (48): AsylumNPCIdleWallHeadBang01, AsylumNPCIdleFrustrated01, AsylumNPCSitFloorIdleLoop, AsylumNPCIdleLaughing01, AsylumNPCIdleFrustratedBehindGlassLoop, AsylumNPCStraightJacketStagger01, AsylumNPCStraightJacketRunForward, AsylumNPCSitFloorStart, AsylumNPCSitHuggingKnees, AsylumNPCIdleHallucinatingAtCorner, AsylumNPCStraightJacketTurnLeft90, AsylumNPCIdleStraightjacket02, AsylumNPCStraightJacketJumpInPlaceLoop, AsylumNPCIdleFrustratedBehindBarsLoop, AsylumNPCStraightJacketJumpInPlace, AsylumNPCIdleTryingToReach02, AsylumNPCSitCornerHallucination, AsylumNPCStraightJacketSitSleep02, AsylumNPCIdleFrustratedBehindGlassBreathingLoop, AsylumNPCIdleScared01, AsylumNPCStraighJacketCalmIdle, AsylumNPCIdleDazed01, Armature, AsylumNPCIdleStraightjacketPacing, AsylumNPCLayingFetalPosition, Tpose, AsylumNPCSitFloorEnd, AsylumNPCIdleFrustratedBehindBarsStart, AsylumNPCStraightJacketChairSitShivering, AsylumNPCStraightJacketShivering, SMHoleRef01, AsylumNPCStraightJacketWalkForward, AsylumNPCIdleTerrified01, AsylumNPCIdleRunIntoWall01, SMBarsRef, AsylumNPCIdleFrustratedBehindGlassStart, AsylumNPCStraightJacketWalkBack, AsylumNPCStraightJacketKnockDownGetUp, AsylumNPCStraightJacketTurnRight90, AsylumNPCLayingHunchedKneel, AsylumNPCStraightJacketSitAnxiousLoop, AsylumNPCIdleMentalStrugglePacing, AsylumNPCIdleFrustratedBehindGlass, AsylumNPCIdleFrustratedBehindBarsEnd, AsylumNPCIdleFrustratedBehindGlassEnd, AsylumNPCStraightJacketChairSitAnxiousLoop, AsylumNPCSitFloorHallucination, AsylumNPCIdleScaredAtCorner
+Scenes (1): Asylum_Animations
+Keywords (60): asylum, npcanimations, npcidle, controllers, jacket, npcstraight, frustrated, behind, loop, npcsit, sit, glass, floor, wall, scared, corner, run, trying, reach, start, straightjacket, bars, end, head, bang, dazed, laughing, anxious, forward, idle, into, jump, place, walk, hallucination, pacing, turn, chair, armature, shivering, sleep, npclaying, simple, stagger, hugging, knees, breathing, knock, down, get, mental, struggle, hallucinating, left, npcstraigh, calm, terrified, fetal, position, right
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0e780cf0ce418e04.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=59#59
+Asset Store search: https://assetstore.unity.com/search?q=Asylum%20NPC%20Animations
+
+## #60 Bike Animations Cartoon
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: - | Size: 19.2 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 2 prefabs, 66 3D models, 3 scenes, 1 animations, 5 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Bike AnimationsCartoon
+Contains: 2 prefabs, 66 3D models, 3 scenes, 1 animations, 5 textures, 6 materials
+Installs to: Assets/Bike AnimationsCartoon
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Bike Animations Cartoon
+Package files: Bike Animations Cartoon.unitypackage (19.2 MB, 2023-11-02)
+Prefabs (2): BikeToonAvatar_Tpose(Clone), BikerToon
+3D models (60): Bike, S@ReachDestination_01_Bike, S@StartPush_01_Bike, S@LeftBend_01_Bike, S@OnBicycle_01_Avatar, S@Crash_Bike, S@Acrobat_01_Fast_Bike, S@RightBend_01, S@Break_01, S@Break_01_Avatar, S@Tilt_01_Bike, S@Crash_Avatar, S@OnBicycle_01, S@RightBend_01_Bike, S@RightTilt, S@ReachDestination_01_Avatar, S@RightBend_01_Avatar, S@SpeedBraker_01_Avatar, BikeToonAvatar_Tpose, S@LeftBend_01, S@StrengthApply_01_Avatar, S@RideLoop_01_Bike, S@Acrobat_02_Avatar, S@RightTilt_Bike, S@BendRide_01_Avatar, S@Acrobat_03_Avatar, S@Acrobat_02_Bike, S@Win_01_Avatar, S@Acrobat_01_Slow_Bike, S@Disappointment_01_Bike, S@BendRide_01, S@S@BikerBase_01, S@StrengthApply_01, S@RideLoop_01, S@Acrobat_01_Fast_Avatar, S@Acrobat_01_Slow_Avatar, S@Win_01_Bike, S@Tilt_01_Avatar, S@StrengthApply_01_Bike, S@Acrobat_03, S@Disappointment_01, S@ReachDestination_01, S@Tilt_01, S@StartPush_01_Avatar, S@StandIdle_01_Avatar, S@StandIdle_01, S@BendRide_01_Bike, S@Disappointment_01_Avatar, S@StandIdle_01_Bike, S@Acrobat_01_Slow, S@Break_01_Bike, S@LeftTilt_01_Avatar, S@Acrobat_01_Fast, S@SpeedBraker_01, S@LeftTilt_01, S@StartPush_01, S@RightTilt_Avatar, S@LeftTilt_01_Bike, S@Acrobat_03_Bike, S@OnBicycle_01_Bike
+Scenes (3): SampleScene, DemoScene, AvatarHumanoidConfiguration
+Keywords (38): bike, cartoon, avatar, generic, acrobat, bend, tilt, left, right, boy, diff, ride, biketex, toon, biker, reach, destination, start, push, bicycle, crash, fast, break, speed, braker, strength, apply, loop, slow, disappointment, stand, idle, tpose, win, plane, humanoid, configuration, clone
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ae82610ca0b2ba8f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=60#60
+Asset Store search: https://assetstore.unity.com/search?q=Bike%20Animations%20Cartoon
+
+## #61 Casual Motions Pack
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 53.9 MB | Date: 2023-06-25 | Render pipelines: Not marked
+Summary: 1 prefabs, 33 3D models, 1 scenes, 10 animations, 19 textures, 21 materials, 10 shaders. Pipeline: Not marked. Installs to: Assets/Social Motion Part2
+Contains: 1 prefabs, 33 3D models, 1 scenes, 10 animations, 19 textures, 21 materials, 10 shaders, 1 docs
+Installs to: Assets/Social Motion Part2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Casual Motions Pack
+Package files: Casual Motions Pack 2 v1.0.unitypackage (53.9 MB, 2023-06-25)
+Prefabs (1): Plane
+3D models (33): Bye_02_FINAL, Embarrass_FINAL, Angry_FINAL, Run_02_IP_FINAL, Walk_Back_IP_FINAL, Crazy_FINAL, Sad_FINAL, Back_FINAL, Hi_FINAL, Talk_02_FINAL, OK_FINAL, Run_01_IP_FINAL, Noproblem_FINAL, SocialMotionPart2_Tpose, NO_FINAL, BoxUnityChan, Walk_Back_FINAL, Run_02_FINAL, Talk_03_FINAL, Run_01_FINAL, Think_FINAL, Happy_01_FINAL, Happy_03_FINAL, Idle_02_FINAL, Idle_01_FINAL, Walk_Front_FINAL, Happy_02_FINAL, Talk_01_FINAL, Walk_Front_IP_FINAL, Bye_01_FINAL, Music_FINAL, Insult_FINAL, unitychan
+Scenes (1): Social Motion Part2
+Keywords (53): social, motion, part, res, chan, final, chara, unitychan, clip, eye, hair, body, talk, skin, happy, blend, bye, run, walk, cheek, face, tpose, back, eyeline, music, eyebase, hada, fuku, spec, iris, grid, nrm, idle, front, license, env, embarrass, guide, angry, crazy, sad, right, plane, outline, noproblem, box, think, akarami, cloth, left, eyelash, insult, rim
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0bc2cc771a5ea1a5.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=61#61
+Asset Store search: https://assetstore.unity.com/search?q=Casual%20Motions%20Pack
+
+## #62 Conversations - Mocap Animation Pack
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 2.7A | Size: 118.6 MB | Date: 2023-09-15 | Render pipelines: Not marked
+Summary: 58 3D models, 1 scenes, 1 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/LIFE_Conversations
+Contains: 58 3D models, 1 scenes, 1 animations, 2 textures, 2 materials, 3 docs
+Installs to: Assets/LIFE_Conversations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Conversations - Mocap Animation Pack
+Package files: Conversations - Mocap Animation Pack v2.7A.unitypackage (118.6 MB, 2023-09-15)
+3D models (58): Convo_12_Gesturing_Up, Convo_09_Gesturing_To_Side_A_Right_Loop, Convo_05_Argument_1_IP, Convo_08_Directions_B_Right_Loop, Convo_04_Very_Animated, Convo_06_Argument_2, Convo_07_Sad_Loop, Convo_09_Gesturing_To_Side_B_Left_Loop, Convo_10_Big_Idea_IP, Convo_12_Gesturing_Up_IP, Convo_12_Gesturing_Up_B_Left_Loop_IP, Convo_02_Up_Beat_Loop, Convo_04_Very_Animated_Loop_IP, Convo_09_Gesturing_To_Side_A_Right_Loop_IP, Convo_10_Big_Idea_Loop_IP, Convo_04_Very_Animated_IP, Convo_12_Gesturing_Up_C_Center_Loop_IP, Convo_07_Sad_IP, Convo_01_Low_Key, Convo_05_Argument_1, Convo_12_Gesturing_Up_A_Right_Loop, Convo_09_Gesturing_To_Side_IP, Convo_01_Low_Key_Loop, Convo_07_Sad, Convo_03_Animated_Loop_IP, Convo_10_Big_Idea_Loop, Convo_11_Listening_Loop, Convo_06_Argument_2_Loop, MotusMan_v4, Convo_01_Low_Key_Loop_IP, Convo_09_Gesturing_To_Side, Convo_06_Argument_2_Loop_IP, Convo_09_Gesturing_To_Side_B_Left_Loop_IP, Convo_11_Listening_Loop_IP, Convo_10_Big_Idea, Convo_08_Directions_A_Left_Loop, Convo_05_Argument_1_Loop, Convo_12_Gesturing_Up_C_Center_Loop, Convo_06_Argument_2_IP, Convo_03_Animated, Convo_08_Directions_B_Right_Loop_IP, Convo_12_Gesturing_Up_B_Left_Loop, Convo_02_Up_Beat, MOB_Stand_Relaxed_Idle, Convo_12_Gesturing_Up_A_Right_Loop_IP, Convo_08_Directions_A_Left_Loop_IP, Convo_03_Animated_IP, Convo_02_Up_Beat_IP, Convo_08_Directions_IP, Convo_01_Low_Key_IP, Convo_07_Sad_Loop_IP, Convo_11_Listening, Convo_03_Animated_Loop, Convo_02_Up_Beat_Loop_IP, Convo_08_Directions, Convo_05_Argument_1_Loop_IP, Convo_04_Very_Animated_Loop, Convo_11_Listening_IP
+Scenes (1): Demo
+Keywords (36): life, conversations, convo, loop, place, root, motion, gesturing, argument, animated, side, right, directions, left, mcg, very, sad, big, idea, beat, key, listening, diff, center, motus, man, spec, mocap, online, notes, controller, mob, stand, relaxed, idle, avatar
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/897ba61444d82c8e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=62#62
+Asset Store search: https://assetstore.unity.com/search?q=Conversations%20-%20Mocap%20Animation%20Pack
+
+## #63 Couples Anim Pack
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 17.9 MB | Date: 2022-09-21 | Render pipelines: Not marked
+Summary: 88 3D models, 1 scenes, 1 scripts, 86 animations, 3 materials. Pipeline: Not marked. Installs to: Assets/Couples_Anim_Pack
+Contains: 88 3D models, 1 scenes, 1 scripts, 86 animations, 3 materials
+Installs to: Assets/Couples_Anim_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Couples Anim Pack
+Package files: Couples Anim Pack v1.0.unitypackage (17.9 MB, 2022-09-21)
+3D models (60): Paired_Couple_Proposal_EndNo_Att, Paired_Couple_ArmsAroundShoulder_End_Vic, Paired_Couple_Proposal_Yes_Att, Paired_Couple_ArmsAroundShoulder_Vic, Paired_Couple_HugNKiss_Loop_Vic, Paired_Couple_Sit_OnLap_End_Vic, Paired_Couple_Hug_Att, Paired_Couple_KissRejection_Att, Paired_Couple_Sit_OnLap_Att, Paired_Couple_HugNKiss_Vic, Paired_Couple_QuickSmooch_01_Vic, Paired_Couple_Sit_ArmsAround_Start_Vic, Paired_Couple_Sit_SeatedHug_End_Att, Paired_Couple_KissRejection_Slap_Att, Paired_Couple_BackHug_Att, Paired_Couple_NavyKiss_Att, Paired_Couple_Sit_ArmsAround_Vic, Paired_Couple_Proposal_Start_Vic, Paired_Couple_Sit_ArmsAround_Loop_Att, Paired_Couple_HugNKiss_Att, Paired_Couple_BackRejection_Vic, Paired_Couple_Sit_SeatedHug_Start_Vic, Paired_Couple_Sit_SeatedHug_End_Vic, Paired_Couple_Proposal_Loop_Att, Paired_Couple_Hug_End_Att, Android_SkeletalMesh, Paired_Couple_HugNKiss_End_Vic, Paired_Couple_Sit_SeatedHug_Loop_Vic, Paired_Couple_Sit_OnLap_Start_Vic, Paired_Couple_Hug_Loop_Att, T_pose, Paired_Couple_HugNKiss_End_Att, Paired_Couple_QuickSmooch_02_Vic, Paired_Couple_BackHug_End_Vic, Paired_Couple_Proposal_Loop_Vic, Paired_Couple_Proposal_Start_Att, Paired_Couple_HugNKiss_Loop_Att, Paired_Couple_Hug_Start_Vic, Paired_Couple_Hug_Vic, Paired_Couple_BackHug_Start_Vic, Paired_Couple_Sit_SeatedHug_Loop_Att, Paired_Couple_Hug_End_Vic, Paired_Couple_Sit_ArmsAround_StartRejection_Att, Paired_Couple_Sit_OnLap_Vic, Paired_Couple_BackHug_Loop_Att, Paired_Couple_HugNKiss_Start_Vic, Paired_Couple_ArmsAroundShoulder_Att, Paired_Couple_KissOnCheek01_Vic, Paired_Couple_KissRejection_Slap_Vic, Paired_Couple_KissOnCheek02_Vic, Paired_Couple_QuickSmooch_02_Att, Paired_Couple_Sit_ArmsAround_Loop_Vic, Paired_Couple_Sit_OnLap_Start_Att, Paired_Couple_QuickSmooch_01_Att, Paired_Couple_Sit_ArmsAround_Start_Att, Paired_Couple_Sit_ArmsAround_End_Vic, Paired_Couple_Proposal_No_Att, Paired_Couple_ArmsAroundShoulder_Start_Vic, Paired_Couple_Sit_OnLap_End_Att, Paired_Couple_Proposal_EndYes_Att
+Scenes (1): Couples_Animations
+Keywords (37): couples, anim, paired, couple, controllers, vic, att, hug, sit, arms, around, start, end, loop, proposal, kiss, back, shoulder, rejection, lap, nkiss, seated, yes, quick, smooch, cheek, navy, slap, android, skeletal, pose, floor, skybox, simple, camera, controller, wall
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/033bac62da27f136.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=63#63
+Asset Store search: https://assetstore.unity.com/search?q=Couples%20Anim%20Pack
+
+## #64 Creepy Animatronic Anims
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 10.7 MB | Date: 2024-09-20 | Render pipelines: Not marked
+Summary: 3 prefabs, 68 3D models, 1 scenes, 1 scripts, 64 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/Creepy_Animatronic_Anims
+Contains: 3 prefabs, 68 3D models, 1 scenes, 1 scripts, 64 animations, 6 materials
+Installs to: Assets/Creepy_Animatronic_Anims
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Creepy Animatronic Anims
+Package files: Creepy Animatronic Anims (v1.0).unitypackage (10.7 MB, 2024-09-20)
+Prefabs (3): Animatronic, Animatronic_Mace, Android
+3D models (60): Animatronic_Crawl_Start, Animatronic_Run_Left, Animatronic_Walk_Back, Animatronic_Stagger_DownState_WholeSequence, Animatronic_Attack_Swing01_Forward, Animatronic_Walk_Left, Animatronic_Run_Forward, StaticMesh_AnimatronicHead_TopHat, Animatronic_Idle_Inspect01_Below, Animatronic_Run_Stop, Animatronic_Idle_BugginOut, Animatronic_Attack_JumpForward, Animatronic_Attack_Spin, Animatronic_Idle_Death01, Animatronic_Attack_PowerSwing02_Forward, Animatronic_Stagger_Back02, Animatronic_Walk_ForwardLeft, Animatronic_Jump_InPlace_preJump, Animatronic_Stagger_DownState_Start, Animatronic_Paired_Headbutt_Attacker, Animatronic_Idle_Inspect01, Animatronic_Stagger_DownState_End, Animatronic_Turn_Right90, Animatronic_Run_BackLeft, Animatronic_Stagger_Forward02, Animatronic_Idle_WaveHello01, Animatronic_Jump_InPlace_preLand, Animatronic_Paired_StabAndDump_Victim, Animatronic_Idle_GetUp01, Animatronic_Paired_StabStomach_Attacker, Animatronic_Jump_InPlace_Land, Animatronic_Turn_Left90, Animatronic_Walk_Right, Animatronic_Idle_LookingAround02, Animatronic_Crawl_WholeSequence, Animatronic_Run_Back, Animatronic_Jump_InPlace_WholeSequence, Animatronic_Run_ForwardLeft, Animatronic_Walk_BackRight, Animatronic_Attack_PowerSwing03_Forward, Animatronic_Attack_Swing01_InPlace, T_pose, Android_SkeletalMesh, Animatronic_Paired_StabBack_Victim, Animatronic_Attack_SwingBehind01, Animatronic_Run_ForwardRight, Animatronic_Walk_BackLeft, Animatronic_Turn_180, SkelMesh_MaceWeapon, Animatronic_Jump_InPlace_Loop, Animatronic_Attack_Swing02_Forward, Animatronic_Sprint_Forward, Animatronic_Crawl_End, Animatronic_Stagger_DownState_Loop, Animatronic_Crawl_Loop, Animatronic_Jump_InPlace_Jump, Animatronic_Walk_ForwardRight, Animatronic_Run_BackRight, Animatronic_Walk_Forward, Animatronic_Paired_StabStomach_Victim
+Scenes (1): Creepy_Animatronic_Anims
+Keywords (60): animatronic, creepy, anims, controllers, forward, attack, run, back, idle, jump, stagger, walk, left, swing, paired, right, place, stab, crawl, down, state, victim, turn, loop, whole, sequence, power, attacker, start, end, inspect, stomach, pre, land, headbutt, dump, looking, around, android, spin, below, stop, buggin, out, death, sprint, wave, hello, get, behind, prop, mace, walls, static, head, top, hat, floor, skybox, pose
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/be241666ce00cfbc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=64#64
+Asset Store search: https://assetstore.unity.com/search?q=Creepy%20Animatronic%20Anims
+
+## #65 Dance Mocap
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.01 | Size: 12.3 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 11 3D models, 1 animations, 1 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Dance
+Contains: 11 3D models, 1 animations, 1 textures, 2 materials, 1 docs
+Installs to: Assets/Dance
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Dance Mocap
+Package files: Dance MoCap v1.01.unitypackage (12.3 MB, 2023-06-23)
+3D models (5): moonwalk dance 01, mid rhythm dance 03, high rhythm dance 02, slow rhythm dance 01, character
+Keywords (12): dance, rhythm, matierials, high, mid, morro, man, slow, moonwalk, description, controller, character
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fa791a19f48ff62b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=65#65
+Asset Store search: https://assetstore.unity.com/search?q=Dance%20Mocap
+
+## #66 Dialogue Anims
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 15.9 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 107 3D models, 1 scenes, 1 scripts, 104 animations, 3 materials. Pipeline: Not marked. Installs to: Assets/Dialogue_Anims
+Contains: 107 3D models, 1 scenes, 1 scripts, 104 animations, 3 materials
+Installs to: Assets/Dialogue_Anims
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Dialogue Anims
+Package files: Dialogue Anims v1.0.unitypackage (15.9 MB, 2023-11-16)
+3D models (30): Talking_HandOnHip_HandGesture08, Talking_Cheesy_RH_ThumbsUp, Talking_Cheesy_DualXfistDown, Talking_ToughGuy_HandGesture09, Talking_Cheesy_LH_FistPump, Talking_Casual_HandGesture14, Talking_Creep_HandGesture05, Talking_Expressive_FullBody06, Talking_HandOnHip_Idle, Talking_HandOnHip_Enter, Talking_ElbowRest_HandGesture03, Talking_Goblin_03, Talking_Expressive_HandGesture01, Talking_Goblin_Idle, Talking_ElbowRest_Enter, Talking_Casual_Idle, Talking_Cheesy_LH_Point, Talking_ElbowRest_Exit, Talking_Cheesy_DoubleWideThumbsUp, Talking_Cheesy_RH_FistPump, Android_SkeletalMesh, Talking_Expressive_Idle, Talking_ElbowRest_Idle, Talking_Cheesy_RH_Point, T_pose, Talking_ToughGuy_Idle, Talking_Creep_Idle, Talking_HandOnHip_Exit, Talking_ToughGuy_ChestPound01, Talking_Cheesy_LH_ThumbsUp
+Scenes (1): Dialogue_Anims
+Keywords (40): dialogue, anims, talking, hand, gesture, controllers, casual, expressive, hip, tough, guy, creep, body, elbow, rest, cheesy, idle, goblin, thumbs, fist, pump, exit, point, enter, dual, xfist, down, double, wide, chest, pound, skybox, floor, simple, camera, controller, android, skeletal, walls, pose
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6e6d3f377cc64e04.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=66#66
+Asset Store search: https://assetstore.unity.com/search?q=Dialogue%20Anims
+
+## #67 Everyday Motion Pack
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 2.1 | Size: 30.3 MB | Date: 2024-10-14 | Render pipelines: Not marked
+Summary: 7 prefabs, 248 3D models, 1 scenes, 207 animations, 3 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/EverydayMotionPack
+Contains: 7 prefabs, 248 3D models, 1 scenes, 207 animations, 3 textures, 4 materials
+Installs to: Assets/EverydayMotionPack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Everyday Motion Pack 
+Package files: Unity Asset Everyday Motion Pack v2.1.unitypackage (30.3 MB, 2024-10-14)
+Prefabs (7): floor, chair_root, chair, male, stair_up, stair_down, female
+3D models (60): @male_move_run_happy_root_motion, @female_emotion_frustration, @female_move_walk_normal_root_motion, @male_talk_stand, @male_move_walk_sneak, @female_move_walk_strafing_back_right, @male_move_run_back_right, @male_nod_sit, @male_act_strafing, @female_move_run_jogging_strafing_back_right_root_motion, @female_move_walk_strafing_back, @female_move_walk_back_root_motion, @male_move_walk_right_root_motion, @female_act_strafing_dead, @female_move_walk_strafing_left, @female_act_getup, @male_move_walk_strafing_front_left_root_motion, @female_emotion_cry_on_chair, @male_move_run_jogging_strafing_back_right, @male_move_run_front_left_root_motion, @male_move_walk_stair_stepdown, @male_move_walk_back, @female_move_run_back_left_root_motion, @male_move_walk_strafing_right_root_motion, @female_idle_on_floor, @male_move_walk_front, @male_move_walk_strafing_right, @male_move_run_front_right_root_motion, @male_emotion_happy, @female_move_run_jogging_strafing_front_root_motion, @male_idle_strafing, @female_move_walk_strafing_front_left_root_motion, @male_move_run_right_root_motion, @female_talk_sit, @female_move_run_front_root_motion, @male_move_run_jogging_strafing_right, @male_move_walk_front_right, @male_move_run_jogging_strafing_back_right_root_motion, @female_move_run_jogging_strafing_left_root_motion, @female_idle_on_chair, female, @female_idle_dead, @male_act_knock, @female_move_walk_strafing_front_root_motion, @female_act_sit_on_chair, @female_move_run_jogging_strafing_front_left_root_motion, @male_move_run_front_left, @female_move_run_jogging_strafing_front_right_root_motion, @male_act_standup_chair, @female_move_walk_front, @male_idle_meditate, @male_move_walk_front_left_root_motion, @female_move_walk_strafing_back_root_motion, @female_act_strafing_end, @female_act_pickup, @female_move_walk_strafing_front_right_root_motion, male, @male_act_meditate_start, @female_move_walk_strafing_front_left, @male_emotion_cry_stand
+Scenes (1): scene
+Keywords (60): motion, move, everyday, root, male, female, strafing, walk, run, back, left, front, right, act, jogging, mecanim, idle, emotion, chair, interaction, prop, stair, chatacter, stand, dead, happy, nod, sit, typing, meditate, say, end, down, floor, dance, talk, sneak, cry, loop, ready, pickup, start, crawl, attacked, sprint, sad, laugh, handshake, frustration, getup, stepdown, knock, standup, stop, yes, swim, jump, greet, lie, face
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/58692c6f4bd477af.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=67#67
+Asset Store search: https://assetstore.unity.com/search?q=Everyday%20Motion%20Pack
+
+## #68 Fighting Animset Pro
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: - | Size: 321.2 MB | Date: 2018-09-20 | Render pipelines: Not marked
+Summary: 1 prefabs, 12 3D models, 15 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/FightingAnimsetPro
+Contains: 1 prefabs, 12 3D models, 15 textures, 4 materials, 1 docs
+Installs to: Assets/FightingAnimsetPro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Fighting Animset Pro
+Package files: FightingAnimsetPro.unitypackage (321.2 MB, 2018-09-20)
+Prefabs (1): Maskman_LODed2
+3D models (12): Maskman_LODed2, KB_Specials, KB_Jumping, KB_Punches, KB_KOs, KB_Movement, KB_Lay, KB_Hits, KB_Stretch, KB_Blocks, KB_Crouched, KB_Kicks
+Keywords (23): fighting, animset, maskman, body, goodhands, head, eye, loded, blue, cialo, specials, jumping, punches, glowa, kos, movement, lay, hits, logo, stretch, blocks, crouched, kicks
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/83ff538a4e280148.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=68#68
+Asset Store search: https://assetstore.unity.com/search?q=Fighting%20Animset%20Pro
+
+## #69 Frank Damages
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.0 | Size: 75.7 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 174 3D models, 1 scenes, 29 animations, 4 textures, 32 materials. Pipeline: Not marked. Installs to: Assets/Frank_Damages
+Contains: 174 3D models, 1 scenes, 29 animations, 4 textures, 32 materials, 1 docs
+Installs to: Assets/Frank_Damages
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Frank Damages
+Package files: Frank Damages v1.0.unitypackage (75.7 MB, 2023-11-16)
+3D models (60): Frank_Damage@Damage_High_L, Frank_Damage@Damage_Bound06, Frank_Damage@Damage_Wall_R_iP, Frank_Damage@Damage_Mid_StunDown_iP, Frank_Damage@Damage_Strong_L_Chest_iP, Frank_Damage@Damage_Air_Screw_iP, Frank_Damage@Damage_High_B, Frank_Damage@Damage_KO_High_1, Frank_Damage@Damage_Stun02_end_iP, Frank_Damage@Damage_High_B_iP, Frank_Damage@Damage_Low_L2, Frank_Damage@Damage_Stun04_start_iP, Frank_Damage@Damage_High_StunDown_iP, Frank_Damage@Damage_Critical_Warrior_Hit, Frank_Damage@Damage_Stun05_end, Frank_Damage@Damage_Critical_2Handed_Hit, Frank_Damage@Damage_Stun01_start_iP, Frank_Damage@Damage_Stun05_start, Frank_Damage@Damage_Stun01_start, Frank_Damage@Damage_KO_Mid_1, Frank_Damage@Damage_KnockDown_01, Frank_Damage@Damage_Low_StunDown, Frank_Damage@Damage_Stun02_loop, Frank_Damage@Damage_Sting_L, Frank_Damage@Damage_KnockDown_05_iP, Frank_Damage@Damage_Critical_Spear, Frank_Damage@Damage_Critical_Assassin_Hit, Frank_Damage@Damage_KO_Low_1, Frank_Damage@Damage_Sting_B, Frank_Damage@Damage_Critical_GreatSword_Hit, Frank_Damage@Damage_Stun01_end_iP, Frank_Damage@Damage_Stun04_end, Frank_Damage@Damage_Strong_B2, Frank_Damage@Damage_Mid_F_iP, Frank_Damage@Damage_Critical_Katana, Frank_Damage@Damage_Wall_L, Frank_Damage@Damage_Mid_R, Frank_Damage@Damage_Stun04_loop_iP, Frank_Damage@Damage_KO_High_2_iP, Frank_Damage@Damage_KO_Mid_1_iP, Frank_Damage@Damage_Strong_R_Head, Frank_Damage@Damage_Wall_R, Frank_Damage@Damage_Getup02_L, Frank_Damage@Damage_Bound06_iP, Frank_Damage@Damage_Strong_R_Chest, Frank_Damage@Damage_Low_R1_iP, Frank_Damage@Damage_E-Shock_02_iP, Frank_Damage@Damage_Getup01_P_iP, Frank_Damage@Damage_High_F, Frank_Damage@Damage_Bound05_iP, Frank_Damage@Damage_Stun04_end_iP, Frank_Damage@Damage_Air_Spin, Frank_Damage@Damage_High_L_iP, Frank_Damage@Damage_Strong_R_iP, Frank_Damage@Damage_Sting_F, Frank_Damage@Damage_KO_Low_2_iP, Frank_Damage@Damage_Parrying03, Frank_Damage@Damage_Sting_B_iP, Frank_Damage@Damage_Strong_R, Frank_Damage@Damage_High_R_iP
+Scenes (1): Frank_Damages
+Keywords (54): damages, frank, damage, critical, root, motion, place, stun, strong, hit, body, warrior, down, sword, katana, assassin, high, bound, mid, spear, dual, handed, great, end, start, knock, loop, wall, sting, getup, air, parrying, blade, parts, chest, head, shock, foot, screw, spin, floor, part, pants, manifest, list, lower, shoe, sowrd, glove, border, upper, shield, face, skin
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cf407a54258788c5.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=69#69
+Asset Store search: https://assetstore.unity.com/search?q=Frank%20Damages
+
+## #70 Hands VR - The Ultimate Interaction Tool
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: - | Size: 20.1 MB | Date: 2023-07-06 | Render pipelines: Not marked
+Summary: 4 prefabs, 10 3D models, 2 scenes, 4 scripts, 2 animations, 22 textures, 43 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/HandsVR
+Contains: 4 prefabs, 10 3D models, 2 scenes, 4 scripts, 2 animations, 22 textures, 43 materials, 4 shaders, 1 docs
+Installs to: Assets/HandsVR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Hands VR - The Ultimate Interaction Tool
+Package files: Hands VR - The Ultimate Interaction Toolset.unitypackage (20.1 MB, 2023-07-06)
+Prefabs (4): RightDummy, LeftDummy, TempParent, HandsPrefab
+3D models (10): Sword, BombAnim, DesertEagle, Pen, Chainsaw, Circlet3, Hands7HD, Phone, Ak-47, Office
+Scenes (2): VIVE_PhysicsHand, OCULUS_PhysicsHand
+Keywords (60): hands, props, hand, room, bomb, pen, phone, guns, melee, physics, nic, naks, rough, desert, eagle, circlet, chair, sparks, office, dummy, controller, door, light, desk, ceiling, chainsaw, lightmap, comp, sword, glow, anim, ray, two, sided, fade, eyes, reflection, probe, dir, blank, vive, edge, guicull, ball, right, pickup, left, window, big, magicswordmap, telephone, shaft, lighting, oculus, skybox, temp, parent, small, officeroom, tiny
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1c0f5c1d926bb16b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=70#70
+Asset Store search: https://assetstore.unity.com/search?q=Hands%20VR%20-%20The%20Ultimate%20Interaction%20Tool
+
+## #71 Hero Bow Animation Collection
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 2.1 | Size: 95.1 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 3 prefabs, 3 3D models, 2 animations, 13 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/MEDIEVAL_ANIMATIONS_MEGA_PACK_new
+Contains: 3 prefabs, 3 3D models, 2 animations, 13 textures, 6 materials, 1 docs
+Installs to: Assets/MEDIEVAL_ANIMATIONS_MEGA_PACK_new, Assets/Standard Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Hero Bow Animation Collection
+Package files: Hero Bow Animation Collection v2.1.unitypackage (95.1 MB, 2023-11-16)
+Prefabs (3): Adam_Bow_Prefab, Eva_Bow_Prefab, Animated_Bow Prefab
+3D models (3): Eva_Bow, Adam_Bow, Animated_Bow
+Keywords (18): bow, medieval, mega, metal, adam, eva, body, head, helmet, controller, animated, notes, motiondata, toon, shading, sources, toony, lighting
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b86382c42378b82d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=71#71
+Asset Store search: https://assetstore.unity.com/search?q=Hero%20Bow%20Animation%20Collection
+
+## #72 Heroic Swimming
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.01 | Size: 9.7 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 22 3D models, 1 scenes, 1 scripts, 2 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/HeroicSwimming
+Contains: 22 3D models, 1 scenes, 1 scripts, 2 animations, 6 materials, 2 docs
+Installs to: Assets/HeroicSwimming
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Heroic Swimming
+Package files: Heroic Swimming v1.01 (1).unitypackage (9.7 MB, 2023-11-16)
+3D models (22): Water_Swim_Start, Underwater_ToWater, Dive_Twist, Dive_High, Bandit, Fall, Water_Idle, Water_Strafe, Underwater_Drown, Underwater_Idle, Water_Idle_Pivot, Dive, Idle, Water_Swim_Stop, Water_Swim_Pivot, Fall_ToWater, Underwater_Idle_Pivot, Water_ToUnderwater, Underwater_Swim_Start, Underwater_Swim, Water_Swim, Underwater_Swim_Pivot
+Scenes (1): HeroicSwimming
+Keywords (30): heroic, swimming, bandit, character, controller, water, underwater, swim, idle, instructions, pivot, gray, dive, start, fall, move, list, twist, high, strafe, drown, light, white, smooth, follow, preview, stop, black, dark, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cbec3697f3228315.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=72#72
+Asset Store search: https://assetstore.unity.com/search?q=Heroic%20Swimming
+
+## #73 Heroic Traversal
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 1.05 | Size: 11.5 MB | Date: 2023-11-16 | Render pipelines: Not marked
+Summary: 33 3D models, 1 scenes, 1 scripts, 1 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/HeroicTraversal
+Contains: 33 3D models, 1 scenes, 1 scripts, 1 animations, 6 materials, 2 docs
+Installs to: Assets/HeroicTraversal
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Heroic Traversal
+Package files: Heroic Traversal 1.05.unitypackage (11.5 MB, 2023-11-16)
+3D models (33): Jog_Start, Wall_Climb, Idle_Pivot, Jog_Jump, Walk_Jump, Bandit, Fall, Run_Stop, Run_Start, Land_Roll_ToRun, Run, Land_Heroic, Idle, Walk_Strafe, Wall_Climb_Jump, Jog, Ledge_Swing, Wall_Run_Jump, Jump, Roll_ToRun, Stand_Mount, Jog_Strafe, Run_Jump, Wall_Run, Roll_ToStand, Wall_Climb_Idle, Walk_Start, Ledge_Mount, Land_Roll_ToStand, Walk_Stop, Slide, Walk, Jog_Stop
+Scenes (1): HeroicTraversal
+Keywords (35): heroic, traversal, bandit, character, run, jump, jog, wall, walk, instructions, roll, start, climb, gray, idle, stop, land, controller, stand, strafe, ledge, mount, pivot, fall, light, white, smooth, follow, swing, move, list, black, slide, dark, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7cfad63ba3340117.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=73#73
+Asset Store search: https://assetstore.unity.com/search?q=Heroic%20Traversal
+
+## #74 Horse Animset Pro (Riding System)
+Hard drive: Office Assets Hard Disk
+Category: Animations | Folder group: Themed
+Version: 4.4.1 | Size: 233.1 MB | Date: 2023-03-05 | Render pipelines: Not marked
+Summary: 275 prefabs, 482 3D models, 37 scenes, 379 scripts, 134 animations, 84 audio clips, 256 textures, 171 materials, 13 shaders. Pipeline: Not marked. Installs to: Assets/Malbers Animations
+Contains: 275 prefabs, 482 3D models, 37 scenes, 379 scripts, 134 animations, 84 audio clips, 256 textures, 171 materials, 13 shaders, 1 docs
+Installs to: Assets/Malbers Animations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Animations/Horse Animset Pro (Riding System)
+Package files: Horse Animset Pro (Riding System) v4.4.1.unitypackage (233.1 MB, 2023-03-05)
+Prefabs (80): Sword Collectable, Dummy Bag, CM Lock On Target, CM FreeLook Aim Right, Double Wagon Horses Mobile, Pistol Collectable, Button Speed-, Arrow, Horse Realistic, UI Follow Item, Coin Sound, Main Horse Carriage, Horse AI, Door, Fire Arrow, Slider Turn Multiplier, Slider Stamina UI v2, Dust Track, Big Dragon Dust, Pick Up UI, Wolf Lite, Mouse World Position, Throwable FireBall, Spear, Horse Wings, Coins UI, PlatForm Move Forward, Rider FPC, Pick UP Items, Zone Climb, FireBall, Zone Seat, Vault Zone, Double Wagon Horses, OffMeshLink Climb, Pause Button, CM Mount Camera State, Environment Big, Health Pack, Smoke, Bolt with Explosion, Elephant Track, Chest Zone, Zone Sneak, OffMeshLink Fall, Game Settings, Respawner, Help Panel, Target, CM Set Strafe State, Bullet Hole, Mobile B Fly, Wind Effect, Chest No Anim, Zone Yes, Change Action Status, Bow Main, Canine Track, On Mount, Throwable, ... (+20 more)
+3D models (60): Rider_Fly_Stand, H_Jump_Sprint, S_Sprint_Start_S, S_Crouch_Run_Back, S_Fly_Dodge_Right, H_Swim_Fast_Left, S_Sprint, Rider_Jump_Sprint, Jump_Jog, Rider_Get Hit_Back_Left, Rider_Weapon_Gun_Reload, Wings_Canter, Wings_Turn_L, Rider_CarriageCart_Speed1, H_Canter_Strafe_Left, Rider_Fly_Lean, S_Sprint_Jump, Horns PA, Spear, H_Free_Climb_Idle_Left, H_Free_Climb_Drop_0, WL_Charge_High, Rider_WalkBack_Left, Rider_Canter_Strafe_Forward_Right, Weapon_Draw, WL_Idles, Western Wagon, H_Trot_Strafe_Left, H_Jump_Gallop, H_Swim_Fast_Forward, S_Strafe_Walk_E_IP, Rider_Trot_Right, Rider_Canter, WL_Melee_Holster_Right, Rider_Trot_Pace, H_Canter, Rider_Swim_Left, Wolf Lite, H_Canter_Left_IP, H_Trot_IP, 2HandAxe, H_Free_Climb_Down_-90, Wings_Turn_R, H_Trot_Strafe_Right, S_Fly_Strafe_Forward, H_Walk_Right_135, Rider_Mount_Dismount_Back, WL_Actions, H_Free_Climb_South_East, H_Death02, Axis, H_Walk_Up, H_Swim_Forward, Wings_Trot, Rider_Fall_From_Edge, Terrain, H_Throw_W, H_Gallop_Right, S_Strafe_Jog_NE_IP, Rider_Fly_Glide
+Scenes (20): 0 - Forest, 2 - HAP Riding Combat 3 (Assasin Creed Style), 7 - TimeLine, 5 - HAP Point Click, 2 - HAP Riding Combat 1 (Holsters), Playground, 8 - HAP Call Horse, 3 - HAP FPS, 5 - 2.5 Platformer, 7 - HAP Wagon, Poly Art Forest, 5 - HAP AI Sample, 1 - PlayGround Human (1 - Holsters), 1 - HAP Riding Only, 1 - Sandbox Utilities, 6 - AI Sample Fetch Ball, 6 - AI Brain Human, Stats, Point Click Environment, 2 - Mobile Human
+Audio clips (30): Whistle Quick, Flesh Hit, Wing Flap Big1, Whistle, pistol Fire, Heavy_Step02, Horse Breathing, Default Store, Hit Grave, Wolf Bark Double, Stump, pistol Reload, Neigh2, Whistle Stop, Grass Step 02, Fire Explosion 2, pistol Store, Whoosh4, Horse HeadShake, Melee Swing, Default Draw, Horse Step_04, Bullet Flesh, Bullet Hit Ground, Whoosh_Strong, Fire Shake, Rock Hit, pistol Empty, Hit Small Creature 2, Collect
+Keywords (60): malbers, horse, anim, animal, controller, human, clips, rider, anims, weapons, wolf, brain, left, right, ids, strafe, states, events, utilities, fly, zone, locomotion, wings, walk, actions, scriptables, camera, jump, swim, mane, mount, climb, stats, mobile, idle, fall, variables, weapon, zones, input, stat, turn, var, tasks, interactables, back, realistic, dismount, hit, environment, point, decisions, fire, run, attack, forward, target, riding, empty, hand
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ab56929d227dbeb9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=74#74
+Asset Store search: https://assetstore.unity.com/search?q=Horse%20Animset%20Pro%20(Riding%20System)
+
+NEXT PAGE (4 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-4.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

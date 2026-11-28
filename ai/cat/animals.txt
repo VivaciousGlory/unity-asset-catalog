@@ -1,0 +1,61 @@
+# Unity Asset Catalog: category "Animals" (48 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#0 animal friends forest animals | Fantasy | v1.4 | 20.7 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 30 3D models, 5 scenes, 5 animations, 26 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Forest Animals
+#1 Animals Monster Cartoon Collection - Animated | Fantasy | - | 10.2 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 10 3D models, 11 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Animals Monster Cartoon Collection
+#2 Cartoon Characters - Mega Pack | Fantasy | v1.0 | 10.8 MB | Office Assets Hard Disk | Not marked | 30 prefabs, 30 3D models, 1 scenes, 10 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Cartoon Characters Evolution Mega Pack
+#3 Cartoon Cute Animals Low Poly-Pack | Fantasy | - | 22.9 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 5 3D models, 1 scenes, 6 animations, 5 textures. Pipeline: Not marked. Installs to: Assets/3D Assets
+#4 Doggy | Fantasy | v1.0.0 | 16.6 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 13 3D models, 1 scenes, 1 animations, 4 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Lil Pupinduy
+#5 FANTASY LIZARDS PACK | Fantasy | v2.0 | 578.3 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 195 3D models, 5 animations, 46 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/HEROIC FANTASY CREATURES FULL PACK VOL 1
+#6 Frogs Pack | Fantasy | v1.0 | 1.0 GB | Office Assets Hard Disk | Not marked | 7 prefabs, 27 3D models, 1 scenes, 1 animations, 88 textures, 17 materials, 26 shaders. Pipeline: Not marked. Installs to: Assets/_Frogs
+#7 Jurassic Park Vol 1 | Fantasy | v3.7 | 108.3 MB | Office Assets Hard Disk | Not marked | 30 prefabs, 23 3D models, 1 scenes, 16 scripts, 13 animations, 144 audio clips, 144 textures, 22 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Jurassic Pack
+#8 Little Dragons Tiger v3.2 | Fantasy | v3.2 | 99.1 MB | Office Assets Hard Disk | Not marked | 16 prefabs, 24 3D models, 2 scenes, 6 scripts, 18 animations, 27 audio clips, 125 textures, 119 materials, 20 shaders. Pipeline: Not marked. Installs to: Assets/Malbers Animations
+#9 Low Poly Monster Cartoon Collection 02 | Fantasy | - | 7.2 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 10 3D models, 1 scenes, 10 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/low-poly-monster-cartoon-collection-02-animated-v1
+#10 Low Poly Monster Cartoon Collection 03 Animated | Fantasy | - | 6.8 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 10 3D models, 1 scenes, 11 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/lowpoly monster 03
+#11 Low Poly Monster Cartoon Collection 06 Animated | Fantasy | - | 7.3 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 10 3D models, 1 scenes, 12 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Monster Cartoon Collection 06 Animated
+#12 MEGA Cute Pet Zoo | Fantasy | v2.0 | 283.2 MB | Office Assets Hard Disk | Not marked | 191 prefabs, 280 3D models, 12 scenes, 11 scripts, 50 animations, 98 textures, 108 materials. Pipeline: Not marked. Installs to: Assets/Suriyun
+#13 MONSTER PACK VOL 10 | Fantasy | v1.0 | 524.8 MB | Office Assets Hard Disk | Not marked | 7 prefabs, 162 3D models, 6 animations, 27 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+#14 MONSTER PACK VOL 11 | Fantasy | v1.0 | 545.9 MB | Office Assets Hard Disk | Not marked | 12 prefabs, 208 3D models, 16 animations, 34 textures, 25 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+#15 MONSTER PACK VOL 12 | Fantasy | v1.0 | 616.9 MB | Office Assets Hard Disk | Not marked | 9 prefabs, 141 3D models, 5 animations, 28 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+#16 MONSTER PACK VOL 8 | Fantasy | v1.0 | 333.9 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 156 3D models, 6 animations, 21 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/Monster Full Pack Vol 2
+#17 Mouse Critter | Fantasy | v1.0.5 | 616 KB | Office Assets Hard Disk | Not marked | 4 prefabs, 1 3D models, 1 scripts, 4 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Mouse
+#18 Nature Elemental Epic Creature | Fantasy | - | 29.2 MB | Office Assets Hard Disk | Not marked | 1 3D models, 1 scenes, 2 animations, 5 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/MN ARTS
+#19 Teddy Bear | Fantasy | v1.1 | 26.8 MB | Office Assets Hard Disk | Not marked | 8 prefabs, 23 3D models, 2 scenes, 1 animations, 18 textures, 21 materials. Pipeline: Not marked. Installs to: Assets/Teddybear
+#20 Vendor Character | Fantasy | v1.0 | 2.8 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 8 3D models, 1 scenes, 1 scripts, 1 animations, 2 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Cattleya
+#21 African Animal - Camel | Realistic | v2.0 | 92.1 MB | Office Assets Hard Disk | Not marked | 6 prefabs, 2 3D models, 15 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/African Animal - Camel 2 (Dromedary)
+#22 African Animal Pack 1 | Realistic | - | 121.8 MB | Office Assets Hard Disk | Not marked | 40 prefabs, 16 3D models, 35 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/African Animal Pack 1
+#23 African Animal Pack 2 | Realistic | v2.1 | 171.6 MB | Office Assets Hard Disk | Not marked | 32 prefabs, 16 3D models, 24 textures, 17 materials. Pipeline: Not marked. Installs to: Assets/AfricanAnimalPack-2
+#24 Animal Full Pack | Realistic | - | 349.0 MB | Office Assets Hard Disk | Not marked | 140 3D models, 47 textures, 24 materials. Pipeline: Not marked. Installs to: Assets/ANIMALS FULL PACK
+#25 Animal Pack Deluxe | Realistic | v2 | 729.1 MB | Office Assets Hard Disk | Not marked | 47 prefabs, 253 3D models, 1 scenes, 1 scripts, 30 animations, 109 textures, 84 materials. Pipeline: Not marked. Installs to: Assets/Animal pack deluxe v2
+#26 Big Cats Bundle | Realistic | v1.1 | 145.7 MB | Office Assets Hard Disk | Not marked | 18 prefabs, 6 3D models, 24 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Big Cats Bundle
+#27 Birds Pack | Realistic | - | 67.7 MB | Office Assets Hard Disk | Not marked | 121 3D models, 7 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/ANIMALS FULL PACK
+#28 Cartoon Cats pack | Realistic | v1.0 | 53.2 MB | Office Assets Hard Disk | Not marked | 45 prefabs, 6 3D models, 2 scenes, 1 animations, 14 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Toon
+#29 Complete J Suko Animals Pack | Realistic | v1.0.8 | 1.6 GB | Office Assets Hard Disk | Not marked | 149 prefabs, 338 3D models, 48 scenes, 137 scripts, 48 animations, 3 audio clips, 322 textures, 185 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/JSAllAnimals
+#30 Dog Pack | Realistic | - | 185.8 MB | Office Assets Hard Disk | Not marked | 31 prefabs, 16 3D models, 29 textures, 23 materials. Pipeline: Not marked. Installs to: Assets/Dog Pack
+#31 Dog Tatra Sheepdog | Realistic | v3.1 | 27.6 MB | Office Assets Hard Disk | Not marked | 12 prefabs, 2 3D models, 1 scenes, 1 animations, 5 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Dog - Tatra Sheepdog
+#32 Dogs Big Pack | Realistic | v1.0 | 410.3 MB | Office Assets Hard Disk | Not marked | 85 prefabs, 70 3D models, 30 scenes, 14 animations, 76 textures, 34 materials. Pipeline: Not marked. Installs to: Assets/Realistic
+#33 Domestic Animal Pack 1 | Realistic | v1.1 | 367.9 MB | Office Assets Hard Disk | Not marked | 24 prefabs, 9 3D models, 61 textures, 38 materials. Pipeline: Not marked. Installs to: Assets/Domestic Animal Pack 1
+#34 FARM ANIMALS PACK | Realistic | v2.0 | 638.5 MB | Office Assets Hard Disk | Not marked | 20 prefabs, 121 3D models, 5 animations, 37 textures, 35 materials. Pipeline: Not marked. Installs to: Assets/ANIMALS FULL PACK
+#35 Fish Pack v1.0 | Realistic | v1.0 | 9.3 MB | Office Assets Hard Disk | Not marked | 6 prefabs, 12 3D models, 6 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/FishPack
+#36 Forest Animal - Deer Moose Family Pack | Realistic | v1.1 | 463.2 MB | Office Assets Hard Disk | Not marked | 36 prefabs, 12 3D models, 46 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/Forest Animal - Deer & Moose Family Pack
+#37 Forest Animals | Realistic | v1.0 | 1.2 GB | Office Assets Hard Disk | Not marked | 152 prefabs, 95 3D models, 53 scenes, 19 scripts, 38 animations, 82 textures, 61 materials. Pipeline: Not marked. Installs to: Assets/Realistic
+#38 horseJocky | Realistic | - | 45.7 MB | Office Assets Hard Disk | Not marked | 12 prefabs, 1 3D models, 13 textures, 9 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Arabian with Jokey
+#39 Komodo Dragon | Realistic | v1.1 | 46.7 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 8 3D models, 1 scenes, 3 scripts, 1 animations, 7 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/JSLizards
+#40 North American Elk | Realistic | v1.0 | 13.5 MB | Office Assets Hard Disk | Not marked | 3 3D models, 3 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/NorthAmericanElk
+#41 Puppy Set | Realistic | v1.0 | 4.7 MB | Office Assets Hard Disk | Not marked | 8 prefabs, 8 3D models, 1 scenes, 5 scripts, 4 animations, 6 textures, 17 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Resource
+#42 Realistic Wolf | Realistic | v3.5 | 291.8 MB | Office Assets Hard Disk | HDRP | 2 prefabs, 133 3D models, 2 scenes, 2 scripts, 7 animations, 32 audio clips, 35 textures, 43 materials, 19 shaders. Pipeline: HDRP. Installs to: Assets/Malbers Animations
+#43 Rigged Sea Animals | Realistic | v2.0 | 43.1 MB | Office Assets Hard Disk | Not marked | 27 3D models, 26 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Rigged_Sea_Animals_Pack
+#44 Sheep | Realistic | - | 5.1 MB | Office Assets Hard Disk | Not marked | 1 prefabs. Pipeline: Not marked. Installs to: Assets/Sheep
+#45 Wild Life - Insects | Realistic | v1.7 | 50.2 MB | Office Assets Hard Disk | HDRP, URP | 11 prefabs, 27 3D models, 2 scenes, 7 animations, 33 textures, 33 materials, 12 shaders. Pipeline: HDRP / URP. Installs to: Assets/Polygonmaker
+#967 Cute Bird | Animals | v2.0 | 18.9 MB | Office Assets Hard Disk | Not marked | 18 prefabs, 20 3D models, 2 scenes, 3 scripts, 1 animations, 48 textures, 44 materials. Pipeline: Not marked. Installs to: Assets/Suriyun
+#989 Little Dragons Sea | Animals | v3.8 | 102.6 MB | Office Assets Hard Disk | Not marked | 21 prefabs, 24 3D models, 2 scenes, 2 scripts, 18 animations, 27 audio clips, 131 textures, 134 materials, 20 shaders. Pipeline: Not marked. Installs to: Assets/Malbers Animations
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

@@ -1,0 +1,399 @@
+# Unity Asset Catalog: full details, page 35 of 43
+Assets #850 to #874 (1070 assets in total).
+
+## #850 UniStorm - Volumetric Clouds Sky Modular Weather and Cloud Shadows
+Hard drive: Office Assets Hard Disk
+Category: Skyboxes | Folder group: Themed
+Version: 5.3.1 | Size: 138.6 MB | Date: 2023-07-07 | Render pipelines: Built-in, URP
+Summary: 27 prefabs, 2 3D models, 8 scenes, 119 scripts, 35 audio clips, 90 textures, 39 materials, 60 shaders. Pipeline: Built-in / URP. Installs to: Assets/UniStorm Weather System
+Contains: 27 prefabs, 2 3D models, 8 scenes, 119 scripts, 35 audio clips, 90 textures, 39 materials, 60 shaders, 5 docs
+Installs to: Assets/UniStorm Weather System, Assets/PostProcessing
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/UniStorm - Volumetric Clouds Sky Modular Weather and Cloud Shadows
+Package files: UniStorm - Volumetric Clouds Sky Modular Weather and Cloud Shadows v5.3.1.unitypackage (138.6 MB, 2023-07-07)
+Prefabs (26): Sparks, Snow (Extra), Lightning Bugs 1, UniStorm System, Drizzle, Snow, Blowing Snow, UniStorm Sun Object, Hail, Lightning Strike Fire, UniStorm Auroras, Mist (Stationary), Rain Fire, Blowing Pollen, UniStorm Moon Object, Heavy Snow, Lightning Strike Effect, UniStorm Mobile System, UniStorm Canvas, Lightning End Point, UniStorm VR System, Rain, Lightning Renderer, Mist (Blowing), Windy Pine Needles, Windy Leaves
+3D models (2): WheelMovecs, AuroraPlane
+Scenes (8): Standard Demo, Mobile Example, Playable Standard Demo, ExampleScene, Procedural Lightning Strikes Example, Save UniStorm Data Example, VR Example, UniStorm Ultra with Empty Scene
+Audio clips (15): Fire, Heavy Rain 1, Thunder 4, Ambience, Hail 1, Rain, Birds Loop, Stormy Wind 2, Birds 5, Cricket 2, Gust 4, Light Rain, Footstep, Winter Wind, Lightning Strike
+Keywords (60): weather, storm, uni, system, post, processing, types, components, moon, precipitation, motion, celestial, clouds, lightning, terrain, type, custom, phases, cloud, utilities, snow, rain, non, component, phase, thunder, fire, monitors, birds, wind, profile, space, wood, blowing, bump, debug, grass, light, sun, heavy, screen, attributes, bugs, noise, fog, rock, eye, hail, profiles, auroras, depth, field, mud, reflection, adaptation, grading, systems, cloudy, gust, blur
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/618a873c3f5b303a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=850#850
+Asset Store search: https://assetstore.unity.com/search?q=UniStorm%20-%20Volumetric%20Clouds%20Sky%20Modular%20Weather%20and%20Cloud%20Shadows
+
+## #851 Action Game Soundtrack v1.3
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.3 | Size: 33.8 MB | Date: 2021-05-18 | Render pipelines: Not marked
+Summary: 10 audio clips. Pipeline: Not marked. Installs to: Assets/Action Soundtrack Pack
+Contains: 10 audio clips
+Installs to: Assets/Action Soundtrack Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Action Game Soundtrack v1.3
+Package files: Action Game Soundtrack v1.3.unitypackage (33.8 MB, 2021-05-18)
+Audio clips (10): 1.Hidden Threat, 2.Prepare for battle, 9.Motivation, 3.Run Away, 5.Never Back Down, 7.Drive With Me, 4.Reinforcement, 8.Two Sides, 6.The Superiority, 10.Close Your Eyes
+Keywords (20): action, soundtrack, hidden, threat, prepare, battle, motivation, run, away, never, back, down, drive, reinforcement, two, sides, superiority, close, your, eyes
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/805340d6f52450b2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=851#851
+Asset Store search: https://assetstore.unity.com/search?q=Action%20Game%20Soundtrack
+
+## #852 Animal Full Pack Sound Fx
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 2.0 | Size: 5.0 MB | Date: 2019-01-29 | Render pipelines: Not marked
+Summary: 1 prefabs, 2 scenes, 6 scripts, 148 audio clips, 2 textures. Pipeline: Not marked
+Contains: 1 prefabs, 2 scenes, 6 scripts, 148 audio clips, 2 textures, 1 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Animal Full Pack Sound Fx
+Package files: Animals Full Pack Sound FX v2.0.unitypackage (5.0 MB, 2019-01-29)
+Prefabs (1): AnimalSFXAudioClips
+Scenes (2): Demo_Player, Demo_SFX
+Audio clips (30): Rooster Crow 1, Seagull Squawk 1, Cow Moo 5, Chicken Cluck 2, Goat Bleat 4, Pig Snort 3, Hippo Wheezing 1, Rabbit Squeak 5, Fox Yelp 1, Pig Squeal 1, Stag Squeal 2, Elephant Blowing 9, Monkey Chatter 1, Sheep Bleat 6, Lion Growl 2, Eagle Scream 2, Duck Quack 1, Crocodile Growl 5, Horse Whinny 1, Wolf Growl and Bark, Boar Squeal 3, Monkey Scream 1, Crow Caw 8, Horse Gallop 1, Bear Growl 1, Lion Roar 1, Hippo Groan 1, Turkey Squawk 3, Zebra Whinny 3, Stag Snort 2
+Keywords (60): animals, sfx, farm, forest, african, birds, crow, elephant, pig, chicken, cow, fox, sheep, crocodile, wolf, bear, snort, lion, rabbit, stag, monkey, growl, horse, boar, turkey, owl, bleat, pigeon, goat, blowing, zebra, duck, caw, rooster, seagull, cluck, hippopotamus, squeal, eagle, grunt, sparrow, squawk, moo, hippo, rhinoceros, great, horned, squeak, scream, animal, whinny, rhino, bellow, yelp, golden, quack, howl, bark, roar, chirping
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e41d77188f9bb034.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=852#852
+Asset Store search: https://assetstore.unity.com/search?q=Animal%20Full%20Pack%20Sound%20Fx
+
+## #853 Cartoony Background Music
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: - | Size: 2.8 MB | Date: 2021-05-18 | Render pipelines: Not marked
+Summary: 1 audio clips. Pipeline: Not marked. Installs to: Assets/Music
+Contains: 1 audio clips
+Installs to: Assets/Music
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Cartoony Background Music
+Package files: Cartoony Background Music.unitypackage (2.8 MB, 2021-05-18)
+Audio clips (1): music_cartoony_background
+Keywords (3): music, cartoony, background
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a135849a259382ab.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=853#853
+Asset Store search: https://assetstore.unity.com/search?q=Cartoony%20Background%20Music
+
+## #854 Coin Sound Effects Pack 1
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 525 KB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 10 audio clips. Pipeline: Not marked. Installs to: Assets/Coin Sound Effects Pack 1
+Contains: 10 audio clips
+Installs to: Assets/Coin Sound Effects Pack 1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Coin Sound Effects Pack 1
+Package files: Coin Sound Effects Pack 1 v1.0.rar (0.5 MB, 2024-09-26)
+Audio clips (1): Coins 3
+Keywords (2): coin, coins
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5099075c2e557c0a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=854#854
+Asset Store search: https://assetstore.unity.com/search?q=Coin%20Sound%20Effects%20Pack%201
+
+## #855 Cute Game Sounds
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 15.5 MB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 144 audio clips. Pipeline: Not marked
+Contains: 144 audio clips, 2 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Cute Game Sounds
+Package files: Cute Game Sounds v1.0.rar (15.5 MB, 2024-09-26)
+Audio clips (30): Cute_Game_Musical_SFX_Bonus, Cute_Game_Musical_SFX_Collect, Cute_Game_Musical_SFX_Correct_01, Cute_Game_Musical_SFX_Cute_Win, Cute_Game_Musical_SFX_Game_Rock_Organ_Win, Cute_Game_Musical_SFX_Harp_Sounds_Harp_Accomplishment, Cute_Game_Musical_SFX_Magical_Game_Flute, Cute_Game_Musical_SFX_Magical_Logo, Cute_Game_Musical_SFX_Menu_Select_Button, Cute_Game_Musical_SFX_Musical_Coins_Victory, Cute_Game_Musical_SFX_Musical_Coin_Scale_Up_01, Cute_Game_Musical_SFX_Orchestral_Big_Celebration, Cute_Game_Musical_SFX_Orchestral_Big_Small_Win, Cute_Game_Musical_SFX_Orchestral_Big_Win, Cute_Game_Musical_SFX_Orchestral_Casual_Bonus_Points, Cute_Game_Musical_SFX_Orchestral_Cute_Accomplishment_01, Cute_Game_Musical_SFX_Percussion_Gong_Time_Up_01, Cute_Game_Musical_SFX_Percussion_Triangle_Time_Up, Cute_Game_Musical_SFX_Voices_Notification, Cute_Game_Musical_SFX_Voices_Win, Cute_Game_SFX_Bonus_01, Cute_Game_SFX_Button_01, Cute_Game_SFX_Button_Error, Cute_Game_SFX_Click_01, Cute_Game_SFX_Click_High_Pitch_01, Cute_Game_SFX_Click_Magic, Cute_Game_SFX_Click_Sci_Fi, Cute_Game_SFX_Click_Special, Cute_Game_SFX_Coins_01, Cute_Game_SFX_Cool_Technologic_01
+Keywords (60): cute, game, sfx, wav, musical, coins, high, pitch, click, menu, magic, positive, orchestral, bonus, points, negative, button, coin, scale, notification, error, sci, get, reward, win, accomplishment, inventory, big, percussion, time, cool, technologic, advance, regress, neutral, water, correct, harp, magical, gong, voices, fast, interaction, pop, slightly, two, alert, weird, receive, collect, rock, organ, flute, logo, select, victory, celebration, small, casual, triangle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6a90205829fd84c8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=855#855
+Asset Store search: https://assetstore.unity.com/search?q=Cute%20Game%20Sounds
+
+## #856 Discovery Exploration Music Batch
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 58.7 MB | Date: 2023-12-21 | Render pipelines: Not marked
+Summary: 3 audio clips. Pipeline: Not marked. Installs to: Assets/Discovery Cinematic Music Pack
+Contains: 3 audio clips
+Installs to: Assets/Discovery Cinematic Music Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Discovery Exploration Music Batch
+Package files: Discovery Exploration Music Batch v1.0.zip (58.7 MB, 2023-12-21)
+Audio clips (3): Dream Bigger, Explore The World, Limitless
+Keywords (8): discovery, cinematic, music, dream, bigger, explore, world, limitless
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9610ba35d78aee41.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=856#856
+Asset Store search: https://assetstore.unity.com/search?q=Discovery%20Exploration%20Music%20Batch
+
+## #857 Electronic Puzzle Music - Platypus Patrol 1.1
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: - | Size: 335.2 MB | Date: 2021-06-23 | Render pipelines: Not marked
+Summary: 10 audio clips. Pipeline: Not marked. Installs to: Assets/Electronic Puzzle Music
+Contains: 10 audio clips
+Installs to: Assets/Electronic Puzzle Music
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Electronic Puzzle Music - Platypus Patrol 1.1
+Package files: Electronic Puzzle Music - Platypus Patrol.rar (335.2 MB, 2021-06-23)
+Audio clips (1): Electronic Puzzle Music 08
+Keywords (3): electronic, puzzle, music
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c55cfb96f8fa99b6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=857#857
+Asset Store search: https://assetstore.unity.com/search?q=Electronic%20Puzzle%20Music%20-%20Platypus%20Patrol
+
+## #858 Emotional Fantasy Music Samples Pack
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 1.3 GB | Date: 2024-09-26 | Render pipelines: Not marked
+Summary: 190 audio clips. Pipeline: Not marked
+Contains: 190 audio clips, 5 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Emotional Fantasy Music Samples Pack
+Package files: Emotional Fantasy Music Samples Pack v1.0.zip (1343.1 MB, 2024-09-26)
+Audio clips (30): Before the Battle - Mastered, Before the Battle - Not Mastered, Fades in Time - Mastered, Fades in Time - Not Mastered, Time for Peace - Mastered, Time for Peace - Not Mastered, Far from Home - Not Mastered, Far From Home - Mastered, After the Rain - Mastered, After The Rain - Not Mastered, Before the Battle - Strings - Dry, Before the Battle - Piano - Dry, Before the Battle - Mallet - Dry, Before the Battle - Una Corda - Dry, Before the Battle - Choir - Wet, Before the Battle - Violin - Wet, Before the Battle - Violin - Dry, Before the Battle - Choir - Dry, Before the Battle - Timpani, Before the Battle - Una Corda - Wet, Before the Battle - Mallet - Wet, Before the Battle - Percussion, Before the Battle - Piano - Wet, Before the Battle - Horns, Before the Battle - Strings - Wet, ES_Before_The_Battle_Violin_01_With_Tail_135_BPM, ES_Before_The_Battle_Piano_Ver_03_135_BPM, ES_Before_The_Battle_Piano_Ver_03_With_Tail_135_BPM, ES_Before_The_Battle_Violin_01_135_BPM, ES_Before_The_Battle_Strings_02_With_Tail_135_BPM
+Keywords (60): time, fades, bpm, before, battle, far, from, home, peace, piano, stems, violin, ver, after, rain, tail, midi, dry, wet, vocal, mastered, percussion, strings, choir, cello, pad, mallet, trill, not, horns, bass, winds, staccato, marcato, celli, una, corda, bonus, glockenspiel, virtuoso, slide, sliding, fourths, ricochet, orchestral, nightscape, midnight, madness, hits, sautille, store, emotional, fantasy, music, license, more, timpani, boom, glissand, long
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/365307514973ba1c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=858#858
+Asset Store search: https://assetstore.unity.com/search?q=Emotional%20Fantasy%20Music%20Samples%20Pack
+
+## #859 Epic - Dramatic Music Pack v1.5
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.5 | Size: 382.1 MB | Date: 2021-06-23 | Render pipelines: Not marked
+Summary: 24 audio clips. Pipeline: Not marked. Installs to: Assets/Epic Trailer Pack
+Contains: 24 audio clips
+Installs to: Assets/Epic Trailer Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Epic - Dramatic Music Pack v1.5
+Package files: Epic - Dramatic Music Pack v1.5.unitypackage (382.1 MB, 2021-06-23)
+Audio clips (22): Revival of Hero, The Last Stand (New version part 2), Heart of Warrior NEW (Lyric Part Version 2), The Last Stand (Old version), Unbreakable, Heart of Warrior Percussions Version  (Looped), The Last Stand, Be a Hero (Looped), The Last Stand (Looped ending), Brave Heart (Looped), Time For Adventures, Unbreakable (Looped), Be a Hero, Epic Drums (Looped), Revival of Hero (Looped), The Last Stand (New version), Heart of Warrior Percussions Version, Time For Adventures (Looped), Epic Drums, Heart of Warrior Orchestra Only, Heart of Warrior Percussions Version (Part 1 Looped), Brave Heart
+Keywords (22): epic, trailer, last, stand, heart, looped, warrior, wave, part, hero, percussions, revival, lyric, unbreakable, brave, time, adventures, drums, old, ending, orchestra, only
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c2237402585a8ba7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=859#859
+Asset Store search: https://assetstore.unity.com/search?q=Epic%20-%20Dramatic%20Music%20Pack
+
+## #860 Everloop - Nonlinear Soundtrack v1.5
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: - | Size: 220.1 MB | Date: 2021-06-23 | Render pipelines: Not marked
+Summary: 3 prefabs, 3 scenes, 11 scripts, 1 animations, 38 audio clips, 81 textures. Pipeline: Not marked. Installs to: Assets/Everloop
+Contains: 3 prefabs, 3 scenes, 11 scripts, 1 animations, 38 audio clips, 81 textures, 1 docs
+Installs to: Assets/Everloop
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Everloop - Nonlinear Soundtrack v1.5
+Package files: Everloop - Nonlinear Soundtrack.rar (220.1 MB, 2021-06-23)
+Prefabs (3): EverloopController, LayerButton, SoundFxButton
+Scenes (3): EverloopLayersDemo, EverloopAutopilotDemo, EverloopScriptingDemo
+Audio clips (19): sfx19, Ambience, Stuttering_Sweeps, Trumpet, Bass, Viola, Clarinet, Gameboy, Electric_Piano, Piano, Celesta, Synth_Drone, Synth_Bass, Echoing_Guitar, Cinematic, Asian_Tribal_Rhythm, Synth, Cruel_Attack, Organ
+Keywords (60): everloop, layers, sfx, txt, btn, active, idle, button, synth, bass, controller, viola, ambience, slider, clarinet, loading, piano, pad, gameboy, rhythm, autopilot, solo, trumpet, cruelattack, loop, randomize, celesta, playstop, synthbass, fonts, drone, electricpiano, info, logo, small, toggle, organpad, loopall, vinylnoise, synthdrone, layer, background, buttonlabel, note, circle, music, newinstrument, stuttering, sweeps, square, dosis, semi, bold, organish, time, dustyroom, pos, camera, unmute, reel
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1ef4651fc1e3acc6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=860#860
+Asset Store search: https://assetstore.unity.com/search?q=Everloop%20-%20Nonlinear%20Soundtrack
+
+## #861 Farm Music Pack
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 70.1 MB | Date: 2021-06-23 | Render pipelines: Not marked
+Summary: 16 audio clips. Pipeline: Not marked. Installs to: Assets/Farm Music Pack
+Contains: 16 audio clips
+Installs to: Assets/Farm Music Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Farm Music Pack
+Package files: Farm Music Pack 1.0.rar (70.1 MB, 2021-06-23)
+Audio clips (14): FM_Short Positive Stinger 2, FM_Playlist Music 1_Loop, FM_Playlist Music 2_End, FM_Playlist Music 3_Loop, FM_Main Theme_End, FM_Main Theme_Loop, FM_Long Positive Stinger 1, FM_Happy_Jingle_Loop, FM_Negative Stinger 1, FM_Playlist Music 3_End, FM_Neutral Stinger 1, FM_Playlist Music 2_Loop, FM_Playlist Music 1_End, FM_Playlist Music 1-3_FULL_Loop
+Keywords (15): music, farm, stingers, playlist, stinger, loop, positive, end, short, theme, long, happy, jingle, negative, neutral
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/87a9b8dbeddd2aa3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=861#861
+Asset Store search: https://assetstore.unity.com/search?q=Farm%20Music%20Pack
+
+## #862 Footsteps Pack 2 v1.0
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 95.6 MB | Date: 2021-06-23 | Render pipelines: Not marked
+Summary: 2260 audio clips. Pipeline: Not marked. Installs to: Assets/Sounds
+Contains: 2260 audio clips
+Installs to: Assets/Sounds
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Footsteps Pack 2 v1.0
+Package files: Footsteps Pack 2 v1.0.unitypackage (95.6 MB, 2021-06-23)
+Keywords (31): footsteps, dirt, mud, debris, rubble, puddle, walk, shallow, deeper, snow, stones, run, cardboard, shreds, glass, grit, leafs, dry, road, thickets, hay, straw, clangorous, forest, cover, wire, fence, bushes, ice, crackle, clinging
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d8d1382b01cb6e67.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=862#862
+Asset Store search: https://assetstore.unity.com/search?q=Footsteps%20Pack%202
+
+## #863 Galactic Adventure Music Pack 1 v2.0
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: - | Size: 338.8 MB | Date: 2021-06-23 | Render pipelines: Not marked
+Summary: 35 audio clips. Pipeline: Not marked. Installs to: Assets/Galactic Adventure Music Pack 1
+Contains: 35 audio clips, 1 docs
+Installs to: Assets/Galactic Adventure Music Pack 1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Galactic Adventure Music Pack 1 v2.0
+Package files: Galactic Adventure Music Pack 1.rar (338.8 MB, 2021-06-23)
+Audio clips (30): Retribution - Loop, Space - Stem B, Solar - Stem A, Forsaken - Stem C, Abandoned - Stem B, Revenge - Stem C, Constant - Stem A, Forsaken - Stem B, Revenge - Stem A, Nova - Loop, Revenge - Stem B, Darkness - Stem A, Retribution - Stem C, Constant - Stem B, Nova - Stem A, Nova - Stem B, Forsaken - Loop, Abandoned - Stem A, Solar - Loop, Retribution - Stem B, Darkness - Loop, Solar - Stem C, Revenge - Loop, Exist - Stem A, Darkness - Stem C , Exist - Stem B, Constant - Loop, Abandoned - Loop, Space - Loop, Forsaken - Stem A
+Keywords (23): galactic, adventure, music, stems, stem, loops, loop, retribution, solar, forsaken, revenge, darkness, space, abandoned, constant, nova, exist, documents, michael, manna, store, catalog, ver
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d326be933aeedc6c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=863#863
+Asset Store search: https://assetstore.unity.com/search?q=Galactic%20Adventure%20Music%20Pack%201
+
+## #864 Game Voice Control Offline speech recognition
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 2.0 | Size: 110.1 MB | Date: 2024-09-25 | Render pipelines: Not marked
+Summary: 3 prefabs, 3 scenes, 7 scripts. Pipeline: Not marked. Installs to: Assets/StreamingAssets
+Contains: 3 prefabs, 3 scenes, 7 scripts, 5 docs
+Installs to: Assets/StreamingAssets, Assets/GameVoiceControl
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Game Voice Control Offline speech recognition
+Package files: Game Voice Control Offline speech recognition v2.0.unitypackage (110.1 MB, 2024-09-25)
+Prefabs (3): Cube, TextLog, GameVoiceControl
+Scenes (3): EngSpeechRecognition, GerSpeechRecognition, RusSpeechRecognition
+Keywords (37): game, voice, control, streaming, acoustic, mdef, noisedict, variances, feat, transition, matrices, means, mixture, weights, speech, recognizer, feature, transform, recognition, android, license, multiplatform, log, sendump, pocketsphinx, eng, get, available, microphones, cube, ger, text, controller, sphinxbase, instruction, rus, notices
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6363284147da851c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=864#864
+Asset Store search: https://assetstore.unity.com/search?q=Game%20Voice%20Control%20Offline%20speech%20recognition
+
+## #865 Gun Explosion Sounds
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 110.6 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 540 audio clips. Pipeline: Not marked. Installs to: Assets/Gun & Explosion Sounds
+Contains: 540 audio clips, 1 docs
+Installs to: Assets/Gun & Explosion Sounds
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Gun Explosion Sounds
+Package files: Gun Explosion Sounds v1.0.unitypackage (110.6 MB, 2023-12-06)
+Audio clips (30): Distant Explosion 14, Car Crash 01, Low Rumble 03, Sci-Fi Explosion 01, Muffled Explosion 05, Glass Shatter Large 02, Gun 10_4, Bullet Drop 4_5, Medium Explosion 14, Bullet 4_5, Gun Foley 05, Small Explosion 06, Gun 8_2, Gun 17_1, Gun 15_5, Bullet Drop 2_5, Rock Debris Large 05, Gun 9 Loop, Gun Reload 9_4, Low Rumble Debris 05, Big Explosion Distant 04, Gun Reload 5_1, Ricochet 02, Gun 11_3, Bullet Drop 3_3, Big Explosion 17, Shotgun Reload 2_1, Gun 5_4, Rock Debris Small 05, Gun 9 Loop Tail 1
+Keywords (47): gun, explosion, additional, explosions, impacts, reload, small, semi, automatic, bullet, impact, debris, big, large, tail, sci, drop, medium, wood, rock, loop, metal, shotgun, distant, foley, whiz, fire, ricochet, rumble, thick, retro, muffled, flare, car, crash, glass, shatter, flamethrower, air, water, splash, burning, snow, www, unityassetcollection, com, balloon
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/442ed0df34007a5a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=865#865
+Asset Store search: https://assetstore.unity.com/search?q=Gun%20Explosion%20Sounds
+
+## #866 Realistic Engine Sounds - Plus
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.11 | Size: 67.3 MB | Date: 2023-10-11 | Render pipelines: Not marked
+Summary: 120 prefabs, 2 scenes, 15 scripts, 311 audio clips, 1 textures. Pipeline: Not marked. Installs to: Assets/RealisticEngineSound
+Contains: 120 prefabs, 2 scenes, 15 scripts, 311 audio clips, 1 textures, 19 docs
+Installs to: Assets/RealisticEngineSound
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Realistic Engine Sounds - Plus
+Package files: Realistic Engine Sounds - Plus v1.11.unitypackage (67.3 MB, 2023-10-11)
+Prefabs (53): v10_german, MufflerPluck_5, i6_german_free_int, TurboCharger_mob_int_3, ShiftingSound3_mob_3, diesel_2.5_german, ShiftingSound_1, TiptronicShift2_mob_2, v10_italian, i4_german_interior, ShiftingSoundRandom_1, TiptronicShift_1, i6_german_free, ShiftingSound_mob_2, Truck_Old, i6_german_free_interior, rotary_x8_free, MufflerPluck_mob_4, TiptronicShiftRandom_1, SuperCharger_mob_int_1, v10_italian_interior, V8_american_classic_interior, TurboCharger_mob_2, diesel_2.5_german_interior, i4_serbian_interior, TurboCharger_1, Truck_old_int, i4_german, TiptronicShift3_mob_2, v8_italian_f355, V8_american_modern_interior, rotary_x8_free_interior, _Empty, v8_italian_f355_interior, V8_american_modern, i4_japanese, i4_serbian, v8_italian_interior, _Empty_mobile, i6_german_interior, ShiftingSound2_mob_1, V8_american_classic, SuperCharger_mob_1, TiptronicShiftingSound_1, i6_german, i4_japanese_interior, v8_italian, SuperCharger_1_interior, SuperCharger_1, 1_RandomMufflerPluck, TiptronicShiftingRandom_1, v10_german_interior, TurboCharger_int_1
+Scenes (2): _slider_demo_scene, mobile_slider_demo_scene
+Audio clips (30): int_short_shot_3, med_on, int_high_on, int_long_shot_4, int_idle, int_high_off, maxRPM, med_off, int_low_off, int_med_on, tiptronic_1, high_off, high_on, int_maxRPM, int_supercharger_on, idle, low_on, Truck_reversing_1, shift_5, int_med_off, loop_1, int_startup, low_off, startup, long_shot_2, int_low_on, maxLoop_1, short_shot_5, supercharger_on, muffler_off_2
+Keywords (60): engine, realistic, interior, int, german, mobile, off, italian, shift, turbo, med, high, muffler, shifting, vehicle, controllers, mob, max, idle, rpm, startup, truck, supercharger, japanese, serbian, diesel, old, modern, pluck, rotary, classic, shot, charger, res, plus, one, read, random, reversing, tiptronic, short, long, car, nwh, packs, american, slider, uvc, super, rds, driver, msk, loop, rck, fgear, vpp, msv, rcc, rvp, evp
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3624f3a28fe4b125.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=866#866
+Asset Store search: https://assetstore.unity.com/search?q=Realistic%20Engine%20Sounds%20-%20Plus
+
+## #867 Rewards Loots - Sound Effects
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 50.4 MB | Date: 2024-09-24 | Render pipelines: Not marked
+Summary: 229 audio clips. Pipeline: Not marked. Installs to: Assets/RewardsAndLootsSoundEffects
+Contains: 229 audio clips
+Installs to: Assets/RewardsAndLootsSoundEffects
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Rewards Loots - Sound Effects
+Package files: Rewards Loots - Sound Effects v1.0.rar (50.4 MB, 2024-09-24)
+Audio clips (30): Find_Potion_Bubbles_v1_wav, Find_Item_Music_01_v1_wav, Find_Epic_Item_Complete_Music_01_v1_wav, Open_Chest_Squeak_v1_wav, Found_Money_Music_03_v1_wav, Break_Jar_Music_01_v1_wav, Find_Item_UI_v3_wav, Break_Jar_Complete_Music_01_Delay_v1_wav, Find_Crystal_Open_Chest_v1_wav, Grab_Item_Complete_Music_01_Delay_02_v1_wav, Found_Money_Music_01_v1_wav, Grab_Item_Complete_Music_02_Delay_01_v1_wav, Grab_Item_Music_01_Delay_01_v1_wav, Found_Money_Complete_Music_02_v1_wav, Magical_Loot_Open_Chest_v1_wav, Found_Sword_No_Music_01_v1_Wav, Open_Chest_Squeak_Reverb_v1_wav, Grab_Item_Music_01_Delay_02_v1_wav, Find_Epic_Item_Music_02_v1_wav, Magical_Loot_No_Chest_v1_wav, Grab_Item_v4_wav, Magical_Loot_Music_01_v1_wav, Magical_Loot_No_Explosion_v1_wav, Break_Jar_Complete_Music_03_v1_wav, Break_Jar_Complete_Music_02_v1_wav, Find_Gel_Gore_03_v1_wav, Find_Item_Button_v1_wav, Grab_Item_No_Music_v1_wav, Found_Money_Coins_03_v1_wav, Find_Crystal_Music_01_v1_wav
+Keywords (55): rewards, loots, wav, item, find, music, open, chest, found, break, magical, loot, complete, money, jar, grab, epic, gel, receive, sword, wood, delay, card, crystal, cabinet, door, squeak, reverb, button, coins, join, party, deliver, quest, pick, upgrade, level, potion, explosion, unlock, press, lost, bonus, magic, gore, close, bubbles, only, whoosh, treasure, impact, instant, chime, slide, hit
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ccd473984e03e87e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=867#867
+Asset Store search: https://assetstore.unity.com/search?q=Rewards%20Loots%20-%20Sound%20Effects
+
+## #868 Ultimate Games Music Collection
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: - | Size: 1.9 GB | Date: 2018-09-27 | Render pipelines: Not marked
+Summary: 257 audio clips. Pipeline: Not marked. Installs to: Assets/Ultimate Game Music Collection
+Contains: 257 audio clips, 1 docs
+Installs to: Assets/Ultimate Game Music Collection
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Ultimate Games Music Collection
+Package files: UltimateGameMusicCollectionv1.3.unitypackage (1927.9 MB, 2018-09-27)
+Audio clips (30): Lunar Ambience PADS SHORT LOOP, Quest Bongos 2, Clockwork LOOP, Lurking Loop LAYER Lapsteel, Drum Loop 1 140bpm, Dark Abyss, Chase Win QUICK, Enemies LOOP, Platform Action 20s, Tribal Chase LOOP, Spooky Ambient LOOP, Eastern, Point and Click, Soaring 12s HARP LOOP, Loading LOOP WITH MELODY, Frantic Battle, Enemies Percussion Extract LOOP, Chase LOOP, Pretty Dungeon LOOP, Solemn City LOOP, Brothers in Arms, Hidden Gifts, Orchestra 3rd Star, Fanfare WORLD WIN, Combat LOOP, Item Store 2 SHORT, Calm Ambient MINIMAL LOOP, Casual Lose 2, Enemies Percussion Extract LOOP End Hit, Scary Sting
+Keywords (60): ultimate, game, music, loop, short, cues, platform, christmas, combat, seasonal, item, space, overture, parts, quest, store, casual, edits, halloween, scores, action, titles, ambience, battle, chase, locations, loops, winning, losing, sfx, win, end, hits, star, stores, drum, lunar, rhythms, puzzles, snare, sneaking, frantic, hidden, sting, dungeons, gifts, lurking, cinematic, dungeon, open, lose, stings, long, forest, slow, bongo, dark, learning, tribal, ambient
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/234a0a3429ef4992.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=868#868
+Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Games%20Music%20Collection
+
+## #869 Universal Sound FX
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.4 | Size: 866.2 MB | Date: 2023-10-11 | Render pipelines: URP
+Summary: 5018 audio clips. Pipeline: URP. Installs to: Assets/Universal Sound FX
+Contains: 5018 audio clips, 10 docs
+Installs to: Assets/Universal Sound FX
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Universal Sound FX
+Package files: Universal Sound FX v1.4.unitypackage (866.2 MB, 2023-10-11)
+Audio clips (30): ROBOTIC_Servo_Surge_Fail_Start_mono, TRAIN_Steam_Train_Onboard_Inside_Passenger_Car_loop_mono, RAIN_Summer_Under_Metal_Roof_5sec_loop_stereo, VOICE_ROBOTIC_MALE_Jump_1_Shout_stereo, SHATTER_Glass_Fragment_RR3_mono, VOICE_ROBOTIC_MALE_I'm_Ready_1_stereo, MUSIC_EFFECT_Solo_Warm_Synth_Negative_14_stereo, VOICE_MALE_Forces_Are_Under_Attack_1_mono, EXPLOSION_Medium_Plate_Reverb_stereo, ROBOTIC_Short_Burst_11_Crop_Metallic_stereo, PUZZLE_Success_Xylophone_2_Two_Note_Decline_Bright_Wet_stereo, VOICE_Male_Haha_Mocking_01_mono, FRICTION_Metal_Bars_02_mono, VOICE_MALE_Missile_2_UK_mono, FIREARM_RTS_Machine_Gun_Model_03_Fire_Single_RR1_mono, SQUEAK_Metal_Hinge_09_mono, VOICE_FEMALE_Begin_1_mono, BLASTER_Multiple_Layers_stereo, FOOTSTEP_Asphalt_Trainers_Walk_Slow_RR2_mono, SPACECRAFT_Tone_03_Smooth_Overdrive_loop_mono, ALARM_Tone_Large_loop_stereo, CLEAN_Brush_Asphalt_RR3_mono, TOOL_Impact_Wrench_Comperssed_Air_Short_Burst_No_Resistance_01_stereo, INSECT_Cricket_RR4_mono, MUSIC_EFFECT_Solo_EPiano_Positive_08_stereo, WHOOSH_Air_Fast_Bright_Subtle_RR1_mono, VOICE_FEMALE_Hold_2_mono, MONSTER_Grunt_Breath_02_mono, MUSIC_EFFECT_Piano_Negative_stereo, HANDLING_B_FS92_9mm_Manually_De-cock_Hammer_Gently_mono
+Keywords (60): mono, stereo, male, voice, voices, words, phrases, music, robotic, solo, sci, vehicles, space, loop, radio, weapons, female, short, spacecraft, metal, pass, fire, medium, wood, user, interfaces, bit, impact, deep, bright, chip, explosions, negative, fast, robotics, tone, firearms, positive, explosion, foley, human, impacts, air, monsters, creatures, footsteps, aggressive, passby, long, monster, land, trainers, walk, slow, footstep, hit, magic, hollow, whoosh, rts
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1acba2892ffd74ce.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=869#869
+Asset Store search: https://assetstore.unity.com/search?q=Universal%20Sound%20FX
+
+## #870 Water Sounds Pack
+Hard drive: Office Assets Hard Disk
+Category: Sounds | Folder group: Themed
+Version: 1.0 | Size: 254.1 MB | Date: 2023-10-31 | Render pipelines: Not marked
+Summary: 168 audio clips. Pipeline: Not marked. Installs to: Assets/Water Sounds
+Contains: 168 audio clips
+Installs to: Assets/Water Sounds
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Sounds/Water Sounds Pack
+Package files: Water Sounds Pack v1.0.unitypackage (254.1 MB, 2023-10-31)
+Audio clips (26): Splash Small 4_5, Splash Large 3_5, Splash Small 3_4, Waves Small 08, Drop 04, Bubbles 03, Bubble Loop 3, Underwater Movement 3, Waves Large 09, Waves Loop 3, Sizzle 08, Stream Moderate Loop 2, Stream Calm Loop 3, Splash Large 4_3, Underwater Loop 5, Rain Strong 3, Bubble 10, Splash Small 1_4, Rain Moderate 3, Splash Large 2_2, Rain Light 2, Splash Small 2_2, Splash Large 1_5, Stream Strong Distant Loop 1, Sewer Loop 2, Stream Strong Loop 2
+Keywords (20): water, splash, small, large, waves, loop, underwater, bubble, bubbles, movement, drop, sizzle, stream, rain, strong, moderate, calm, light, sewer, distant
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/36fbf49cf354102d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=870#870
+Asset Store search: https://assetstore.unity.com/search?q=Water%20Sounds%20Pack
+
+## #871 057 SUV Car v1.0
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 11.0 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 2 prefabs, 9 3D models, 1 scenes, 23 textures, 44 materials. Pipeline: Not marked. Installs to: Assets/Phasequad
+Contains: 2 prefabs, 9 3D models, 1 scenes, 23 textures, 44 materials
+Installs to: Assets/Phasequad
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/057 SUV Car v1.0
+Package files: 057 SUV Car v1.0.unitypackage (11.0 MB, 2021-05-08)
+Prefabs (2): #057_SUV_Car_ext, #057_SUV_Car_int
+3D models (9): carplate_a, wh_rav4_l, brake_02_L, indication, rav4, arrows1, wh_rav4_r, brake_02_R, rav4_int
+Scenes (1): demo
+Keywords (43): phasequad, cars, lights, exteriors, rav, details, wheels, leather, tire, wheel, car, brakes, interiors, black, int, guages, grille, logo, spec, indication, rear, arrows, diff, glass, detalis, chrome, front, mirror, suv, buttons, interior, brake, plastic, carpl, exapl, guage, glow, vogue, ext, carplate, steel, brz, tun
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9ac4306d88dfd957.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=871#871
+Asset Store search: https://assetstore.unity.com/search?q=057%20SUV%20Car
+
+## #872 3DRT-Motorbikes Package animated
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.121 | Size: 106.7 MB | Date: 2023-09-08 | Render pipelines: Not marked
+Summary: 15 3D models, 57 textures. Pipeline: Not marked. Installs to: Assets/3DRT-Motorbikes Package animated
+Contains: 15 3D models, 57 textures, 5 docs
+Installs to: Assets/3DRT-Motorbikes Package animated
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/3DRT-Motorbikes Package animated
+Package files: 3DRT-Motorbikes Package animated v1.121.unitypackage (106.7 MB, 2023-09-08)
+3D models (14): Tallguy-on-honda-cbr_animated-max7, Fatguy-on-harley_animated-max7, _All-bikes-render, Harley_alone_static-max7, Fatguy-on-harley_animated-FBX, Tallguy-on-honda-cbr_animated-maya7, Harley_alone_static-FBX, Fatguy-on-harley_animated-maya7, _All-bikes-render-wide, Honda-CBR-alone_static-FBX, Tallguy-on-honda-cbr_animated-FBX, Honda-CBR-alone_static-maya7, Honda-CBR-alone_static-max7, Harley_alone_static-mb
+Keywords (60): animated, drt, motorbikes, torque, harley, honda, cbr, individual, tallguy, fatguy, biker, drive, bike, static, alone, all, hcbr, crb, max, act, crash, hit, drift, stop, kick, maya, start, enigine, more, list, right, ver, standup, backwards, left, freaks, over, collections, mount, xna, circle, extra, bikes, leave, end, nitro, loop, idle, whellie, gfxdomain, com, game, dev, ride, license, agreement, thumbs, trick, wide, stoppie
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d358a11873c104ab.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=872#872
+Asset Store search: https://assetstore.unity.com/search?q=3DRT-Motorbikes%20Package%20animated
+
+## #873 50s 60s 70s Car Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 29.7 MB | Date: 2022-08-19 | Render pipelines: Not marked
+Summary: 6 prefabs, 7 3D models, 1 scenes, 77 textures, 128 materials. Pipeline: Not marked. Installs to: Assets/50s, 60s and 70s Car Pack (6 Cars)
+Contains: 6 prefabs, 7 3D models, 1 scenes, 77 textures, 128 materials, 19 docs
+Installs to: Assets/50s, 60s and 70s Car Pack (6 Cars)
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/50s 60s 70s Car Pack
+Package files: 50s 60s and 70s Car Pack 6 Cars v1.0.unitypackage (29.7 MB, 2022-08-19)
+Prefabs (5): MuscleCar, ClassicCarFull, 1960sMuscleCar, 1950sHotRod, 1970sMuscleCar
+3D models (4): MuscleCar, ClassicCar, HotRod, PrefabWorld
+Scenes (1): PrefabWorld
+Keywords (60): car, muscle, cars, classic, hot, rod, nrm, lights, grill, chrome, undercarriage, licenses, tyre, license, notice, body, metal, world, plate, under, holes, windows, engine, blue, undercarriagelod, collider, headlight, interior, reverse, tire, underchrome, faded, rear, brakelight, spec, front, brake, flicker, blinker, rim, taillight, solid, head, trimming, bumpersticker, trimmings, wheel, bumper, stick, rubber, fadedchrome, plastic, vinyl, gold, love, mirror, saradio, carriage, tex, dark
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0f05fcfdb4a9df83.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=873#873
+Asset Store search: https://assetstore.unity.com/search?q=50s%2060s%2070s%20Car%20Pack
+
+## #874 7 Cars Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 335.1 MB | Date: 2022-08-04 | Render pipelines: Not marked
+Summary: 7 prefabs, 8 3D models, 1 scenes, 94 textures, 40 materials. Pipeline: Not marked. Installs to: Assets/LYOSHKO3D
+Contains: 7 prefabs, 8 3D models, 1 scenes, 94 textures, 40 materials
+Installs to: Assets/LYOSHKO3D
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/7 Cars Pack
+Package files: 7 Cars Pack v1.0.unitypackage (335.1 MB, 2022-08-04)
+Prefabs (7): Sedan Car, Crossover Car, Luxury Car, Station Wagon, Minivan Car, Cargo Van Car, Hatchback Car
+3D models (8): Hatchback Car, Minivan Car, Plate, Crossover Car, Station Wagon, Luxury Car, Sedan Car, Cargo Van Car
+Scenes (1): CarDemoScene
+Keywords (43): lyoshko, cars, car, lights, interior, hatchback, crossover, sedan, minivan, cargo, van, luxury, station, wagon, transparency, smoothness, brake, reverse, paint, grid, glass, wheels, bumpy, light, emissive, plate, hex, plastic, black, bump, rim, window, chrome, bottom, grey, matte, dark, red, rubber, metalness, mirror, reg, exhaust
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cb685a7df4cb9c58.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=874#874
+Asset Store search: https://assetstore.unity.com/search?q=7%20Cars%20Pack
+
+NEXT PAGE (36 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-36.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

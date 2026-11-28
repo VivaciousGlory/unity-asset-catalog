@@ -1,0 +1,432 @@
+# Unity Asset Catalog: full details, page 40 of 43
+Assets #974 to #998 (1070 assets in total).
+
+## #974 Football Soccer Simulator
+Hard drive: Office Assets Hard Disk
+Category: Complete Games (guessed from name) | Folder group: New For Backup
+Version: - | Size: 106.3 MB | Date: 2025-10-07 | Render pipelines: URP
+Summary: 131 prefabs, 60 3D models, 3 scenes, 390 scripts, 8 animations, 36 audio clips, 143 textures, 72 materials, 35 shaders. Pipeline: URP. Installs to: Assets/FootballSimulator
+Contains: 131 prefabs, 60 3D models, 3 scenes, 390 scripts, 8 animations, 36 audio clips, 143 textures, 72 materials, 35 shaders, 8 docs
+Installs to: Assets/FootballSimulator
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Football_Soccer_Simulator
+Package files: Football_Soccer_Simulator_v1_1a.zip (106.3 MB, 2025-10-07)
+Prefabs (80): FootShadow, score1, Stick, Grass4, Small Banner Variant 3, HomeSide, firstTeam, TownCup, MatchThemeBasic, SnapManager, Big Banner Variant 2, BallGraphic1, Flags, GoalnetSmall, Seat, HurdesSet Variant, MainMenuPanel, League4Theme, GamepadButton, PresentationSquadPlayer, KitSelection, StatisticsOptionDefault, FinalWhistle, LiveScoreboardPanel, Banners, statisticsHomeTeamFormationMember Variant, Bush3, SquadPreviewOnUpcomingMatch, League5Theme, MannequinOrange, scorer_BigBoard, TeamSquadPresentation, LiveStatistics, Selector, EventRenderers, BonusEntry, Small Banner, ProgressFiller, GeneralStatisticsPanel, Stars, ConferenceCup, TeamSelection, SuperCup, Fence, MatchEngine, Close Variant, Cone, Smallhurdle2, Mannequin5, League1Theme, Header&Setting, TextCreator, Big Banner, CornerFlag, Spot_Light, League2Theme, PlayerRendererMobile, StatisticsOptionMember, DirtSmall 2, BigScoreboardPanel, ... (+20 more)
+3D models (45): Bush, Backward Left, Right Strafe, Facial_06, Goalkeeper Sidestep, Hair10, HairDaily03, Grass, AssetPack1, DribbleNew, GK Drop Kick, Running Backward, GroundHeader, GKJump, Equipments, SideHair, Running, Throw In, Walk Backward, Player_Mobile_Mesh, Goalkeeper Idle Holding, Tackling, Left Strafe Walk, GKMiss, Goalkeeper Diving Save, Strike Foward Jog, HairBonus, Soccer Spin, Goalnet3, Tackled, Tree, Pass, ExtrudedField, Fence, Avatar, Scissor Kick, Idle, Banners, Walk Forward, Soccer Header, Left Strafe, Right Strafe Walk, Struggle, Goalkeeper Idle Normal, GK BallSave Low
+Scenes (3): DefaultScene, Stadium1_Small, _StartingScene
+Audio clips (17): navigation_enter, GoalKeeperHoldTheBall1, PlayerShoot2, RefereeLastWhistle, PlayerChipShoot2, RefereeLongWhistle, BallOutByTheNet3, PlayerDisbalanced3, BallHitTheGoalNet4, BallHitTheWoodWork5, PlayerCross, PlayerControlBall, PlayerThrowIn2, PlayerPass1, PlayerSlideTackle1, RefereeShortWhistle, PlayerTackled1
+Keywords (60): football, simulator, arts, code, match, player, engine, field, players, ball, training, event, team, game, themes, positions, events, clips, behaviours, input, goal, net, statistics, hair, text, panel, grass, behaviour, hairs, hit, utilities, renderers, logo, addressable, database, schemas, camera, singletons, referee, logos, manager, panels, actions, beards, mobile, positioning, equipments, buckets, whistle, locomotion, time, options, presentation, skill, shadow, navigation, dirt, variant, day, shoot
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1c63414eeba272aa.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=974#974
+Asset Store search: https://assetstore.unity.com/search?q=Football%20Soccer%20Simulator
+
+## #975 FPS Starter Pack
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: 1.1 | Size: 3.2 GB | Date: 2026-10-12 | Render pipelines: Not marked
+Summary: 172 prefabs, 298 3D models, 1 scenes, 62 animations, 337 textures, 156 materials. Pipeline: Not marked. Installs to: Assets/FPS_Starter_Pack
+Contains: 172 prefabs, 298 3D models, 1 scenes, 62 animations, 337 textures, 156 materials, 2 docs
+Installs to: Assets/FPS_Starter_Pack, Assets/!GET_MORE_ASSETS_FOR_FREE
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/FPS Starter Pack
+Package files: FPS STARTER PACK v1.1.unitypackage (3322.0 MB, 2026-10-12)
+Prefabs (63): Sardines_Fork, Syringe_01, Hands_017_04, Pot_01, Hands_01_03, Hands_04_05, Porridge_Spoon, Hands_06_01, Flashlight_02, Soda_03, Hands_016_02, Juce_01, Hands_03_05, Hands_05_04, Hands_018_04, Hands_020_02, Cookie, Torch_01, Knife_02, Hands_010_03, Bita, Lighter_Mesh, Marshmallows, Hands_019_02, Jar_01, Hands_011_03, Syringe_03_02, Chocolate_03, Flask, Hands_09_05, Hands_012_01, Hands_013_05, Hands_02_01, Club, Lemonade_Bottle_01, Hands_Ful_With_Stuff, Fish, Binoculars, Porridge_Plate, Hands_014_04, Hands_015_04, Meatball, Ice_Axe, Shaker_02, Stun_Gun, Axe_02, Meatball_Fork, Chicken, Hands_Full, Pot_Spoon, PC, Sardines, Hands_07_06, Sprats, Spoon_02, Sprats_Fork, Hands_08_01, Gas_Spray, Mug, Star_Axe, ... (+3 more)
+3D models (60): Hands_Lantern_02_Knife@Attack_03, Axe_02_Mesh, Hands_Empty@Idle_Other_02, Hands_Two_Weapons@Run, Knife_06_Mesh, Marshmallows_Mesh, Two_Hands_Weapon@Down, Hands_Lantern_02_Knife@Run, Hands_Knife@Attack_03, Hands_Empty_Dukes@Get_Hit, Hands_Empty_Dukes@Finger_Up, Hands_Jar_of_food@Eat, Torch_Mesh, Shaker_Mesh, Cookie_Mesh, Porridge_Plate_Mesh, Hands_Empty@Close_Of_Fire_Idle, Hands_Lantern_02@Idle, Hands_Lantern_02_Knife@Jump, Hands_Stun_Gun@Attack_03, Hands_Empty_Dukes@Idle_Other, Hands_Two_Weapons@Block, Coffe@Rotation, Chocolate_03@Hide, Hands_018_Mesh, Hands_Lantern_02_Knife@Idle, Hands_09_Mesh, Hands_Candle@Block_Get_Hit, Knife_03_Mesh, Sprats_Mesh, Club_Mesh, Hands_Stun_Gun@Idle_Other, Hands_Empty@Jump, Two_Hands_Weapon@Block_Get_Hit, Syringe_03_Mesh, Knife_08_Mesh, Hands_Stun_Gun@Up, Hands_Knife@Down, Hands_PC@Jump, Hands_Shield_And_Club@Jump, Hands_Gas_Spray@Up, Hands_Shield_And_Club@Block_Get_Hit, Hands_Empty_Dukes@Down, Knife_010_Mesh, Knife_01_Mesh, Hands_Stun_Gun@Walk, Hands_Syringe_02@Using, Hands_Lantern_02@Up, Hands_Candle@Block_Idle, Sardines_Fork_Mesh, Two_Hands_Weapon@Attack_03, Juce_Mesh, Lemonade_Bottle_Mesh, Meatball@Open, Hands_03_Mesh, Hands_Empty_Dukes@Attack_02, Lighter_Mesh, Hands_PC@Watch_Idle, Hands_Gas_Spray@Idle, Fish_Mesh
+Scenes (1): FPS_Starter_Pack_Demo
+Keywords (60): fps, starter, hands, knife, weapons, things, separate, syringe, lantern, controllers, empty, two, axe, food, shield, attack, stun, gun, gas, spray, lighter, chocolate, candle, binoculars, flashlight, idle, jar, soda, shaker, club, pot, juce, eat, weapon, lemonade, bottle, fork, foods, open, flask, block, torch, dukes, run, walk, get, down, hide, bita, sardines, meatball, porridge, star, jump, ice, sprats, spoon, drink, close, hit
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/18284a89ba25ed44.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=975#975
+Asset Store search: https://assetstore.unity.com/search?q=FPS%20Starter%20Pack
+
+## #976 FS - Melee Combat System
+Hard drive: Office Assets Hard Disk
+Category: Scripts (guessed from name) | Folder group: New For Backup
+Version: 2.0.2 | Size: 63.0 MB | Date: 2025-09-13 | Render pipelines: Not marked
+Summary: 56 prefabs, 163 3D models, 4 scenes, 156 scripts, 14 animations, 22 audio clips, 92 textures, 43 materials. Pipeline: Not marked. Installs to: Assets/Fantacode Studios
+Contains: 56 prefabs, 163 3D models, 4 scenes, 156 scripts, 14 animations, 22 audio clips, 92 textures, 43 materials, 2 docs
+Installs to: Assets/Fantacode Studios
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/FS - Melee Combat System
+Package files: FS - Melee Combat System v2.0.2 (08 Sep 2025).zip (63.0 MB, 2025-09-13)
+Prefabs (47): HP Bar Canvas 2, AI Controller, Dust, FootTrigger, HP Bar, Synced Block, Blood, Wall Plain, CombatCollider, Locomotion Controller, Armature, Interact UI, Linear (Target matching), Trail, sword, Character Variant, NPC 2, Character, Snap  (Target matching), Combo, Single, Combat Controller, Stealth, Door, Player Ally, Target matching, FInisher, Enemy, Combat AI Controller, Spark, Combat Mobile Controller, Block, Wall with door, Trigger Indicator, Quick Switch Button, Preview Object, Instruction UI, Waypoints, Attachment Physics Prefab, Default Character, Enemy with Sword, Getup, Equip Hotspot, Synced Attack, Demo, Rootmotion (Target matching), Counter
+3D models (60): Land Walk, Stealth Neck Twist - Attacker, sword_walk_target_back, reaction_back, Sprint Turn, Normal Attack 2, Right Turn, crouch_back, sword_walk_left, new_crouch_walk_right 1, Leg Trip Counter, Sword Finisher Reaction, Combat Walk Right 2, stepped_LEFT_punch, Catch Right Hand Counter, Armature, Finisher Combo Kick, Dive and Roll, sword_walk_right, Shooting Hit Reaction 2, Swiping - Left, Balance Crouch Idle 1, new_crouch_walk_front 1, Diagonal Walk Bwd Left, Ground Attack, crouch_idle_new 1, Knock Down Front, sword_walk_back, Synced Attack Reaction, sword_walk_target_right, Block, Crouch Idle, Right Overhand, knocked_down_finisher_1st _character, Dodge Back, Left Hit, Left Jab, Walk Right, Falling Idle, SWEEP_1ST_CHAR, reaction_2, Character, heavy_attack_2, Left Jab Counter - Reaction, Spin Kick Reaction, Braced Hang Shot Left, crouch_straight, Combat Walk Left 2, Jump Idle, Sword Finisher, Walking RIght Turn, Right Body Punch, Dodge Back Long, Lying Down, sword_target_idle 1, Run, sword_walk_straight, Block Hit, Stealth Attack - Victim, Combat Walk Back
+Scenes (4): 1 - Main Demo Scene, 4 - Powerful Enemy, 3 - AI vs AI Demo, 2 - Sword Demo Scene
+Audio clips (16): hit 2, Slam Delayed, sword-hit-flesh, Slam, footstep ground 4, sword kick counter, sword counter finisher, sword swoosh, Fall and Take Hit, hand swoosh delayed, Select, hit blocked, sword clash 2, hand swoosh, Throw Counter, scream
+Keywords (60): fantacode, studios, combat, controller, system, melee, person, third, attacks, locomotion, reactions, sword, unarmed, character, attack, equip, hand, util, game, right, walk, counter, input, armature, left, crouch, attach, weapon, reaction, kick, weapons, body, finisher, sfx, npc, item, idle, mobile, texts, spawn, enemy, hit, stealth, style, target, back, multi, feature, state, directional, transparency, run, description, block, attributes, synced, slow, hotspot, selection, turn
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9ef882dac3a9a9f7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=976#976
+Asset Store search: https://assetstore.unity.com/search?q=FS%20-%20Melee%20Combat%20System
+
+## #977 GUI Kit - SciFi Blue
+Hard drive: Office Assets Hard Disk
+Category: UI (guessed from name) | Folder group: New For Backup
+Version: 1.1 | Size: 567.1 MB | Date: 2026-11-28 | Render pipelines: Not marked
+Summary: 45 prefabs, 20 scenes, 32 scripts, 32 animations, 583 textures, 31 materials. Pipeline: Not marked. Installs to: Assets/GUI_Sci_FI
+Contains: 45 prefabs, 20 scenes, 32 scripts, 32 animations, 583 textures, 31 materials, 2 docs
+Installs to: Assets/GUI_Sci_FI, Assets/!GET_MORE_ASSETS_FOR_FREE
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/GUI Kit - SciFi Blue
+Package files: GUI Kit - SciFi Blue v1.1.unitypackage (567.1 MB, 2026-11-28)
+Prefabs (40): 11_Panel_03_Item, 19_Panel_00_Elements_Component, Camera_Background, medal_blue, 8_Panel_05_Shop_Coin, 10_Panel_05_Shop_Life, 5_Panel_07_Levelup, 4_Panel_02_Stage_Start_Replay, 14_Panel_10_Pause, 3_Panel_02_Stage, 4_Panel_02_Stage_Start_First, medal_yellow, LevelUp, 1_Panel_Title, 16_Panel_08_Rank, 13_Panel_09_Setting, Victory, combo!, medal_green, 7_Panel_06_Achievements, FX_Level_Up, medal_purple, LevelUP_Total_Anim, 9_Panel_05_Shop_Gem, 21_Panel_99_Popup_SingleButton, Go, BonusTime, Complete, Ready, Canvas_WebDemo, 17_Panel_00_Element_function_button, 6_Panel_07_Complete, MissionClear, 20_Panel_99_Popup_MultiButton, 2_Panel_01_Login, Defeat, 18_Panel_00_Elements_Action_Text, 15_Panel_00_Elements_Icons, GameOver, 12_Panel_04_Message
+Scenes (20): 13_Setting, 03_Stage, 06_Levelup, 14_Pause, 09_ShopGem, 20_Popup, 10_ShopLife, 08_ShopCoin, 11_Item, 18_ActionText, 04_StageStart, 17_FunctionButton, 16_Rank, 05_Complete, 01_Title, 07_Achievements, 12_Message, 15_Icons, 02_Login, 19_Component
+Keywords (60): gui, sci, elements, sliced, web, element, btn, hong, button, function, img, shop, gage, stage, medal, txt, setting, text, action, anim, line, title, achievements, popup, pause, complete, status, bar, panel, login, clear, time, screenshots, level, start, rank, message, game, victory, levelup, star, mission, item, life, over, gem, webdemo, bonus, coin, yellow, blue, component, defeat, green, frame, ready, purple, ranking, skull, next
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/be2f2a07c86dd0eb.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=977#977
+Asset Store search: https://assetstore.unity.com/search?q=GUI%20Kit%20-%20SciFi%20Blue
+
+## #978 HDRP to URP Downgrader
+Hard drive: Office Assets Hard Disk
+Category: Scripts (guessed from name) | Folder group: New For Backup
+Version: 1.1 | Size: 41.0 MB | Date: 2024-07-07 | Render pipelines: HDRP, URP
+Summary: 4 prefabs, 4 3D models, 1 scenes, 1 scripts, 20 textures, 8 materials. Pipeline: HDRP / URP. Installs to: Assets/HdrpToUrpDowngrader
+Contains: 4 prefabs, 4 3D models, 1 scenes, 1 scripts, 20 textures, 8 materials, 1 docs
+Installs to: Assets/HdrpToUrpDowngrader
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/HDRP to URP Downgrader
+Package files: HDRP to URP Downgrader v1.1.unitypackage (41.0 MB, 2024-07-07)
+Prefabs (4): Wall, AxeAndLamber, StreetLight, Tree
+3D models (4): AxeAndLamber, Wall, StreetLight, Tree
+Scenes (1): DemoScene
+Keywords (28): downgrader, axe, street, light, lamber, wall, tree, map, ground, rendering, initial, shading, group, lamina, portuguese, floor, bark, caobo, lambert, curvature, norm, upgrade, hdrpto, urpmaterials, metalness, nmap, renderer, rough
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/74e66e56b399de8d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=978#978
+Asset Store search: https://assetstore.unity.com/search?q=HDRP%20to%20URP%20Downgrader
+
+## #979 Heat - Complete Modern UI
+Hard drive: Office Assets Hard Disk
+Category: UI (guessed from name) | Folder group: New For Backup
+Version: 1.1.7 | Size: 54.7 MB | Date: 2026-11-28 | Render pipelines: Not marked
+Summary: 59 prefabs, 6 scenes, 123 scripts, 65 animations, 3 audio clips, 342 textures. Pipeline: Not marked. Installs to: Assets/Heat - Complete Modern UI
+Contains: 59 prefabs, 6 scenes, 123 scripts, 65 animations, 3 audio clips, 342 textures, 3 docs
+Installs to: Assets/Heat - Complete Modern UI, Assets/!GET_MORE_ASSETS_FOR_FREE
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Heat - Complete Modern UI
+Package files: Heat - Complete Modern UI v.1.1.7.unitypackage (54.7 MB, 2026-11-28)
+Prefabs (59): News Slider Item, Load Slot, Dropdown, Button (Radial Icon Only), Notification, Text (TMP), PAK Label, Settings Element (Horizontal Selector), Health Bar, Hotkey Indicator, Settings Sub-Element (Dropdown), Scrollbar Horizontal, Socials Widget Button, Achievement Summary, Quest Item, Modal Window, Mode Selector, Button (Box), Settings Sub-Element (Slider), Settings Element (Slider), Socials Widget Item, Button, Credits Section, Credits, Chapter Panel, Horizontal Selector Indicator, Socials Widget, Slider, Input Field, Modal Window (Custom Content), Scrollbar Vertical, Button (Box Icon Only), Settings Element (Dropdown), Settings Sub-Element (Switch), Panel Manager, Switch, Button (Shop), Button (Panel), Button (Panel Radial), Searching Games, Button (Panel Alt), Horizontal Selector, News Slider, Profile, Progress Bar, Settings Sub-Element (Horizontal Selector), Settings Element (Dropdown Alt), Mode Selector Button, Settings Sub-Element (Binding), Achievement Item, Dropdown Item, Credits Mention, News Timer, Settings Header, Settings Sub-Element (Dropdown Alt), Settings Element (Binding), Canvas, Minimap, Settings Element (Switch)
+Scenes (6): Main Menu (Desktop), In-Game (Console), Main Menu (Console), In-Game (Desktop), In-Game (Cross Platform), Main Menu (Cross Platform)
+Audio clips (3): Click, Hover, Notification
+Keywords (60): heat, complete, modern, radial, elements, borders, controllers, outline, xbox, dual, sense, manager, button, panels, panel, placeholders, localization, socials, slider, header, news, flat, horizontal, navigation, switch, sub, widgets, item, selector, input, bar, window, credits, stick, hud, achievement, shadows, modal, mouse, chapter, background, gradient, uimanager, element, fonts, shadow, out, filters, controller, notification, right, left, roboto, condensed, dropdown, achievements, filled, splash, screen, presets
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/588463dad5c39d88.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=979#979
+Asset Store search: https://assetstore.unity.com/search?q=Heat%20-%20Complete%20Modern%20UI
+
+## #980 HillTracks Roads (Mountain vol
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: 1.05 | Size: 55.5 MB | Date: 2025-06-28 | Render pipelines: Not marked
+Summary: 13 prefabs, 10 3D models, 18 scenes, 54 textures, 35 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/MountainTrack2
+Contains: 13 prefabs, 10 3D models, 18 scenes, 54 textures, 35 materials, 1 shaders
+Installs to: Assets/MountainTrack2
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/HillTracks Roads (Mountain vol
+Package files: HillTracks Roads (Mountain vol. 2) v1.05.zip (55.5 MB, 2025-06-28)
+Prefabs (13): Track05_autumn, Track04_autumn, Track06_autumn, Track06_winter, Track05_summer, Track04_winter, Track04_summer, Track05_winter, Curve_sign, Left_sing, Track06_summer, Right_sign, Stop_sign
+3D models (10): Track06_summer, Track04_summer, Track06_autumn, Track05_winter, Track04_winter, light_beam, Track05_summer, Track06_winter, Track04_autumn, Track05_autumn
+Scenes (18): Autumn_6_night, Summer_6_day, Summer_6_night, Winter_4_day, Summer_5_night, Winter_6_night, Autumn_4_night, Autumn_5_night, Winter_4_night, Autumn_6_day, Winter_5_day, Winter_6_day, Summer_5_day, Autumn_4_day, Summer_4_night, Autumn_5_day, Summer_4_day, Winter_5_night
+Keywords (42): track, mountain, winter, summer, autumn, tree, road, day, night, tracks, sign, ground, transparency, light, block, smoothness, norm, cliff, tunnel, props, repentance, stop, turn, signs, beam, sky, spec, bridge, wall, closed, unlit, transparent, emit, diff, curve, lamps, white, transp, gradient, left, sing, right
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4e1c1b63aed197f1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=980#980
+Asset Store search: https://assetstore.unity.com/search?q=HillTracks%20Roads%20(Mountain%20vol
+
+## #981 Horror Prison
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: 1.1 | Size: 1.7 GB | Date: 2025-09-16 | Render pipelines: Not marked
+Summary: 384 prefabs, 379 3D models, 2 scenes, 2 scripts, 8 animations, 156 textures, 57 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Horror_Prison
+Contains: 384 prefabs, 379 3D models, 2 scenes, 2 scripts, 8 animations, 156 textures, 57 materials, 1 shaders, 1 docs
+Installs to: Assets/Horror_Prison
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Horror Prison
+Package files: Horror Prison v1.1.zip (1757.6 MB, 2025-09-16)
+Prefabs (80): HP_Severed_Finger_03, HP_Soft_Wall_4x4m, HP_Negatoscope_02, HP_Pipes_Red_Angle_04, HP_Decals_Blood_10, HP_Jar_Formalin_04, HP_Decals_Dirty_12, HP_Ceiling_1x1m_01, HP_Metal_Arch_02, HP_Office_Door_01, HP_Decals_Number_01, HP_Guard_Baton, HP_Convolute_Pills_03, HP_Microphone, HP_Pipes_Big_Angle_02, HP_Decals_Posters_Bad, HP_Sign_Exit, HP_Medical_Poster_03, HP_Floor_2x2m, HP_Lamp_04, HP_Decals_Brick_01, HP_Prison_Book_02, HP_Ventilation_Grate_02, HP_Ceiling_4x4m_03, HP_Bunch_Keys_02, HP_Ramp_Bed, HP_Packaging_Tablets_02, HP_Wall_Lamp_01, HP_Surgical_Hook_03, HP_Wall_Arch_02, HP_Drain_Grate_4m, HP_Bag_Blood, HP_Power_Control, HP_Human_Brain, HP_Corridor_Ceiling_Windows_8x4, HP_Ventilation_Angle_01, HP_Ladder_01, Dust, HP_Fire_Cabinet_01, HP_Prison_Shelf, HP_Prison_Locker_01, HP_Pipes_Big_1m, HP_Electric_Saw, HP_Tin_Can_01, HP_Automobile_Magazine, HP_Corridor_Double_Door, HP_Guard_Prison_02, HP_First_Aid, HP_Wire_3m_01, HP_Board_Keys, HP_Decals_Newspaper_Clipping_02, HP_Pipes_Red_Support, HP_Pipes_Big_2m, HP_Metal_Cabinet_Prison, HP_Pipes_Big_4m, HP_Decals_Puddles_04, HP_Water_Supply_02, HP_Security_Television_System, HP_Decals_Logo_Prison, HP_Toilet_Paper, ... (+20 more)
+3D models (60): HP_Wall_Doorway, HP_Decals_Dirty_04, HP_Prison_Cup, HP_Guard_Prison_01, HP_Severed_Finger_02, HP_Ventilation_Angle_04, HP_Security_Television_System, HP_Surgical_Saw_02, HP_Wall_1x4m, HP_Wall_Lamp_02, HP_Covered_Body, HP_Metal_Operating_Table, HP_Decals_Number_08, HP_Fire_Extinguisher, HP_Surgical_Holloware_01, HP_Prison_Blanket_02, HP_Takeout_Box_02, HP_Corridor_Double_Door, HP_Prison_Table, HP_Ventilation_Hood, HP_Floor_2x4m, HP_Pipes_Red_Faucet_04, HP_Wall_Arch_02, HP_Pipes_Red_Angle_06, HP_Negatoscope_01, HP_Toilet_Paper, HP_Surgical_Chisel, HP_Medical_Poster_03, HP_Surgical_Lamp_01, HP_Wall_2x2m_01, HP_Pipes_Big_Angle_04, HP_Jar_Formalin_04, HP_Decals_Puddles_03, HP_Severed_Arm, HP_Decals_Blood_06, HP_Surgical_Syringe_01, HP_Decals_Angle_Brick_03, HP_Ventilation_Grate_02, HP_Drain_Grate_4m, HP_Water_Supply_03, HP_Packaging_Tablets_01, HP_Decals_Love, HP_Board_Keys, HP_Prison_Bed_02, HP_Do_Not_Enter_Sign, HP_Surgery_Sign, HP_Equipment_Shelf_02, HP_Prison_Book_07, HP_Surgical_Hook_03, HP_Convolute_Pills_01, HP_Shackles_Wall_01, HP_Baseboard_Angle_01, HP_Ventilation_1m_01, HP_Socket_Wire, HP_Corridor_Ceiling_4x4, HP_Corridor_Ceiling_Windows_8x4, HP_Oxygen_Tank, HP_Shower_Bench, HP_Handrail_4m_02, HP_Bunch_Keys_01
+Scenes (2): HP_Prefabs, HP_Prison_Demo
+Keywords (60): prison, horror, decals, props, environment, building, surgical, pipe, pipes, wall, ventilation, body, furniture, severed, angle, table, ceiling, dirty, red, lamp, instruments, blood, bed, camera, brick, big, metal, puddles, floor, door, fire, poster, number, negatoscope, electric, chair, posters, painted, box, tiles, bag, hospital, concrete, narrow, jar, sureillance, formalin, locker, extinguisher, blanket, medical, book, toilet, operating, vfx, microscope, faucet, brain, oxygen, tank
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fb687e54830e4d44.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=981#981
+Asset Store search: https://assetstore.unity.com/search?q=Horror%20Prison
+
+## #982 Hyper Casual Tennis
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: - | Size: 2.8 MB | Date: 2025-09-16 | Render pipelines: -
+Summary: Could not read contents: inner unitypackage unreadable
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Hyper_Casual_Tennis
+Package files: Hyper_Casual_Tennis_v1_0.zip (2.8 MB, 2025-09-16)
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/845918f60f2b7a42.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=982#982
+Asset Store search: https://assetstore.unity.com/search?q=Hyper%20Casual%20Tennis
+
+## #983 Ians Fire Pack
+Hard drive: Office Assets Hard Disk
+Category: Particles (guessed from name) | Folder group: New For Backup
+Version: 2.3 | Size: 56.3 MB | Date: 2025-06-28 | Render pipelines: Built-in, URP
+Summary: 59 prefabs, 13 3D models, 2 scenes, 2 scripts, 3 audio clips, 46 textures, 68 materials, 10 shaders. Pipeline: Built-in / URP. Installs to: Assets/Ian's Fire Pack Universal
+Contains: 59 prefabs, 13 3D models, 2 scenes, 2 scripts, 3 audio clips, 46 textures, 68 materials, 10 shaders, 2 docs
+Installs to: Assets/Ian's Fire Pack Universal
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Ians Fire Pack
+Package files: Ians Fire Pack v2.3.rar (56.3 MB, 2025-06-28)
+Prefabs (59): Floor Fire, Smoke Cloud Huge, Bonfire, Fire Small, Oil Fire URP, Brazier Flame URP, Camp Fire Small, Brazier URP, Camp Fire Large, Char Decal URP, Burning Tree URP, Char Decal, Camp Fire Small URP, Wall Fire URP, Brazier, Candle, Large Floor Fire Smoke URP, Large Floor Fire, Edge Fire URP, Camp Fire Large URP, Fire Medium URP, Embers Decal, Ambient Sparks, Brazier Flame, Fire Stream URP, Burning Tree, Column Fire URP, Burning Wood Decal URP, Column Fire, Camp Fire Coals URP, Large Floor Fire Smoke, Culumn Fire NoBase, Embers Decal URP, Candle URP, Small Wall Fire, Camp Fire Coals, Small Wall Fire URP, Bonfire URP, Fire Small URP, Oil Fire 2.0, Smoke Cloud Huge URP, Smoke Cloud URP, Large Floor Fire URP, Floor Fire URP, Burning Wood Decal, Culumn Fire NoBase URP, Ambient Sparks URP, Torch, Embers URP, Edge Fire, Embers, Camp Fire Medium URP, Oil Fire, Fire Stream, Camp Fire Medium, Fire Medium, Wall Fire, Smoke Cloud, Torch URP
+3D models (13): Candle, Torch, BonfireB, LargeFloorBase_FBX, FloorBase_FBX, BonfireA, EdgeBase_FBX, ScotsPine, WallBase_FBX, Campfire, Brazier, SmallWallBase_FBX, ColumnBase_FBX
+Scenes (2): DemoScene, DemoSceneURP
+Audio clips (3): Hiss, Big Fire, Small Fire
+Keywords (60): fire, ian, specific, building, fires, flame, camp, floor, decals, decal, smoke, large, candle, small, torch, ember, brazier, loop, plume, pine, pile, wall, soft, stick, burning, wood, tile, rock, char, scots, shimmer, big, trunk, cloud, bonfire, oil, glow, medium, embers, burned, jet, shared, spark, sharp, edge, add, stream, needles, column, puff, looped, flames, huge, tree, pinebranches, walls, overlay, ambient, sparks, coals
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ce08eebcbea1c35d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=983#983
+Asset Store search: https://assetstore.unity.com/search?q=Ians%20Fire%20Pack
+
+## #984 IFly2 - Aircraft and Helicopter AI Kit
+Hard drive: Office Assets Hard Disk
+Category: Vehicles (guessed from name) | Folder group: New For Backup
+Version: 2.6.6 | Size: 180.0 MB | Date: 2025-09-18 | Render pipelines: Not marked
+Summary: 52 prefabs, 9 3D models, 8 scenes, 18 scripts, 16 audio clips, 40 textures, 51 materials. Pipeline: Not marked. Installs to: Assets/IFLY
+Contains: 52 prefabs, 9 3D models, 8 scenes, 18 scripts, 16 audio clips, 40 textures, 51 materials, 3 docs
+Installs to: Assets/IFLY
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/IFly2 - Aircraft and Helicopter AI Kit
+Package files: IFly2 - Aircraft and Helicopter AI Kit v2.6.6.zip (180.0 MB, 2025-09-18)
+Prefabs (45): Target New, Missile US, AircraftRU Transport, Tree9_5, Missiles, AircraftUS IFLY2, BigExplosion, Transport, Tank_US, Aircraft3 Explosion, Gun, Target (EXP), AircraftRU, AircraftUS Explosion, SmallExplosionEffect, MissileExplosion, bulletExp, HelicopterRU IFLY2, RocketFlameTrail, Bombs, AircraftRU IFLY2, BombExplosionEffect, Bomb, Missile RU, FlameTrail, Engine, SmokeTrail, Flames, BigExplosionEffect, SmokeEffect 1, SmallExplosion, AircraftUS IFLY2 (WW2) (RU), HelicopterRU, AircraftRU BOMBER IFLY2, TankBullet, GunBullet, Tank_RU, AircraftRU Explosion, Aircraft Explosion, RibbonTrail, Target, AircraftUS IFLY2 (WW2) (US), Aircraft Explosion New, Tree, JitteredFlameTrail
+3D models (5): Aircraft, Helicopter2, airplane, Tank_00, Tree
+Scenes (8): WW2 Aircraft    IFLY2, Transport   IFLY2, Bomber  IFLY2, Tank, JetFigther     IFLY2, FuelLow, AvoidBuildings, Helicopter   IFLY2
+Audio clips (16): Aircraft1, Transport, MissileExplosion, engineTT, MissileFireHeavy, MissileFire, EngineH, Missile, Bomb, Gun, MissileLoop, HardpointRelease, EngineA, EngineT, ExplodeTank, Explode
+Keywords (60): ifly, explosion, aircraft, tree, fire, helicopter, tank, engine, grounds, flame, smoke, aircrafts, weapons, bullet, trail, ground, missile, airplane, sheet, camera, buildings, weapon, system, nav, nmp, transport, dark, layer, avoid, gun, round, bomb, target, prop, leafs, blade, vector, leaf, bark, puff, rotor, missiles, big, bomber, exp, camo, small, debris, bombs, plasma, fuel, terrain, iweapon, lightning, blur, explode, ignition, smokesoft, move, translucency
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/88e279fb951b3fab.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=984#984
+Asset Store search: https://assetstore.unity.com/search?q=IFly2%20-%20Aircraft%20and%20Helicopter%20AI%20Kit
+
+## #985 Interactive Dissolve Effects
+Hard drive: Office Assets Hard Disk
+Category: Particles (guessed from name) | Folder group: New For Backup
+Version: 1.0 | Size: 179.1 MB | Date: 2025-06-28 | Render pipelines: HDRP, URP
+Summary: 12 prefabs, 25 3D models, 1 scenes, 29 scripts, 3 animations, 87 textures, 45 materials, 25 shaders, 30 VFX graphs. Pipeline: HDRP / URP. Installs to: Assets/INab Studio
+Contains: 12 prefabs, 25 3D models, 1 scenes, 29 scripts, 3 animations, 87 textures, 45 materials, 25 shaders, 30 VFX graphs, 4 docs
+Installs to: Assets/INab Studio
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Interactive Dissolve Effects
+Package files: Interactive Dissolve Effects 1.0.zip (179.1 MB, 2025-06-28)
+Prefabs (9): NestedParentCapsule_Unpack, NestedParentArmature_Unpack, PlayerFollowCamera, PlayerCapsule, MainCamera, PlayerArmature, Mask Projectile, NestedParent_Unpack, PlayerModel
+3D models (25): Locomotion--Run_S.anim, Plane, Jump--Jump.anim, Armature, Locomotion--Walk_N_Land.anim, Ground_Mesh, Box_350x250x300_Mesh, Locomotion--Run_N_Land.anim, @EllenIdle, Ramp_100x100x200_Mesh, Structure_Mesh, Wall_Mesh, Tunnel_Mesh, Stairs_650_400_300_Mesh, Stairs_200x100x200_Mesh, PreviewBox, AlienStatue, Ramp_Mesh, Locomotion--Walk_N.anim, Rock, Locomotion--Run_N.anim, PreviewSphere, Stand--Idle.anim, Jump--InAir.anim, Box_350x250x200_Mesh
+Scenes (1): Demo Scene
+Keywords (60): inab, studio, vfx, graph, dissolve, subgraphs, starter, interactive, person, controller, lit, third, blocks, flipbooks, character, noise, utilities, sdfs, environment, smoke, helper, armature, statue, fire, gamekit, gravity, stylized, sdf, simple, sparks, first, scale, ashes, rotated, multiplier, wisps, anim, scaled, shapes, body, grid, skybox, cloud, box, pattern, spam, world, alchemy, player, camera, attract, locomotion, projectile, concrete, random, legs, arms, center, light, ball
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/018fea89c92c89dd.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=985#985
+Asset Store search: https://assetstore.unity.com/search?q=Interactive%20Dissolve%20Effects
+
+## #986 J Zoo Bubble Shooter
+Hard drive: Office Assets Hard Disk
+Category: Complete Games (guessed from name) | Folder group: New For Backup
+Version: - | Size: 43.5 MB | Date: 2025-09-18 | Render pipelines: Not marked
+Summary: 451 prefabs, 114 3D models, 6 scenes, 244 scripts, 31 animations, 24 audio clips, 182 textures, 47 materials, 10 shaders. Pipeline: Not marked. Installs to: Assets/Jun_Tools
+Contains: 451 prefabs, 114 3D models, 6 scenes, 244 scripts, 31 animations, 24 audio clips, 182 textures, 47 materials, 10 shaders, 3 docs
+Installs to: Assets/Jun_Tools
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/J_Zoo_Bubble_Shooter
+Package files: J_Zoo_Bubble_Shooter_v1_0.zip (43.5 MB, 2025-09-18)
+Prefabs (80): GameLevel24, Ice, HomeCamera, Cracked_Range2Bomb, Booster_ClearLattice, BubbleFirework, Booster_XCross, Cervus nippon, TextBox, CloudElf, Cracked_DarkBlue, PropsObjectUI, Booster_Horizontal, Tiger, ShowCurExpandItem, Bat, Cracked_Bomb, HorBombEffect, Yellow, Dark, Hylochoerus, Swan, Bomb, Ostrich, Polar bear Small, BombEffect, Snow, Orange, White rhino, Asian elephant, Cracked_Green, Cracked_Cloud, Swan_Black, ColorBombEffect, Cloud, Cracked_Blue, DarkBlue, Booster_ITN, Booster_Vertical, LongPressUI, Cracked_Pueple, SaveItemEffect, GameItem, Cracked_Orange, Ground, TalkUI, Booster_Swap, Purple, African lion, LivesUI, Zebra, Color, Cracked_Color, ColorPop, Cracked_HorPop, StoreUI, Cracked_IronBlock, BombRange2, Grizzly bear, HomeUICanvas, ... (+20 more)
+3D models (60): Ostrich, Lion statue, Tree06, Theater ticket office 03, White rhino, Block02_Rock03, Block04_Ground, Block02_Ground, Branches02, Asian elephant, Fence, Sun umbrella 03, Block05_Mountain, Stone07, Ferris wheel, Ticket counter 03, Ball_Green, WaterSlide, Scene, Bridge02, Theater stage 03, Cinema, Pirate Ship, Tiger, Block03_Rock02, Block01_Rock02, Tree04_Snow, Hylochoerus, Block theater rock, Block05_Railing, Statue deer, WaterPipe, Block04_Mountain, Zebra, Tree stump_Snow, Grizzly bear, Block05_Ground, Cargo ship, ParkingLot_Parterre04, ParkingLot_House03, Player, Block01_Ground, Cable car, Cervus nippon, Ferris wheel ground, ZooDoor02, Cable car rope, Swan_Black, Stone03_Mud, Ferris wheel ticket office 03, Swan, Tree stump, Haystack, African lion, Grass, Swan Lake, Fountain, InflatableBoat, Parking lot, Block03_Ground
+Scenes (5): Home, Init, Test, Game, Example
+Audio clips (23): Potion, wahoo, ItemDrop, Popup, Piece_slide, ClearItemAudio, Win, Button02, Link, Ice, HorizontalPop, Magic Potion Get, DoEvent, CartoonPop, Unlock, Explosion, Event, liteattk, ColorItemStart, Ladder_progress, Electric, Switch, Birds
+Keywords (60): jun, bubble, zoo, shooter, game, level, group, levels, item, home, cracked, building, gui, puzzle, animals, block, tween, items, drawers, uguitools, setting, manager, enums, stone, bomb, component, property, type, plants, ticket, booster, ground, pop, player, bird, theater, line, obstacle, blue, bezier, office, lattice, props, parking, lot, tree, goods, bonus, rock, curve, layout, affairs, special, wheel, button, goal, boosters, magic, cloud, cat
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/95ca69fbe0901e5a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=986#986
+Asset Store search: https://assetstore.unity.com/search?q=J%20Zoo%20Bubble%20Shooter
+
+## #987 KWS2 Dynamic Water System
+Hard drive: Office Assets Hard Disk
+Category: Water (guessed from name) | Folder group: New For Backup
+Version: 1.0.13 | Size: 551.7 MB | Date: 2026-11-28 | Render pipelines: Built-in
+Summary: 19 prefabs, 22 3D models, 13 scenes, 91 scripts, 3 animations, 11 audio clips, 347 textures, 73 materials, 78 shaders. Pipeline: Built-in. Installs to: Assets/KriptoFX
+Contains: 19 prefabs, 22 3D models, 13 scenes, 91 scripts, 3 animations, 11 audio clips, 347 textures, 73 materials, 78 shaders, 3 docs
+Installs to: Assets/KriptoFX, Assets/!GET_MORE_ASSETS_FOR_FREE
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/KWS2 Dynamic Water System
+Package files: KWS2 Dynamic Water System v.1.0.13.unitypackage (551.7 MB, 2026-11-28)
+Prefabs (18): WaterSplashes2, FoamTrail, Decal_Duckweed, Shooter_Audio, MetalImpact, UnderwaterBulletTracer, MuzzleFlash, WaterSplashes_big, Shark, BakedSplashParticleSystem, rock_granite_medium, Decal_Blood, rock_volcanic_medium_Brown_Rocky_Boulders_Multicolor_set_Lava Field_qcDam_qcDam_3d, UnderwaterBubbles, Galleon, WaterfallSplashes, InfiniteUnderwaterBubbles, Waterfall
+3D models (22): Torus, Rock Volcanic_LOD4__qcDam, StarPrimitives, Rock Sandstone_LOD2__rkhtq, Rock Sandstone_LOD0__rkctj, Rock Granite_LOD2__rbxv0, MuzzleFlashCone, Rock Volcanic_LOD0__qcDam, Galleon, pool, Rock Sandstone_LOD4__rjEun, Huge Icelandic Lava Cliff_LOD2__siEoZ, Rock Sandstone_LOD4__rkctj, Rock Volcanic_LOD2__qcDam, Shark_model, Motorboat, Rock Sandstone_LOD0__rjEun, M4A1 Sopmod, Rock Granite_LOD4__rbxv0, Rock Granite_LOD0__rbxv0, Rock Sandstone_LOD2__rjEun, Rock Sandstone_LOD2__rjuam
+Scenes (12): BuoyancyJobParallel, LocalZones, Shooter, PhytoplanktonDemo, GalleonDemo, BoatDemo, BeachDemo2, UnderwaterWindowDemo, Buoyancy, SwimmingPool, MultipleRiverDemo, Cave
+Audio clips (7): water_river_str, Shot3, Waterfall, Birds, water_ocean_waves2, water_ocean_one_wave, water_river
+Keywords (60): water, system, kripto, caustic, stbn, kws, pass, platform, specific, vec, rock, cave, pool, command, shooter, api, waves, galleon, sketchfab, dynamic, graph, require, motorboat, decal, harry, river, sandstone, lighting, terrains, splash, underwater, ocean, beach, foam, zone, shark, dam, medium, sopmod, get, boat, rbxv, decals, ykdwk, ravenloop, reflection, helpers, bubbles, eun, masks, zones, rkctj, baked, volcanic, simulation, depth, wet, sword, shovel, halberd
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f8a2f7dd6e441535.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=987#987
+Asset Store search: https://assetstore.unity.com/search?q=KWS2%20Dynamic%20Water%20System
+
+## #988 Liquid Volume Pro 2
+Hard drive: Office Assets Hard Disk
+Category: Other (guessed from name) | Folder group: New For Backup
+Version: 4.3.1 | Size: 185.8 MB | Date: 2026-11-28 | Render pipelines: Built-in, URP
+Summary: No Unity assets listed. Pipeline: Built-in / URP. Installs to: Assets/LiquidVolumeProBundle
+Contains: 3 docs
+Installs to: Assets/LiquidVolumeProBundle, Assets/!GET_MORE_ASSETS_FOR_FREE
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Liquid Volume Pro 2
+Package files: Liquid Volume Pro 2 v4.3.1.unitypackage (185.8 MB, 2026-11-28)
+Keywords (10): liquid, bundle, get, more, dev, freedom, club, developers, community, tutorials
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f6b9d5dbd9cb2cbc.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=988#988
+Asset Store search: https://assetstore.unity.com/search?q=Liquid%20Volume%20Pro%202
+
+## #989 Little Dragons Sea
+Hard drive: Office Assets Hard Disk
+Category: Animals (guessed from name) | Folder group: New For Backup
+Version: 3.8 | Size: 102.6 MB | Date: 2025-10-07 | Render pipelines: Not marked
+Summary: 21 prefabs, 24 3D models, 2 scenes, 2 scripts, 18 animations, 27 audio clips, 131 textures, 134 materials, 20 shaders. Pipeline: Not marked. Installs to: Assets/Malbers Animations
+Contains: 21 prefabs, 24 3D models, 2 scenes, 2 scripts, 18 animations, 27 audio clips, 131 textures, 134 materials, 20 shaders, 1 docs
+Installs to: Assets/Malbers Animations
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Little Dragons Sea
+Package files: Little Dragons Sea v3.8.zip (102.6 MB, 2025-10-07)
+Prefabs (21): LDSea Poly Art Big, Big Dragon Dust, LDSea Poly Art, LDSea Poly Art Baby, Toon Egg, Realistic Dragon Egg, LD Track, Toon Dragon Egg, Enviroment Lil Dragons, LDSea Simple, LDSea Realistic Baby, LDSea Simple Baby, LDSea Realistic Big, LDSea Realistic, LDSea Toon Baby, Realistic Egg, LDSea Toon Big, LDSea Simple Big, Elemental Track, LDSea Toon, Big Dragon Track
+3D models (24): SD_Sleep, SD_Turn, SD_Air InPlace, SeaDragoPolyArt, SD_Death, SD_Walk, SD_Run, SeaDragoRealistic, SD_Egg, Toon Egg, PolyArt Egg, SD_Fire, SD_Talk, SD_Fall, SD_Swim, Realistic Egg, SD_Idles, SeaDragoSimple, SD_WalkBack, SD_Air RM, SD_AttackGround, SD_Trot, SD_ActionsEmotions, SeaDragoToon
+Scenes (2): LDSea Base Demo, Eggs
+Audio clips (19): Flesh Hit, Wing Flap Big1, Hit Grave, Stump, Grass Step 02, Fire Explosion 2, Bullet Flesh, Fire Shake, Hit Small Creature 2, Explosion Small, Splash, Hit1, Rock Hit, Fire Throw, wing-flap-01, Flap Wing 2, Heavy Stomp, wing-flap-Big, Wing Flap 02
+Keywords (60): malbers, dragons, eyes, sea, dragon, drago, little, realistic, eye, toon, eggs, egg, fire, green, simple, cat, blue, big, ldsea, animators, magic, pink, blink, open, yellow, white, red, round, sans, track, dilated, colors, steps, wide, environment, hits, hit, breath, ground, wings, fonts, scales, thin, wing, flap, brain, grass, exotic, purple, rocks, drg, ball, transparency, step, lemon, bright, blend, shapes, orange, direction
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f266843e8b390451.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=989#989
+Asset Store search: https://assetstore.unity.com/search?q=Little%20Dragons%20Sea
+
+## #990 Location 3 Winter - Low Poly 3D Models Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: 2.1 | Size: 23.1 MB | Date: 2025-07-02 | Render pipelines: Built-in
+Summary: 137 prefabs, 137 3D models, 6 scenes, 6 scripts, 13 animations, 8 textures, 5 materials, 2 shaders. Pipeline: Built-in. Installs to: Assets/ithappy
+Contains: 137 prefabs, 137 3D models, 6 scenes, 6 scripts, 13 animations, 8 textures, 5 materials, 2 shaders, 1 docs
+Installs to: Assets/ithappy
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Location 3 Winter - Low Poly 3D Models Pack
+Package files: Location 3 Winter - Low Poly 3D Models Pack v2.1.zip (23.1 MB, 2025-07-02)
+Prefabs (72): ground_003, wall_003, indicator_003, apple_001, ice_floe_small_010, snowflake_001, ice_floe_large_002, tower_003, Polar_bear_001, ice_platform_001, trampoline_003, fir_cone_002, log_001, box_tnt_002, snowman_002, ice_floe_medium_011, barrel_001, ladder_002, bridge_001, stairs_001, railing_001, Walrus_001, Fish_001, snow_hill_001, chest_lid_001, water_001, key_002, stump_001, diamond_001, Penguin_001, ice_bomb_001, flag_red_001, axe_001, arch_001, fence_pillar_001, ice_snow_003, bonfire_001, ring_001, stone_004.001, stone_002.001, tree_001.001, stick_001, ice_001, dynamite_002, stake_001, stone_003.001, tower_cap_001, berries_001, bone_001, crown_001, stone_001.001, Fox_001, fence_wood_001, box_002, tubing_002, chest_gold_001, star_001, spine_001, ice_cream_001, igloo_001, ... (+12 more)
+3D models (60): log_003, box_tnt_001, ice_003, ice_cream_001, indicator_003, ladder_002, ice_platform_001, bone_001, stick_001, snowflake_002, bonfire_001, spine_001, stone_005.001, ice_snow_002, chest_gold_001, Fox_001, trampoline_001, tree_001.001, tower_003, fir_001, dynamite_002, arch_001, Penguin_001, key_001, ice_floe_medium_007, ice_floe_small_002, ice_floe_large_002, Fish_002, stake_001, stone_003.001, ground_004, flag_red_001, box_001, stone_001.001, coin_001, chest_001, snowman_002, wall_001, tubing_002, fence_001, stump_001, pit_001, stone_002.001, tower_cap_001, star_002, bridge_001, apple_001, chest_lid_001, fence_wood_001, railing_001, ski_001, berries_001, stairs_001, heart_001, acorn_001, pail_001, Polar_bear_001, ice_bomb_001, fence_pillar_001, slegh_001
+Scenes (6): Demonstration_URP, Overview_HDRP, Overview_Built-In, Demonstration_Built-In, Overview_URP, Demonstration_HDRP
+Keywords (60): ithappy, location, winter, ice, floe, small, medium, large, tower, characters, demonstration, character, ground, snow, stone, wall, box, built, fish, log, indicator, chest, trampoline, fence, convert, overview, tnt, ladder, water, snowflake, fir, snowman, lighting, barrel, skyboxes, skybox, dynamite, key, stump, flag, tubing, star, oscillate, jump, idle, apple, cream, platform, bone, stick, polar, bear, profile, bonfire, spine, gold, fox, cone, tree, bridge
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/99f8f8902f93462c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=990#990
+Asset Store search: https://assetstore.unity.com/search?q=Location%203%20Winter%20-%20Low%20Poly%203D%20Models%20Pack
+
+## #991 Low Poly Fantasy Medieval Village
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: 1.42 | Size: 11.4 MB | Date: 2025-09-16 | Render pipelines: Not marked
+Summary: 212 prefabs, 216 3D models, 2 scenes, 1 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/LowPolyFantasyVillage
+Contains: 212 prefabs, 216 3D models, 2 scenes, 1 textures, 2 materials
+Installs to: Assets/LowPolyFantasyVillage
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Low Poly Fantasy Medieval Village
+Package files: Low Poly Fantasy Medieval Village v1.42 (URP version).rar (11.4 MB, 2025-09-16)
+Prefabs (76): Board_07, ModularWood_02, Fence_05, Mushroom_01, Tree_01, BigRock_03, Candle_02, Grass_01, Rock_07, SmallHouse_02, Pointer_01, Tile3, FenceBig_03, Cheese, Carrot, Table_01, Market_Table_03, Wall_05_Door, Water, Wall_02, Mountain_03, Pear, Log_01, Stump_04, Church, Door_02, Wineglass, Plane_05, Wall_12_Door, DoorHandle_01, Wall_08_Door, Roof_03, Stairs_01, Market_Roof_01, Lantern_01, Wall_02_Door, House_07, Cart_02, Plant_01, Window_04, Flower_04, DoorPart_02, Basement_01, Bottle_04, Chimney_01, Tomato, Chair, Boat, Book_01, Pumpkin, Barrel_01, Orange, Bucket_01, Tower, Bag, Branch, Apple, Bench_01, Chest_01, DoorRoof_01, ... (+16 more)
+3D models (60): Steak_02, Wall_01, Bucket_01, Board_02, Log_01, Tree_04, DoorRoof_01, Reeds_01, Rock_07, ChurchBell_01, Fence_01, House_04, Market_Table_03, Mushroom_02, WindowPart_01, SmallHouse_07, Chair, Grass_06, BigRock_01, Paddle, Window_01_03, Bench_01, Boat, Stump_01, Tile1, Wall_05_Door, Door1_02, ModularWood_01, Carrot, Well, Book_03, Mountain_02, Plane_07, MoneyBag, FenceBig_05, Door2_02, Branch, Apple, Flower_03, Wall_04_Door, Cup, Candle_01, Tomato, Shelving_01, Market_Roof_03, Lantern_01, Basement_01, Wall_02_Door, Cart_01, Wineglass, Roof_02, Barrel_01, Chimney_01, Plant_01, Cheese, Wall_12_Door, Pumpkin, Church, Ax, Logs
+Scenes (2): FantasyVillage_Overview, FantasyVillage_Demo
+Keywords (60): fantasy, village, props, nature, house, parts, wall, landscape, fence, food, rock, door, tree, big, roof, houses, board, mushroom, small, tile, plane, grass, market, mountain, flower, window, table, stump, plant, bottle, log, candle, pointer, book, part, modular, wood, steak, church, bench, stairs, bag, lantern, cart, cup, barrel, water, mill, bucket, reeds, bell, cheese, carrot, chair, paddle, pear, boat, wineglass, handle, well
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/276049e7a35e6e97.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=991#991
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Fantasy%20Medieval%20Village
+
+## #992 Low Poly Cartoon Island Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles (guessed from name) | Folder group: New For Backup
+Version: - | Size: 13.4 MB | Date: 2025-09-16 | Render pipelines: Not marked
+Summary: 5 prefabs, 202 3D models, 6 scenes, 7 textures, 28 materials. Pipeline: Not marked. Installs to: Assets/LostPandaGames
+Contains: 5 prefabs, 202 3D models, 6 scenes, 7 textures, 28 materials, 1 docs
+Installs to: Assets/LostPandaGames
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Low_Poly_Cartoon_Island_Pack
+Package files: Low_Poly_Cartoon_Island_Pack___3D_v1_0.zip (13.4 MB, 2025-09-16)
+Prefabs (5): Space_Island_01_00, Forest_Island_01_00, Candy_Island_01_00, Icy_Island_01_00, Aquatic_Island_01_00
+3D models (60): Ufo_01, Lotus_Leaf_03, Bonibon_06, Rocks_03, Parrot_01, Coconut_01, Coral_01, Jelly_01, Grass_02, Backpack_01, Marshmallow_1, Purple_Coral_01, Red_Coral_02, Caramel_01, Star_02, Striped_Fish_Group_01, Naked_Tree_01, Life_Preserver_01, Spacecraft_01, Purple_Fish_Group_01, Candy_Cane_Triple_01, Big_Tree_01, Rock_Cluster_01, Box_01, Baby_Shark_01, Biscuit_Broken_01, Rudder_01, Moss_Group_01, Tent_01, Chest_02, Biscuit_01, Lotus_01, Cotton_Candy_Tree_01, Space_Tent_01, Satellite_01, Big_Leaves_01, Mushroom_Single_01, Rock_Mossy_01, Mound_02, Moss_04, Candy_Orange_01, Wood_Dock_01, Acid_Pond_01, Blue_Coral_02, Gummy_Bear_01, Pine_Tree_03, Candy_Green_01, Gift_Box_01, Palm_Tree_02, Igloo_01, Island_V1, Cupcake_02, Candy_Twist_Triple_01, Light_Cone_01, Cream_Triple_02, Skeleton_01, Planet_X_01, Red_Fish_01, Pole_Wooden_01, Barrel_01
+Scenes (6): Forest_Objects, Candy_Objects, Aquatic_Objects, Space_Objects, Icy_Objects, 00_Demo_Scene
+Keywords (60): islands, lost, panda, games, cartoon, island, aquatic, candy, icy, forest, space, tree, palette, coral, rock, light, moss, bonibon, fish, triple, pine, cloud, red, mushroom, rocks, pond, naked, log, lotus, leaf, grass, purple, group, cluster, box, water, acid, palm, shell, cane, big, chest, cotton, single, orange, wood, gift, twist, cream, cut, double, sleigh, solar, panel, parrot, jelly, backpack, marshmallow, star, striped
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ad431d17b8c3e248.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=992#992
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Cartoon%20Island%20Pack
+
+## #993 Low Poly Fantasy Forest
+Hard drive: Office Assets Hard Disk
+Category: Plants (guessed from name) | Folder group: New For Backup
+Version: - | Size: 123.9 MB | Date: 2025-09-19 | Render pipelines: Not marked
+Summary: 733 prefabs, 726 3D models, 3 scenes, 13 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Mnostva_Art
+Contains: 733 prefabs, 726 3D models, 3 scenes, 13 textures, 14 materials, 1 docs
+Installs to: Assets/Mnostva_Art, Assets/FantasyForest
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Low_Poly_Fantasy_Forest
+Package files: Low_Poly_Cartoon_Profession_Rooms_v1_0.zip (77.2 MB, 2025-09-18); Low_Poly_Fantasy_Forest_v1_02.rar (46.6 MB, 2025-09-19)
+Prefabs (80): Book_21, Plane, Potion_Master_Room_13, Lamp_1, Table_7, Pizzeria_19, Beer_mug_2, Cake_9, Glass_of_Wine_1, Plate_1, Award_1, Circus_room_17, Hoop_1, Shield_2, Tavern_Room_9, Skittle_3, Slice_of_pizza_6, Bottle_9, Carpet_1, Astrologers_Room_1, OpenBook_1, Books_5, Basket, Map, Cactus_2, Pot_9, Clown_Picture, Wall_Studio, Gardener_Room_7, Box_1, Plant_8, Chair_12, Microphone, Shelf_15, Jar_8, Picture_1, Stand_for_flasks, Bread_1, Window_3, Flask_4, Garden_2, Decorative_saucer, Candle_2, Instrument_1, Axe_1, Barrel_7, Flower_3, Bench, Spider_2, Plate_Turkey, Scooter, Painting_3, Chest_2, Scroll_4, Perfume_2, Ramekin_1, Cabinet_1, Stones, Rack, Wine_Bottle_2, ... (+20 more)
+3D models (60): Candle_2, Broom_1, Stand_with_pencils, OpenBook_1, Pizza_shovel, Chair_11, Book_10, Plant_9, Flag_1, Cake_1, Installation_2, Curtains_3, Books_14, Ivy_2, Computer, Flask_9, Scroll_1, Ottoman_2, Poster_circus_1, Sign, Wall_18, Poster_1, Glasses, Shelf_7, Drink_2, Turkey, Group_of_candles_2, Flower_4, Picture_9, Mushroom_5, Chest_1, Jar_Honey_1, Flowers_2, Bread_1, Carpet_2, Bottle_5, Pot_3, Wall_torch_1, Fence, Window_10, Apparat_2, Door_3, Painting_3, Beer_mug_1, Bee_Hive, Beehouse_1, Gardener_Room_7, Pot_Honey, Watering_Can, Floor_4, Target, Crystal_2, Spider_2, Bakery_Logo, Table_6, Board_with_drawings_light, Hand_mirror, Stand_2, Stand_barrel_1, Book_Stand
+Scenes (3): Demo, FantasyForest_Overview, FantasyForest_Demo
+Keywords (60): rooms, mnostva, cartoon, profession, interiors, forest, fantasy, vegetation, wall, ruins, plant, book, props, books, room, table, flask, shelf, pot, landscape, jar, window, floor, picture, chair, carpet, pizza, bottle, barrel, cake, flower, mushoom, tree, rock, slice, potion, lamp, stand, scroll, poster, honey, circus, box, board, mountains, pond, brick, glass, terrain, mushroom, flowers, fence, door, painting, cabinet, magic, tile, bridge, lantern, arch
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/01284fc3b6ef3010.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=993#993
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Fantasy%20Forest
+
+## #994 Low Poly Plant Collections
+Hard drive: Office Assets Hard Disk
+Category: Plants (guessed from name) | Folder group: New For Backup
+Version: 2.1 | Size: 26.0 MB | Date: 2025-08-07 | Render pipelines: Not marked
+Summary: 102 prefabs, 102 3D models, 2 scenes, 11 textures, 12 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Gamester
+Contains: 102 prefabs, 102 3D models, 2 scenes, 11 textures, 12 materials, 1 shaders, 1 docs
+Installs to: Assets/Gamester
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Low_Poly_Plant_Collections
+Package files: unityunreal.com_Low Poly Plant Collections v2.1.unitypackage (26.0 MB, 2025-08-07)
+Prefabs (77): Purple Violet_LOD, Monstera_01, Bluets_sparse_07, Bluets_main, African_violet_LOD, QueenAnne's_Lace_Wildflower_Sparse_01, BusyLizzie_pink_LOD, stalk_dense_01, stalk_small_B_02, BushwLeaf_LOD, BigLeafGeneric_02, stalk_dense_D_02, CupcakeWhite_03_LOD, Daffodil_white_LOD, BusyLizzie_violet_LOD, Daffodil_group_LOD, Oxeye_Daisy_Sparse_04, BusyLizzie_yellow_LOD, bush_v2_wdetail_LOD, Sun Violet_LOD, Wild_Cosmos_pink_03_LOD, Wild_Cosmos_pink_02_LOD, Tangerine Violet_LOD, CaliforniaPoppy_03_LOD, stalk_dense_C_01, Daffodil_yellow_LOD, stalk_small_C_01, CaliforniaPoppy_02_LOD, stalk_sparse_D_01, Orange Aster_LOD, PinkDaisy_LOD, stalk_small_02, QueenAnne's_Lace_Wildflower_01_LOD, BlueEyeGrass_01_LOD, Purple Aster_LOD, bush_v2_LOD, Gold_main_02, Fern_03A, CoralBells_green, BlueEyeGrass_02_LOD, Gold_sparse_02, YellowDaisy_LOD, Fern_02A, Blue Aster_LOD, Fern_02B, Wild_Cosmos_orange_02_LOD, VioletDaisy_LOD, Fern_01B, CupcakeWhite_02_LOD, CaliforniaPoppy_01_LOD, YellowAfricanDaisy_LOD, Fern_01A, Wild_Cosmos_orange_01_LOD, Wild_Cosmos_orange_03_LOD, stalk_small_D_01, BigLeafSpotted_01, QueenAnne's_Lace_Wildflower_02_LOD, stalk_sparse_01, blue rose_LOD, Big Leaf Generic_01, ... (+17 more)
+3D models (60): Sun Violet_LOD, Bluets_sparse_02, QueenAnne's_Lace_Wildflower_02_LOD, Wild_Cosmos_orange_02_LOD, Blue Aster_LOD, Big Leaf Generic_01_LOD, CupcakeWhite_01_LOD, African_violet_LOD, YellowDahlia_LOD, Fern_01A_LOD, Purple Aster_LOD, stalk_sparse_C_01, CupcakeWhite_02_LOD, blue rose_LOD, QueenAnne's_Lace_Wildflower_03_LOD, stalk_small_D_01, Oxeye_Daisy_Sparse_04, Wild_Cosmos_pink_03_LOD, African_violet_blue_LOD, QueenAnne's_Lace_Wildflower_Sparse_02, stalk_small_B_02, Gold_main, Indigo Violet_LOD, Bluets_main, stalk_dense_02, BusyLizzie_yellow_LOD, Wild_Cosmos_white_03_LOD, YellowAfricanDaisy_LOD, stalk_small_02, Gold_sparse_04, stalk_dense_B_02, Purple Violet_LOD, Fern_03A_LOD, AloreVera_01_LOD, QueenAnne's_Lace_Wildflower_01_LOD, PinkDaisy_LOD, Bush_LOD, Wild_Cosmos_pink_01_LOD, Fern_01B_LOD, Fern_02B_LOD, stalk_sparse_D_01, CaliforniaPoppy_03_LOD, Daffodil_white_LOD, CoralBells_purple, BushwLeaf_LOD, CaliforniaPoppy_01_LOD, stalk_small_C_02, stalk_dense_C_01, Wild_Cosmos_pink_02_LOD, VioletDaisy_LOD, BigLeafSpotted_01_LOD, CoralBells_green, stalk_dense_D_01, Monstera_01_LOD, Fern_02A_LOD, BlueEyeGrass_02_LOD, bush_v2_wdetail_LOD, bush_v2_LOD, BigLeafGeneric_02_LOD, Oxeye_Daisy_Main_02
+Scenes (2): Demo(mix match), Demo(all)
+Keywords (60): flowers, gamester, stylized, scattering, stalks, detail, flower, sparse, bluets, wild, cosmos, stalk, daisy, leaf, big, bush, oxeye, gold, plants, queen, anne, lace, wildflower, white, violet, dense, small, pink, basket, blue, orange, cupcake, busy, lizzie, yellow, fern, daffodil, california, poppy, african, aster, coral, bells, eye, grass, purple, generic, rose, upgrade, sun, monstera, bushw, dahlia, group, wdetail, indigo, tangerine, alore, vera, install
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c2095e1b071a81e4.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=994#994
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Plant%20Collections
+
+## #995 Low Poly Terrain Pack
+Hard drive: Office Assets Hard Disk
+Category: Environment (guessed from name) | Folder group: New For Backup
+Version: - | Size: 3.8 MB | Date: 2025-09-15 | Render pipelines: Not marked
+Summary: 25 prefabs, 25 3D models, 1 scenes. Pipeline: Not marked. Installs to: Assets/EldamarStudio
+Contains: 25 prefabs, 25 3D models, 1 scenes, 1 docs
+Installs to: Assets/EldamarStudio
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Low_Poly_Terrain_Pack
+Package files: Low_Poly_Terrain_Pack (1).zip (3.8 MB, 2025-09-15)
+Prefabs (1): Terrain_25
+3D models (1): Terrain_10
+Scenes (1): Low Poly Terrain Pack
+Keywords (3): terrain, eldamar, studio
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8230f7c0a1c1b94e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=995#995
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Terrain%20Pack
+
+## #996 Magic Circle Fx Pack 1
+Hard drive: Office Assets Hard Disk
+Category: Particles (guessed from name) | Folder group: New For Backup
+Version: 1.0.2 | Size: 197.6 MB | Date: 2025-07-02 | Render pipelines: Not marked
+Summary: 282 prefabs, 10 3D models, 1 scenes, 2 scripts, 121 textures, 87 materials. Pipeline: Not marked. Installs to: Assets/Magic Circle Fx
+Contains: 282 prefabs, 10 3D models, 1 scenes, 2 scripts, 121 textures, 87 materials, 1 docs
+Installs to: Assets/Magic Circle Fx
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Magic Circle Fx Pack 1
+Package files: Magic Circle Fx Pack 1.0.2.zip (197.6 MB, 2025-07-02)
+Prefabs (80): MC09_Purple, MC12_Blue, MC02_Blue, MC34_Blue, MC04_Yellow, MC35_Green, MC15_Caribbean, MC25_Blue, MC14_Blue, MC21_Yellow, MC32_Yellow, MC06_Blue, MC04_Orange, MainCameraPivot, MC37_Green, MC10_Blue, MC16_Caribbean, MC37_Purple, MC09_Caribbean, MC20_Yellow, MC02_Caribbean, MC08_Green, MC15_Yellow, MC36_Red, MC36_Green, MC18_Orange, MC24_Red, MC32_Caribbean, MC04_Green, MC23_Purple, MC19_Yellow, MC31_Green, MC07_Red, MC12_Red, MC05_Purple, MC22_Yellow, MC30_Green, MC26_Purple, MC07_Orange, MC38_Green, MC14_Green, MC12_Purple, MC22_Red, MC35_Orange, MC22_Caribbean, MC31_Yellow, MC14_Caribbean, MC09_Orange, MC33_Blue, MC11_Caribbean, MC37_Orange, MC38_Caribbean, MC30_Yellow, MC38_Blue, MC02_Red, MC29_Green, MC40_Blue, MC31_Blue, MC34_Red, MC35_Caribbean, ... (+20 more)
+3D models (7): RayMesh_1, Raymesh_Star_6_1, RayMesh_Default, Raymesh_Star_4_1, RayMesh_Octagon, RayMesh_Triangle, Raymesh_Star_5
+Scenes (1): DemoScene
+Keywords (43): magic, circle, vfx, dark, bright, purple, blue, yellow, green, caribbean, orange, red, ground, environment, ray, raymesh, star, mouse, glow, key, sparks, top, button, lightray, camera, pivot, left, add, clouds, noise, vfxcamera, controller, magical, symbol, cursor, spawn, mul, vfxspawner, middle, right, octagon, document, triangle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ad89be288e531b6a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=996#996
+Asset Store search: https://assetstore.unity.com/search?q=Magic%20Circle%20Fx%20Pack%201
+
+## #997 Maintainer 2
+Hard drive: Office Assets Hard Disk
+Category: Scripts (guessed from name) | Folder group: New For Backup
+Version: - | Size: 1.5 MB | Date: 2025-09-22 | Render pipelines: Not marked
+Summary: 1 scenes, 199 scripts, 70 textures. Pipeline: Not marked. Installs to: Assets/Plugins
+Contains: 1 scenes, 199 scripts, 70 textures, 2 docs
+Installs to: Assets/Plugins
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Maintainer_2
+Package files: Maintainer_2_v2_0_0.rar (1.5 MB, 2025-09-22)
+Scenes (1): Maintainer Demo
+Keywords (60): maintainer, code, stage, modules, based, records, issues, references, tree, map, tabs, detectors, scan, detector, interfaces, finder, issue, cleaner, filters, project, tab, dependencies, entry, implementation, record, listeners, enums, parsers, views, listener, child, parser, begin, end, item, arrow, processor, info, hierarchy, routines, abstract, left, reference, scanners, user, view, extension, storage, window, processing, conjunction, abstractions, list, select, igame, icomponent, reveal, iasset, filter, double
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ca30bc74a75d93d3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=997#997
+Asset Store search: https://assetstore.unity.com/search?q=Maintainer%202
+
+## #998 Map Track Markers VFX
+Hard drive: Office Assets Hard Disk
+Category: Particles (guessed from name) | Folder group: New For Backup
+Version: 2.13 | Size: 21.8 MB | Date: 2026-11-28 | Render pipelines: Not marked
+Summary: 14 prefabs, 2 3D models, 1 scenes, 1 scripts, 15 textures, 10 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Hovl Studio
+Contains: 14 prefabs, 2 3D models, 1 scenes, 1 scripts, 15 textures, 10 materials, 2 shaders
+Installs to: Assets/Hovl Studio
+On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Map Track Markers VFX
+Package files: Map Track Markers VFX v2.13.rar (21.8 MB, 2026-11-28)
+Prefabs (8): Marker 3, Marker 1 Loop, Marker 4 Loop, Marker 6 Loop, Marker 3 Loop, Marker 2 Loop, Marker 5 Loop, Marker 7 Loop
+3D models (2): CylinderFromGround, HalfCylinder2
+Scenes (1): Demo scene MTM
+Keywords (31): hovl, studio, hsfiles, map, track, markers, vfx, marker, circle, loop, concrete, slab, arrow, bcg, center, glow, noise, gradient, cylinder, orbs, floor, mtm, add, point, from, ground, smoothness, blend, half, raycast, instance
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/46a0ee55368fea02.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=998#998
+Asset Store search: https://assetstore.unity.com/search?q=Map%20Track%20Markers%20VFX
+
+NEXT PAGE (41 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-41.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

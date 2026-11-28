@@ -1,0 +1,424 @@
+# Unity Asset Catalog: full details, page 24 of 43
+Assets #575 to #599 (1070 assets in total).
+
+## #575 Fishing Gear Pack PBR
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 23.4 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 6 prefabs, 7 3D models, 1 scenes, 14 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Fishing gear pack
+Contains: 6 prefabs, 7 3D models, 1 scenes, 14 textures, 10 materials, 2 docs
+Installs to: Assets/Fishing gear pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Fishing Gear Pack PBR
+Package files: Fishing Gear Pack PBR v1.0 (Apr 5 2022).unitypackage (23.4 MB, 2023-10-09)
+Prefabs (5): hook, bobber01, fishing_boat 1, rod 1, firstaidkit 1
+3D models (6): hook, firstaidkit, fishing_boat, rod, tackle_box, bobber01
+Scenes (1): showcase
+Keywords (21): fishing, gear, rod, boat, tackle, box, firstaid, hook, bobbers, lambert, transparency, bobber, firstaidtools, faid, showcase, firstaidkit, www, unityassetcollection, com, fistaidtools, fboat
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/32278529fdba9357.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=575#575
+Asset Store search: https://assetstore.unity.com/search?q=Fishing%20Gear%20Pack%20PBR
+
+## #576 Food - Fruits Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.9 | Size: 74.3 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 61 prefabs, 61 3D models, 104 textures, 50 materials. Pipeline: Not marked. Installs to: Assets/Food - Fruits Pack
+Contains: 61 prefabs, 61 3D models, 104 textures, 50 materials, 5 docs
+Installs to: Assets/Food - Fruits Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Food - Fruits Pack
+Package files: Food - Fruits Pack v1.9 (1).unitypackage (74.3 MB, 2023-11-02)
+Prefabs (61): Lemon, Pepper_G_Top, Kiwi_Bottom, Strawberry, Tomato_Half_Top, HoneydewMelon_Bottom, Apple_R_Front, Pomegranate_Back, Watermelon, Plum_Front, Pepper_Pointed_Top, Watermelon_Bottom, Apple_G_Front, Pineapple_Top, Pepper_G, Apple_R_Back, Banana_Top, Pear_Front, Pepper_R_Bottom, Strawberry_Front, Pomegranate, Orange_Top, HoneydewMelon, Pomegranate_Front, Pepper_G_Bottom, Pepper_R_Top, Lime_Top, Pear, Pepper_Y_Bottom, Plum, Pepper_R, Coconut, Pineapple, Strawberry_Back, Pepper_Y_Top, Lemon_Top, Kiwi, Pineapple_Bottom, Pear_Back, Plum_Back, Coconut_Bottom, Apple_G, Apple_R, Orange, Apple_G_Back, Pepper_Pointed_Bottom, Coconut_Top, Lemon_Bottom, Tomato_Half_Bottom, HoneydewMelon_Top, Tomato, Plum_Seed, Banana_Bottom, Pepper_Pointed, Lime, Lime_Bottom, Pepper_Y, Watermelon_Top, Kiwi_Top, Orange_Bottom, ... (+1 more)
+3D models (60): Watermelon_Top, Apple_G_Front, Strawberry, Kiwi_Top, Watermelon, Coconut, Pepper_Pointed_Top, Apple_R, Plum_Back, Pomegranate_Back, Pepper_Pointed, Strawberry_Front, Banana, Watermelon_Bottom, HoneydewMelon, Pear, Pepper_Pointed_Bottom, Pepper_Y_Bottom, Pomegranate, Pepper_G_Bottom, Coconut_Bottom, Orange, Apple_R_Front, Kiwi, Apple_G, Pepper_R, Lime_Top, Pepper_G_Top, Orange_Bottom, Banana_Top, Apple_G_Back, Pineapple_Bottom, Tomato_Half_Top, HoneydewMelon_Top, Lime, Plum, Plum_Front, Plum_Seed, Banana_Bottom, Pepper_Y, Pepper_Y_Top, Pear_Back, Orange_Top, Lemon_Bottom, HoneydewMelon_Bottom, Pepper_R_Top, Apple_R_Back, Strawberry_Back, Pepper_R_Bottom, Tomato, Lime_Bottom, Pineapple, Lemon_Top, Pineapple_Top, Kiwi_Bottom, Pepper_G, Lemon, Coconut_Top, Pomegranate_Front, Pear_Front
+Keywords (41): food, fruits, pepper, whole, half, section, illustrator, apple, stem, plum, top, bottom, coconut, strawberry, pomegranate, orange, pineapple, pear, tomato, kiwi, watermelon, lemon, pointed, banana, honeydew, melon, lime, front, back, leaves, seed, green, red, textural, yellow, inside, www, unityassetcollection, com, rim, read
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9dd68fc317ad3f5e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=576#576
+Asset Store search: https://assetstore.unity.com/search?q=Food%20-%20Fruits%20Pack
+
+## #577 Food and Drink
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 14.1 MB | Date: 2024-07-31 | Render pipelines: Not marked
+Summary: 1 3D models, 1 scenes, 38 textures, 13 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Food and Drink
+Contains: 1 3D models, 1 scenes, 38 textures, 13 materials, 1 shaders, 1 docs
+Installs to: Assets/Food and Drink
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Food and Drink
+Package files: Food and Drink v1.0.unitypackage (14.1 MB, 2024-07-31)
+3D models (1): Food_and_Drink_fbx
+Scenes (1): Food and Drink
+Keywords (19): food, drink, plate, map, wine, nmap, cube, cubemap, light, cup, napkin, glass, label, www, unityassetcollection, com, clear, metal, chrome
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/be2d207741b10494.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=577#577
+Asset Store search: https://assetstore.unity.com/search?q=Food%20and%20Drink
+
+## #578 Gadget Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 70.3 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 12 prefabs, 11 3D models, 1 scenes, 48 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Dnk_Dev
+Contains: 12 prefabs, 11 3D models, 1 scenes, 48 textures, 12 materials, 1 docs
+Installs to: Assets/Dnk_Dev
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Gadget Pack
+Package files: Gadget Pack v1.0.unitypackage (70.3 MB, 2023-12-06)
+Prefabs (9): P_GraphicsTablet01, P_Telefone01Old, P_Telefone01, P_FlashDriveCipher01, P_VirtualGlasses01, P_PortableHDD, P_Headphones02, P_PowerBank01, P_Tablet01
+3D models (8): SM_VirtualGlasses01, SM_GraphicsTablet01, SM_Headphones01, SM_Telefone01, SM_PortableHDD, SM_FlashDriveCipher01, SM_Tablet01, SM_PowerBank01
+Scenes (1): GadgetDemo
+Keywords (19): gadget, dnk, dev, telefone, tablet, headphones, portable, hdd, virtual, glasses, flash, drive, cipher, power, bank, old, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/79edfdb64d6f2012.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=578#578
+Asset Store search: https://assetstore.unity.com/search?q=Gadget%20Pack
+
+## #579 Gear Saw Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.1 | Size: 17.3 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 6 prefabs, 1 3D models, 1 scenes, 26 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/Gears_Saws_Pack
+Contains: 6 prefabs, 1 3D models, 1 scenes, 26 textures, 9 materials
+Installs to: Assets/Gears_Saws_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Gear Saw Pack
+Package files: Gear Saw Pack v1.1.unitypackage (17.3 MB, 2023-11-02)
+Prefabs (6): Gear B, Saw A, Gear C, Gear A, Saw C, Saw B
+3D models (1): Gears_Saws
+Scenes (1): scene
+Keywords (7): saws, gears, gear, saw, blade, diff, spec
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e9397b1d68545a49.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=579#579
+Asset Store search: https://assetstore.unity.com/search?q=Gear%20Saw%20Pack
+
+## #580 Giftboxes Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 33.7 MB | Date: 2023-12-15 | Render pipelines: Not marked
+Summary: 27 prefabs, 9 3D models, 1 scenes, 13 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/Giftboxes Pack
+Contains: 27 prefabs, 9 3D models, 1 scenes, 13 textures, 9 materials
+Installs to: Assets/Giftboxes Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Giftboxes Pack
+Package files: Giftboxes Pack v1.0.unitypackage (33.7 MB, 2023-12-15)
+Prefabs (9): GiftBoxTopB, BigGiftBoxB, SmallGiftBoxB, SmallGiftBoxA 1, BigGiftBoxC, GiftBoxTopA, BigGiftBoxA, GiftBoxTopC, SmallGiftBoxC
+3D models (9): BigGiftBoxC_Model, GiftBoxTopB_Model, SmallGiftBoxC_Model, BigGiftBoxA_Model, GiftBoxTopC_Model, BigGiftBoxB_Model, SmallGiftBox_Model, SmallGiftBoxA_Model, GiftBoxTopA_Model
+Scenes (1): DemoScene
+Keywords (8): gift, box, giftboxes, top, big, small, transparency, boxes
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ccdf608361857615.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=580#580
+Asset Store search: https://assetstore.unity.com/search?q=Giftboxes%20Pack
+
+## #581 Glassware Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 7.2 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 125 prefabs, 65 3D models, 7 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/AdventureForge
+Contains: 125 prefabs, 65 3D models, 7 textures, 6 materials, 1 docs
+Installs to: Assets/AdventureForge
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Glassware Pack
+Package files: Glassware Pack.unitypackage (7.2 MB, 2023-10-09)
+Prefabs (47): GlassCabinetLitFingerprintMetalBrudhed10, GlassCabinet02, GlassCabinetFingerprintMetalBrushed02, GlassCabinetMetalBrushed01, GlassCabinetLitMetalBrushed01, GlassTestTubeRacks8TestTubes, GlassCabinetLit01, GlassMeasuringCylinderMedium, GlassOldFashioned, GlassCabinetLitFingerprint03, GlassCabinetFingerprint06, GlassVolumetricFlasksLarge, GlassBowl03, GlassVase03, GlassWaterCarafe, GlassJarRoundSmall, GlassTestTubeRacks4TestTubes, GlassPetriDish, GlassHighball, GlassBrandy, GlassGlaszylinderLarge, GlassTulipChampagne, GlassFunnel, GlassGlaszylinderSmall, GlassRedWine, GlassWineCarafe, GlassPitcherFine01, GlassTestTube, GlassRusticFlask01, GlassErlenmeyerFlaskMedium, GlassTestTubeRacksEmpty, GlassBeakerSmall, GlassVolumetricFlasksSmall, GlassFootedPilsner, GlassMeasuringCylinderSmall, GlassWhiteWine, GlassMeasuringCylinderLarge, GlassWhiskeySour, GlassVolumetricFlasksMedium, GlassShot, GlassJarRoundLarge, GlassBeakerLarge, GlassCordial, GlassBeakerMedium, GlassErlenmeyerFlaskLarge, GlassCocktail, GlassErlenmeyerFlaskSmall
+3D models (41): AFGlassWhiteWine, AFGlassErlenmeyerFlaskLarge, AFGlassTulipChampagne, AFGlassCordial, AFGlassErlenmeyerFlaskSmall, AFGlassBowl03, AFGlassCabinetLit10, AFGlassTestTubeRacks4TestTubes, AFGlassOldFashioned, AFGlassBeakerSmall, AFGlassCabinet08, AFGlassVolumetricFlasksLarge, AFGlassWineCarafe, AFGlassVase02, AFGlassHighball, AFGlassErlenmeyerFlaskMedium, AFGlassRedWine, AFGlassGlaszylinderLarge, AFGlassTestTubeRacksEmpty, AFGlassBrandy, AFGlassMeasuringCylinderLarge, AFGlassShot, AFGlassJarRoundLarge, AFGlassCocktail, AFGlassGlaszylinderSmall, AFGlassRusticFlask01, AFGlassWhiskeySour, AFGlassPitcherFine01, AFGlassVolumetricFlasksSmall, AFGlassVolumetricFlasksMedium, AFGlassPetriDish, AFGlassBeakerLarge, AFGlassWaterCarafe, AFGlassFunnel, AFGlassMeasuringCylinderMedium, AFGlassJarRoundSmall, AFGlassMeasuringCylinderSmall, AFGlassBeakerMedium, AFGlassFootedPilsner, AFGlassTestTube, AFGlassTestTubeRacks8TestTubes
+Keywords (60): cabinet, adventure, forge, glassware, pre, fab, glass, lit, metal, fingerprint, brushed, geometry, afglass, chemistry, household, large, small, babinet, brudhed, flask, tube, bowl, medium, specularity, vase, wine, erlenmeyer, racks, measuring, cylinder, beaker, volumetric, flasks, emmision, round, tubes, carafe, jar, glaszylinder, white, tulip, champagne, cordial, radial, old, fashioned, afled, afbrushed, water, petri, dish, highball, brandy, red, cork, empty, shot, funnel, cocktail, pitcher
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/28e6306739afa914.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=581#581
+Asset Store search: https://assetstore.unity.com/search?q=Glassware%20Pack
+
+## #582 Goblin Towers Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 2.0 | Size: 13.5 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 50 prefabs, 21 3D models, 2 scenes, 8 scripts, 5 animations, 32 textures, 41 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/TowerDefence_Vsquad
+Contains: 50 prefabs, 21 3D models, 2 scenes, 8 scripts, 5 animations, 32 textures, 41 materials, 1 shaders, 1 docs
+Installs to: Assets/TowerDefence_Vsquad
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Goblin Towers Pack
+Package files: Goblin Towers Pack v2.0.rar (13.5 MB, 2024-09-23)
+Prefabs (24): Castle_3, GB_Sandglass_3, GB_Pyro_impact1, GB_Crystal_impact_1, GB_Crystal_3, GB_ballista_1, GB_sandglass_bullet2, Gate, GB_Pyro_bullet_2, GB_ballista_impact_1, GB_Castle_1, GB_sandglass_impact2, GB_Pyro_2, Render_camera_2, GB_bullet_FX_1, GB_Portal, Zone, GB_Crystal_bullet3, Cube_enemyDeath, WayPoint_1, GB_Road_1, Goblin_test, GB_Grass_1, shootElement
+3D models (12): GB_Pyro_3, GB_Crystal_2, Goblin_t_pose, GB_Sandglass_3, Goblin_idle, GB_ballista_1, Cube_1, GB_Castle_1, Goblin_attack, GB_Portal_1, Goblin_death, Goblin_run
+Scenes (2): GB_ALL_in_line, GB_12_IN_1_demoscene
+Keywords (52): tower, defence, vsquad, sandglass, crystal, goblin, pyro, impact, characters, ballista, bullet, hits, bullets, cubes, additive, castle, info, gate, fire, cannon, enemy, portal, grass, splash, road, cube, smoke, blend, bat, camera, sky, death, blended, pose, idle, post, processing, profile, wave, spawn, all, line, zone, demoscene, attack, standart, way, point, run, shoot, element, trigger
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4f3735c5d40a7c66.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=582#582
+Asset Store search: https://assetstore.unity.com/search?q=Goblin%20Towers%20Pack
+
+## #583 Good Food
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 2.0 | Size: 59.7 MB | Date: 2024-10-04 | Render pipelines: Not marked
+Summary: 38 3D models, 1 scenes, 6 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Good_Food
+Contains: 38 3D models, 1 scenes, 6 textures, 2 materials, 1 docs
+Installs to: Assets/Good_Food
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Good Food
+Package files: Good Food v2.0.unitypackage (59.7 MB, 2024-10-04)
+3D models (38): Cheese_Set, Honey, Sang_Set, Bread_White_Half, Chicken_leg, Cake, Egg_Dark, Bread_Black_Half, Bread_Black_Piece, Bread_Black_Quarters, Sang_piece, Bread_White_Piece, Pint, Bread_White_Set, Egg_quail, Cheese, Fried_eggs, Plate_Ceramic_A, Cheese_Piece_A, Black_Bread_Set, Bread_White, Sausage, Plate_Ceramic_C, Egg_White, Ham, Cheese_Piece_B, Chicken_Legs_Set, Ham_Set, Cake_Set, Sang, Bread_Black, Sang_half, Ham_piece, Milk_Pitcher, Fried_Eggs_Set, Eggs_Set, Sausage_Set, Plate_Ceramic_B
+Scenes (1): Good_Food
+Keywords (29): food, good, bread, piece, white, black, cheese, sang, dishes, half, egg, eggs, plate, ceramic, ham, chicken, cake, fried, sausage, honey, leg, dark, quarters, pint, quail, notes, legs, milk, pitcher
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6ac6d4cc5cd92ed6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=583#583
+Asset Store search: https://assetstore.unity.com/search?q=Good%20Food
+
+## #584 HQ Industrial Mega Kit
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 192.2 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 125 prefabs, 41 3D models, 1 scenes, 176 textures, 85 materials. Pipeline: Not marked. Installs to: Assets/HQ PBR
+Contains: 125 prefabs, 41 3D models, 1 scenes, 176 textures, 85 materials
+Installs to: Assets/HQ PBR
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/HQ Industrial Mega Kit
+Package files: HQ Industrial Mega Kit.unitypackage (192.2 MB, 2023-10-09)
+Prefabs (80): decal_controlled_temp_a_01, garage_door_a_01_open_set, conveyor_belt_a_01, paper_sheet_h_01, storage_crate_a_01, cardboard_box_a_01_clutter, wood_pallet_stack_b_01, wall_stencil_F, plastic_bin_a_01, wall_stencil_4, paper_news_a_01, cardboard_box_simple_a_01_open, shelving_metal_a_01, wall_stencil_A, step_ladder_a_01, bag_fertilizer_a_01, cardboard_box_simple_b_01_open, water_reservoir_sign_a_01, decal_authorized_personel_a_01, decal_water_in_use_a_01, wood_pallet_stack_a_01, drain_mat_a_01, cargo_tarp_a_01, blacksmith_hammer_a_01, parcel_box_a_01, cardboard_box_c_01, fire_extinguisher_a_01, paper_legal_pad_a_01, conveyor_belt_b_01, metal_pipe_c_01_backfaces, decal_warning_hot_a_01, wood_pallet_stack_c_01, decal_machinery_danger_a_01, wall_stencil_B, metal_pipe_a_01, decal_out_of_order_sign_a_01, decal_warning_biohazard_b_01, metal_pipe_b_01, cardboard_box_b_01, paper_news_clipping_a_01, decal_caution_machinery_a_01, garage_door_a_01_closed_set, paper_sheet_f_01, cargo_pedestal_a_01, paper_stack_b_01, paper_crumpled_a_01, cargo_tarp_b_01, pallet_wrapped_b_01, paper_crumpled_h_01, storage_crate_c_01, paper_crumpled_c_01, paper_crumpled_b_01, decal_danger_high_voltage_a_01, paper_news_c_01, decal_warning_shock_a_01, garage_door_a_01_half_set, decal_restricted_area_a_01, paper_news_clipping_b_01, metal_pipe_b_01_backfaces, cardboard_box_simple_c_01_open, ... (+20 more)
+3D models (41): fx_lightcone_01, conveyor_belt_a_01, pallet_wrapped, wood_pallet_covered_a_01, trashbag_a_01, conveyor_belt_b_01, paper_clutter_master, garage_door_master, decal_vent_a_01, locker_hiding_a_01, step_ladder_a_01, electric_generator_master, propane_gas_tank_a_01, cardboard_box_simple_01, water_reservoir_master, conveyor_belt_c_01, wall_stencil_master, decal_signs_warning_master, steel_vat_tank_a_01, cardboard_box_simple_01_open, cardboard_box_01, shelving_metal_a_01, plastic_drum_a_01, paper_legal_pad_a_01, stadium_light_a_01, metal_pipe_pipe_insulated_master, loud_speaker_mounted_a_01, bag_fertilizer_a_01, aluminum_chair_table_01, fire_extinguisher_a_01, decal_out_of_order_sign_a_01, plastic_bin_a_01, decal_rectangle_a_01, pedestal_a_01, shipping_crate_a_01, compressed_air_tank_a_01, cardboard_box_01_open, drain_mat_master, storage_crate_master, blacksmith_hammer_a_01, wood_pallet_a_01
+Scenes (1): DemoScene
+Keywords (60): pbr, warehouse, decal, decals, diff, paper, wall, stencil, box, norm, cardboard, pallet, tank, metal, plastic, news, tiling, crate, pipe, warning, conveyor, shipping, wrapped, water, stadium, light, cargo, insulated, tarp, storage, bag, belt, crumpled, wood, papers, aluminum, steel, garage, door, reservoir, ladder, parcel, drain, drum, step, shelving, caution, fertilizer, propane, gas, fire, extinguisher, legal, pad, electric, generator, vat, open, blacksmith, hammer
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c62a02b5a5f4fd4c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=584#584
+Asset Store search: https://assetstore.unity.com/search?q=HQ%20Industrial%20Mega%20Kit
+
+## #585 Industrial Props Pack - PBR
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 529.9 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 78 prefabs, 50 3D models, 1 scenes, 114 textures, 66 materials. Pipeline: Not marked. Installs to: Assets/Industrial_Props_Pack
+Contains: 78 prefabs, 50 3D models, 1 scenes, 114 textures, 66 materials
+Installs to: Assets/Industrial_Props_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Industrial Props Pack - PBR
+Package files: Industrial Props Pack - PBR v1.0.unitypackage (529.9 MB, 2023-11-02)
+Prefabs (77): Wood_Box, Red_Barrel, Ladder, Pipe_F_Red, Pipe_F_Blue, Pipe_Suport, JarryCan_Red, Container_White, Electric_Fuse_Box, Handrail_B, Stair_A, Gas_Bottle, Container_Orange, Pipe_C_Yellow, Pipe_E_Yellow, Pipe_B_Metal, Plastic_Barrel, Pushcart, Air_Duct_B, Cone, Fences_A, Cement_B, Pipe_F_Metal, Shelf, Fences_C, Pipe_D_Metal, Door_B, Air_Duct_F, Tire, Support_B, Water_Tank, Air_Duct_D, Pipe_E_Metal, Paper_Box, Air_Duct_A, Pipe_A_Rust, Container_Red, Pipe_Suport_Rust, Door_A, Pipe_C_Red, Segment, Pipe_D_Rust, Support_A, Pipe_C_Rust, Pipe_D_Red, Pipe_B_Red, JarryCan_Blue, Handrail_A, Pipe_E_Rust, Wooden_Stand, Pipe_B_Rust, Pipe_F_Rust, Pipe_A_Yellow, Container_Blue, Pipe_D_Yellow, Air_Duct_C, Cement, Pipe_B_Blue, Blue_Barrel , Pipe_F_Yellow, ... (+17 more)
+3D models (46): Pipe_E, Floodlight, Gas_Bottle, Pipe_A, Segment, Door_A, Cone, Cement_B, Pipe_C, Cement, Wooden_Stand, Paper_Box, JarryCan, Pushcart, Electric_Fuse_Box, Ladder, Handrail_A, Handrail_B, Door_B, Gas_Tank, Fences_C, Stair, Fences_B, Air_Duct_B, Support_B, Barrel, Air_Duct_F, Water_Tank, Air_Duct_E, Shelf, Tire, Stair_A, Stair_B, Container, Wood_Box, Fences_A, Air_Duct_A, Pipe_B, Air_Duct_C, Pipe_Suport, Pipe_D, Plastic_Barrel, Support_A, Air_Duct_D, Pipe_F, Garbage
+Scenes (1): Demo_Scene
+Keywords (53): industrial, props, pipes, box, air, duct, barrel, gas, containers, stair, tank, pipe, wooden, container, blue, bottle, cement, floodlight, red, stand, garbage, shelf, tire, meshs, electric, fuse, water, plastic, cone, pushcart, jerrycan, ladder, yellow, rust, metal, paper, name, door, concrete, jarry, can, wood, suport, fences, orange, white, black, floors, handrail, support, segment, normmal, specula
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/564345f1d9cf7d9c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=585#585
+Asset Store search: https://assetstore.unity.com/search?q=Industrial%20Props%20Pack%20-%20PBR
+
+## #586 Industry Props Pack 4
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.2 | Size: 513.2 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 130 prefabs, 128 3D models, 1 scenes, 31 textures, 22 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/IndustryPropsPack4
+Contains: 130 prefabs, 128 3D models, 1 scenes, 31 textures, 22 materials, 2 shaders
+Installs to: Assets/IndustryPropsPack4
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Industry Props Pack 4
+Package files: Industry Props Pack 4 v1.2.unitypackage (513.2 MB, 2023-12-06)
+Prefabs (21): Container, Trash04, Sack2, Signs58, TrashCan3, Money3, Safe, TrashCan1Cap, TrashDecal3, ATM, Dumpster, Canister1, ContainerDoorR, Garbage01, Box3, DumpsterTrash, DumpsterCap, TrashCan1Trash, TrashCan2Cap, ContainerDoorL, SafeDoor
+3D models (21): Signs03, Trash02, TrashCan1, ATM, Box3, Money4, TrashDecal, Dumpster, TrashCan2Cap, SafeDoor, DumpsterCap, Container, Sack2, Safe, Canister2, ContainerDoorL, Garbage01, DumpsterTrash, TrashCan1Trash, ContainerDoorR, TrashCan1Cap
+Scenes (1): Sample
+Keywords (24): industry, props, signs, trash, container, can, decal, money, box, dumpster, canister, srm, cap, door, sack, safe, atm, dirt, garbage, sky, fog, profile, gray, alpha
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f6fb8bf4dc10b496.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=586#586
+Asset Store search: https://assetstore.unity.com/search?q=Industry%20Props%20Pack%204
+
+## #587 Japanese School Lunch
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 177.4 MB | Date: 2019-10-30 | Render pipelines: Not marked
+Summary: 125 prefabs, 50 3D models, 1 scenes, 83 textures, 40 materials. Pipeline: Not marked. Installs to: Assets/JP_School lunch
+Contains: 125 prefabs, 50 3D models, 1 scenes, 83 textures, 40 materials, 1 docs
+Installs to: Assets/JP_School lunch
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Japanese School Lunch
+Package files: Japanese School Lunch v1.0.unitypackage (177.4 MB, 2019-10-30)
+Prefabs (75): milk01_3_1, table01_2_1, bowl02_18cm_food01_2, bag01_1, milk01_lid_2, milk02_1_1, bowl01_15cm, tray01_3, milk01_cover_2, bowl02_18cm_8, pot01_L_soup, bowl01_18cm_food01_1, bowl02_12cm_6, bowl01_15cm_food01_2, pot01_L_stew, Lunch_Sample_C, food01_rice, bowl01_12cm_rice, bowl02_15cm_4, bowl02_12cm_soup, food-container02_2, table01_1_1, tongs01, dessert01_spoon1, bowl02_15cm_food02, basket01, pot01_S_salad, spoon01, food-container01_S, dessert01_2, bowl02_12cm_pineapple, milk02_2_3, bowl02_12cm_rice, food03_spinach, bowl01_12cm_pineapple, bowl01_15cm_food02, chopsticks01_1, milk01_2_1, food02_kurokke, food03_salad, bowl02_15cm_food01_2, pot01_S_spinach, ladle01, Lunch_Sample_D, food01_fish2, food03_soup, bowl02_18cm_food02, food02_stew, food03_rice, milk02_straw, bowl01_18cm, milk01_1_2, milk-crate01_1, bowl01_18cm_food02, food-container01_L_rice, food01_soup, cutlery-basket01, bowl02_12cm_stew, Lunch_Sample_A, Lunch_Sample_E, ... (+15 more)
+3D models (43): bowl02_15cm, food-container01_L, food02_kurokke, food-container02, dessert01_spoon1, table01_2, bowl01_18cm, food03_soup, food03_rice, chopsticks01, food01_rice, bread01, food01_soup, bowl01_12cm, milk02_straw, bag01_1, food02_pineapple, pot01_L, food01_fish2, food02_salad, milk-crate01, tray01, tongs01, dessert01_1, food03_spinach, milk02_1, milk01_2, basket01, ladle01, food03_stew, bowl01_15cm, pot01_S, food03_milk, spoon01, milk01_lid, bowl02_18cm, food01_spinach, milk01_cover, food02_stew, cutlery-basket01, food-container01_S, bowl02_12cm, food03_salad
+Scenes (1): School_Lunch
+Keywords (45): lunch, school, food, bowl, milk, container, nrm, mtl, crate, tray, pot, table, dessert, basket, soup, rice, stew, spoon, ladle, bread, cutlery, salad, spinach, bag, pineapple, fish, lid, cover, chopsticks, profiles, kurokke, lightmap, comp, tongs, trans, straw, pps, reflection, probe, dir, ppv, hig, light, lighting, sky
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e0594be0efd21cb8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=587#587
+Asset Store search: https://assetstore.unity.com/search?q=Japanese%20School%20Lunch
+
+## #588 Kettle Grill PBR
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 66.4 MB | Date: 2023-06-09 | Render pipelines: Not marked
+Summary: 2 prefabs, 2 3D models, 1 scenes, 31 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/00Laboratories
+Contains: 2 prefabs, 2 3D models, 1 scenes, 31 textures, 7 materials
+Installs to: Assets/00Laboratories
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Kettle Grill PBR
+Package files: Kettle Grill PBR v1.0.unitypackage (66.4 MB, 2023-06-09)
+Prefabs (2): Grill_Clean, Grill_Rusty
+3D models (2): Grill, Grill_rocks
+Scenes (1): Grill
+Keywords (12): grill, laboratories, clean, rusty, rocks, lid, wheels, support, transparency, smoothness, emissive, structure
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ab5e591f8cc5f4d9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=588#588
+Asset Store search: https://assetstore.unity.com/search?q=Kettle%20Grill%20PBR
+
+## #589 Levers Buttons and Switches
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 26.9 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 12 3D models, 1 scenes, 22 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Levers_Buttons_Switches
+Contains: 12 3D models, 1 scenes, 22 textures, 13 materials
+Installs to: Assets/Levers_Buttons_Switches
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Levers Buttons and Switches
+Package files: Levers Buttons and Switches 1.0.unitypackage (26.9 MB, 2023-11-02)
+3D models (6): Lever_02, Button_01, Enviro, Detonator, Switcher, Wheel
+Scenes (1): Demo_scene
+Keywords (10): levers, buttons, switches, button, lever, switcher, wheel, detonator, enviro, old
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/07cab56f72ce7d34.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=589#589
+Asset Store search: https://assetstore.unity.com/search?q=Levers%20Buttons%20and%20Switches
+
+## #590 Liquid Volume Pro
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.8.1 | Size: 37.3 MB | Date: 2021-06-24 | Render pipelines: Not marked
+Summary: 18 prefabs, 4 3D models, 8 scenes, 16 scripts, 21 textures, 41 materials, 24 shaders. Pipeline: Not marked. Installs to: Assets/LiquidVolumePro
+Contains: 18 prefabs, 4 3D models, 8 scenes, 16 scripts, 21 textures, 41 materials, 24 shaders, 11 docs
+Installs to: Assets/LiquidVolumePro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Liquid Volume Pro
+Package files: Liquid Volume Pro version 1.8.1.unitypackage (37.3 MB, 2021-06-24)
+Prefabs (12): CubeFlask, CameraMagic, BeerGlass, CameraLife, Flask, PotionOpen, SphereFlask, Glass, Potion5, CylinderFlask, Cup, MagicOrb1
+3D models (4): SphereMedTris, Glass, Cup, Cylinder
+Scenes (1): Scene
+Keywords (60): liquid, potion, beer, exhibition, glass, pouring, hull, magic, flask, cubes, third, party, miconvex, non, capped, scattering, cylinder, rpg, multiple, wet, life, pass, sphere, forces, beaker, skybox, shared, buoyancy, lvliquid, orb, layers, dependencies, noise, grid, bump, tex, preview, camera, cork, triangulation, convex, black, cube, metal, simple, fish, spheres, reflections, light, med, tris, smoke, zwrite, flat, gem, primitive, blur, parent, debug, cup
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/98b048cc5b9ddb8a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=590#590
+Asset Store search: https://assetstore.unity.com/search?q=Liquid%20Volume%20Pro
+
+## #591 Low Poly Retro Computers
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 0.1 | Size: 1.0 MB | Date: 2021-06-02 | Render pipelines: Not marked
+Summary: 3 prefabs, 3 3D models, 1 scenes, 1 scripts, 65 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/RetroComputers
+Contains: 3 prefabs, 3 3D models, 1 scenes, 1 scripts, 65 textures, 10 materials
+Installs to: Assets/RetroComputers
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Low Poly Retro Computers
+Package files: Low Poly Retro Computers v0.1.unitypackage (1.0 MB, 2021-06-02)
+Prefabs (3): LR_ibm, LR_adm3a, LR_vt52
+3D models (3): LR_adm3a, LR_vt52, LR_ibm
+Scenes (1): demo_scene
+Keywords (16): retro, computers, ibm, anim, adm, emit, key, computer, screen, cable, blue, interface, gray, keyboard, sequence, red
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b7d3a7bb8bca2039.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=591#591
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Retro%20Computers
+
+## #592 Low Poly Retro Interior
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.1 | Size: 54.1 MB | Date: 2018-11-27 | Render pipelines: Not marked
+Summary: 25 3D models, 21 textures, 19 materials. Pipeline: Not marked. Installs to: Assets/InteriorRetro
+Contains: 25 3D models, 21 textures, 19 materials
+Installs to: Assets/InteriorRetro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Low Poly Retro Interior
+Package files: Low Poly Retro Interior v1.1.unitypackage (54.1 MB, 2018-11-27)
+3D models (24): ChestWood, BookRow01, SmokingTable, Candilabre, sofatable, PlateSet, armchair, ChairII, BookcaseL, sofa, Turkey, TableLong, Commode, HighShelf, ChairI, Grain, Rug03, Salad, BookcaseM, Footrest, ChairS, Serving, TableSmal, Book1
+Keywords (36): interior, retro, table, chair, bookcase, shelf, sofa, chest, rug, high, book, armchair, long, smal, wood, row, commmode, smokingtable, smaterial, smoking, candilabre, sofatable, plate, iimaterial, mmaterial, omaterial, hmaterial, turkey, imaterial, commode, grain, salad, footrest, books, serving, lmaterial
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/702da9f2933e1b89.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=592#592
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Retro%20Interior
+
+## #593 Low Poly Spaceship Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0.0 | Size: 1.4 MB | Date: 2024-09-24 | Render pipelines: Not marked
+Summary: 30 prefabs, 30 3D models, 1 scenes, 4 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Palmov Island
+Contains: 30 prefabs, 30 3D models, 1 scenes, 4 textures, 4 materials, 1 docs
+Installs to: Assets/Palmov Island
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Low Poly Spaceship Pack
+Package files: Low Poly Spaceship Pack v1.0.0.unitypackage (1.4 MB, 2024-09-24)
+Prefabs (1): spaceship_9
+3D models (1): spaceship_8
+Scenes (1): Spaceship scene
+Keywords (10): spaceship, palmov, island, spaceships, tex, blue, yellow, red, green, guide
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c433e61280339cfa.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=593#593
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Spaceship%20Pack
+
+## #594 Lowpoly Fruits & Vegetables
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 544.4 MB | Date: 2020-11-10 | Render pipelines: Not marked
+Summary: 59 prefabs, 60 3D models, 380 textures, 60 materials. Pipeline: Not marked. Installs to: Assets/Food Collection Prefabs
+Contains: 59 prefabs, 60 3D models, 380 textures, 60 materials
+Installs to: Assets/Food Collection Prefabs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Lowpoly Fruits & Vegetables
+Package files: Food 3D Models for Unity Collection.rar (457.1 MB, 2019-10-30); lowpoly-fruits-vegetables.zip (87.3 MB, 2020-11-10)
+Prefabs (58): Piece of chocolate cake, Bitten chocolate cookie, Half-eaten piece of chocolate cake, Bitten baguette baked with mushrooms, Baguette baked with mushrooms, Half-eaten piece of cream pie, Bitten pastry with meat, Kiwi, Bitten baked roll with jam, Tree cake, Bitten small cake with coconut chips, Bitten sweetroll, Roll with pudding, Bitten griddle cake with cream, Baked roll with jam, Small cake with coconut chips, Griddle cake with cream, Pizza, Cream pie with chocolate icing, Two-color cookie, Halved grapefruit, Orange, Cupcake with cream and fruits, Donut with chocolate, Piece of cream pie, Pizza slice, Pastry with meat, Bread with mushrooms and cheese, Chocolate muffin, Meringue, Bitten two-color cookie, Cookie with chocolate, Cake with icing, Peeled banana, Bitten chocolate muffin, Slice of cake with icing, Sandwich with cottage cheese , Bitten roll with pudding, Beef in tortilla, Halved orange, Green Apple, Half-eaten tree cake, Bitten pastry with spinach, Bitten triangle with salami and cheese, Grapefruit, Triangle with salami and cheese, Banana, Halved kiwi, Bitten donut with chocolate, Halved green apple, Bitten bread with mushrooms and cheese, Pastry with spinach, Bitten Roll with sausage, Bitten berliner, Half-eaten cream pie with chocolate icing, Bitten beef in tortilla, Berliner, Roll with sausage
+3D models (1): cgaxis_models_56_41
+Keywords (60): food, cgaxis, displace, ambient, apple, banana, bitten, pineapple, pumpkin, chocolate, cake, orange, potato, pomegranate, pear, kiwano, cream, roll, kiwi, garlic, mango, pepper, lemon, baked, cheese, piece, cookie, half, eaten, mushrooms, pie, pastry, icing, halved, grapefruit, melon, hokaido, cabbage, broccoli, turnip, jam, baguette, meat, tree, small, coconut, chips, pudding, griddle, pizza, two, donut, slice, bread, muffin, beef, tortilla, green, spinach, triangle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0137d5f7a773d9de.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=594#594
+Asset Store search: https://assetstore.unity.com/search?q=Lowpoly%20Fruits%20&%20Vegetables
+
+## #595 Meat Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 20.0 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 132 prefabs, 32 3D models, 1 scenes, 12 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Meat_Pack
+Contains: 132 prefabs, 32 3D models, 1 scenes, 12 textures, 4 materials
+Installs to: Assets/Meat_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Meat Pack
+Package files: Meat Pack v1.0.unitypackage (20.0 MB, 2023-12-06)
+Prefabs (80): rackoflamb_cooked, bigmeat_cooked, rackoflamb, steak_frozen, catfish, porkslab_cooked, porkslab, meatroll_burnt, giantsteak, meatroll_frozen, catfish_slice, porkslab_burnt, chickenleg_cooked, bigmeat, groundbeef_03_frozen, fish_nohead_frozen, wood_long_cooked, fish_nohead_cooked, smallsteak_frozen, rackoflamb_frozen, fishfillet_frozen, groundbeef_01_burnt, groundbeef_02_burnt, fish_cooked, catfish_slice_frozen, fish_sliced_frozen, chicken_full_frozen, steak_burnt, groundbeef_01_cooked, catfish_burnt, smallsteak, fish_head, fish_head_burnt, chicken_full_cooked, clam_closed, catfish_head_cooked, clam_open_frozen, clam_closed_frozen, catfish_head, Catfish_CuttingBoard_02, bigmeat_burnt, clam_open, porkslab_frozen, chicken_full, catfish_head_burnt, wood_long, wood_rectangle_frozen, fish, giantsteak_cooked, porkchop_burnt, catfish_sliced, burgermeat_burnt, rackoflamb_burnt, fish_nohead, clam_open_burnt, smallsteak_cooked, catfish_frozen, chickenbreast_cooked, chicken_full_burnt, Catfish_CuttingBoard_cooked_02, ... (+20 more)
+3D models (30): porkslab, catfish_headless, bigmeat, wood_long, groundbeef_01, butcher_knife, rackoflamb, chickenbreast, burgermeat, clam_open, catfish_head, catfish, clam_closed, catfish_slice, smallsteak, fishfillet, meatchunks, fish_nohead, meatroll, steak, chickenleg, fish_sliced, catfish_sliced, chicken_full, wood_rectangle, fish_head, porkchop, wood_square, giantsteak, fish
+Scenes (1): ExampleScene
+Keywords (40): meat, cooked, frozen, burnt, raw, catfish, fish, wood, res, groundbeef, sliced, clam, head, porkslab, headless, rackoflamb, bigmeat, long, steak, meatroll, giantsteak, med, slice, chickenleg, butcher, knife, nohead, smallsteak, fishfillet, chickenbreast, chicken, burgermeat, open, closed, rectangle, porkchop, meatchunks, square, cutting, board
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/52e348d6c87a2124.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=595#595
+Asset Store search: https://assetstore.unity.com/search?q=Meat%20Pack
+
+## #596 Medicine chest - pharmacy set
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 48.9 MB | Date: 2022-06-16 | Render pipelines: Not marked
+Summary: 37 prefabs, 11 3D models, 1 scenes, 38 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Medicine_chest _Free_pharmacy_set
+Contains: 37 prefabs, 11 3D models, 1 scenes, 38 textures, 14 materials, 1 docs
+Installs to: Assets/Medicine_chest _Free_pharmacy_set
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Medicine chest - pharmacy set
+Package files: Medicine chest - pharmacy set v1.0.unitypackage (48.9 MB, 2022-06-16)
+Prefabs (19): Patch_1_2, Pills_4_1, Disinfectant, Jar_Pills_2_2, Jar_Pills_1_1, Pills_1_3, Jar_Pills_3_2, Jar_Pills_4_1, Pills_2_3, Enima_2, Scissors_2, Bandage, Brilliant_Green, Pills_3_2, Jar_Pills_5_1, First_Aid_Kit, Stretch_Cream, Pills_5_2, Sunscreen
+3D models (11): Scissors, Brilliant_Green, First_Aid_Kit, Pills, Enema, Stretch_Cream, Disinfectant, Bandage, Sunscreen, Jar_Pills, Patch
+Scenes (1): Medicine_chest _Free_pharmacy_set
+Keywords (35): medicine, chest, pharmacy, pills, tex, jar, smoothness, transparency, patch, scissors, stretch, cream, disinfectant, sunscreen, brilliant, green, bandage, first, aid, enema, lightmap, comp, enima, profiles, reflection, probe, glass, light, ppv, profile, dir, unitystr, shadowmask, lighting, ground
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6077ff50bfc42737.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=596#596
+Asset Store search: https://assetstore.unity.com/search?q=Medicine%20chest%20-%20pharmacy%20set
+
+## #597 Medieval - VOL 11 - Doors
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 386.0 MB | Date: 2024-10-03 | Render pipelines: Not marked
+Summary: No Unity assets listed. Pipeline: Not marked
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Medieval - VOL 11 - Doors
+Package files: Medieval_-_VOL_11_-_Doors.zip (386.0 MB, 2024-10-03)
+Keywords (60): medieval, door, unique, alb, nrm, functions, rma, instances, tileable, blueprints, rocky, mud, frame, shared, maps, imposter, config, blend, vector, impostor, debris, tile, fill, demonstration, built, overview, weights, hemi, unit, transform, rha, backdrop, floral, tent, engine, game, floor, sky, box, ubackdrop, zsphere, custom, grass, wind, detail, octahedron, setup, projection, grid, info, three, intensity, triangle, interpolator, triangulated, wireframe, octahedra, virtual, plane, coordinates
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/87b11ef8ec7d8a2b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=597#597
+Asset Store search: https://assetstore.unity.com/search?q=Medieval%20-%20VOL%2011%20-%20Doors
+
+## #598 Medieval Farm Tools
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.2 | Size: 104.8 MB | Date: 2023-09-11 | Render pipelines: Not marked
+Summary: 57 prefabs, 57 3D models, 1 scenes, 52 textures, 21 materials. Pipeline: Not marked. Installs to: Assets/Medieval Farm Tools
+Contains: 57 prefabs, 57 3D models, 1 scenes, 52 textures, 21 materials
+Installs to: Assets/Medieval Farm Tools
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Medieval Farm Tools
+Package files: Medieval Farm Tools v1.2.unitypackage (104.8 MB, 2023-09-11)
+Prefabs (22): Shovel_02, Hammer_02, Rake_02, Hoe_01, Trough_01, FireWood_01, Pitchfork_03, LogPile_02, SawingBuck_02, WheelBarrow_01, CartWheel_01, Log_01, Saw_03, Scythe_01, FireWoodPile_01, Broom_02, ChoppingBlock_01, Axe_04, Ladder_02, Sickle_01, Pickaxe_02, Cart_01
+3D models (22): Hoe_02, Hammer_02, Rake_03, Saw_02, Axe_02, Trough_01, ChoppingBlock_01, Broom_03, Shovel_02, LogPile_01, WheelBarrow_02, FireWoodPile_01, CartWheel_02, FireWood_02, Sickle_01, Log_02, Pitchfork_03, SawingBuck_01, Ladder_02, Cart_01, Scythe_01, Pickaxe_01
+Scenes (1): SampleScene
+Keywords (42): medieval, farm, fire, wood, transparency, smoothness, cart, log, sawing, buck, hammer, pitchfork, axe, trough, wheel, chopping, block, scythe, shovel, rake, hoe, pile, saw, broom, rakes, pitchforks, pickaxes, hammers, logs, axes, shovels, wheelbarrow, saws, ladders, hoes, sickles, brooms, barrow, sickle, ladder, pickaxe, grey
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0a00f485a8e8247e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=598#598
+Asset Store search: https://assetstore.unity.com/search?q=Medieval%20Farm%20Tools
+
+## #599 Medieval Furniture and Props
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.3 | Size: 80.7 MB | Date: 2024-10-10 | Render pipelines: Not marked
+Summary: 53 prefabs, 53 3D models, 1 scenes, 13 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/medieval furniture
+Contains: 53 prefabs, 53 3D models, 1 scenes, 13 textures, 8 materials, 2 docs
+Installs to: Assets/medieval furniture, Assets/medieval village, Assets/!GET_MORE_ASSETS_FOR_FREE
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Medieval Furniture and Props
+Package files: Medieval Furniture and Props v1.3.unitypackage (80.7 MB, 2024-10-10)
+Prefabs (31): bucket, shelf2, sack1, bucket_grain1, book2, bed6, fire_candle, basket1_apple, box1, bowl1_soup1, Plane, books3, spoon, carpet1, chair1, bowl1, tablecloth, candlestick2, apple, stool2, oven, cabinet1, basket1, table2, bucket_wood, wood2, fruits, pillow, bookcase, pear, bench1
+3D models (31): bowl1_soup2, basket1_apple, bowl1, sack3, shelf1, bed4, spoon, tablecloth2, table2, pokoj, chair1, books3, book3, cabinet3, pillow, bucket_wood, bucket_grain2, bucket, box1, bookcase, stool2, wood1, fruits, candlestick1, buckets1, carpet1, basket1, apple, pear, oven, bench1
+Scenes (1): furniture
+Keywords (51): medieval, furniture, bed, village, character, controllers, escape, game, bucket, shelf, sack, book, bowl, books, cabinet, wood, oven, grain, soup, basket, apple, tablecloth, table, candlestick, stool, get, more, fire, podloga, plane, drzwi, sciana, dev, freedom, spoon, chair, box, pillow, carpet, floor, bookcase, fruits, pear, bench, club, developers, community, tutorials, candle, pokoj, buckets
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5beb8370ff81ac35.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=599#599
+Asset Store search: https://assetstore.unity.com/search?q=Medieval%20Furniture%20and%20Props
+
+NEXT PAGE (25 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-25.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

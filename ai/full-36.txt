@@ -1,0 +1,428 @@
+# Unity Asset Catalog: full details, page 36 of 43
+Assets #875 to #899 (1070 assets in total).
+
+## #875 8 Fast Cars Package
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 8.7 MB | Date: 2022-03-03 | Render pipelines: Not marked
+Summary: 8 prefabs, 8 3D models, 1 scenes, 17 textures, 81 materials. Pipeline: Not marked. Installs to: Assets/8FastCars
+Contains: 8 prefabs, 8 3D models, 1 scenes, 17 textures, 81 materials
+Installs to: Assets/8FastCars
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/8 Fast Cars Package
+Package files: 8FastcarsPackage.unitypackage (8.7 MB, 2022-03-03)
+Prefabs (8): Megan, Stranger, Fury, Thunder, Diesel, Zegato, Caravan, Lagoon
+3D models (8): Megan, Diesel, Thunder, Zegato, Caravan, Fury, Lagoon, Stranger
+Scenes (1): Demo
+Keywords (32): fast, cars, wheel, body, megan, fury, thunder, zegato, diesel, lagoon, caravan, stranger, car, lights, glass, tyre, interior, shadow, detail, plastic, chrome, window, front, back, chassis, mirror, details, mirrors, paint, radiator, carpaint, pipes
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/26d61fa98980b458.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=875#875
+Asset Store search: https://assetstore.unity.com/search?q=8%20Fast%20Cars%20Package
+
+## #876 9 Go-Karts & 1 Race Track for Mobile Games
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 281.7 MB | Date: 2017-07-29 | Render pipelines: Not marked
+Summary: 12 prefabs, 3 3D models, 1 scenes, 9 scripts, 9 audio clips, 146 textures, 147 materials, 17 shaders. Pipeline: Not marked. Installs to: Assets/Lepico
+Contains: 12 prefabs, 3 3D models, 1 scenes, 9 scripts, 9 audio clips, 146 textures, 147 materials, 17 shaders, 1 docs
+Installs to: Assets/Lepico, Assets/Standard Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/9 Go-Karts & 1 Race Track for Mobile Games
+Package files: 9 go-karts & 1 race track for smartphone games. v1.0.unitypackage (281.7 MB, 2017-07-29)
+Prefabs (12): Camera, kart_red, Kart_blue, Kart_dark_green, SkidTrail, Kart_vinous, track_prefab, Kart_black, Kart_orange, Kart_white, Kart_green, Kart_purple
+3D models (3): Kart, Konus, track
+Scenes (1): Mobile_Kart-PC
+Audio clips (3): skid, Weather, holost
+Keywords (60): lepico, kart, sky, output, green, track, red, white, vinous, black, dark, purple, blue, orange, tire, rama, kombez, bamper, helmet, skies, front, car, back, right, left, down, engine, vehicles, disk, rul, grass, glass, antialiasing, cloudy, toned, flares, hdrsky, sunset, skybox, bloom, clearsky, blur, tree, motion, skid, camera, trail, konus, road, norm, asf, fxaa, zabor, fxaapreset, stolb, treex, nogi, pass, logo, blend
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/740fa0e4a8431f50.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=876#876
+Asset Store search: https://assetstore.unity.com/search?q=9%20Go-Karts%20&%201%20Race%20Track%20for%20Mobile%20Games
+
+## #877 Air Balloons Set
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 125.1 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 10 prefabs, 9 3D models, 2 scenes, 40 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/PBR Story
+Contains: 10 prefabs, 9 3D models, 2 scenes, 40 textures, 16 materials
+Installs to: Assets/PBR Story
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Air Balloons Set
+Package files: Air Balloons Set.unitypackage (125.1 MB, 2021-05-08)
+Prefabs (4): AirBalloon_001, Vintage_Airballoon, Puffy_Balloon_02, Airship_01
+3D models (9): Gondola, AirBalloon_001, Engine_L, Airship, BalloonBasket_001, Puffy_Balloon, AirBalloonBasket_002, Engine, Vintage_Airballoon
+Scenes (2): All Assets, Balloons
+Keywords (22): air, balloons, pbr, story, balloon, airship, basket, puffy, engine, transparency, gondola, smoothness, ballon, vintage, airballoon, ballons, sky, boxes, box, all, skybox, ocean
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/42faf081026d4496.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=877#877
+Asset Store search: https://assetstore.unity.com/search?q=Air%20Balloons%20Set
+
+## #878 Ambulance With Interior
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 2019 | Size: 63.4 MB | Date: 2023-06-06 | Render pipelines: Not marked
+Summary: 1 prefabs, 2 3D models, 1 scenes, 26 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Ambulance with Interior
+Contains: 1 prefabs, 2 3D models, 1 scenes, 26 textures, 12 materials
+Installs to: Assets/Ambulance with Interior
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Ambulance With Interior
+Package files: Ambulance with Interior v2019.zip (63.4 MB, 2023-06-06)
+Prefabs (1): Ambulance with Interior
+3D models (2): BASE, Ambulance with Interior
+Scenes (1): scene
+Keywords (15): interior, ambulance, light, spe, front, white, ceiling, metal, asphalt, pavment, nor, red, head, glass, map
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/07cd5c8c73cf7494.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=878#878
+Asset Store search: https://assetstore.unity.com/search?q=Ambulance%20With%20Interior
+
+## #879 Bus Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 131.2 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 6 prefabs, 6 3D models, 1 scenes, 26 textures, 52 materials. Pipeline: Not marked. Installs to: Assets/bus pack
+Contains: 6 prefabs, 6 3D models, 1 scenes, 26 textures, 52 materials, 1 docs
+Installs to: Assets/bus pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Bus Pack
+Package files: Bus Pack.unitypackage (131.2 MB, 2021-05-08)
+Scenes (1): bus
+Keywords (42): bus, sunny, skyboxes, outside, wheel, glass, terrain, neon, grass, skybox, teker, cman, head, rock, neoplan, out, hill, cubemap, left, copy, lizardsk, flare, brick, bump, skylinerrr, front, down, bwom, body, good, dirt, info, mirror, cliff, layered, door, jetliner, back, gosterge, right, multi, slot
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7730dd226e64fe4b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=879#879
+Asset Store search: https://assetstore.unity.com/search?q=Bus%20Pack
+
+## #880 Car Wheel Tire With Disk Pack 30 Wheels
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 12.4 MB | Date: 2023-06-07 | Render pipelines: Not marked
+Summary: 30 prefabs, 30 3D models, 1 scenes, 60 textures, 61 materials. Pipeline: Not marked. Installs to: Assets/Wheels
+Contains: 30 prefabs, 30 3D models, 1 scenes, 60 textures, 61 materials
+Installs to: Assets/Wheels
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Car Wheel Tire With Disk Pack 30 Wheels
+Package files: Car Wheel Tire With Disk Pack 30 Wheels v1.0.zip (12.4 MB, 2023-06-07)
+Prefabs (1): Wheel_18
+3D models (1): wheel_20
+Scenes (1): Demo
+Keywords (6): wheel, wheels, rubber, metal, norm, ground
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cec869af8bf8c573.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=880#880
+Asset Store search: https://assetstore.unity.com/search?q=Car%20Wheel%20Tire%20With%20Disk%20Pack%2030%20Wheels
+
+## #881 Cars And Truck Collection
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 7.3 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 13 prefabs, 14 3D models, 1 scenes, 16 textures, 17 materials. Pipeline: Not marked. Installs to: Assets/Materials
+Contains: 13 prefabs, 14 3D models, 1 scenes, 16 textures, 17 materials, 1 docs
+Installs to: Assets/Materials, Assets/Textures, Assets/Meshes
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Cars And Truck Collection
+Package files: Cars and Trucks Collection.unitypackage (7.3 MB, 2021-05-08)
+Prefabs (13): Coupe, IceCreamTruck, SchoolBus, Pickup_Truck, SUV, Old_ShcoolBus, JunkCar_A, Saloon, Bus, Limo, CopCar, Truck, JunkCar_B
+3D models (14): Taxi, Truck, Pickup_Truck, CopCar, Coupe, JunkCar_B, JunkCar_A, School_Bus, IceCream_Truck, Old_SchoolBus, Limo, RV_Bus, SUV, Saloon
+Scenes (1): Cars and Trucks
+Keywords (24): car, truck, bus, junk, school, saloon, coupe, ice, cream, pickup, old, cop, limo, suv, taxi, trailer, wheel, cab, tex, wheeler, cars, trucks, shcool, read
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5c5a242fdb43ffb3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=881#881
+Asset Store search: https://assetstore.unity.com/search?q=Cars%20And%20Truck%20Collection
+
+## #882 Cartonic Cars
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 3.9 MB | Date: 2021-05-19 | Render pipelines: Not marked
+Summary: 4 prefabs, 15 3D models, 10 animations, 15 textures, 19 materials. Pipeline: Not marked
+Contains: 4 prefabs, 15 3D models, 10 animations, 15 textures, 19 materials
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Cartonic Cars
+Package files: Cars.zip (3.9 MB, 2021-05-19)
+Prefabs (4): Kaixinche, Huaxinche, Tianxinche, Cuxinche
+3D models (15): kaixin, kaixinche, kaixinjijia, huaxinjijia, huaxinche, huaxin, tianxinche, tianxinjijia, tianxin, cuxinjijia, cuxin, cuxinche, xiaoxinche, xiaoxin, xiaoxinjijia
+Keywords (18): huaxin, cuxin, kaixin, tianxin, xiaoxin, controller, anim, kaixinjijia, kaixinche, huaxinjijia, huaxinche, tianxinche, tianxinjijia, cuxinjijia, cuxinche, xiaoxinjijia, eyes, xiaoxinche
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dce9d05d0034e734.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=882#882
+Asset Store search: https://assetstore.unity.com/search?q=Cartonic%20Cars
+
+## #883 Cartoon Cars Mega-Pack v1.3
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.3 | Size: 8.4 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 75 prefabs, 3 3D models, 3 scenes, 9 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Cartoon_Cars_Mega-pack
+Contains: 75 prefabs, 3 3D models, 3 scenes, 9 textures, 15 materials
+Installs to: Assets/Cartoon_Cars_Mega-pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Cartoon Cars Mega-Pack v1.3
+Package files: Cartoon Cars Mega-Pack v1.3.unitypackage (8.4 MB, 2021-05-08)
+Prefabs (29): police_car2, white_car2, grey_car, yellow_car, armored_vehicle4, police, camper7, long_red, blue, fire_truck5, black_car, car3, detective_car1, ventilation_hatch, ladder3, taxi2, ambulance1, black_white_car, long_blue, red, green_car, blue_car, binding, school_bus, truck, city_tour_bus, trunk, orange_car, red_car
+3D models (3): cars_vol2_1.3, cars_vol3_13, cars_vol1_1.3
+Scenes (3): cars3_scene, cars2_scene, cars1_scene
+Keywords (35): cars, cartoon, mega, car, all, camper, armored, vehicle, truck, fire, blinkers, taxi, attachments, detective, police, ambulance, asfalt, red, blue, bus, white, grey, long, ladder, black, yellow, ventilation, hatch, green, binding, school, city, tour, trunk, orange
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9004e38d03d51ad5.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=883#883
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Cars%20Mega-Pack
+
+## #884 Cartoon Vehicle Pack Volume 1
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.2 | Size: 20.6 MB | Date: 2023-08-10 | Render pipelines: Not marked
+Summary: 17 prefabs, 15 3D models, 6 scenes, 2 scripts, 34 textures, 24 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/Cartoon Vehicle Pack Volume 1
+Contains: 17 prefabs, 15 3D models, 6 scenes, 2 scripts, 34 textures, 24 materials, 5 shaders, 2 docs
+Installs to: Assets/Cartoon Vehicle Pack Volume 1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Cartoon Vehicle Pack Volume 1
+Package files: Cartoon Vehicle Pack Volume 1 v1.2.unitypackage (20.6 MB, 2023-08-10)
+Prefabs (17): Prefab_MilitaryJeep_MK1_standardShader, Prefab_Fastback_stylizedToonyShader, CityRoad_longTurnWide, Prefab_MilitaryJeep_MK1_toonyColorsFreeShader, Prefab_CamperVan_standardShader, Prefab_MilitaryJeep_MK1_stylizedToonyShader, Prefab_Fastback_standardShader, Prefab_Dragster_stylizedToonyShader, Prefab_Fastback_toonyColorsFreeShader, Prefab_CamperVan_toonyColorsFreeShader, Prefab_CamperVan_stylizedToonyShader, Prefab_TV_Camper_stylizedToonyShader, Prefab_Dragster_standardShader, Prefab_Dragster_toonyColorsFreeShader, ArtPreviewScene, Prefab_TV_Camper_standardShader, Prefab_TV_Camper_toonyColorsFreeShader
+3D models (15): TCF_Demo_Player, TCF_Demo_Wall, ArtPreviewScene, TCF_Demo_Hellephant, TV_Camper_GRP, CamperVan_GRP, MilitaryJeep_MK1_GRP, Dragster_GRP, TCF_Demo_ZomBear, TCF_Demo_Blox, CityRoad_longTurnWide, Back, TCF_Demo_Arches, Fastback_GRP, TCF_Demo_Zombunny
+Scenes (6): CartoonVehicleVol1_stylizedToonyShader, CartoonVehicleVol1_toonyColorsFreeShader, CartoonVehicleVol1_standardShader, TCF_Demo, EnvironmentScene, DemoScene_compareMaterials
+Keywords (60): cartoon, vehicle, toony, colors, jmo, tcf, stylized, copy, camper, tex, road, toggle, grp, military, jeep, fastback, wall, van, dragster, environment, toon, ramp, turn, rim, hull, zom, glass, hellephant, blox, over, active, button, arches, player, city, long, wide, preview, slabs, back, bear, zombunny, gun, inspector, alpha, bunny, star, title, zombear, guiskin, lighting, compare, eyes, zmaterial, borders, box, helveti, hand, boy, planks
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/86d02f08bd3e811d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=884#884
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Vehicle%20Pack%20Volume%201
+
+## #885 Cartoon Vehicles Full Pack - Low Poly Cars 80 Cars
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.5 | Size: 16.6 MB | Date: 2024-09-23 | Render pipelines: Not marked
+Summary: 80 prefabs, 80 3D models, 1 scenes, 80 textures, 82 materials. Pipeline: Not marked. Installs to: Assets/mighty_handful
+Contains: 80 prefabs, 80 3D models, 1 scenes, 80 textures, 82 materials
+Installs to: Assets/mighty_handful
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Cartoon Vehicles Full Pack - Low Poly Cars 80 Cars
+Package files: Cartoon Vehicles Full Pack - Low Poly Cars 80 Cars v1.5.rar (16.6 MB, 2024-09-23)
+Prefabs (1): Car 77
+3D models (1): Car 53
+Scenes (1): Demo Scene
+Keywords (10): mighty, handful, cars, large, car, tank, post, processing, profile, floor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0839f755e7155719.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=885#885
+Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Vehicles%20Full%20Pack%20-%20Low%20Poly%20Cars%2080%20Cars
+
+## #886 Classic Car
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 9.2 MB | Date: 2020-09-12 | Render pipelines: Not marked
+Summary: 1 prefabs, 2 3D models, 12 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/_MyAssets
+Contains: 1 prefabs, 2 3D models, 12 textures, 12 materials
+Installs to: Assets/_MyAssets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Classic Car
+Package files: Classic Car.unitypackage (9.2 MB, 2020-09-12)
+Prefabs (1): DZClassic
+3D models (2): DZClassic, E36
+Keywords (24): realistic, car, controller, dzclassic, all, star, character, library, vehicles, light, tire, rim, environmental, sky, box, cubemap, windows, black, chassis, exhaust, glass, window, silver, name
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cf6db2781ad365ff.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=886#886
+Asset Store search: https://assetstore.unity.com/search?q=Classic%20Car
+
+## #887 Classic Motor Bike
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 106.1 MB | Date: 2023-06-08 | Render pipelines: Not marked
+Summary: 1 prefabs, 1 3D models, 2 scenes, 105 scripts, 26 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/OpenCVForUnity
+Contains: 1 prefabs, 1 3D models, 2 scenes, 105 scripts, 26 textures, 7 materials, 3 docs
+Installs to: Assets/OpenCVForUnity, Assets/Blitz Games, Assets/Scenes
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Classic Motor Bike
+Package files: Classic Motor Bike v1.0.unitypackage (106.1 MB, 2023-06-08)
+Prefabs (1): Classic Motor Bike
+3D models (1): Classic Motor Bike
+Scenes (2): Demo Scene, SampleScene
+Keywords (60): open, cvfor, wsa, uwp, opencv, arm, bike, classic, motor, streaming, blitz, games, calibration, left, text, facerec, face, dnn, opencvforunity, features, warrior, leather, objdetect, tracking, bioinspired, structured, light, flann, alpha, bgsegm, aruco, highgui, img, hash, xphoto, imgcodecs, metal, videoio, imgproc, calib, videostab, plot, xfeatures, ximgproc, photo, video, phase, unwrapping, trained, classifier, windows, ocrhmm, harley, davidson, frontalface, facemark, sky, box, sunset, setup
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/17ed2a8825ef40af.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=887#887
+Asset Store search: https://assetstore.unity.com/search?q=Classic%20Motor%20Bike
+
+## #888 Complete Vehicle Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.4 | Size: 15.2 MB | Date: 2021-05-11 | Render pipelines: Not marked
+Summary: 75 prefabs, 59 3D models, 1 scenes, 4 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Complete Vehicle Pack
+Contains: 75 prefabs, 59 3D models, 1 scenes, 4 textures, 7 materials, 1 docs
+Installs to: Assets/Complete Vehicle Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Complete Vehicle Pack
+Package files: Complete Vehicle Pack v1.4.unitypackage (15.2 MB, 2021-05-11)
+Prefabs (46): Supersport_1A, Trailer_1A, Compact_1A, Police_Tape_1B, WheelLarge_1A, WheelMedium_2A, WheelMedium_8A, WheelMedium_4A, WheelMedium_1A, Taxi_1B, Bus_1A, Interceptor_2A, Sedan_4A, Scooter_1A, Sedan_3A, Coupe_2A, WheelMedium_7A, Sedan_1A, Coupe_1C, Compact_1B, Sedan_2A, Coupe_1A, WheelLarge_1B, Traffic_Cone, Compact_2B, Interceptor_1A, Coupe_1B, WheelMedium_5A, PickUp_1A, Compact_2A, Taxi_1A, WheelMedium_9A, Pole_1A, Bus_1B, WheelMedium_6A, Ambulance_1A, Firetruck_1A, Firetruck_1A_addon, WheelMedium_4B, Sedan_4B, Police_Tape_1A, Van_1A, WheelDouble, WheelMedium_3A, Bus_1C, Smoke_Grey
+3D models (59): PickUp_1A_MeshCollider, Taxi_1A, Coupe_1C, Scooter_1A, Supersport_1A_MeshCollider, Sedan_3A, Interceptor_2A_MeshCollider, Bus_1A, Firetruck_1B_MeshCollider, Pole_1A, Taxi_1B, Ambulance_1A_MeshCollider, Van_1A, Trailer_1A_MeshCollider, Sedan_2A, Sedan_1A, Coupe_1B, Coupe_1A_MeshCollider, Compact_1A, Taxi_1B_MeshCollider, Police_Tape_1B, Compact_2B_MeshCollider, Firetruck_1A_addon, Compact_2A, Sedan_3A_MeshCollider, Van_1A_MeshCollider, Coupe_1A, Compact_2B, Compact_2A_MeshCollider, Coupe_2A_MeshCollider, Interceptor_1A, Supersport_1A, Firetruck_1A_MeshCollider, Taxi_1A_MeshCollider, Interceptor_1A_MeshCollider, Sedan_4B, Bus_1C_MeshCollider, Bus_1B, Trailer_1A, Bus_1A_MeshCollider, Bus_1C, Sedan_2A_MeshCollider, PickUp_1A, WheelMedium_7A, Sedan_4A_MeshCollider, Police_Tape_1A, Sedan_1A_MeshCollider, Coupe_2A, Interceptor_2A, Ambulance_1A, WheelMedium_8A, WheelMedium_9A, Sedan_4A, Bus_1B_MeshCollider, Scooter_1A_MeshCollider, Compact_1B, Traffic_Cone, Compact_1A_MeshCollider, Firetruck_1A
+Scenes (1): Demo_Scene
+Keywords (34): complete, vehicle, mobile, colliders, collider, sedan, wheel, compact, coupe, medium, bus, taxi, interceptor, firetruck, cars, supersport, trailer, pick, police, tape, scooter, ambulance, van, smoke, addon, traffic, cone, unnamed, large, pole, grey, read, double, plane
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/33f90d80f801c70f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=888#888
+Asset Store search: https://assetstore.unity.com/search?q=Complete%20Vehicle%20Pack
+
+## #889 Complete Vehicle Pack v2
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 2 | Size: 18.6 MB | Date: 2016-02-04 | Render pipelines: Not marked
+Summary: 39 prefabs, 52 3D models, 1 scenes, 4 animations, 1 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Complete Vehicle Pack V2
+Contains: 39 prefabs, 52 3D models, 1 scenes, 4 animations, 1 textures, 6 materials, 1 docs
+Installs to: Assets/Complete Vehicle Pack V2
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Complete Vehicle Pack v2
+Package files: Complete Vehicle Pack V2 Low Poly.unitypackage (18.6 MB, 2016-02-04)
+Prefabs (39): PickUp_3B, Sedan_5A, Bus_2C, Cistern, Truck_1B, Compact_4A, Sedan_6B, PickUp_3C, Helicopter_1B, SUV_1A, Bus_2A, PickUp_3C_naked, Compact_4B, Taxi_2B, Crate_1A, Trunk, Truck_1A, PickUp_2A, Bus_2B, Sedan_6B_naked, Compact_3B, Van_2A, PickUp_3A, Compact_4C, Sedan_5B, PickUp_3B_naked, Taxi_2A, Compact_3C, PickUp_3A_naked, SUV_1B, Van_2B, Sedan_5B_naked, Compact_3A, Sedan_6A, Hybrid_1A, Crate_1B, Cargo_Box, Hybrid_1B, Helicopter_1A
+3D models (52): Bus_2C, Taxi_2B, Compact_3A, Compact_3C_MeshCollider, Compact_4C, Van_2B, Sedan_5A_MeshCollider, PickUp_3B, Cargo_Box, Truck_1B, Bus_2C_MeshCollider, Van_2A._MeshCollider, Sedan_5A, Bus_2B_MeshCollider, Taxi_2B_MeshCollider, Helicopter_1A_MeshCollider, SUV_1_MeshCollider, SUV_1A, Compact_4A, Compact_4B, Cistern, Taxi_2A, Sedan_6A, Van_2A, Compact_3B_MeshCollider, Hybrid_1A_MeshCollider, Bus_2A_MeshCollider, Crate_1B, Crate_1A, PickUp_3A, Compact_3C, Helicopter_1A, Sedan_5B, Hybrid_1B, Compact_3A_MeshCollider, Bus_2B, Helicopter_1B, PickUp_3A_MeshCollider, Compact_3B, Trunk, Sedan_6B, PickUp_3C, PickUp_2A._MeshCollider, Truck_1A, Taxi_2A_MeshCollider, SUV_1B, Hybrid_1A, Bus_2A, PickUp_3B&C_MeshCollider, Helicopter_1B_MeshCollider, Sedan_5B_MeshCollider, PickUp_2A
+Scenes (1): Demo_Scene
+Keywords (27): complete, vehicle, collider, compact, pick, sedan, bus, helicopter, cars, taxi, van, suv, naked, hybrid, truck, crate, cistern, cargo, box, idle, trunk, mobile, plane, rotor, satellite, dish, unnamed
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/72459d0985c236ca.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=889#889
+Asset Store search: https://assetstore.unity.com/search?q=Complete%20Vehicle%20Pack%20v2
+
+## #890 Container Ship (Set 2)
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 31.8 MB | Date: 2023-06-22 | Render pipelines: Not marked
+Summary: 3 prefabs, 3 3D models, 1 scenes, 40 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Assets_ContainerShips-3
+Contains: 3 prefabs, 3 3D models, 1 scenes, 40 textures, 11 materials
+Installs to: Assets/Assets_ContainerShips-3
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Container Ship (Set 2)
+Package files: Container Ships (set 2) v1.0.unitypackage (31.8 MB, 2023-06-22)
+Prefabs (3): plyca, as_vega, isar_highway
+3D models (3): isar_highway, as_vega, plyca
+Scenes (1): demo
+Keywords (17): container, ships, screenshots, plyca, vega, isar, highway, body, rails, working, railings, water, medium, small, xlarge, facebook, large
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/81f56136957d5090.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=890#890
+Asset Store search: https://assetstore.unity.com/search?q=Container%20Ship%20(Set%202)
+
+## #891 Customizable Color BMX Bicycle
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.1 | Size: 2.3 MB | Date: 2022-01-13 | Render pipelines: Not marked
+Summary: 1 3D models, 4 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/nnj3de_bmx_customizable
+Contains: 1 3D models, 4 textures, 9 materials
+Installs to: Assets/nnj3de_bmx_customizable
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Customizable Color BMX Bicycle
+Package files: Customizable Color BMX Bicycle v1.1.unitypackage (2.3 MB, 2022-01-13)
+3D models (1): bmx
+Keywords (12): bmx, nnj, customizable, chain, rims, spokes, sprocket, pedals, grips, seat, tires, pegs
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7a195df6eaeabe52.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=891#891
+Asset Store search: https://assetstore.unity.com/search?q=Customizable%20Color%20BMX%20Bicycle
+
+## #892 Five Race Cars Model Pack
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: - | Size: 38.2 MB | Date: 2017-11-01 | Render pipelines: Not marked
+Summary: 15 prefabs, 15 3D models, 26 textures, 117 materials. Pipeline: Not marked. Installs to: Assets/Resources
+Contains: 15 prefabs, 15 3D models, 26 textures, 117 materials
+Installs to: Assets/Resources
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Five Race Cars Model Pack
+Package files: Five Race Cars Models Pack.unitypackage (38.2 MB, 2017-11-01)
+Prefabs (3): Car High, Car Low, Car Medium
+3D models (3): Car Medium, Car Low, Car High
+Keywords (20): car, high, medium, body, lights, tire, interior, tex, wheel, rim, windows, window, glow, mirror, bump, nrm, ext, unnamed, copy, spec
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d220894577d9a657.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=892#892
+Asset Store search: https://assetstore.unity.com/search?q=Five%20Race%20Cars%20Model%20Pack
+
+## #893 Get In Out Vehicle Collection
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 87.4 MB | Date: 2022-04-22 | Render pipelines: Not marked
+Summary: 35 prefabs, 120 3D models, 35 scenes, 27 scripts, 13 animations, 10 audio clips, 72 textures, 190 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/AllStarCharacterLibrary
+Contains: 35 prefabs, 120 3D models, 35 scenes, 27 scripts, 13 animations, 10 audio clips, 72 textures, 190 materials, 5 shaders, 1 docs
+Installs to: Assets/AllStarCharacterLibrary
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Get In Out Vehicle Collection
+Package files: Get In Out Vehicle Collection 1.0.unitypackage (87.4 MB, 2022-04-22)
+Prefabs (34): GT, Sedan, Pickup, SLR, Boomslang, SUV, Van, Ambulance, Zed, Bus, Matador, Palamino, LuxSport, Roadster, Mako, Gyrocopter, Paramotor, Phantom, Romaro2, Stepvan, StangAggressive, Marketing, PoliceCar, Minari, Cyclone, DZ, Ultralight, Bezerker, Goat, DZClassic, Thrasher, Fastback, BlueJayStriped, Skidmarks
+3D models (60): Bezerker, Tommy@LowDriverExit, Tommy@StepVanPassengerRide, RoadCourse, Thrasher, BaseMale@UNIdleE, Romaro, Paramotor, BaseMale@UNIdleC, Roadster, Matador, BaseMale, Tommy@BusExit, BaseMale@UNWalkF, Tommy@GyrocopterFrontLeftEnter, BaseFemale@RiderTruck, BaseMale@UNAttack, Tommy@LowPassengerRide, BaseFemale@UNDeathC, Tommy@BlueJayPilotRide, Gyrocopter, BaseMale@UNCombatWalkF, Tommy@GyrocopterBackRightExit, BaseMale@UNCombatIdle, Tommy@LowPassengerExit, Tommy, DoorL, Cyclone, Tommy@BlueJayPassengerEnter, BaseFemale@UNIdle, Mako, Tommy@StepVanDriverExit, DoorR, Tommy@StepVanPassengerExit, Tommy@StepVanPassengerEnter, Tommy@GyrocopterBackRide, Tommy@LowPassengerEnter, LuxSport, Van, Paraglider@RaiseUp, Tommy@LowDriverEnter, PoliceCar, BaseMale@UNDeathA, Tommy@BusEnter, testAgressive, BaseMale@UNDeathB, Tommy@StepVanDriverEnter, BlueJay, Tommy@BlueJayPilotEnter, SUV, Ramp, BaseFemale@UNAttack, Tube, BaseFemale, Phantom, GT, BaseMale@UNPain, BaseFemale@UNRunF, BaseMale@UNRunF, BaseFemale@UNDeathA
+Scenes (20): Palamino, Gyrocopter, Minari, Roadster, Ambulance, Zed, Mako, BlueJay, Van, Boomslang, LuxSport, Cyclone, Goat, Pickup, _FemaleDriverAllCars, PolicCar, Phantom, _AllCarsColored, Matador, Paramotor
+Audio clips (9): Car_skid1, PropellerEngine, AccelerationLow, FlightWind, AccelerationHigh, JetEngine, DecelerationHigh, Skid, DecelerationLow
+Keywords (60): all, character, star, library, vehicles, tommy, blue, characters, root, male, anims, jay, environmental, bezerker, female, name, boomslang, gyrocopter, car, paraglider, stang, aircraft, van, city, romaro, zed, phantom, original, bus, cyclone, matador, roadster, lux, sport, goat, stepvan, dzclassic, sedan, white, palamino, pickup, thrasher, ambulance, marketing, sky, exit, police, mako, minari, black, enter, suv, slr, fastback, unidle, ultralight, driver, step, passenger, striped
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d996361a6794678b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=893#893
+Asset Store search: https://assetstore.unity.com/search?q=Get%20In%20Out%20Vehicle%20Collection
+
+## #894 GR3D Offroad Truck 021215OFFRD
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 2.3 | Size: 20.6 MB | Date: 2023-12-21 | Render pipelines: Not marked
+Summary: 5 prefabs, 24 3D models, 1 scenes, 1 scripts, 19 textures, 19 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GR3D 021215OFFRD
+Contains: 5 prefabs, 24 3D models, 1 scenes, 1 scripts, 19 textures, 19 materials, 2 shaders
+Installs to: Assets/GR3D 021215OFFRD
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/GR3D Offroad Truck 021215OFFRD
+Package files: GR3D Offroad Truck 021215OFFRD v2.3.unitypackage (20.6 MB, 2023-12-21)
+Prefabs (5): 021215OFFRD_HD_Merged_NoInterior, 021215OFFRD_HD_MergedParts, 021215OFFRD_LDWheels_NoInterior, 021215OFFRD_HD, Sample Scene
+3D models (22): 021215OFFRD_suspension, 021215OFFRD_stepbars, 021215OFFRD_HD, 021215OFFRD_winch, 021215OFFRD_LEDlights, 021215OFFRD_bullbars, 021215OFFRD_driver, Building02, 021215OFFRD_offroadlights2, 021215OFFRD_sparetire, 021215OFFRD_rollbars, 021215OFFRD_LD_Wheels, 021215OFFRD_skidplate, 021215OFFRD_towhooks, 021215OFFRD_tirecarrier, 021215OFFRD_HD_MergedParts, 021215OFFRD_roofrack, 021215OFFRD_towhitch, 021215OFFRD_collider, 021215OFFRD_bumperrear, 021215OFFRD_bumperfront, 021215OFFRD_exhaust
+Scenes (1): SampleScene_021215OFFRD
+Keywords (53): offrd, parts, bodycolor, interior, wheels, wheeltyre, layered, merged, driver, offroad, tarmac, windows, industrial, projector, building, offroadlights, collider, mirror, tire, marks, concrete, asphalt, suspension, stepbars, race, winch, ledlights, grcam, rotate, bullbars, dark, brakelights, trims, ldwheels, shadow, dcar, paint, wheelrim, wall, reflective, sparetire, rollbars, skidplate, towhooks, tirecarrier, roofrack, towhitch, bumperrear, multiply, glass, bumperfront, type, exhaust
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a689121eee0c6d76.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=894#894
+Asset Store search: https://assetstore.unity.com/search?q=GR3D%20Offroad%20Truck%20021215OFFRD
+
+## #895 GR3D Offroad Truck 060914OFFRD
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 3.4 | Size: 17.1 MB | Date: 2023-12-15 | Render pipelines: Not marked
+Summary: 5 prefabs, 17 3D models, 1 scenes, 1 scripts, 14 textures, 19 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GR3D 060914OFFRD
+Contains: 5 prefabs, 17 3D models, 1 scenes, 1 scripts, 14 textures, 19 materials, 2 shaders
+Installs to: Assets/GR3D 060914OFFRD
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/GR3D Offroad Truck 060914OFFRD
+Package files: GR3D Offroad Truck 060914OFFRD v3.4.unitypackage (17.1 MB, 2023-12-15)
+Prefabs (5): 060914OFFRD_HD_MergedParts, Sample Scene, 060914OFFRD_HD, 060914OFFRD_LDWheels_NoInterior, 060914OFFRD_HD_NoInterior
+3D models (15): 060914OFFRD_BullBars, 060914OFFRD_SkidPlate, 060914OFFRD_Driver, 060914OFFRD_OffroadLights2, 060914OFFRD_HD_MergedParts, 060914OFFRD_StepBars, 060914OFFRD_collider, Building02, 060914OFFRD_Winch, 060914OFFRD_SpareTyre, 060914OFFRD_LD_Wheels, 060914OFFRD_RollBars, 060914OFFRD_LEDLights, 060914OFFRD_TireCarrier, 060914OFFRD_RoofRack
+Scenes (1): SampleScene_060914OFFRD
+Keywords (51): offrd, parts, wheels, wheeltyre, offroad, interior, layered, bars, driver, tire, lights, tarmac, merged, industrial, projector, collider, bodycolor, windows, building, marks, concrete, asphalt, bull, skid, plate, trims, race, grcam, rotate, brakelights, mirror, step, shadow, dcar, paint, glass, dark, winch, wall, reflective, spare, tyre, wheelrim, multiply, roll, ledlights, ldwheels, carrier, roof, rack, type
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/16a63b560d5b8de2.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=895#895
+Asset Store search: https://assetstore.unity.com/search?q=GR3D%20Offroad%20Truck%20060914OFFRD
+
+## #896 GR3D Offroad Vehicle 031315OFFRD
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.3 | Size: 19.0 MB | Date: 2024-06-13 | Render pipelines: Not marked
+Summary: 5 prefabs, 28 3D models, 1 scenes, 1 scripts, 15 textures, 19 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GR3D 031315OFFRD
+Contains: 5 prefabs, 28 3D models, 1 scenes, 1 scripts, 15 textures, 19 materials, 2 shaders
+Installs to: Assets/GR3D 031315OFFRD
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/GR3D Offroad Vehicle 031315OFFRD
+Package files: GR3D Offroad Vehicle 031315OFFRD v1.3.unitypackage (19.0 MB, 2024-06-13)
+Prefabs (5): 031315OFFRD_NoInterior, 031315OFFRD_HD_MergedParts, 031315OFFRD_HD, 031315OFFRD_LDWheels_NoInterior, Sample Scene
+3D models (25): 031315OFFRD_winch, 031315OFFRD_stepbars, 031315OFFRD_sparetire, 031315OFFRD_cargoboxes3, 031315OFFRD_bumperguard, 031315OFFRD_lightguards, 031315OFFRD_tools, 031315OFFRD_offroadlights, 031315OFFRD_driver, 031315OFFRD_MergedParts, 031315OFFRD_jerrycans, 031315OFFRD_HD, 031315OFFRD_ladder, 031315OFFRD_towhitch, 031315OFFRD_bullbars, Building02, 031315OFFRD_suspension, 031315OFFRD_roofrack, 031315OFFRD_collider, 031315OFFRD_wipers, 031315OFFRD_skidplate, 031315OFFRD_LD_Wheels, 031315OFFRD_mudflaps, 031315OFFRD_LEDlights, 031315OFFRD_snorkle
+Scenes (1): SampleScene_031315OFFRD
+Keywords (55): offrd, parts, wheeltyre, wheels, interior, layered, offroad, cargoboxes, driver, bodycolor, tarmac, merged, industrial, projector, type, building, collider, windows, winch, glass, stepbars, sparetire, bumperguard, tire, marks, lightguards, concrete, asphalt, reflective, offroadlights, race, grcam, rotate, mirror, ldwheels, jerrycans, shadow, dcar, paint, ladder, towhitch, bullbars, wall, suspension, roofrack, trims, wipers, dark, multiply, brakelights, skidplate, mudflaps, wheelrim, ledlights, snorkle
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7de89c6b930f0774.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=896#896
+Asset Store search: https://assetstore.unity.com/search?q=GR3D%20Offroad%20Vehicle%20031315OFFRD
+
+## #897 High Quality Sports Car
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.2 | Size: 16.5 MB | Date: 2019-03-31 | Render pipelines: Not marked
+Summary: 7 prefabs, 4 3D models, 1 scenes, 16 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/ERUPTIO X1
+Contains: 7 prefabs, 4 3D models, 1 scenes, 16 textures, 22 materials
+Installs to: Assets/ERUPTIO X1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/High Quality Sports Car
+Package files: High-quality Sports Car v1.2.unitypackage (16.5 MB, 2019-03-31)
+Prefabs (4): wheel2, eruptio x1, eruptio x1_low_police, eruptio x1_low
+3D models (4): eruptio x1_low, parts, tires, eruptio x1
+Scenes (1): demo
+Keywords (23): eruptio, wheel, hub, erlogo, road, light, window, out, tire, parts, reflection, probe, nrm, brakepads, part, police, tires, lighting, glass, ground, metal, logo, mirror
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0d2f1cba5b995712.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=897#897
+Asset Store search: https://assetstore.unity.com/search?q=High%20Quality%20Sports%20Car
+
+## #898 Low Poly Destructible Cars 2
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 7.3 MB | Date: 2019-06-11 | Render pipelines: Not marked
+Summary: 2 prefabs, 43 3D models, 6 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Destructible_Cars_2_Offroad
+Contains: 2 prefabs, 43 3D models, 6 textures, 10 materials
+Installs to: Assets/Destructible_Cars_2_Offroad
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Low Poly Destructible Cars 2
+Package files: Low Poly Destructible Cars 2 - Offroad 1.0.unitypackage (7.3 MB, 2019-06-11)
+Prefabs (1): Example_Assembly
+3D models (26): Offroad_1_Window_Tessellate_RR, Offroad_2_Window_Tessellate_F, Offroad_2_LeftBumper_1, Offroad_1_RightBumper_1, Offroad_1_Window_Tessellate_T, Offroad_2_Window_Tessellate_FL, Offroad_1_Window_Tessellate_FL, Offroad_2_FrontBumper_1, Offroad_2_Window_Tessellate_ML, Offroad_1_FrontBumper_1, Offroad_1_LeftBumper_2, Offroad_1_Window_Tessellate_F, Offroad_1, Offroad_2_RightBumper_3, Offroad_1_RearBumper_3, Offroad_2_RearBumper_1, Offroad_1_Window_Tessellate_FR, Offroad_2_Window_Tessellate_R, Offroad_2_Window_Tessellate_RR, Offroad_2_Window_Tessellate_FR, Offroad_2_Wheel, Offroad_2_Window_Tessellate_MR, Offroad_1_Window_Tessellate_RL, Offroad_1_Window_Tessellate_R, Offroad_2_Window_Tessellate_RL, Offroad_1_Wheel
+Keywords (19): offroad, destructible, cars, upgrades, window, bumper, tesselated, tessellate, left, right, front, rear, matte, body, tailights, dashboard, assembly, glass, wheel
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/039b305a4443e4f8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=898#898
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Destructible%20Cars%202
+
+## #899 Low Poly Destructible Cars v1.0
+Hard drive: Office Assets Hard Disk
+Category: Vehicles | Folder group: Themed
+Version: 1.0 | Size: 27.2 MB | Date: 2021-05-08 | Render pipelines: Not marked
+Summary: 17 prefabs, 1 scenes, 50 textures, 109 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Destructible Cars
+Contains: 17 prefabs, 1 scenes, 50 textures, 109 materials, 1 docs
+Installs to: Assets/Low Poly Destructible Cars
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Vehicles/Low Poly Destructible Cars v1.0
+Package files: Low Poly Destructible Cars v1.0.unitypackage (27.2 MB, 2021-05-08)
+Prefabs (5): Classic_15, Sport_11, Bus_10, Tank_17, MT_02
+Keywords (60): destructible, cars, sport, classic, glass, bus, window, body, door, matte, light, dashboard, bumper, seat, tailights, tank, roof, lights, modern, hood, reverse, taillights, side, panel, wheel, trunk, classical, small, interior, cubemap, med, rim, tire, tracks, barrel, sidepanel, revers, www, unityassetcollection, com, tilights, reverselights, finishes, ceilings, acoustical, tile, exposed, grid, pebble, white, cylinder, camo, air, conditioner, ferrari, korpus, track, cover, untitled, taillight
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6a27e300092d1ba3.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=899#899
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Destructible%20Cars
+
+NEXT PAGE (37 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-37.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

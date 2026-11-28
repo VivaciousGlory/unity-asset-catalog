@@ -1,0 +1,20 @@
+# Unity Asset Catalog: category "Skyboxes" (7 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#846 5 Night Skyboxes | Skyboxes | v1.0 | 22.8 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 5 scenes, 2 animations, 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/LucirgoSoft
+#847 AzureSky Dynamic Skybox | Skyboxes | v7.1.2 | 364.6 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 5 scenes, 23 scripts, 12 audio clips, 28 textures, 14 materials, 10 shaders. Pipeline: Not marked. Installs to: Assets/Azure[Sky] Dynamic Skybox
+#848 Day Skyboxes Pack 2 | Skyboxes | - | 24.2 MB | Office Assets Hard Disk | Not marked | 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Day Skyboxes Pack 2
+#849 Night Skyboxes pack 2 | Skyboxes | - | 13.5 MB | Office Assets Hard Disk | Not marked | 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Night Skyboxes Pack 2
+#850 UniStorm - Volumetric Clouds Sky Modular Weather and Cloud Shadows | Skyboxes | v5.3.1 | 138.6 MB | Office Assets Hard Disk | Built-in, URP | 27 prefabs, 2 3D models, 8 scenes, 119 scripts, 35 audio clips, 90 textures, 39 materials, 60 shaders. Pipeline: Built-in / URP. Installs to: Assets/UniStorm Weather System
+#965 COZY Blocks - Preset-Based Atmosphere Module | Skyboxes | v1.7.0 | 1.8 MB | Office Assets Hard Disk | Not marked | 1 3D models, 1 scenes, 9 scripts, 1 textures. Pipeline: Not marked
+#1023 Polyverse Skies Low Poly Skybox Shaders | Skyboxes | v3.6.0 | 14.6 MB | Office Assets Hard Disk | URP | 15 prefabs, 8 3D models, 3 scenes, 81 scripts, 28 textures, 10 materials, 4 shaders. Pipeline: URP. Installs to: Assets/BOXOPHOBIC
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

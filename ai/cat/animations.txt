@@ -1,0 +1,85 @@
+# Unity Asset Catalog: category "Animations" (72 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#46 14 Arrow Animations | Animations | v1.0 | 3.5 MB | Office Assets Hard Disk | Not marked | 14 prefabs, 14 3D models, 1 scenes, 1 materials. Pipeline: Not marked. Installs to: Assets/Arrow Animations
+#47 AA Use Phone Animations Package | Animations | v1.0 | 16.0 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 2 3D models, 1 scenes, 39 animations. Pipeline: Not marked. Installs to: Assets/animo
+#48 AA Audience Cheer | Animations | v1.0 | 18.3 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 2 3D models, 1 scenes, 44 animations. Pipeline: Not marked. Installs to: Assets/Animo
+#49 Animated Racing Arrows | Animations | - | 388 KB | Office Assets Hard Disk | Not marked | 9 prefabs, 9 3D models, 1 scenes, 1 scripts, 8 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Animated racing arrows
+#50 Anime Dance Challenge Mocap Pack 3 | Animations | v1.0.1 | 20.0 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 2 3D models, 1 scenes, 24 animations, 2 textures, 23 materials. Pipeline: Not marked. Installs to: Assets/06_AnimeDanceChallenge03
+#51 Anime Dance Challenge V2 | Animations | v2 | 34.0 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 1 3D models, 1 scenes, 20 animations, 1 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/30_Anime2
+#52 ANIMSET CAMPFIRE | Animations | v1.0 | 143.6 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 29 3D models, 15 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#53 ANIMSET CLIMBING | Animations | v1.5 | 136.5 MB | Office Assets Hard Disk | Not marked | 77 3D models, 7 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#54 ANIMSET FENCING | Animations | v1.5 | 159.1 MB | Office Assets Hard Disk | Not marked | 117 3D models, 11 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#55 ANIMSET MINIGUN | Animations | v1.5 | 182.8 MB | Office Assets Hard Disk | Not marked | 191 3D models, 11 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#56 ANIMSET PUSH PULL CUBE | Animations | v1.0 | 139.8 MB | Office Assets Hard Disk | Not marked | 26 3D models, 11 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#57 ANIMSET SHOTGUN | Animations | v1.5 | 181.6 MB | Office Assets Hard Disk | Not marked | 186 3D models, 11 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#58 ANIMSET TWO HANDED GUN | Animations | v1.5 | 172.7 MB | Office Assets Hard Disk | Not marked | 185 3D models, 11 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#59 Asylum NPC Animations | Animations | v1.0 | 51.3 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 59 3D models, 1 scenes, 2 scripts, 55 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/AsylumNPCAnimations
+#60 Bike Animations Cartoon | Animations | - | 19.2 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 66 3D models, 3 scenes, 1 animations, 5 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Bike AnimationsCartoon
+#61 Casual Motions Pack | Animations | v1.0 | 53.9 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 33 3D models, 1 scenes, 10 animations, 19 textures, 21 materials, 10 shaders. Pipeline: Not marked. Installs to: Assets/Social Motion Part2
+#62 Conversations - Mocap Animation Pack | Animations | v2.7A | 118.6 MB | Office Assets Hard Disk | Not marked | 58 3D models, 1 scenes, 1 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/LIFE_Conversations
+#63 Couples Anim Pack | Animations | v1.0 | 17.9 MB | Office Assets Hard Disk | Not marked | 88 3D models, 1 scenes, 1 scripts, 86 animations, 3 materials. Pipeline: Not marked. Installs to: Assets/Couples_Anim_Pack
+#64 Creepy Animatronic Anims | Animations | v1.0 | 10.7 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 68 3D models, 1 scenes, 1 scripts, 64 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/Creepy_Animatronic_Anims
+#65 Dance Mocap | Animations | v1.01 | 12.3 MB | Office Assets Hard Disk | Not marked | 11 3D models, 1 animations, 1 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Dance
+#66 Dialogue Anims | Animations | v1.0 | 15.9 MB | Office Assets Hard Disk | Not marked | 107 3D models, 1 scenes, 1 scripts, 104 animations, 3 materials. Pipeline: Not marked. Installs to: Assets/Dialogue_Anims
+#67 Everyday Motion Pack | Animations | v2.1 | 30.3 MB | Office Assets Hard Disk | Not marked | 7 prefabs, 248 3D models, 1 scenes, 207 animations, 3 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/EverydayMotionPack
+#68 Fighting Animset Pro | Animations | - | 321.2 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 12 3D models, 15 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/FightingAnimsetPro
+#69 Frank Damages | Animations | v1.0 | 75.7 MB | Office Assets Hard Disk | Not marked | 174 3D models, 1 scenes, 29 animations, 4 textures, 32 materials. Pipeline: Not marked. Installs to: Assets/Frank_Damages
+#70 Hands VR - The Ultimate Interaction Tool | Animations | - | 20.1 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 10 3D models, 2 scenes, 4 scripts, 2 animations, 22 textures, 43 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/HandsVR
+#71 Hero Bow Animation Collection | Animations | v2.1 | 95.1 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 3 3D models, 2 animations, 13 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/MEDIEVAL_ANIMATIONS_MEGA_PACK_new
+#72 Heroic Swimming | Animations | v1.01 | 9.7 MB | Office Assets Hard Disk | Not marked | 22 3D models, 1 scenes, 1 scripts, 2 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/HeroicSwimming
+#73 Heroic Traversal | Animations | v1.05 | 11.5 MB | Office Assets Hard Disk | Not marked | 33 3D models, 1 scenes, 1 scripts, 1 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/HeroicTraversal
+#74 Horse Animset Pro (Riding System) | Animations | v4.4.1 | 233.1 MB | Office Assets Hard Disk | Not marked | 275 prefabs, 482 3D models, 37 scenes, 379 scripts, 134 animations, 84 audio clips, 256 textures, 171 materials, 13 shaders. Pipeline: Not marked. Installs to: Assets/Malbers Animations
+#75 HQ Fighting Animation | Animations | v1.04 | 142.5 MB | Office Assets Hard Disk | Not marked | 14 prefabs, 343 3D models, 11 scenes, 22 scripts, 12 animations, 170 textures, 342 materials, 100 shaders. Pipeline: Not marked. Installs to: Assets/Asstes
+#76 InsaneGun Sword Set | Animations | v1.1 | 445.1 MB | Office Assets Hard Disk | Not marked | 450 3D models, 1 scenes, 34 animations, 1 materials. Pipeline: Not marked. Installs to: Assets/InsaneGun_Sword_Set
+#77 InsanePistolAction AnimSet | Animations | v1.0 | 162.9 MB | Office Assets Hard Disk | Not marked | 150 3D models, 1 scenes, 19 animations, 1 materials. Pipeline: Not marked. Installs to: Assets/InsanePistolAction_AnimSet
+#78 Loot Anim Set | Animations | v1.0 | 15.0 MB | Office Assets Hard Disk | Not marked | 122 3D models, 1 scenes, 1 scripts, 109 animations, 1 textures, 5 materials, 17 shaders. Pipeline: Not marked. Installs to: Assets/Loot_Anim_Set
+#79 LOW POLY ASSETS - Animated Traps Obstacles | Animations | - | 8.2 MB | Office Assets Hard Disk | URP | 120 prefabs, 120 3D models, 1 scenes, 3 scripts, 50 animations, 8 textures, 6 materials, 1 shaders, 3 VFX graphs. Pipeline: URP. Installs to: Assets/Downtown Game Studio
+#80 Master Anim System | Animations | v11.5 | 2.0 GB | Office Assets Hard Disk | Built-in | 271 prefabs, 791 3D models, 10 scenes, 528 scripts, 249 animations, 622 audio clips, 1159 textures, 2216 materials, 69 shaders. Pipeline: Built-in. Installs to: Assets/Resources
+#81 MC Greet Talk - Believable 3D Animations by MoCap Central | Animations | v1.0.0 | 29.7 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 135 3D models, 1 scenes, 19 animations, 2 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/MoCapCentral
+#82 MC Idles - Believable 3D Animations by MoCap Central | Animations | v1.0.0 | 33.8 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 156 3D models, 1 scenes, 19 animations, 2 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/MoCapCentral
+#83 Mega Animations Pack | Animations | v1.7.1 | 110.9 MB | Office Assets Hard Disk | Not marked | 74 prefabs, 525 3D models, 9 scenes, 14 scripts, 386 animations, 15 textures, 26 materials. Pipeline: Not marked. Installs to: Assets/Kevin Iglesias
+#84 Mesh Animator - Animate Massive Crowd | Animations | v2.0.28 | 44.9 MB | Office Assets Hard Disk | Not marked | 14 prefabs, 24 3D models, 4 scenes, 34 scripts, 3 animations, 5 textures, 7 materials, 18 shaders. Pipeline: Not marked. Installs to: Assets/MeshAnimator
+#85 MOBILITY PRO Mocap Combo Animation Pack | Animations | v2.7A1 | 675.4 MB | Office Assets Hard Disk | Not marked | 549 3D models, 1 scenes, 1 animations, 23 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Humanoid_Characters
+#86 MOBILITY- Conversations Mocap Animations | Animations | - | 580.8 MB | Office Assets Hard Disk | Not marked | 2534 3D models. Pipeline: Not marked
+#87 Ninja Animset | Animations | v1.0 | 117.8 MB | Office Assets Hard Disk | Not marked | 57 3D models, 2 scenes, 1 animations, 17 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/Animations
+#88 PISTOL PRO MoCap Animation Pack | Animations | v2.2 | 405.1 MB | Office Assets Hard Disk | Not marked | 216 3D models, 1 scenes, 1 animations, 13 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Military_Pistol_01
+#89 Ragdoll Animator | Animations | v1.2.5 | 6.6 MB | Office Assets Hard Disk | Not marked | 35 scripts, 86 textures. Pipeline: Not marked. Installs to: Assets/FImpossible Creations
+#90 Rapier Anim Set | Animations | v1.2 | 412.9 MB | Office Assets Hard Disk | Not marked | 437 3D models, 1 scenes, 109 animations, 1 materials. Pipeline: Not marked. Installs to: Assets/Rapier_Anim_Set
+#91 RIFLE PRO MoCap Animation Pack | Animations | v2.5 | 951.4 MB | Office Assets Hard Disk | Not marked | 530 3D models, 1 scenes, 1 animations, 18 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Rifle_01_v25
+#92 Rogue Finisher Animset | Animations | - | 136.8 MB | Office Assets Hard Disk | Not marked | 129 3D models, 1 scenes, 23 animations, 1 materials. Pipeline: Not marked. Installs to: Assets/Rogue_Finisher_Animset
+#93 Runner Action Animation Pack | Animations | v1.4 | 296.1 MB | Office Assets Hard Disk | Not marked | 702 3D models, 9 scenes, 700 animations, 6 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/CLazyRunnerActionAnimPack
+#94 SCARED - Mocap Animation Pack | Animations | v1.0 | 67.5 MB | Office Assets Hard Disk | Not marked | 61 3D models, 1 scenes, 1 animations, 2 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/Scared_01
+#95 Screen Space Reflections | Animations | - | 38.2 MB | Office Assets Hard Disk | Not marked | 2 scripts, 1 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Plawius-ScreenSpaceReflections
+#96 Small Boat Anim Set | Animations | v1.0 | 7.4 MB | Office Assets Hard Disk | Not marked | 31 3D models, 1 scenes, 1 scripts, 26 animations, 1 textures, 6 materials, 17 shaders. Pipeline: Not marked. Installs to: Assets/Small_Boat_Anim_Set
+#97 Survival Animations | Animations | v1.0 | 18.5 MB | Office Assets Hard Disk | Not marked | 138 3D models, 1 scenes, 1 scripts, 112 animations, 5 materials. Pipeline: Not marked. Installs to: Assets/Survival_Animations
+#98 Sword Animset Pro | Animations | v1.0 | 210.0 MB | Office Assets Hard Disk | Not marked | 184 3D models. Pipeline: Not marked. Installs to: Assets/SwordAnimsetPro
+#99 Synty ANIMATION - Base Locomotion - Character Animset | Animations | v1.0.4 | 49.5 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 374 3D models, 2 scenes, 5 scripts, 172 animations, 2 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Synty
+#100 Synty ANIMATION - Idles | Animations | v1.1.0 | 70.6 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 670 3D models, 2 scenes, 11 scripts, 102 animations, 3 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Synty
+#101 Thai Boxing Animset | Animations | v1.0 | 164.3 MB | Office Assets Hard Disk | Not marked | 10 3D models, 1 scenes, 9 animations, 6 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/ThaiBoxing_AnimSet_Pro
+#102 Throwing Animations | Animations | v1.1 | 4.2 MB | Office Assets Hard Disk | Not marked | 6 prefabs, 20 3D models, 1 scenes, 5 scripts, 11 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Kevin Iglesias
+#103 ULTIMATE ANIMATION COLLECTION | Animations | v1.62 | 1014.2 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 2948 3D models, 76 textures, 39 materials. Pipeline: Not marked. Installs to: Assets/PROTOFACTOR
+#104 Ultimate Traversal Anims | Animations | v1.1.0 | 67.7 MB | Office Assets Hard Disk | URP | 2 prefabs, 608 3D models, 1 scenes, 1 scripts, 315 animations, 6 materials. Pipeline: URP. Installs to: Assets/Universal_Traversal_Anims
+#105 Vendors and Customers | Animations | v1.0 | 42.1 MB | Office Assets Hard Disk | Not marked | 288 3D models, 1 scenes, 1 scripts, 255 animations, 19 materials. Pipeline: Not marked. Installs to: Assets/Vendors_and_Customers
+#106 Very Animation | Animations | v1.2.26 | 12.5 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 2 3D models, 5 scenes, 432 scripts, 21 animations, 8 textures, 5 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/VeryAnimation
+#107 Villager Animation Pack | Animations | - | 19.2 MB | Office Assets Hard Disk | Not marked | 51 prefabs, 128 3D models, 6 scenes, 14 scripts, 42 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Kevin Iglesias
+#108 Yoga MoCap 01 | Animations | v1.0 | 17.3 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 16 3D models, 1 scenes, 1 scripts, 1 animations, 8 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Yoga_MoCap_01
+#109 Zombie Animations Set | Animations | v1.0 | 17.6 MB | Office Assets Hard Disk | Not marked | 127 3D models, 1 scenes, 1 scripts, 121 animations, 3 materials. Pipeline: Not marked. Installs to: Assets/Zombie_Animations
+#110 Zombie MoCap | Animations | v1 | 22.1 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 24 3D models, 1 animations, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/Zombie
+#111 Zombie Motion | Animations | v1.3 | 174.4 MB | Office Assets Hard Disk | Not marked | 57 3D models, 104 animations, 6 materials. Pipeline: Not marked. Installs to: Assets/Zombie_Motion
+#1009 Nodachi AnimSet | Animations | v1.1 | 273.4 MB | Office Assets Hard Disk | Not marked | 286 3D models, 1 scenes, 34 animations, 1 materials. Pipeline: Not marked. Installs to: Assets/Nodachi_Animset
+#1012 Old Lady Anims | Animations | - | 12.3 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 75 3D models, 1 scenes, 1 scripts, 69 animations, 5 materials. Pipeline: Not marked. Installs to: Assets/Old_Lady_Anims
+#1014 Parkour Animation Set | Animations | v1.1 | 227.5 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 133 3D models, 7 scenes, 6 scripts, 7 animations, 9 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Plugins
+#1026 Quirky Series - River Animals Vol1 | Animations | v1.5 | 5.6 MB | Office Assets Hard Disk | URP | 46 prefabs, 45 3D models, 1 scenes, 2 scripts, 30 animations, 9 textures, 10 materials, 3 shaders. Pipeline: URP. Installs to: Assets/Quirky Series Ultimate
+#1042 Stealth Kills animations (Motion Cast#10 | Animations | v4.27 | 50.3 MB | Office Assets Hard Disk | Not marked | No Unity assets listed. Pipeline: Not marked
+#1052 Two Handed Samurai Sword Animset | Animations | - | 88.2 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 128 3D models, 1 scenes, 127 animations, 15 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/SamuraiAnimsetPro
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

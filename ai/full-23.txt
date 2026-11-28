@@ -1,0 +1,429 @@
+# Unity Asset Catalog: full details, page 23 of 43
+Assets #550 to #574 (1070 assets in total).
+
+## #550 Fps Gun Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: 1.0 | Size: 17.7 MB | Date: 2024-09-25 | Render pipelines: Not marked
+Summary: 30 prefabs, 29 3D models, 1 scenes, 30 textures, 30 materials. Pipeline: Not marked. Installs to: Assets/Weapons
+Contains: 30 prefabs, 29 3D models, 1 scenes, 30 textures, 30 materials, 1 docs
+Installs to: Assets/Weapons
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/Fps Gun Pack
+Package files: Fps Gun Pack v1.0.unitypackage (17.7 MB, 2024-09-25)
+Prefabs (26): 2_TN, 1_sn, 1_t, 3_s, 3_TN, 1_r, 4_s, 3_p, 2_r, 5_sn, 5_a, 2_p, 1_TN, 1_a, 3_r, 2_sn, 1_s, 2_s, 2_t, 4_sn, 1_p, 4_p, 3_a, 3_sn, 4_a, 2_a
+3D models (26): 3_sn, 1_TN, 3_a, 2_t, 1_sn, 4_sn, 2_s, 4_s, 3_TN, 2_a, 2_r, 5_a, 4_p, 1_a, 2_TN, 1_t, 3_s, 5_sn, 3_r, 2_p, 1_p, 1_r, 4_a, 1_s, 3_p, 2_sn
+Scenes (1): Demo
+Keywords (1): weapons
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c366382d341f3c1b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=550#550
+Asset Store search: https://assetstore.unity.com/search?q=Fps%20Gun%20Pack
+
+## #551 FPS Guns 12 Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: 1.0 | Size: 7.7 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 12 3D models, 1 scenes, 12 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/FPS Guns 12 Pack
+Contains: 12 3D models, 1 scenes, 12 textures, 12 materials
+Installs to: Assets/FPS Guns 12 Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/FPS Guns 12 Pack
+Package files: FPS Guns 12 Pack v1.0.unitypackage (7.7 MB, 2023-11-02)
+3D models (9): M79, Rocket, Sniper, DBS, Carbine, AT4, Vulcan, MG4, Grenade04
+Scenes (1): FPS Guns 12 Pack
+Keywords (9): fps, guns, rocket, vulcan, sniper, carbine, dbs, grenade, car
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/351c55921b4492c0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=551#551
+Asset Store search: https://assetstore.unity.com/search?q=FPS%20Guns%2012%20Pack
+
+## #552 Futuristic Scifi Weapons Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: 1.0 | Size: 130.4 MB | Date: 2022-09-10 | Render pipelines: Not marked
+Summary: 11 prefabs, 11 3D models, 1 scenes, 29 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Scifi-weapons
+Contains: 11 prefabs, 11 3D models, 1 scenes, 29 textures, 12 materials, 1 docs
+Installs to: Assets/Scifi-weapons
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/Futuristic Scifi Weapons Pack
+Package files: Futuristic Scifi Weapons Pack v1.0.unitypackage (130.4 MB, 2022-09-10)
+Prefabs (11): machine-gun-casing, pistol-bullet-casing, rifle-bullet, machine-gun-bullet, machine-gun, pistol, pistol-ammo, rifle, machine-gun-ammo, pistol-bullet, rifle-ammo
+3D models (10): pistol-bullet-casing, pistol-bullet, rifle-ammo-box, ammo-box1, rifle-bullet, gun2, pistol, casing1, bullet1, pistol-ammo-box
+Scenes (1): demo
+Keywords (17): scifi, weapons, pistol, ammo, box, rifle, bullet, gun, casing, label, machine, decals, www, unityassetcollection, com, global, profile
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e05c0b5a1a504833.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=552#552
+Asset Store search: https://assetstore.unity.com/search?q=Futuristic%20Scifi%20Weapons%20Pack
+
+## #553 PBR Weapons pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: 1.0 | Size: 182.4 MB | Date: 2023-09-30 | Render pipelines: Not marked
+Summary: 10 prefabs, 11 3D models, 1 scenes, 45 textures, 25 materials. Pipeline: Not marked. Installs to: Assets/PBR_Weapons_Pack
+Contains: 10 prefabs, 11 3D models, 1 scenes, 45 textures, 25 materials, 1 docs
+Installs to: Assets/PBR_Weapons_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/PBR Weapons pack
+Package files: PBR Weapons pack v1.0.unitypackage (182.4 MB, 2023-09-30)
+Prefabs (10): FNScar, Sniper_rifle, Tommy-gun, Grenade, Axe, Flashlight, Shotgun, Knife, Grenade-gun, Browning
+3D models (3): Stand, Shotgun, Mesh
+Scenes (1): PBR_Weapons_Pack
+Keywords (26): pbr, weapons, gun, grenade, fnscar, flashlight, shotgun, sniper, rifle, axe, knife, tommy, stand, browning, glass, emessive, ics, www, unityassetcollection, com, flaslight, mettalic, aim, metallc, cylinder, blinn
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2ea3497d545ba7a8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=553#553
+Asset Store search: https://assetstore.unity.com/search?q=PBR%20Weapons%20pack
+
+## #554 Scifi Gun Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: - | Size: 8.2 MB | Date: 2021-05-12 | Render pipelines: Not marked
+Summary: 30 prefabs, 30 3D models, 1 scenes, 10 textures, 27 materials. Pipeline: Not marked. Installs to: Assets/scifi-gun-pack
+Contains: 30 prefabs, 30 3D models, 1 scenes, 10 textures, 27 materials, 1 docs
+Installs to: Assets/scifi-gun-pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/Scifi Gun Pack
+Package files: SciFi Gun Pack Low-poly 3D model.unitypackage (8.2 MB, 2021-05-12)
+Prefabs (27): SM_FlashlightA, SM_SRA1, SM_ARA3, SM_GrenadeLauncher_Drum, SM_LargeLaserCombo, SM_GripB, SM_GripA, SM_ScopeA, SM_Pistol_Magazine, SM_Pistol, SM_ScopeC, SM_GrenadeA, SM_ForegripA, SM_HoloA, SM_DMRA1, SM_ScopeB, SM_FLIR, SM_Magazine_M, SM_SMGA1, SM_SHA1, SM_ACOG, SM_Magazine_L3, SM_Bipod, SM_ReflexA, SM_GrenadeLauncher, SM_ForegripB, SM_ReflexB
+3D models (27): SM_LargeLaserCombo, SM_ForegripA, SM_Pistol, SM_GrenadeA, SM_GrenadeLauncher_Drum, SM_FLIR, SM_ACOG, SM_FlashlightA, SM_HoloA, SM_GripA, SM_ScopeA, SM_ScopeB, SM_ReflexB, SM_ARA2, SM_SRA1, SM_Pistol_Magazine, SM_ReflexA, SM_Bipod, SM_SMGA1, SM_SHA1, SM_Magazine_L, SM_ScopeC, SM_GripB, SM_DMRA1, SM_Magazine_M, SM_GrenadeLauncher, SM_ForegripB
+Scenes (1): SampleScene
+Keywords (45): scifi, gun, cammo, magazine, ara, grenade, scope, foregrip, launcher, grip, pistol, reflex, dark, light, flashlight, large, laser, combo, sra, grey, drum, screens, blue, flir, red, acog, green, holo, dmra, bipod, smga, sha, white, black, brown, olive, orange, neon, pink, www, unityassetcollection, com, yellow, glass, lambert
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/30ded66af92008c8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=554#554
+Asset Store search: https://assetstore.unity.com/search?q=Scifi%20Gun%20Pack
+
+## #555 SCIFI Weapons Pack 1
+Hard drive: Office Assets Hard Disk
+Category: Models & Props > __Guns | Folder group: Themed
+Version: 1.01 | Size: 99.9 MB | Date: 2021-04-08 | Render pipelines: Not marked
+Summary: 12 prefabs, 12 3D models, 15 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/SciFiWeaponsPack1
+Contains: 12 prefabs, 12 3D models, 15 textures, 12 materials, 1 docs
+Installs to: Assets/SciFiWeaponsPack1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/__Guns/SCIFI Weapons Pack 1
+Package files: SCIFI Weapons Pack 1 v1.01.unitypackage (99.9 MB, 2021-04-08)
+Prefabs (12): Rail Rifle GREEN, Rail Rifle Yellow, Carbine Blue, Carbine YELLOW, Rail Rifle RED, Rail Rifle BLUE, Carbine Green, Carbine RED, Pulse Pistol YELLOW, Pulse Pistol BLUE, Pulse Pistol RED, Pulse Pistol GREEN
+3D models (12): carbine_BLUE, pulse pistol RED, carbine_GREEN, pulse pistol YELLOW, rail rifle RED, rail rifle GREEN, carbine_RED, rail rifle BLUE, pulse pistol GREEN, carbine_YELLOW, pulse pistol BLUE, rail rifle YELLOW
+Keywords (13): sci, weapons, diff, carbine, rail, rifle, pulse, pistol, blue, red, green, yellow, nrm
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/79918dfb9e8dba9b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=555#555
+Asset Store search: https://assetstore.unity.com/search?q=SCIFI%20Weapons%20Pack%201
+
+## #556 Advertising Panel 1
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 45.8 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 1 prefabs, 1 3D models, 1 scenes, 4 scripts, 6 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/AdvPanel1
+Contains: 1 prefabs, 1 3D models, 1 scenes, 4 scripts, 6 textures, 3 materials
+Installs to: Assets/AdvPanel1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Advertising Panel 1
+Package files: Advertising Panel 1 v1.0.unitypackage (45.8 MB, 2023-11-02)
+Prefabs (1): PannelCylinder 4
+3D models (1): PannelCylinder
+Scenes (1): AdvPanel1
+Keywords (11): adv, panel, pannel, cilind, poster, autorotate, cylinder, trigger, pied, display, current
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/205ebe78c8c679d7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=556#556
+Asset Store search: https://assetstore.unity.com/search?q=Advertising%20Panel%201
+
+## #557 AFS - Ultimate Workshops and Crafting
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 2.1 GB | Date: 2023-10-04 | Render pipelines: Not marked
+Summary: 657 prefabs, 43 3D models, 1 scenes, 5 scripts, 3 animations, 1 audio clips, 241 textures, 94 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Aquarius Fantasy - Ultimate Workshops
+Contains: 657 prefabs, 43 3D models, 1 scenes, 5 scripts, 3 animations, 1 audio clips, 241 textures, 94 materials, 2 shaders, 2 docs
+Installs to: Assets/Aquarius Fantasy - Ultimate Workshops, Assets/!GET_MORE_ASSETS_FOR_FREE
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/AFS - Ultimate Workshops and Crafting
+Package files: AFS - Ultimate Workshops and Crafting v1.0.unitypackage (2119.4 MB, 2023-10-04)
+Prefabs (80): Big_Workshop_Table_1A1, Spinning_Wheel_Stool_1A1, Lockbox_Closed_1A5, Loom_Base_1A1, Paint_Jar_1A1, Nut_1A7, Animal_Carving_Bare_1A4, Gears_Small_1A5, Misc_Scene_Props_B, Hanging_Rope_1A1, Canvas_1A4, Wire_Saw_1A1, Book_1A7, Kiln_Smoke_A, Woodcarvers_WorkBoard_1A1, Coin_Bronze_1A1, Grabbers_1A4, Table_2B3, Basket_Stack_1A2, Satchel_1A2, AQM_FPS_Character, Lockbox_1A2, Book_Open_1A2, Small_Paint_Container_1A4, Alchemist_Flasks_1A1, Chopped_Wood_1A2, Corn_A, Enchanters_Station_1A1, Crop_Plot_1A5, Canvas_Stacks_1A3, Jar_Empty_2A4, Spinning_Wheel_1A1, Campfire_Log_Bench_1A1, Rice_Bag_1A6, Logs_Shed_1A1, Crystal_Blue_1A1, Screwdriver_1A2, Paintbrush_Dirty_1B2, Raddish_Growth_A3, Books_Stacks_2A6, Hanging_Herbs_Large_1A6, Fae_Tabletop_Lantern_1A2, Onion_Growth_A3, Art_Easel_1B1, Wall_Leaning_Wood_Pile_1A1, Bookshelf_Books_1A1_B, Runestone_1A4, Carrot_Growth_A2, Corn_Single_Growth_A1, Crystal_Red_1A2, Spinner's_Workarea, Necklace_Chain_1A6, Jeweler's_Workshop_Table_A, Jar_Empty_1A3, Magic_Effect_Blue_B, Scroll_1A2, Book_Stacks_1B4, Paint_Pick_Tool_Clean_1A2, Urn_1A2, Furnace_Smoke_B, ... (+20 more)
+3D models (42): Paint_Urn_Containers_1A1, Crop_Plots_A, Fae_Lantern_1A1, Furnaces_A, Books_1A1, Crystal_Light_Stands_1A1, Wood_Shelves_1A1, Books_and_Shelves_1A1, Signposts_A, Vegetables_1 test, Crystals_1A1, Stone_Wall_1A1, Creature_Bust_1A, Hanging_Herbs_1A1, Weapons_A, Tools_A, Creature_Bust_2A, Big_Workshop_Tables_1A1, Test Bottle, Rice_Sacks_1A1, Town_Trees_1A, Vegetables_1A1, Tools_B, Art_Easels_1A1, Plants Shader Test A, Scrolls_A, Satchels_Clocks_1A1, Misc_Smith_Supply_A, Tables_2B1, Urns_Baskets_1A1, Herb_Jars_1A1, Runes_Geodes_1A1, Misc_Painters_Supplies_A, Woodcarvers_Supply_1A1, Workshop_Tables_A, Buckets_Chairs_1A1, Logs_Supply_A, Scales_1A1, Fae_Tabletop_Lanterns_1A1, Lockboxes_A, Alchemy_Station_A, Misc_WorkStations_1A1
+Scenes (1): Props Scene Builder 2 Prime
+Audio clips (1): Curious Adventure
+Keywords (60): workshops, aquarius, fantasy, ultimate, themed, props, small, tabletop, raw, workshop, books, wood, general, paint, rgb, smoothness, gardener, transparency, farmer, herbalist, bust, environment, furniture, large, gears, creature, painter, jar, supply, table, stacks, rice, clean, canvas, nuts, bolts, busts, shelving, hanging, book, scale, urn, crystal, growth, alchemist, coins, lumberjack, animals, jeweler, old, smithy, lockboxes, pots, crystals, pottery, herbs, urns, lantern, baskets, buckets
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ef417167488a9594.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=557#557
+Asset Store search: https://assetstore.unity.com/search?q=AFS%20-%20Ultimate%20Workshops%20and%20Crafting
+
+## #558 Alchemy Lab
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 2.0 | Size: 156.3 MB | Date: 2024-09-20 | Render pipelines: Not marked
+Summary: 53 3D models, 1 scenes, 33 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Alchemy_Lab
+Contains: 53 3D models, 1 scenes, 33 textures, 14 materials, 1 docs
+Installs to: Assets/Alchemy_Lab
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Alchemy Lab
+Package files: Alchemy Lab v2.0.unitypackage (156.3 MB, 2024-09-20)
+3D models (53): ALC_Retort_E, ALC_Bulb_B, ALC_Lab_Tube_B, ALC_Table, ALC_Potion_C, ALC_Sand_Clock, ALC_crystall_B, ALC_Bulb_E, ALC_ladle, ALC_Root_B, ALC_Big_Retort, ALC_Telescope, ALC_Bulb_F, ALC_Retort_B, ALC_Coal_000, ALC_crystall_C, ALC_Bulb_A, ALC_Pounder, ALC_Vase_E, ALC_Stand_small, ALC_Retort_D, ALC_Bulb_D, ALC_Root_A, ALC_Vase_B, ALC_crystall_A, ALC_Skull, ALC_Stand_Big, ALC_Bulb_C, ALC_poker, ALC_forcepc, ALC_scissors, ALC_Potion_E, ALC_Scales, ALC_bellows, ALC_Stove, ALC_Vase_D, ALC_Vase_E_broken, ALC_scraper, ALC_Retort_C, ALC_Crystall_Ball, ALC_Potion_A, ALC_Hook, ALC_Retort_A, ALC_shelf, ALC_Potion_D, ALC_Dragon_Egg, ALC_shelving, ALC_Gold, ALC_Retort_C_brocken, ALC_Potion_B, ALC_Vase_A, ALC_Lab_Tube_A, ALC_Vase_C
+Scenes (1): Alchemy_Lab
+Keywords (47): lab, alchemy, alc, retort, potions, bulb, vase, potion, skull, stove, bulbs, crystall, furniture, artefacts, containers, retorts, crystalls, tube, paper, root, big, stand, table, notes, sand, clock, ladle, telescope, glass, coal, pounder, small, poker, forcepc, scissors, scales, bellows, broken, scraper, ball, hook, shelf, dragon, egg, shelving, gold, brocken
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/851cb33768ef79d6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=558#558
+Asset Store search: https://assetstore.unity.com/search?q=Alchemy%20Lab
+
+## #559 Alphabetic Neon Props
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 6.5 MB | Date: 2023-10-30 | Render pipelines: Not marked
+Summary: 143 prefabs, 36 3D models, 1 scenes, 11 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Alphabetic Neon Props
+Contains: 143 prefabs, 36 3D models, 1 scenes, 11 textures, 6 materials, 1 docs
+Installs to: Assets/Alphabetic Neon Props
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Alphabetic Neon Props
+Package files: Alphabetic Neon Props v1.0.unitypackage (6.5 MB, 2023-10-30)
+Prefabs (80): 7_Blue, 3_Yellow, 5_Pink, Z_Pink, V_White, A_Pink, H_Blue, H_Pink, X_White, P_Blue, E_White, T_White, 1_Yellow, R_Yellow, P_Yellow, 8_Yellow, X_Pink, Q_Pink, I_Blue, 9_Blue, S_Yellow, V_Blue, 4_Pink, 9_Pink, U_Blue, B_White, 5_Yellow, L_Blue, T_Pink, K_White, G_Yellow, F_Pink, M_White, D_Blue, V_Pink, Y_White, P_Pink, F_White, C_Pink, G_White, T_Blue, X_Yellow, I_Yellow, G_Pink, S_Blue, 4_Yellow, L_Pink, 5_White, B_Blue, T_Yellow, 1_Pink, W_Pink, Q_White, 6_White, L_White, O_Blue, A_White, 6_Pink, Y_Yellow, B_Yellow, ... (+20 more)
+3D models (36): D_Model, 0_Model, I_Model, Q_Model, W_Model, 1_Model, E_Model, 4_Model, P_Model, J_Model, 9_Model, M_Model, L_Model, V_Model, U_Model, B_Model, Y_Model, Z_Model, T_Model, 3_Model, G_Model, C_Model, 6_Model, 2_Model, K_Model, H_Model, 5_Model, S_Model, N_Model, 8_Model, X_Model, A_Model, O_Model, 7_Model, R_Model, F_Model
+Scenes (1): DemoScene
+Keywords (14): neon, alphabetic, props, yellow, blue, pink, white, emissive, future, ambient, www, unityassetcollection, com, back
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/782782a7282b1465.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=559#559
+Asset Store search: https://assetstore.unity.com/search?q=Alphabetic%20Neon%20Props
+
+## #560 Aquarium
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.1 | Size: 10.9 MB | Date: 2020-11-10 | Render pipelines: Not marked
+Summary: 28 prefabs, 13 3D models, 1 scenes, 1 scripts, 10 animations, 38 textures, 34 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Aquarium
+Contains: 28 prefabs, 13 3D models, 1 scenes, 1 scripts, 10 animations, 38 textures, 34 materials, 1 shaders
+Installs to: Assets/Aquarium
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Aquarium
+Package files: Aquarium v1.1.unitypackage (10.9 MB, 2020-11-10)
+Prefabs (21): Flame, large flames, WaterFall, Soap Bubbles, Fluffy Smoke, Fire1, Fluffy Smoke Large, Water Fountain, Sparkle Rising, explosion, Sparks, Light Snow, Fish_Anim, Aquarium, Small explosion, Water Surface Splash, small flames, Smoke Trail, Dust Storm, Detailed Smoke, Fireworks
+3D models (8): aquarium_fish_05, PathFish04_02_Parent01, aquarium, PathFish03_02_Parent, PathFish02_02_Parent, PathFish01_Parent, PathFish03_Parent, PathFish02_Parent
+Scenes (1): aquarium
+Keywords (60): aquarium, sources, fish, mod, smoke, anim, parent, flame, paths, water, fire, path, dust, nmap, sparkles, ground, splash, explosion, wood, stop, emitting, sec, light, seaweed, deco, body, rock, large, flames, soap, fluffy, poof, sparks, snowflake, bubble, trail, small, spark, aqua, fall, bubbles, soapbubble, name, timed, destructor, alpha, blend, queue, smoketest, fountain, sparkle, rising, snow, fairy, steam, blur, poisson, flare, surface, metal
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/05ec9b0d934ca379.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=560#560
+Asset Store search: https://assetstore.unity.com/search?q=Aquarium
+
+## #561 Barrel and Box
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 163.5 MB | Date: 2023-10-09 | Render pipelines: Not marked
+Summary: 16 prefabs, 6 3D models, 1 scenes, 69 textures, 17 materials. Pipeline: Not marked. Installs to: Assets/Technical Station
+Contains: 16 prefabs, 6 3D models, 1 scenes, 69 textures, 17 materials
+Installs to: Assets/Technical Station
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Barrel and Box
+Package files: Barrel and Box v1.0.unitypackage (163.5 MB, 2023-10-09)
+Prefabs (15): Box made of cardboard, Cone, Concrete, Box_Drak_Clean, Barrel_Black, Box_Light_Clean, Barrel_Blue, Barrel_Bright, Barrel_Red_Rusty, Barrel_Red, Barrel_Rusty_2, Wooden barrel, Box_Dark_Clean, Box_Light_Drawer, Barrel_Green
+3D models (6): Concrete, Box, Cone, barrel, Wooden barrel, Box made of cardboard
+Scenes (1): Technical station
+Keywords (27): technical, station, barrel, box, wood, rusty, clean, red, light, dark, drawer, transparency, smoothness, sky, wooden, made, cardboard, cone, bright, green, blue, wispy, black, concrete, asphalt, drak, skybox
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9293a11b46e92881.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=561#561
+Asset Store search: https://assetstore.unity.com/search?q=Barrel%20and%20Box
+
+## #562 Baseball bat Postapocalypse
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 42.9 MB | Date: 2022-12-16 | Render pipelines: Not marked
+Summary: 5 prefabs, 4 3D models, 1 scenes, 30 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Baseball bat Postapocalypse
+Contains: 5 prefabs, 4 3D models, 1 scenes, 30 textures, 11 materials, 1 docs
+Installs to: Assets/Baseball bat Postapocalypse
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Baseball bat Postapocalypse
+Package files: Baseball bat Postapocalypse vol 4 v1.0.unitypackage (42.9 MB, 2022-12-16)
+Prefabs (5): Baseball_bat_wire, Baseball_bat, Baseball_bat_tape, Hammer, Baseball_bat_nails
+3D models (4): Baseball_bat_nails, Baseball_bat_wire, Baseball_bat, Hammer
+Scenes (1): SampleScene
+Keywords (10): baseball, bat, postapocalypse, wire, hammer, nails, tape, transparency, smoothness, read
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e58c86e6fb13ac8e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=562#562
+Asset Store search: https://assetstore.unity.com/search?q=Baseball%20bat%20Postapocalypse
+
+## #563 Battle Royale Props
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 223.8 MB | Date: 2023-10-06 | Render pipelines: Not marked
+Summary: 29 prefabs, 30 3D models, 2 scenes, 50 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/AE_Battle Royale_Props
+Contains: 29 prefabs, 30 3D models, 2 scenes, 50 textures, 14 materials
+Installs to: Assets/AE_Battle Royale_Props
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Battle Royale Props
+Package files: Battle Royale Props v1.0.unitypackage (223.8 MB, 2023-10-06)
+Prefabs (19): AE_Ammunition_Box_02, AE_Medical_Supplies_02, AE_Syringe, AE_Cartridges_Arms_03, AE_Shotgun_Ammo, AE_Rifles_Ammo, AE_Plate_Armor, AE_Landmine, AE_Special_Forces_Helmet, AE_Medical_Box, AE_Vest_Body, AE_Big_Money, AE_С4_Trigger, AE_Money, AE_M_18_Claymore, AE_Little_Money, AE_Injection_Gun, AE_Dynamite, AE_С4
+3D models (20): AE_Cartridges_Arms_04, AE_Landmine, AE_Shotgun_Ammo, AE_Big_Money, AE_Little_Money, AE_Special_Forces_Helmet, AE_Vest_Body, AE_Money, AE_С4_Trigger, AE_Plate_Armor, AE_Syringe, AE_Medical_Box_02, AE_Ammunition_Box_01, AE_Medical_Supplies_01, AE_Injection_Gun, AE_Dynamite, Plane, AE_M_18_Claymore, AE_Rifles_Ammo, AE_С4
+Scenes (2): Demo, Prefabs
+Keywords (43): battle, royale, props, box, ammunition, medical, supplies, ammo, landmine, special, forces, helmet, vest, body, explosive, cartridges, arms, money, grey, orange, lightmap, comp, shotgun, big, little, syringe, reflection, probe, trigger, plate, armor, rifles, injection, gun, claymore, dynamite, dir, lighting, post, processing, profile, light, plane
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5e3462ecb6b86d03.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=563#563
+Asset Store search: https://assetstore.unity.com/search?q=Battle%20Royale%20Props
+
+## #564 Breakable Electronics Props
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.1 | Size: 70.8 MB | Date: 2022-01-25 | Render pipelines: Not marked
+Summary: 30 prefabs, 24 3D models, 1 scenes, 6 scripts, 11 audio clips, 31 textures, 27 materials. Pipeline: Not marked. Installs to: Assets/Electronic Props
+Contains: 30 prefabs, 24 3D models, 1 scenes, 6 scripts, 11 audio clips, 31 textures, 27 materials, 2 docs
+Installs to: Assets/Electronic Props
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Breakable Electronics Props
+Package files: Breakable Electronic Props v1.1.unitypackage (70.8 MB, 2022-01-25)
+Prefabs (28): d1, table_destr, lap_destruct, printer, GlassBroken1, sec_camera_Destruct, piano, tv, Pre_Fan_DES, black_parts, Manager, Player, lamp, sec_camera, glass1, laptop, Projectile1, fan, Pre_fan_d2, lamp_Destruct, white_parts, destruct, piano_DESTRUCT, Destructprinter, screen_destruct, table, speaker, screen
+3D models (23): fan, tv1, sphere, laptop_d1, tv1_d2, speaker_destruct, glass_table, sec_camera_d, sec_camera, laptop, bank, speaker, piano1, lamp, lamp_d, background, screen, fan_des, printer_d, screen_d1, printer, piano_destruct, Glass
+Scenes (1): Destructible_e_SCRIPT
+Audio clips (9): wood1, screen, metal03, glass0, plastic2, gunfire2, ad, bench, explosion
+Keywords (60): electronic, props, interior, glass, fan, laptop, piano, lamp, screen, sec, camera, speaker, printer, table, destruct, destructible, sphere, breakable, white, tex, okno, floor, wall, player, emis, plastic, fonas, pre, des, manager, parts, projectile, lightmap, comp, part, wood, smoke, destr, lap, reflection, probe, metal, lighting, sky, broken, crosshair, gunfire, black, dir, bank, bench, light, reinforced, background, random, front, editorimage, rotatefan, destructprinter, explosion
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/34bf61a503aa2a6c.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=564#564
+Asset Store search: https://assetstore.unity.com/search?q=Breakable%20Electronics%20Props
+
+## #565 Chain PRO v2.0
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 2.0 | Size: 2.0 MB | Date: 2023-10-23 | Render pipelines: Not marked
+Summary: 10 prefabs, 1 3D models, 3 scenes, 5 scripts, 5 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/Chain_Pro
+Contains: 10 prefabs, 1 3D models, 3 scenes, 5 scripts, 5 textures, 1 materials, 2 docs
+Installs to: Assets/Chain_Pro
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Chain PRO v2.0
+Package files: Chain PRO v2.0.unitypackage (2.0 MB, 2023-10-23)
+Prefabs (8): Circle, Chain F-2, Hook, Chain E-2, Chain A, Chain B, Chain C, Chain D
+3D models (1): chains
+Scenes (1): scene 3
+Keywords (20): chain, chains, circle, generator, www, unityassetcollection, com, stretch, hook, lighting, read, random, pos, joint, breaker, reflection, probe, fixed, delta, time
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/494c5a5f3f64a47a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=565#565
+Asset Store search: https://assetstore.unity.com/search?q=Chain%20PRO
+
+## #566 Coin Dollar Bag and Gold
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1 | Size: 839 KB | Date: 2021-06-02 | Render pipelines: Not marked
+Summary: 5 prefabs, 3 3D models, 1 scenes, 3 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Coin,Gold and CashBag
+Contains: 5 prefabs, 3 3D models, 1 scenes, 3 textures, 3 materials
+Installs to: Assets/Coin,Gold and CashBag
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Coin Dollar Bag and Gold
+Package files: Coin Dollar Bag and Gold v1.unitypackage (0.8 MB, 2021-06-02)
+Prefabs (3): Dollar_bad, Coin3, Gold_bar
+3D models (3): Coin, Gold_bar, Dollar_bad
+Scenes (1): game_coins
+Keywords (9): coin, gold, bag, cash, dollar, bad, bar, game, coins
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8de03e03cf6a9133.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=566#566
+Asset Store search: https://assetstore.unity.com/search?q=Coin%20Dollar%20Bag%20and%20Gold
+
+## #567 Construction Props Set
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 3.0 | Size: 358.4 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 832 prefabs, 49 3D models, 1 scenes, 332 textures, 472 materials. Pipeline: Not marked. Installs to: Assets/Construction_props_set
+Contains: 832 prefabs, 49 3D models, 1 scenes, 332 textures, 472 materials, 2 docs
+Installs to: Assets/Construction_props_set
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Construction Props Set
+Package files: Construction Props Set v3.0.unitypackage (358.4 MB, 2023-11-02)
+Prefabs (80): Gen_const_barrels_03_c, Gen_hywy_barricade_02_02_h, Gen_hywy_barricade_02_a, Gen_hywy_barricade_05_02_g, Gen_const_barricade_03_a_h, Gen_const_tires_04_c, Gen_const_barricade_04_b, Gen_const_bollard_01_c, Gen_hywy_barricade_05_02_b, Gen_const_barrels_01_f, Gen_hywy_barricade_02_b, Gen_const_tires_07_e, Gen_const_tires_07_a, Gen_const_barrels_03_a, Gen_const_signs_06_b, Gen_hywy_barricade_03_e, Gen_const_sandbag_03_g, Gen_const_tires_03_h, Gen_const_roadstrips_01_f, Gen_const_barricade_02_d, Gen_const_sandbag_02_d, Gen_const_cones_01_j, Gen_const_barricade_05_c, Gen_hywy_barricade_05_d, Gen_const_sandbag_03_f, Gen_const_barrels_01_b, Gen_const_barricade_01_h, Gen_const_barrels_03_i, Gen_const_signs_05_b, Gen_const_barricade_03_b_c, Gen_hywy_barricade_02_02_a, Gen_const_signs_07_l, Gen_hywy_barricade_02_g, Gen_const_cones_01_m, Gen_const_barricade_06_e, Gen_const_cones_01_l, Gen_const_tires_03_e, Gen_const_signs_05_i, Gen_const_barricade_03_a_g, Gen_const_sandbag_02_g, Gen_const_barricade_08_g, Gen_const_barricade_02_h, Gen_const_bollard_02_a, Gen_hywy_barricade_05_f, Gen_const_barricade_03_b_e, Gen_const_signs_03_g, Gen_hywy_barricade_01_02_b, Gen_const_signs_06_k, Gen_const_signs_04_e, Gen_hywy_barricade_06_e, _sample, Gen_const_bollard_02_o, Gen_hywy_barricade_05_e, Gen_const_barrels_02_e, Gen_const_tires_02_f, Gen_hywy_barricade_03_02_b, Gen_str_parkingblock_01_h, Gen_const_barricade_07_g, Gen_const_signs_01_h, Gen_const_signs_02_f, ... (+20 more)
+3D models (21): Gen_const_sandbag_02, Gen_const_roadstrips_01, Gen_hywy_barricade_06_02, Gen_hywy_barricade_01_02, Gen_hywy_barricade_05, Gen_const_signs_07, Gen_hywy_barricade_05_02, Gen_hywy_barricade_02_02, Gen_const_barricade_02, Gen_const_bollard_02, Gen_const_barrels_01, Gen_const_tires_04, Gen_hywy_barricade_04_02, Gen_hywy_barricade_03_02, Gen_str_parkingblock_01, Gen_const_barricade_03_a, Gen_const_portablepotty_01, Gen_const_barricade_03_b, Gen_const_light, Gen_const_trafficboard_01, Gen_const_cones_01
+Scenes (1): DEMO
+Keywords (29): construction, props, gen, const, pbr, mobile, barricade, signs, hywy, barrels, tires, bollard, sandbag, cones, str, roadstrips, portablepotty, parkingblock, trafficboard, lit, light, lights, smoothness, emissive, parking, block, www, unityassetcollection, com
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b5484097f00d2504.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=567#567
+Asset Store search: https://assetstore.unity.com/search?q=Construction%20Props%20Set
+
+## #568 Customizeable Deadly Traps
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 362.1 MB | Date: 2019-10-30 | Render pipelines: Not marked
+Summary: No Unity assets listed. Pipeline: Not marked
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Customizeable Deadly Traps
+Package files: Customizable Deadly Traps 411.zip (362.1 MB, 2019-10-30)
+Keywords (60): traps, deadly, spinning, spike, blade, ball, guillotine, steel, chain, wood, support, cannon, spikes, reflection, inst, axe, log, trap, stone, blueprints, door, functions, metal, sand, rough, trapdoor, temp, painted, rusted, dirty, drill, rope, fabric, sphere, balls, scratched, sblade, beach, sculpture, projectile, canon, simple, bronze, cooper, maps, change, machine, scrated, falling, pendulum, spiked, blades, doors, overview, map, variation, intensity, cable, head, beam
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e162ded8f8c64a0d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=568#568
+Asset Store search: https://assetstore.unity.com/search?q=Customizeable%20Deadly%20Traps
+
+## #569 Desert Rocks
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 160.4 MB | Date: 2023-10-23 | Render pipelines: Not marked
+Summary: 10 prefabs, 1 3D models, 14 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Desert Rock Formations
+Contains: 10 prefabs, 1 3D models, 14 textures, 3 materials
+Installs to: Assets/Desert Rock Formations
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Desert_Rocks
+Package files: Desert_Rocks_v1.0.unitypackage (160.4 MB, 2023-10-23)
+Prefabs (2): RockGroup4, SplitRocks
+3D models (1): DesertRocks
+Keywords (12): rock, desert, formations, rocks, drf, tiled, group, ground, sand, detail, split, nrm
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8ed96298009ce735.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=569#569
+Asset Store search: https://assetstore.unity.com/search?q=Desert%20Rocks
+
+## #570 Dessert Heaven Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 4.0 | Size: 122.9 MB | Date: 2023-11-02 | Render pipelines: Not marked
+Summary: 150 prefabs, 50 3D models, 222 textures, 112 materials. Pipeline: Not marked. Installs to: Assets/Dessert_Heaven_Pack
+Contains: 150 prefabs, 50 3D models, 222 textures, 112 materials, 2 docs
+Installs to: Assets/Dessert_Heaven_Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Dessert Heaven Pack
+Package files: Dessert Heaven Pack v4.0.unitypackage (122.9 MB, 2023-11-02)
+Prefabs (50): DHP_PRE_Macarone_256, DHP_PRE_Waffle_1024, DHP_PRE_Meringue_256, DHP_PRE_Trifle_256, DHP_PRE_Chocolate_tart_256, DHP_PRE_Cotton_candy_512, DHP_PRE_Whoopie_pie_256, DHP_PRE_Jelly_roll_512, DHP_PRE_Chocolate_cake_256, DHP_PRE_Eclair_1024, DHP_PRE_Donut_1024, DHP_PRE_Melty_moment_1024, DHP_PRE_Melon_salad_512, DHP_PRE_Keylime_pie_256, DHP_PRE_Cherry_pie_256, DHP_PRE_Milkshake_1024, DHP_PRE_Brownie_512, DHP_PRE_Peach_cobbler_1024, DHP_PRE_Birthday_cake_256, DHP_PRE_Jello_1024, DHP_PRE_Chocolate_mousse_512, DHP_PRE_Pink_cupcake_512, DHP_PRE_Danish_512, DHP_PRE_Pancakes_256, DHP_PRE_Mega_cone_1024, DHP_PRE_Sundae_512, DHP_PRE_Crumble_256, DHP_PRE_Red_velvet_cake_256, DHP_PRE_Cheesecake_512, DHP_PRE_Rainbow_cupcake_256, DHP_PRE_Parfait_256, DHP_PRE_Pudding_1024, DHP_PRE_Cake_512, UAS_PRE_Wedding_cake_256, DHP_PRE_Strawberry_shortcake_512, DHP_PRE_Pound_cake_512, DHP_PRE_Cinnamon_roll_256, DHP_PRE_Ice_cream_treat_256, DHP_PRE_Popsicle_1024, DHP_PRE_Ice_cream_cone_512, DHP_PRE_Cookie_256, DHP_PRE_Tiramisu_cake_512, DHP_PRE_Banana_split_1024, DHP_PRE_Cannoli_1024, DHP_PRE_Ice_cream_sandwich_256, DHP_PRE_Panna_cotta_256, DHP_PRE_Mini_tart_1024, DHP_PRE_Fruit_skewers_1024, DHP_PRE_Lime_cupcake_256, DHP_PRE_Apple_pie_1024
+3D models (50): DHP_MOD_Chocolate_tart, DHP_MOD_Banana_split, DHP_MOD_Ice_cream_sandwich, DHP_MOD_Fruit_skewers, DHP_MOD_Danish, DHP_MOD_Crumble, DHP_MOD_Melon_salad, DHP_MOD_Birthday_cake, DHP_MOD_Parfait, DHP_MOD_Trifle, DHP_MOD_Jelly_roll, DHP_MOD_Mini_tart, DHP_MOD_Melty_moment, DHP_MOD_Cherry_pie, DHP_MOD_Whoopie_pie, DHP_MOD_Red_velvet_cake, DHP_MOD_Cookie, DHP_MOD_Milkshake, DHP_MOD_Meringue, DHP_MOD_Cinnamon_roll, DHP_MOD_Chocolate_cake, DHP_MOD_Popsicle, DHP_MOD_Sundae, DHP_MOD_Pink_cupcake, DHP_MOD_Brownie, DHP_MOD_Donut, DHP_MOD_Macarone, DHP_MOD_Waffle, DHP_MOD_Mega_cone, DHP_MOD_Pound_cake, DHP_MOD_Keylime_pie, DHP_MOD_Peach_cobbler, DHP_MOD_Cannoli, DHP_MOD_Pudding, DHP_MOD_Panna_cotta, DHP_MOD_Strawberry_shortcake, DHP_MOD_Jello, DHP_MOD_Lime_cupcake, UAS_MOD_Wedding_cake, DHP_MOD_Cake, DHP_MOD_Tiramisu_cake, DHP_MOD_Apple_pie, DHP_MOD_Rainbow_cupcake, DHP_MOD_Eclair, DHP_MOD_Ice_cream_treat, DHP_MOD_Ice_cream_cone, DHP_MOD_Chocolate_mousse, DHP_MOD_Cotton_candy, DHP_MOD_Cheesecake, DHP_MOD_Pancakes
+Keywords (60): dhp, dessert, heaven, tex, pre, cake, mod, chocolate, ice, cream, cupcake, pie, cone, tart, roll, macarone, mega, waffle, meringue, trifle, pancakes, keylime, milkshake, brownie, popsicle, cotton, candy, whoopie, cinnamon, sandwich, mousse, rainbow, cheesecake, cherry, apple, jelly, pink, eclair, donut, cannoli, danish, melon, salad, treat, melty, moment, banana, split, cookie, sundae, lime, fruit, tiramisu, panna, cotta, crumble, peach, birthday, jello, pound
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d6f11e7b6a562e8b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=570#570
+Asset Store search: https://assetstore.unity.com/search?q=Dessert%20Heaven%20Pack
+
+## #571 Destructible Props Pack
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 2.0 | Size: 303.2 MB | Date: 2023-12-06 | Render pipelines: Not marked
+Summary: 88 prefabs, 47 3D models, 1 scenes, 13 scripts, 8 animations, 13 audio clips, 112 textures, 59 materials, 16 shaders. Pipeline: Not marked. Installs to: Assets/DestructibleProps
+Contains: 88 prefabs, 47 3D models, 1 scenes, 13 scripts, 8 animations, 13 audio clips, 112 textures, 59 materials, 16 shaders, 1 docs
+Installs to: Assets/DestructibleProps, Assets/Standard Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Destructible Props Pack
+Package files: Destructible Props Pack v2.0.unitypackage (303.2 MB, 2023-12-06)
+Prefabs (67): Plate03, TV02_d, TV01_d, Laptop, Cup01_d, WoodenBox02_d, Bottle03_d, DeskLamp, WoodenBox_old_d, Laptop_broken, Vase02, Vase01_d, WoodenBarrel_old_02, Plate03_d, MetalBarrel_d, CorridorLamp_d_simple, Watermelon, CorridorLamp_simple, Bottle02_d, Pallet, Pallet02_d, Plant01_broken, Cup02, Laptop_d, Melon, Watermelon_d, WoodenBox02, WoodenBarrel_broken, BulletPrefab01, StatueGirl_d, Plate02_d, Plant03, WoodenBox02_old_d, Vase02_d, Plate04_d, Bottle02, Rabbit_d, CorridorLamp, Vase_broken, Melon_d, Cup03_d, TV01, Plant01_d, MetalBarrel, VaseSmall_d, MetalBarrel_broken, WoodenBox_exp_d, Watermelon_broken, WoodenBarrel_old_02_d, DeskLamp_d, WoodenBox01_d, WoodenBarrel_old_01_d, DeskLamp_broken, Plate01_d, Bottle01_d, WoodenBarrel_01, FPSController_custom, Plant03_d, TV_broken, Pallet_broken, ... (+7 more)
+3D models (42): Rabbit_broken, Watermelon_broken, StatueGirl, WoodenBox01, Plate01, TV02, MetalBarrel, DeskLamp, Plant03, Laptop, WoodenBarrel, TV_broken, DeskLamp_broken, MetalBarrel_broken, WoodenBox01_broken, Vase_broken, Watermelon, Plant03_broken, Vase02_broken, Cup_broken, Pallet, StatueGirl_broken, VaseSmall_broken, WoodenBox02_broken, Melon, Melon_broken, VaseSmall, Vase02, Plate01_broken, Cup, CorridorLamp, BottleCracked, Pallet_broken, CorridorLamp_broken, Watermelon_fx, Laptop_broken, Rabbit, Plate02_broken, WoodenBarrel_broken, Plant01_broken, TV02_broken, Bottle
+Scenes (1): TestScene01_PBR
+Audio clips (12): PlantsCrush, WoodenBox, LampCrush, BottleCrush, LaptopCrush, Fire, WatermelonCrush, CupCrush, PlateCrush, TV01_Crush, VaseCrush, BarrelBoom
+Keywords (60): destructible, props, wooden, lamp, barrel, box, vase, bottle, broken, desk, watermelon, spec, indestructible, corridor, pallet, table, ware, plant, metal, plants, laptop, cup, old, statues, plate, crush, melon, antialiasing, plates, exp, rabbit, statue, girl, small, bullet, fire, depth, field, reflective, red, fresnel, flare, asphalt, light, smoke, bullets, rays, illumination, fxaa, cube, fxaapreset, drops, cam, anim, simple, glass, pbr, global, fog, floor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/25127e7faf62eba0.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=571#571
+Asset Store search: https://assetstore.unity.com/search?q=Destructible%20Props%20Pack
+
+## #572 Doctor Nurse Pack with Props
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 3.1 MB | Date: 2023-12-21 | Render pipelines: Not marked
+Summary: 12 prefabs, 6 3D models, 1 scenes, 7 textures, 9 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Hayq Art
+Contains: 12 prefabs, 6 3D models, 1 scenes, 7 textures, 9 materials, 4 shaders, 3 docs
+Installs to: Assets/Hayq Art
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Doctor Nurse Pack with Props
+Package files: Doctor Nurse Pack with Props v1.0.unitypackage (3.1 MB, 2023-12-21)
+Prefabs (6): SK_LP_Doctor_Tall (1), SK_LP_Doctor_Female_Tall (1), SK_LP_Doctor_Chubby_Female (1), SK_LP_Doctor_Female (1), SK_LP_Doctor, SK_LP_Doctor_Chubby
+3D models (6): SK_LP_Doctor_Female, SK_LP_Doctor_Tall, SK_LP_Doctor_Chubby, SK_LP_Doctor_Female_Tall, SK_LP_Doctor_Chubby_Female, SK_LP_Doctor
+Scenes (1): Demo
+Keywords (31): hayq, clay, city, doctors, doctor, female, tall, chubby, eyes, citizen, blue, brown, toon, skybox, females, male, ramp, water, www, unityassetcollection, com, night, black, eye, ground, skin, more, sky, camera, profile, characters
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1dd6e6b8eb523ef9.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=572#572
+Asset Store search: https://assetstore.unity.com/search?q=Doctor%20Nurse%20Pack%20with%20Props
+
+## #573 Electric Pole
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: - | Size: 64 KB | Date: 2020-09-16 | Render pipelines: Not marked
+Summary: 1 prefabs, 1 3D models, 2 materials. Pipeline: Not marked. Installs to: Assets/_MyAssets
+Contains: 1 prefabs, 1 3D models, 2 materials
+Installs to: Assets/_MyAssets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Electric Pole
+Package files: Electric Pole.unitypackage (0.1 MB, 2020-09-16)
+Prefabs (1): electrical-towers (1)
+3D models (1): electrical-towers
+Keywords (10): environment, race, track, lake, electrical, towers, cable, black, metal, pole
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d4178976008c9a30.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=573#573
+Asset Store search: https://assetstore.unity.com/search?q=Electric%20Pole
+
+## #574 Electric Substation Power Grid
+Hard drive: Office Assets Hard Disk
+Category: Models & Props | Folder group: Themed
+Version: 1.0 | Size: 525.9 MB | Date: 2022-08-11 | Render pipelines: Not marked
+Summary: 20 prefabs, 25 3D models, 2 scenes, 38 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Assets_ElectricGenerators
+Contains: 20 prefabs, 25 3D models, 2 scenes, 38 textures, 13 materials
+Installs to: Assets/Assets_ElectricGenerators
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Models & Props/Electric Substation Power Grid
+Package files: Electric Substation Power Grid v1.0.unitypackage (525.9 MB, 2022-08-11)
+Prefabs (7): generator_3, generator_6B, generator_5_cable, wires_1, generator_5B, generator_2B, chainlink_fence
+3D models (12): generator_8, generator_5B, wires_6, dual_poles-2, chainlink_fence, generator_6B, groundplane, dual_poles-2_curve, dual_rods_small, generator_5_cable, dual_rods_large, generator_2B
+Scenes (2): sample_level, demo
+Keywords (19): electric, generators, generator, wires, fence, concrete, metal, pebbles, dual, windows, cable, poles, chainlink, rods, level, groundplane, curve, small, large
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d2630293bdec165f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=574#574
+Asset Store search: https://assetstore.unity.com/search?q=Electric%20Substation%20Power%20Grid
+
+NEXT PAGE (24 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-24.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

@@ -1,0 +1,19 @@
+# Unity Asset Catalog: category "UI" (6 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#969 Damage Numbers Pro | UI | v4.51 | 7.0 MB | Office Assets Hard Disk | HDRP, URP | 62 prefabs, 1 3D models, 6 scenes, 41 scripts, 8 textures, 25 materials, 2 shaders. Pipeline: HDRP / URP. Installs to: Assets/DamageNumbersPro
+#977 GUI Kit - SciFi Blue | UI | v1.1 | 567.1 MB | Office Assets Hard Disk | Not marked | 45 prefabs, 20 scenes, 32 scripts, 32 animations, 583 textures, 31 materials. Pipeline: Not marked. Installs to: Assets/GUI_Sci_FI
+#979 Heat - Complete Modern UI | UI | v1.1.7 | 54.7 MB | Office Assets Hard Disk | Not marked | 59 prefabs, 6 scenes, 123 scripts, 65 animations, 3 audio clips, 342 textures. Pipeline: Not marked. Installs to: Assets/Heat - Complete Modern UI
+#1037 Settings Game Options - Unified Menu | UI | v1.20 | 10.5 MB | Office Assets Hard Disk | Built-in, HDRP, URP | 87 prefabs, 6 scenes, 310 scripts, 2 audio clips, 9 textures, 4 materials. Pipeline: Built-in / HDRP / URP. Installs to: Assets/Kamgam
+#1053 UIEffect | UI | v4.0.0 | 90 KB | Office Assets Hard Disk | Not marked | 31 scripts, 1 textures, 7 shaders. Pipeline: Not marked
+#1055 Ultimate GUI Kit | UI | v1.0.4 | 28.4 MB | Office Assets Hard Disk | Not marked | 29 prefabs, 30 scenes, 48 scripts, 9 audio clips, 245 textures. Pipeline: Not marked. Installs to: Assets/Ultimate GUI Kit
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

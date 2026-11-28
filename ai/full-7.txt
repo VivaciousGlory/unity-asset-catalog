@@ -1,0 +1,413 @@
+# Unity Asset Catalog: full details, page 7 of 43
+Assets #150 to #174 (1070 assets in total).
+
+## #150 Body Builder
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 33.4 MB | Date: 2023-06-21 | Render pipelines: Not marked
+Summary: 4 prefabs, 1 3D models, 1 scenes, 7 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/StudioNewPunch
+Contains: 4 prefabs, 1 3D models, 1 scenes, 7 textures, 2 materials
+Installs to: Assets/StudioNewPunch
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Body Builder
+Package files: Body Builder v1.0 (2).unitypackage (33.4 MB, 2023-06-21)
+Prefabs (2): BodyBuilderLOD1, BodyBuilderLODs
+3D models (1): BodyBuilder01
+Scenes (1): BodyBuilderScene
+Keywords (9): body, builder, studio, punch, human, males, head, transparency, smoothness
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5a06be4d6f8558c4.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=150#150
+Asset Store search: https://assetstore.unity.com/search?q=Body%20Builder
+
+## #151 Character Pack 01
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 48.3 MB | Date: 2016-01-16 | Render pipelines: Not marked
+Summary: 3 prefabs, 25 3D models, 1 scenes, 4 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/CharacterPack01
+Contains: 3 prefabs, 25 3D models, 1 scenes, 4 textures, 4 materials, 2 docs
+Installs to: Assets/CharacterPack01
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Character Pack 01
+Package files: Character Pack 01.unitypackage (48.3 MB, 2016-01-16)
+Prefabs (3): Worker, Farmer, StreetSweeper
+3D models (24): Worker, Farmer@stand_up, Farmer@run, StreetSweeper@idle02, StreetSweeper@sweep, Worker@working, StreetSweeper, StreetSweeper@sit_down, Farmer@idle, Booth, Farmer@sit_down, StreetSweeper@sit_idle, Worker@walk, Farmer@walk, StreetSweeper@stand_up, StreetSweeper@walk, Worker@idle, StreetSweeper@talk, Farmer, Farmer@sit_idle, Worker@talk, Worker@idle_turn_walk, Farmer@talk, Farmer@working
+Scenes (1): CharacterPack01
+Keywords (20): character, farmer, street, sweeper, worker, idle, max, sit, diff, walk, talk, stand, working, down, background, run, sweep, info, booth, turn
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/02eae6d9ae88dd62.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=151#151
+Asset Store search: https://assetstore.unity.com/search?q=Character%20Pack%2001
+
+## #152 Character Pack 02
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 48.7 MB | Date: 2021-05-11 | Render pipelines: Not marked
+Summary: 5 prefabs, 16 3D models, 1 scenes, 8 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/CharacterPack02
+Contains: 5 prefabs, 16 3D models, 1 scenes, 8 textures, 8 materials, 1 docs
+Installs to: Assets/CharacterPack02
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Character Pack 02
+Package files: Character Pack 02 - 1.0.unitypackage (48.7 MB, 2021-05-11)
+Prefabs (5): ManA, ManB, ManD, WomanA, ManC
+3D models (16): ManC@idle, ManA@walk, ManD@walk, ManA, ManD@idle, Booth, WomanA@walk, ManB, WomanA, ManB@walk, ManC@walk, ManC, ManA@Idle, ManD, ManB@idle, WomanA@idle
+Scenes (1): CharacterPack02
+Keywords (12): character, man, diff, woman, max, idle, walk, body, head, background, booth, info
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/25c6006ddcc91769.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=152#152
+Asset Store search: https://assetstore.unity.com/search?q=Character%20Pack%2002
+
+## #153 Citizens Pro 2019
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 978.7 MB | Date: 2023-06-15 | Render pipelines: Not marked
+Summary: 123 prefabs, 234 3D models, 8 scenes, 22 scripts, 5 animations, 298 textures, 175 materials. Pipeline: Not marked. Installs to: Assets/Citizens PRO
+Contains: 123 prefabs, 234 3D models, 8 scenes, 22 scripts, 5 animations, 298 textures, 175 materials, 4 docs
+Installs to: Assets/Citizens PRO
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Citizens Pro 2019
+Package files: Citizens Pro 2019 v1.0.unitypackage (978.7 MB, 2023-06-15)
+Prefabs (80): Girl_33, casual19_m_highpoly, nude03_f_highpoly, Man_77, nude09_m_highpoly, casual11_m_highpoly, casual18_m_highpoly, casual04_m_highpoly, casual03_f_highpoly, casual21_f_highpoly, casual22_f_highpoly, sportive07_m_highpoly, casual10_f_highpoly, casual18_f_highpoly, sportive10_m_highpoly, casual07_f_highpoly, nude08_m_highpoly, casual13_f_highpoly, sportive03_f_highpoly, sportive04_m_highpoly, sportive04_f_highpoly, nude04_f_highpoly, casual13_m_highpoly, casual11_f_highpoly, nude10_m_highpoly, casual24_m_highpoly, Boy_1, Point prefab, casual15_m_highpoly, casual21_m_highpoly, sportive09_m_highpoly, casual12_f_highpoly, casual24_f_highpoly, sportive05_f_highpoly, casual29_m_highpoly, Population System, casual26_m_highpoly, sportive07_f_highpoly, business03_f_highpoly, casual25_m_highpoly, sportive03_m_highpoly, business06_m_highpoly, casual14_f_highpoly, business02_m_highpoly, casual27_m_highpoly, casual08_f_highpoly, casual19_f_highpoly, casual16_f_highpoly, granny02, casual09_f_highpoly, nude01_f_highpoly, casual26_f_highpoly, casual15_f_highpoly, business04_m_highpoly, sportive08_m_highpoly, casual01_m_highpoly, business07_m_highpoly, casual23_f_highpoly, casual20_m_highpoly, sportive06_f_highpoly, ... (+20 more)
+3D models (60): sportive01_m, cheer_f, nude08_m, sportive07_f, sportive09_m, lierelaxed1, sitidle_f, business07_m, idle2, lookaround, Talk1-child boy, casual14_f, nude02_f, Dance, casual13_m, nude10_m, sitground, Man_99, casual12_m, child02_m, shout, Girl_77, casual30_m, nude04_f, drown, work_computer_f, drivecar_f, casual17_f, casual31_m, swim_f, sportive05_f, lierelaxed1_f, eatsitting_f, idle2-child boy, drown_f, casual32_m, talk2, idle1_f, Dance_woman, walkdrunk_f, sitidle, business03_f, business01_m, listen-child boy, drivecar, idle2_f, nude01_f, sportive08_m, Walk-child boy, casual26_m, nude01_m, casual15_f, listen_f, eatsitting, listen, run_f, idledrunk_f, dance_f, lookaround_f, casual23_m
+Scenes (8): Walk Beach, Walk Summer, Walk All, Talking People, Walk Winter, Walk Loop, AudiencePath, Audience
+Keywords (60): citizens, people, casual, female, male, sportive, business, nude, girl, hair, child, highpoly, man, summer, heel, winter, granny, beach, walk, path, boy, lierelaxed, idle, talk, audience, street, concert, paths, alpha, player, controller, talking, cheer, lookaround, dance, sitground, soccerplayer, shout, work, eatsitting, listen, hildren, run, road, sitidle, tutorial, standing, claphands, camera, hairalpha, population, system, drown, computer, drivecar, swim, walkdrunk, plane, idledrunk, walkcarry
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4d61667fb40c7249.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=153#153
+Asset Store search: https://assetstore.unity.com/search?q=Citizens%20Pro%202019
+
+## #154 City Urban Character Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1 | Size: 165.9 MB | Date: 2022-03-24 | Render pipelines: Not marked
+Summary: 102 prefabs, 13 3D models, 1 scenes, 17 textures, 29 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/UrbanCityCharacter Pack V1
+Contains: 102 prefabs, 13 3D models, 1 scenes, 17 textures, 29 materials, 1 shaders, 1 docs
+Installs to: Assets/UrbanCityCharacter Pack V1
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/City Urban Character Pack
+Package files: City Urban Character Pack V1 v1.0.unitypackage (165.9 MB, 2022-03-24)
+Prefabs (80): CivilManFatColor3F, BoyColor3G, CivilManShirtColor3C, CivilManShirtColor1F, BoyColor4H, CivilManFatColor3O, CivilManFatColor4M, WorkerManColor1A, workerManFatColor2, CivilManFatColor2G, PoliceManFatB, workerManFatColor1A, CivilManFatColor3C, WomanGirlColor2B, WomanFatColor1D, CivilManShirtColor4E, WomanFatColor2G, WorkerManColor3, CivilManFatColor1A, WomanGirlColor4D, WomanGirlColor1A, BoyColor1A, CivilManFatColor4D , WomanColor1D, Man in blackA4, WomanColor1A, WomanGirlColor3C, WomanFatColor1A, workerManFatColor2 B, CivilManFatColor4E, WomanColor2H, WomanColor1B, PoliceManA2, CivilManColor4D, PoliceManB, CivilManColor4M, CivilManShirtColor3M, CivilManColor2B, CivilManColor1A, WomanFatColor1E, CivilManColor3C, WorkerManColor3D, PoliceManFatD, CivilManFatColor4P, WomanGirlColor4E, CivilManFatColor2N, CivilManColor4E, CivilManColor2N, CivilManShirtColor4I, CivilManFatColor1H, BoyColor3C, CivilManShirtColor1A, CivilManShirtColor4D, WomanColor3L, WomanFatColor1F, PoliceManFatA3, CivilManColor2G, PoliceManC, BoyColor1E, WomanFatColor1B, ... (+20 more)
+3D models (13): PoliceManFat, Man in black, Woman, CivilMan, PoliceMan, CivilManFat, CivilManShirt, WorkerMan, workerManFat, WomanGirl, CivilManFatShirt, Boy, WomanFat
+Scenes (1): SceneUrbanCity
+Keywords (27): urban, city, man, character, woman, fat, civil, hair, worker, citizens, police, shirt, girl, boy, black, policeman, sky, workerman, norm, child, street, materia, plane, soft, lighting, reflection, probe
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/599ee39be3d39eba.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=154#154
+Asset Store search: https://assetstore.unity.com/search?q=City%20Urban%20Character%20Pack
+
+## #155 Civil Fighter
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.1 | Size: 75.6 MB | Date: 2023-06-22 | Render pipelines: Not marked
+Summary: 4 3D models, 1 scenes, 10 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Civil Fighter
+Contains: 4 3D models, 1 scenes, 10 textures, 3 materials, 1 docs
+Installs to: Assets/Civil Fighter
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Civil Fighter
+Package files: Civil Fighter v1.1.unitypackage (75.6 MB, 2023-06-22)
+3D models (3): Terror_L1_anims_merged, Terror_L1, Terror_L2_anims_merged
+Scenes (1): scene_fighter
+Keywords (12): fighter, civil, terror, head, body, anims, merged, lightmap, snapshot, reflection, probe, clips
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b4506347aa821191.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=155#155
+Asset Store search: https://assetstore.unity.com/search?q=Civil%20Fighter
+
+## #156 Civilian 2 Character Bundle v1.1
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.1 | Size: 86.7 MB | Date: 2021-05-04 | Render pipelines: Not marked
+Summary: 4 3D models, 12 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/civilian
+Contains: 4 3D models, 12 textures, 9 materials
+Installs to: Assets/civilian
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Civilian 2 Character Bundle v1.1
+Package files: Civilian 2 Character Bundle v1.1.unitypackage (86.7 MB, 2021-05-04)
+3D models (2): civilian_bald_LOD1, civilian_LOD1
+Keywords (7): civilian, body, head, leg, eye, bald, hair
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/00a6ea8573bc62c8.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=156#156
+Asset Store search: https://assetstore.unity.com/search?q=Civilian%202%20Character%20Bundle
+
+## #157 Customizable Survivors Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 2.8 GB | Date: 2023-01-19 | Render pipelines: Not marked
+Summary: 19 prefabs, 20 3D models, 199 textures, 118 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Survivors Pack
+Contains: 19 prefabs, 20 3D models, 199 textures, 118 materials, 1 shaders
+Installs to: Assets/Survivors Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Customizable Survivors Pack
+Package files: Customizable Survivors Pack v1.0.unitypackage (2864.7 MB, 2023-01-19)
+Prefabs (19): SK_SurvGirl_Combination01 Variant, SK_SurvMan_Comb06 Variant, SK_SurvMan_Comb03 Variant, SK_SurvMan_Comb07 Variant, SK_SurvMan_Comb09 Variant, SK_SurvGirl_Combination02 Variant, SK_SurvMan_Comb02 Variant, SK_SurvGirl_Combination06 Variant, SK_SurvGirl_Combination08 Variant, SK_SurvGirl_Combination07 Variant, SK_SurvMan_Comb08 Variant, SK_SurvMan_Comb04 Variant, SK_SurvGirl_Combination04 Variant, SK_SurvGirl_Combination09 Variant, SK_SurvGirl_Combination05 Variant, SK_SurvMan_Comb05 Variant, SK_SurvGirl_Combination03 Variant, SK_SurvMan_Comb01 Variant, SK_SurvMan_FullNude Variant
+3D models (4): SK_SurvMan_Comb09, SK_SurvGirl_Combination05, Stand, SK_SurvMan_FullNude
+Keywords (40): survman, survivors, girl, surv, survival, jacket, pants, body, smoothness, tshirt, dirt, man, head, shoes, gray, hat, variant, nodirt, combination, comb, vest, darkpants, hair, eyes, glasses, backpack, teeth, stand, blue, beard, eyeshadow, cornea, eyelashes, lashes, nude, two, sided, cylinder, alpha, basecolor
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/31f55c3310df6cb1.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=157#157
+Asset Store search: https://assetstore.unity.com/search?q=Customizable%20Survivors%20Pack
+
+## #158 Customizeable Soldiers Pack Inclu. Weapons
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1 | Size: 298.3 MB | Date: 2021-09-14 | Render pipelines: Not marked
+Summary: 23 prefabs, 22 3D models, 1 scenes, 1 animations, 58 textures, 118 materials. Pipeline: Not marked. Installs to: Assets/Soldiers Pack
+Contains: 23 prefabs, 22 3D models, 1 scenes, 1 animations, 58 textures, 118 materials
+Installs to: Assets/Soldiers Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Customizeable Soldiers Pack Inclu. Weapons
+Package files: Customizable Soldiers Pack incl Weapons v1.unitypackage (298.3 MB, 2021-09-14)
+Prefabs (6): SoldierColor15, AssaultiRifle, floor, soldier, crate3, Pistol2
+3D models (19): soldier@Idle2, soldier@ShotPistol, soldier@WalkAimingRifle, soldier@Die, soldier, soldier@ReloadPistol, soldier@CrouchShot, soldier@RunCarryRifle, AssaultRifle, soldier@WalkCarryPistol, Pistol2, soldier@ShotRifle1, soldier@RunCarryPistol, soldier@Run, soldier@Jump2, soldier@ReloadAssaultRifle, Floor and Crates, soldier@Walk, soldier@WalkCarryRifle1
+Scenes (1): scene
+Keywords (33): soldiers, soldier, props, cloth, head, rifle, hood, helmet, googles, assault, floor, crates, pistol, weapons, walk, carry, sight, shot, run, magazines, crate, idle, lens, bullets, magazine, reload, character, controller, jump, assaulti, aiming, die, crouch
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1b6d13e979c72df6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=158#158
+Asset Store search: https://assetstore.unity.com/search?q=Customizeable%20Soldiers%20Pack%20Inclu.%20Weapons
+
+## #159 Dexsoft - Villager Female
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 40.3 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 2 3D models, 3 materials. Pipeline: Not marked. Installs to: Assets/villager_female
+Contains: 2 3D models, 3 materials
+Installs to: Assets/villager_female
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Dexsoft - Villager Female
+Package files: Dexsoft - Villager female.unitypackage (40.3 MB, 2023-06-23)
+3D models (2): female_hair, female_headcloth
+Keywords (9): female, villager, fem, variant, dif, hair, spec, body, headcloth
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/53c23f498e1d1575.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=159#159
+Asset Store search: https://assetstore.unity.com/search?q=Dexsoft%20-%20Villager%20Female
+
+## #160 Extreme Adventure Characters Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 99.0 MB | Date: 2021-05-03 | Render pipelines: Not marked
+Summary: 11 3D models, 1 scenes, 48 textures, 48 materials. Pipeline: Not marked
+Contains: 11 3D models, 1 scenes, 48 textures, 48 materials, 1 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Extreme Adventure Characters Pack
+Package files: Extreme Adventure characters pack.zip (99.0 MB, 2021-05-03)
+3D models (10): Model_Professor, Model_Badguy, Model_Pilot, Model_Sidekick_Soldier, Model_Soldier_01, Model_Hero_Soldier, Model_Hero, Model_Oldguy, Model_Civilian, Model_Sidekick
+Scenes (1): Extreme_Character_AdVenture_Pack
+Keywords (52): characters, soldier, col, body, omair, face, venture, head, evelyn, prof, saint, nrm, nml, hair, adventure, eye, jerusa, pilot, adam, lash, arm, hats, belt, jaques, eden, brown, eyes, bag, shoe, blond, logo, glass, sidekick, hero, suit, hands, extreme, character, benjamin, field, final, ben, civilian, professor, badguy, oldguy, shade, hand, shoes, lashes, gold, txt
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b0a252e131384077.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=160#160
+Asset Store search: https://assetstore.unity.com/search?q=Extreme%20Adventure%20Characters%20Pack
+
+## #161 Extreme Civillian Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 152.7 MB | Date: 2020-10-29 | Render pipelines: Not marked
+Summary: 21 3D models, 1 scenes, 1 scripts, 2 animations, 82 textures, 64 materials. Pipeline: Not marked
+Contains: 21 3D models, 1 scenes, 1 scripts, 2 animations, 82 textures, 64 materials, 1 docs
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Extreme Civillian Pack
+Package files: Extreme Civilian characters pack.zip (152.7 MB, 2020-10-29)
+3D models (16): Idles, Kid_Stand_Idle, Sprint, WalksRuns, Civilian_Father, Civilian_Female01, Civilian_Janitor, Civilian_Male01, Civilian_Mother, Model_Boy, Model_F_Grandmother, Model_Girl, Model_M_Salesman, NewsReader, Prisoner_01, Security_officer_Male01
+Scenes (1): Extreme_Character_Civilian_Pack
+Keywords (59): characters, civilian, male, head, col, nml, female, eyes, body, mother, hair, boy, girl, young, salesman, security, officer, clothes, alpha, detail, face, engineer, hands, prisoner, inmate, controller, father, eyelashes, benjamin, news, reader, fater, simple, controllers, cubemap, suit, parents, cloth, skin, idles, kid, stand, idle, sprint, walks, runs, children, cube, eye, janitor, soft, lash, sphere, grandmother, brown, extreme, character, anim, txt
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/da25b3fde398e060.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=161#161
+Asset Store search: https://assetstore.unity.com/search?q=Extreme%20Civillian%20Pack
+
+## #162 Extreme Medical Characters Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 113.7 MB | Date: 2019-06-11 | Render pipelines: Not marked
+Summary: 11 3D models, 1 scenes, 1 scripts, 1 animations, 23 textures, 21 materials. Pipeline: Not marked. Installs to: Assets/Extreme medical characters pack
+Contains: 11 3D models, 1 scenes, 1 scripts, 1 animations, 23 textures, 21 materials, 1 docs
+Installs to: Assets/Extreme medical characters pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Extreme Medical Characters Pack
+Package files: Extreme Medical Characters Pack v1.0.unitypackage (113.7 MB, 2019-06-11)
+3D models (11): CH_Surgeon_B, CH_Surgeon_B_Cloth, CH_Surgeon_A, WalksRuns, CH_Surgeon_C, Idles, CH_Surgeon_D_Cloth, CH_Surgeon_A_Cloth, CH_Surgeon_D, Sprint, CH_Surgeon_H
+Scenes (1): Extreme_Character_Surgeons_Pack
+Keywords (41): characters, extreme, medical, surgeons, surgeon, house, col, head, body, nml, cloth, eye, eden, alpha, hair, simple, controller, lash, female, part, face, controllers, mouth, cubemap, anim, hairnet, character, walks, runs, idles, arm, bag, eyes, sprint, benjamin, field, final, cube, hand, ben, glasses
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7562a484b3ea2ae6.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=162#162
+Asset Store search: https://assetstore.unity.com/search?q=Extreme%20Medical%20Characters%20Pack
+
+## #163 Extreme Special Forces Character Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 142.8 MB | Date: 2021-05-03 | Render pipelines: Not marked
+Summary: 38 3D models, 2 scenes, 2 scripts, 2 animations, 86 textures, 100 materials. Pipeline: Not marked. Installs to: Assets/Extreme SpecialForces characters pack
+Contains: 38 3D models, 2 scenes, 2 scripts, 2 animations, 86 textures, 100 materials, 2 docs
+Installs to: Assets/Extreme SpecialForces characters pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Extreme Special Forces Character Pack
+Package files: Extreme Special Forces Character Pack v1.0.unitypackage (79.7 MB, 2019-02-08); Extreme SpecialForces characters pack.zip (63.1 MB, 2021-05-03)
+3D models (17): Model_F_Pilot_01, Model_M_Pilot_01, Model_Specialforces_04_F, Model_PoliceSquad_03_F, Model_Specialforces_03_M, Model_PoliceSquad_02_M, Model_PoliceSquad_Leader, Model_Specialforces_02_M, WalksRuns, Model_Specialforces_05_F, Model_PoliceSquad_01_M, Model_Specialforces_Light, Idles, Model_PoliceSquad_Special, Model_PoliceSquad_04_F, Sprint, Model_Specialforces_01_M
+Scenes (1): Extreme_Character_SpecialForces_Pack
+Keywords (56): characters, special, forces, extreme, col, police, squad, head, pilot, hair, specialforces, eyes, male, eloise, female, hands, leader, body, suit, light, lashes, eyelashes, nrm, controller, armour, simple, force, glass, dark, elyse, cloud, mccloud, teeth, controllers, hat, anim, brown, curl, beanie, suite, clerk, buttons, helmet, benjamin, soldier, beanies, walks, runs, trans, idles, beret, mother, young, sprint, character, txt
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c0595df7a2cc0013.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=163#163
+Asset Store search: https://assetstore.unity.com/search?q=Extreme%20Special%20Forces%20Character%20Pack
+
+## #164 Female Hero v1.0
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 439.8 MB | Date: 2021-05-05 | Render pipelines: Not marked
+Summary: 19 prefabs, 10 3D models, 1 scenes, 29 textures, 23 materials. Pipeline: Not marked. Installs to: Assets/Girl_01
+Contains: 19 prefabs, 10 3D models, 1 scenes, 29 textures, 23 materials
+Installs to: Assets/Girl_01
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Female Hero v1.0
+Package files: Female Hero v1.0.unitypackage (439.8 MB, 2021-05-05)
+Prefabs (15): Girl_01_g, Girl_01_desert, Girl_01_h, Girl_01_camo1, Girl_01_c, Girl_01, Girl_01_i, Girl_01_blue, Gril_01_b, Girl_01_j, Girl_01_casual2, Girl_01_e, Girl_01_d, Girl_01_black, Girl_01_f
+3D models (10): Girl_01_d, Girl_01_c, Girl_01_h, Girl_01_g, Girl_01_b, Girl_01_i, Girl_01_a, Girl_01_j, Girl_01_f, Girl_01_e
+Scenes (1): Gril_01
+Keywords (12): girl, vest, eqv, camo, black, blue, desert, casual, khaki, plane, gril, casua
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ff3d3165f476b608.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=164#164
+Asset Store search: https://assetstore.unity.com/search?q=Female%20Hero
+
+## #165 Gangsters
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 5.9 MB | Date: 2022-07-06 | Render pipelines: Not marked
+Summary: 9 prefabs, 4 3D models, 1 scenes, 1 scripts, 1 animations, 9 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Gangsters
+Contains: 9 prefabs, 4 3D models, 1 scenes, 1 scripts, 1 animations, 9 textures, 10 materials
+Installs to: Assets/Gangsters
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Gangsters
+Package files: Gangsters.unitypackage (5.9 MB, 2022-07-06)
+Prefabs (4): Gangster_Coat_3, Gangster_Suit_2, Gangster_Vest_1, InHandRGunT
+3D models (4): _Mob_Suit, gun_T, _Mob_Vest, _Mob_Coat_Animated
+Scenes (1): DemoScene
+Keywords (15): gangsters, mob, suit, coat, gangster, vest, gun, thompson, camera, gang, ground, upperbody, hand, rgun, animated
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e7669186ad103781.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=165#165
+Asset Store search: https://assetstore.unity.com/search?q=Gangsters
+
+## #166 Human Males Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 139.4 MB | Date: 2023-12-15 | Render pipelines: Not marked
+Summary: 21 prefabs, 21 3D models, 6 scenes, 1 scripts, 21 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/My Assets
+Contains: 21 prefabs, 21 3D models, 6 scenes, 1 scripts, 21 textures, 8 materials
+Installs to: Assets/My Assets
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Human Males Pack
+Package files: Human Males Pack v1.0.unitypackage (139.4 MB, 2023-12-15)
+Prefabs (10): EricLOD2, DavidLOD0, CarlLODs, FredLOD1, BarneyLOD2, Carl_LOD1, EricLODs, FredLODs, DavidLODs, BarneyLODs
+3D models (10): BarneyLOD2, FredLOD0, EricLOD2, Carl_LOD0, CarlLODs, DavidLOD1, EricLODs, BarneyLODs, FredLODs, DavidLODs
+Scenes (6): FredTest, DavidTest, BarneyTest, EricTest, HumanMalesAllModels, CarlTest
+Keywords (14): average, man, barney, eric, david, fred, carl, col, ground, max, camera, human, males, all
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/18d44c35c9e1ac7d.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=166#166
+Asset Store search: https://assetstore.unity.com/search?q=Human%20Males%20Pack
+
+## #167 Jawad Rigged Characters
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 75.0 MB | Date: 2022-09-09 | Render pipelines: Not marked
+Summary: 25 3D models, 75 textures, 74 materials. Pipeline: Not marked
+Contains: 25 3D models, 75 textures, 74 materials
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Jawad Rigged Characters
+Package files: Rigged Characters.zip (75.0 MB, 2022-09-09)
+3D models (13): Anna_Grimsdottir, ArkadyKravchenko, Casual_Girl, Casual_Man, ClothVendor, LondonersGangSoldier2, LondonersGangWoman, male, Max_Rockatansky_no_props, OscarCartagena, SaraBecker, Sporty_Man, warrior
+Keywords (60): anna, max, grimsdottir, male, props, rockatansky, gang, casual, man, londoners, woman, vendor, kravchenko, warrior, eye, soldier, girl, hair, cartagena, sporty, head, arkady, cloth, sara, becker, white, oscar, obj, tshirt, blouse, limbs, mouth, shoe, skirt, jacket, jeans, hands, legs, torso, store, fnpccloth, fnpclondoners, green, basic, black, shoes, young, lightskinned, mnpcarkady, mnpclondoners, reflection, mpcoscar, fnpcjersey, mnpc, dae, chfhair, mnpclouis, ockley, thumbs, displacement
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=167#167
+Asset Store search: https://assetstore.unity.com/search?q=Jawad%20Rigged%20Characters
+
+## #168 Low Poly Humans Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 8.7 MB | Date: 2022-03-03 | Render pipelines: Not marked
+Summary: 5 prefabs, 6 3D models, 1 scenes, 12 animations, 5 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Humans Pack
+Contains: 5 prefabs, 6 3D models, 1 scenes, 12 animations, 5 textures, 5 materials
+Installs to: Assets/Low Poly Humans Pack
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Low Poly Humans Pack
+Package files: Low Poly Humans Pack.unitypackage (8.7 MB, 2022-03-03)
+Prefabs (4): Worker2, Clerk, Policeman, FireFighter
+3D models (5): Worker1, FireFighter, Policeman, Clerk, Human_Animations
+Scenes (1): Low Poly Humans Pack
+Keywords (19): humans, worker, clerk, policeman, fire, fighter, idle, work, human, hit, head, hand, punche, manifest, kick, phone, walk, run, death
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7f1863356555b416.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=168#168
+Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Humans%20Pack
+
+## #169 Male Character With Suite version Unity2018.2.4f1 (64-bit)
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 81.1 MB | Date: 2023-01-05 | Render pipelines: Not marked
+Summary: 10 prefabs, 12 3D models, 1 scenes, 7 animations, 43 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/HighDetailedMaleCharacter
+Contains: 10 prefabs, 12 3D models, 1 scenes, 7 animations, 43 textures, 16 materials, 1 docs
+Installs to: Assets/HighDetailedMaleCharacter
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Male Character With Suite version Unity2018.2.4f1 (64-bit)
+Package files: Male Character With Suite version Unity2018.2.4f1 (64-bit).unitypackage (81.1 MB, 2023-01-05)
+Prefabs (8): HighDetailedMaleCharacter_LODGroups_Idle, HighDetailedMaleCharacter_LOD1, HighDetailedMaleCharacter_LODGroups_Typing, HighDetailedMaleCharacter_LODGroups_TalkInPhone, HighDetailedMaleCharacter_LODGroups_Walk, HighDetailedMaleCharacter_LODGroups_Sit, HighDetailedMaleCharacter_LODGroups_Run, HighDetailedMaleCharacter_LODGroups_Talk
+3D models (10): ForDelete, TalkingInPhone, Typing, Environment, Idle, Talking, HighDetailedMaleCharacter_LOD0, Walking, Running, Sitting
+Scenes (1): HighDetailedMaleCharacter
+Keywords (45): male, high, detailed, character, suit, eye, lodgroups, tongue, teeth, skin, talking, hair, shoe, phone, idle, typing, elegantsuit, lash, shoes, sitting, brown, green, short, red, yellow, middleage, lightskinned, talk, blue, white, running, document, environment, black, walking, brows, delete, walk, brow, read, sit, eyelashes, run, grey, eyebrow
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/24ccb2b1557fe065.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=169#169
+Asset Store search: https://assetstore.unity.com/search?q=Male%20Character%20With%20Suite%20version%20Unity2018.
+
+## #170 Marine Assault Troop Pack
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.1 | Size: 17.4 MB | Date: 2019-02-08 | Render pipelines: Not marked
+Summary: 5 3D models, 8 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/MARINE_ALL_WEAPONS
+Contains: 5 3D models, 8 textures, 8 materials, 5 docs
+Installs to: Assets/MARINE_ALL_WEAPONS
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Marine Assault Troop Pack
+Package files: Marine Assault Troop Pack v1.1.unitypackage (17.4 MB, 2019-02-08)
+3D models (5): Marine_Troop_FlameThrower, Marine_ALL_WEAPONS, Marine_Troop_gun, Marine_Troop_RocketGun, Marine_Troop_rifle
+Keywords (16): marine, weapons, all, troop, complete, gun, notes, flame, thrower, rifle, rocket, pistol, rock, lancher, allweapons, motiondata
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e1a6b632713e3b4a.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=170#170
+Asset Store search: https://assetstore.unity.com/search?q=Marine%20Assault%20Troop%20Pack
+
+## #171 MB1 Fisherman
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: - | Size: 62.3 MB | Date: 2023-06-23 | Render pipelines: Not marked
+Summary: 1 prefabs, 2 3D models, 1 scenes, 10 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/MB1 Fisherman
+Contains: 1 prefabs, 2 3D models, 1 scenes, 10 textures, 5 materials, 1 docs
+Installs to: Assets/MB1 Fisherman
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/MB1 Fisherman
+Package files: MB1 Fisherman.unitypackage (62.3 MB, 2023-06-23)
+Prefabs (1): MB1 Fisherman prefab
+3D models (2): Fishing Rod, MB1 Fisherman
+Scenes (1): MB1 Fisherman
+Keywords (12): fisherman, fishing, rod, body, hair, bod, face, blend, dwith, dwiths, email, description
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4b2c6756b58975f7.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=171#171
+Asset Store search: https://assetstore.unity.com/search?q=MB1%20Fisherman
+
+## #172 MCS Female
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0r3 | Size: 318.4 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 8 scripts. Pipeline: Not marked. Installs to: Assets/MORPH3D
+Contains: 8 scripts, 1 docs
+Installs to: Assets/MORPH3D
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/MCS Female
+Package files: MCS Female v1.0r3.unitypackage (318.4 MB, 2020-10-28)
+Keywords (16): morph, attachment, points, prop, layout, dcharacter, manager, searchable, window, mcsfemale, importer, dblendshape, names, spiral, dimport, single
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fbc5c587bb3c5e8b.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=172#172
+Asset Store search: https://assetstore.unity.com/search?q=MCS%20Female
+
+## #173 MCS Male
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0r3 | Size: 370.9 MB | Date: 2020-10-28 | Render pipelines: Not marked
+Summary: 8 scripts. Pipeline: Not marked. Installs to: Assets/MORPH3D
+Contains: 8 scripts, 1 docs
+Installs to: Assets/MORPH3D
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/MCS Male
+Package files: MCS Male v1.0r3.unitypackage (370.9 MB, 2020-10-28)
+Keywords (16): morph, attachment, points, prop, layout, dcharacter, manager, searchable, window, importer, dblendshape, names, spiral, mcsmale, dimport, single
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f0cc452f074e059e.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=173#173
+Asset Store search: https://assetstore.unity.com/search?q=MCS%20Male
+
+## #174 Medieval Lowpoly Characters
+Hard drive: Office Assets Hard Disk
+Category: Characters > Realistic | Folder group: Themed
+Version: 1.0 | Size: 2.4 MB | Date: 2023-12-15 | Render pipelines: Not marked
+Summary: 16 prefabs, 16 3D models, 1 scenes, 2 textures, 3 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Hayq Art
+Contains: 16 prefabs, 16 3D models, 1 scenes, 2 textures, 3 materials, 1 shaders, 3 docs
+Installs to: Assets/Hayq Art
+On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Medieval Lowpoly Characters
+Package files: Medieval Lowpoly Characters v1.0.unitypackage (2.4 MB, 2023-12-15)
+Prefabs (9): SK_Traider_02, SK_Woodcutter_02, SK_Knight_02, SK_Girl_Elf_01, SK_Gobiln_Chubby, SK_Peasant_01, SK_Goblin_Tall, SK_Knight_Chubby_01, SK_Traider_Chubby_02
+3D models (9): SK_Woodcutter_01, SK_Girl_Elf_01, SK_Traider_Chubby_01, SK_Knight_Chubby_01, SK_Knight_02, SK_Traider_01, SK_Goblin_Tall, SK_Peasant_02, SK_Gobiln_Chubby
+Scenes (1): Demo
+Keywords (24): characters, hayq, middle, ages, chubby, traider, knight, woodcutter, girl, elf, peasant, toon, gobiln, goblin, tall, ramp, www, unityassetcollection, com, ground, more, sky, camera, profile
+Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9090511ebb02144f.jpg
+Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=174#174
+Asset Store search: https://assetstore.unity.com/search?q=Medieval%20Lowpoly%20Characters
+
+NEXT PAGE (8 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-8.txt
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).

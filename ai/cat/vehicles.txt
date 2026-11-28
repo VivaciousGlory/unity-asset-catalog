@@ -1,0 +1,85 @@
+# Unity Asset Catalog: category "Vehicles" (72 assets)
+
+Each line: #id Name | Sub-category | Version | Size | Hard drive | Pipelines | Summary
+
+#871 057 SUV Car v1.0 | Vehicles | v1.0 | 11.0 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 9 3D models, 1 scenes, 23 textures, 44 materials. Pipeline: Not marked. Installs to: Assets/Phasequad
+#872 3DRT-Motorbikes Package animated | Vehicles | v1.121 | 106.7 MB | Office Assets Hard Disk | Not marked | 15 3D models, 57 textures. Pipeline: Not marked. Installs to: Assets/3DRT-Motorbikes Package animated
+#873 50s 60s 70s Car Pack | Vehicles | v1.0 | 29.7 MB | Office Assets Hard Disk | Not marked | 6 prefabs, 7 3D models, 1 scenes, 77 textures, 128 materials. Pipeline: Not marked. Installs to: Assets/50s, 60s and 70s Car Pack (6 Cars)
+#874 7 Cars Pack | Vehicles | v1.0 | 335.1 MB | Office Assets Hard Disk | Not marked | 7 prefabs, 8 3D models, 1 scenes, 94 textures, 40 materials. Pipeline: Not marked. Installs to: Assets/LYOSHKO3D
+#875 8 Fast Cars Package | Vehicles | - | 8.7 MB | Office Assets Hard Disk | Not marked | 8 prefabs, 8 3D models, 1 scenes, 17 textures, 81 materials. Pipeline: Not marked. Installs to: Assets/8FastCars
+#876 9 Go-Karts & 1 Race Track for Mobile Games | Vehicles | v1.0 | 281.7 MB | Office Assets Hard Disk | Not marked | 12 prefabs, 3 3D models, 1 scenes, 9 scripts, 9 audio clips, 146 textures, 147 materials, 17 shaders. Pipeline: Not marked. Installs to: Assets/Lepico
+#877 Air Balloons Set | Vehicles | - | 125.1 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 9 3D models, 2 scenes, 40 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/PBR Story
+#878 Ambulance With Interior | Vehicles | v2019 | 63.4 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 2 3D models, 1 scenes, 26 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Ambulance with Interior
+#879 Bus Pack | Vehicles | - | 131.2 MB | Office Assets Hard Disk | Not marked | 6 prefabs, 6 3D models, 1 scenes, 26 textures, 52 materials. Pipeline: Not marked. Installs to: Assets/bus pack
+#880 Car Wheel Tire With Disk Pack 30 Wheels | Vehicles | v1.0 | 12.4 MB | Office Assets Hard Disk | Not marked | 30 prefabs, 30 3D models, 1 scenes, 60 textures, 61 materials. Pipeline: Not marked. Installs to: Assets/Wheels
+#881 Cars And Truck Collection | Vehicles | - | 7.3 MB | Office Assets Hard Disk | Not marked | 13 prefabs, 14 3D models, 1 scenes, 16 textures, 17 materials. Pipeline: Not marked. Installs to: Assets/Materials
+#882 Cartonic Cars | Vehicles | - | 3.9 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 15 3D models, 10 animations, 15 textures, 19 materials. Pipeline: Not marked
+#883 Cartoon Cars Mega-Pack v1.3 | Vehicles | v1.3 | 8.4 MB | Office Assets Hard Disk | Not marked | 75 prefabs, 3 3D models, 3 scenes, 9 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Cartoon_Cars_Mega-pack
+#884 Cartoon Vehicle Pack Volume 1 | Vehicles | v1.2 | 20.6 MB | Office Assets Hard Disk | Not marked | 17 prefabs, 15 3D models, 6 scenes, 2 scripts, 34 textures, 24 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/Cartoon Vehicle Pack Volume 1
+#885 Cartoon Vehicles Full Pack - Low Poly Cars 80 Cars | Vehicles | v1.5 | 16.6 MB | Office Assets Hard Disk | Not marked | 80 prefabs, 80 3D models, 1 scenes, 80 textures, 82 materials. Pipeline: Not marked. Installs to: Assets/mighty_handful
+#886 Classic Car | Vehicles | - | 9.2 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 2 3D models, 12 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/_MyAssets
+#887 Classic Motor Bike | Vehicles | v1.0 | 106.1 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 1 3D models, 2 scenes, 105 scripts, 26 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/OpenCVForUnity
+#888 Complete Vehicle Pack | Vehicles | v1.4 | 15.2 MB | Office Assets Hard Disk | Not marked | 75 prefabs, 59 3D models, 1 scenes, 4 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Complete Vehicle Pack
+#889 Complete Vehicle Pack v2 | Vehicles | v2 | 18.6 MB | Office Assets Hard Disk | Not marked | 39 prefabs, 52 3D models, 1 scenes, 4 animations, 1 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Complete Vehicle Pack V2
+#890 Container Ship (Set 2) | Vehicles | v1.0 | 31.8 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 3 3D models, 1 scenes, 40 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/Assets_ContainerShips-3
+#891 Customizable Color BMX Bicycle | Vehicles | v1.1 | 2.3 MB | Office Assets Hard Disk | Not marked | 1 3D models, 4 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/nnj3de_bmx_customizable
+#892 Five Race Cars Model Pack | Vehicles | - | 38.2 MB | Office Assets Hard Disk | Not marked | 15 prefabs, 15 3D models, 26 textures, 117 materials. Pipeline: Not marked. Installs to: Assets/Resources
+#893 Get In Out Vehicle Collection | Vehicles | v1.0 | 87.4 MB | Office Assets Hard Disk | Not marked | 35 prefabs, 120 3D models, 35 scenes, 27 scripts, 13 animations, 10 audio clips, 72 textures, 190 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/AllStarCharacterLibrary
+#894 GR3D Offroad Truck 021215OFFRD | Vehicles | v2.3 | 20.6 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 24 3D models, 1 scenes, 1 scripts, 19 textures, 19 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GR3D 021215OFFRD
+#895 GR3D Offroad Truck 060914OFFRD | Vehicles | v3.4 | 17.1 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 17 3D models, 1 scenes, 1 scripts, 14 textures, 19 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GR3D 060914OFFRD
+#896 GR3D Offroad Vehicle 031315OFFRD | Vehicles | v1.3 | 19.0 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 28 3D models, 1 scenes, 1 scripts, 15 textures, 19 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GR3D 031315OFFRD
+#897 High Quality Sports Car | Vehicles | v1.2 | 16.5 MB | Office Assets Hard Disk | Not marked | 7 prefabs, 4 3D models, 1 scenes, 16 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/ERUPTIO X1
+#898 Low Poly Destructible Cars 2 | Vehicles | v1.0 | 7.3 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 43 3D models, 6 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Destructible_Cars_2_Offroad
+#899 Low Poly Destructible Cars v1.0 | Vehicles | v1.0 | 27.2 MB | Office Assets Hard Disk | Not marked | 17 prefabs, 1 scenes, 50 textures, 109 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Destructible Cars
+#900 Low Poly Motorcycle Pack 01 | Vehicles | v1.0 | 1.4 MB | Office Assets Hard Disk | Not marked | 10 prefabs, 4 3D models, 1 scenes, 18 materials. Pipeline: Not marked. Installs to: Assets/MotorcyclePack_01
+#901 Luxury Yacht v1.0 | Vehicles | v1.0 | 2.1 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 1 3D models, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/yacht
+#902 Mega Pack Cars with Armor | Vehicles | - | 719.7 MB | Office Assets Hard Disk | Not marked | 30 prefabs, 30 3D models, 172 textures, 87 materials. Pipeline: Not marked. Installs to: Assets/Cars
+#903 Military Aircraft Pack | Vehicles | v4 | 53.0 MB | Office Assets Hard Disk | Not marked | 30 prefabs, 7 3D models, 1 scenes, 5 scripts, 15 animations, 27 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Military Aircraft Pack
+#904 Mobile 10 Cars | Vehicles | v1.2 | 142.8 MB | Office Assets Hard Disk | Not marked | 20 3D models, 1 scenes, 33 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Mobile10Cars
+#905 Mobile Humvee Military Vehicle Pack v1.1 | Vehicles | v1.1 | 66.3 MB | Office Assets Hard Disk | Not marked | 6 prefabs, 1 3D models, 2 scenes, 1 scripts, 22 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Mobile Humvee Vehicle Pack
+#906 Modern War Helicopters v1.03 | Vehicles | v1.03 | 13.9 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 5 3D models, 10 textures, 5 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Modern War Helicopters
+#907 Monster Truck Pack v1.1 | Vehicles | v1.1 | 145.2 MB | Office Assets Hard Disk | Not marked | 16 3D models, 1 scenes, 16 textures, 32 materials. Pipeline: Not marked. Installs to: Assets/monsterpack_mob
+#908 PQ Muscle Car Pack | Vehicles | v1.2.1 | 60.6 MB | Office Assets Hard Disk | Not marked | 36 prefabs, 50 3D models, 1 scenes, 96 textures, 150 materials. Pipeline: Not marked. Installs to: Assets/Phasequad
+#909 Rally Car Pack | Vehicles | v1.0 | 17.1 MB | Office Assets Hard Disk | Not marked | 15 prefabs, 15 3D models, 15 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/RallyCarPack
+#910 RCC Prefab Collection - Unlock Game Assets | Vehicles | v1.0 | 754 KB | Office Assets Hard Disk | Not marked | 15 prefabs, 1 scenes. Pipeline: Not marked. Installs to: Assets/RCC Prefab Collection - Unlock Game Assets
+#911 Real Car 8 | Vehicles | v1.0 | 61.0 MB | Office Assets Hard Disk | Not marked | 1 prefabs, 1 3D models, 1 scenes, 6 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Real Car 8
+#912 Realistic Car Pack | Vehicles | v1.0 | 226.4 MB | Office Assets Hard Disk | Not marked | 30 prefabs, 30 3D models, 1 scenes, 90 textures, 151 materials. Pipeline: Not marked. Installs to: Assets/Realistic Car Pack
+#913 Ship Pack | Vehicles | v1.21 | 100.5 MB | Office Assets Hard Disk | Not marked | 15 prefabs, 9 3D models, 1 scenes, 2 scripts, 41 textures, 35 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/ship_pack_Unity5
+#914 ShipYacht Collection 1 | Vehicles | - | 45.2 MB | Office Assets Hard Disk | Not marked | 13 prefabs, 1 3D models, 1 scenes, 24 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Assets_Yacht_Set1
+#915 Stylized Spaceships Mega Pack | Vehicles | v1.0 | 181.2 MB | Office Assets Hard Disk | Not marked | 15 prefabs, 17 3D models, 1 scenes, 72 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/LowlyPoly
+#916 Traffic Cars | Vehicles | - | 203.9 MB | Office Assets Hard Disk | Not marked | 17 prefabs, 17 3D models, 1 scenes, 57 textures, 40 materials. Pipeline: Not marked. Installs to: Assets/Traffic Cars
+#917 Unlock classic car #04 | Vehicles | v1.0 | 17.1 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 24 textures, 21 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#918 Unlock hypercar 02 | Vehicles | v1.0 | 16.8 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 25 textures, 25 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#919 Unlock muscle car #01 SI 2018 | Vehicles | v1.0 | 18.9 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 30 textures, 31 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#920 Unlock muscle car #04 | Vehicles | v1.0 | 22.3 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 43 textures, 36 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#921 Unlock muscle car 02 SI | Vehicles | v1.0 | 13.0 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 23 textures, 22 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#922 Unlock Muscle car 03 SI v1.0 | Vehicles | v1.0 | 10.5 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 20 textures, 27 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#923 Unlock race car 01 SI | Vehicles | v1.0 | 9.2 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 23 textures, 21 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#924 Unlock sports car 05 SI | Vehicles | v1.0 | 8.4 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 18 textures, 21 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#925 Unlock super sports car 02 SI v1.0 | Vehicles | v1.0 | 21.8 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 37 textures, 30 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#926 Unlock super sports car 07 | Vehicles | v1.0 | 19.9 MB | Office Assets Hard Disk | Not marked | 3 prefabs, 2 3D models, 1 scenes, 1 scripts, 34 textures, 27 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Unlock_Assets
+#927 Vintage Racing Cars Pack | Vehicles | v1.0 | 321.4 MB | Office Assets Hard Disk | Not marked | 9 prefabs, 10 3D models, 1 scenes, 38 textures, 63 materials. Pipeline: Not marked. Installs to: Assets/Vintage_Race_Cars_Pack
+#928 WW2 Tanks pack | Vehicles | v1.1 | 15.3 MB | Office Assets Hard Disk | Not marked | 25 prefabs, 31 3D models, 1 scenes, 40 textures, 40 materials. Pipeline: Not marked. Installs to: Assets/WW2 Tanks pack
+#947 Vehicles - Cars | Vehicles | - | 472.2 MB | Office Assets Hard Disk | Not marked | 299 prefabs, 240 3D models, 769 textures, 1123 materials. Pipeline: Not marked
+#948 Vehicles - Destructible New Cars | Vehicles | - | 11.7 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 80 3D models, 1 scenes, 14 textures, 34 materials. Pipeline: Not marked
+#949 Vehicles - Mercedes-Benz | Vehicles | - | 31.4 MB | Office Assets Hard Disk | Not marked | 3 3D models, 9 textures. Pipeline: Not marked
+#961 Cartoon Low Poly City Pack | Vehicles | - | 24.5 MB | Office Assets Hard Disk | Not marked | 126 prefabs, 127 3D models, 2 scenes, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/CartoonLowPolyCity
+#984 IFly2 - Aircraft and Helicopter AI Kit | Vehicles | v2.6.6 | 180.0 MB | Office Assets Hard Disk | Not marked | 52 prefabs, 9 3D models, 8 scenes, 18 scripts, 16 audio clips, 40 textures, 51 materials. Pipeline: Not marked. Installs to: Assets/IFLY
+#992 Low Poly Cartoon Island Pack | Vehicles | - | 13.4 MB | Office Assets Hard Disk | Not marked | 5 prefabs, 202 3D models, 6 scenes, 7 textures, 28 materials. Pipeline: Not marked. Installs to: Assets/LostPandaGames
+#1002 Mobile Traffic System | Vehicles | v3 | 103.7 MB | Office Assets Hard Disk | URP | 49 prefabs, 36 3D models, 1 scenes, 342 scripts, 1 audio clips, 42 textures, 36 materials. Pipeline: URP. Installs to: Assets/Gley
+#1007 Modular Space Fighter PBR v1 0 | Vehicles | - | 4.5 MB | Office Assets Hard Disk | HDRP, URP | 64 prefabs, 33 3D models, 5 scenes, 6 textures, 5 materials, 1 shaders. Pipeline: HDRP / URP. Installs to: Assets/ModularSpaceFighterPBR
+#1017 POLY - Mega Survival Vehicle Kit | Vehicles | - | 15.6 MB | Office Assets Hard Disk | Not marked | 35 prefabs, 35 3D models, 1 scenes, 2 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/POLY - Mega Vehicle Kit
+#1038 Simple Cars - Cartoon Vehicles | Vehicles | v1.2 | 1.5 MB | Office Assets Hard Disk | Not marked | 68 prefabs, 28 3D models, 28 textures, 30 materials. Pipeline: Not marked. Installs to: Assets/SimpleCars
+#1039 Simple Space Interiors - Cartoon Assets | Vehicles | v1.0 | 3.5 MB | Office Assets Hard Disk | Not marked | 224 prefabs, 222 3D models, 1 scenes, 3 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/SimpleSpaceInteriors
+#1048 Target Training Dummy Evolution Pack Cute Series | Vehicles | - | 9.6 MB | Office Assets Hard Disk | Not marked | 4 prefabs, 62 3D models, 3 scenes, 5 animations, 3 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Target Training Dummy Evolution Pack Cute Series
+#1051 Train Controller Railroad System ULTIMATE COLLECTION | Vehicles | v3.4.3 | 1.3 GB | Office Assets Hard Disk | Not marked | 300 prefabs, 258 3D models, 27 scenes, 131 scripts, 14 animations, 14 audio clips, 327 textures, 105 materials. Pipeline: Not marked. Installs to: Assets/WSM Game Studio
+#1064 VR Cartoon Hand v1.4 | Vehicles | v1.4 | 42.5 MB | Office Assets Hard Disk | Not marked | 2 prefabs, 3 3D models, 3 scenes, 1 scripts, 1 animations, 7 textures, 8 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/vr cartoon hand
+
+Overview: https://vivaciousglory.github.io/unity-asset-catalog/ai.txt
+
+## Showing your picks to the user (IMPORTANT)
+Whenever you recommend or select assets, give the user this link with the #id numbers of the assets you chose
+(comma-separated, in your order of preference; why= is a short reason, use + for spaces). It opens the catalog
+showing only those assets, with screenshots, in any browser, no sign-in:
+https://vivaciousglory.github.io/unity-asset-catalog/?pick=12,40,77&why=Forest+level+assets
+Replace 12,40,77 with your chosen ids (at most 40).
