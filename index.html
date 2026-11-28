@@ -132,7 +132,6 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <select id="group"><option value="">All folders</option><option>Themed</option><option>New For Backup</option><option>Custom Made</option></select>
     <select id="pipe"><option value="">Any pipeline</option><option>Built-in</option><option>URP</option><option>HDRP</option></select>
     <select id="sort"><option value="rel">Best match</option><option value="name">Name A–Z</option><option value="size">Largest</option><option value="new">Newest</option><option value="prefabs">Most prefabs</option></select>
-    <label class="sub" style="display:flex;gap:4px;align-items:center;font-size:12.5px"><input type="checkbox" id="brokenOnly"> Broken only</label>
   </div>
 </div></header>
 <main class="wrap">
@@ -337,7 +336,6 @@ function filtered() {
     if (state.drive && e.drive !== state.drive) continue;
     if (state.group && e.group !== state.group) continue;
     if (state.pipe && !(e.pipes||[]).some(p => p.startsWith(state.pipe))) continue;
-    if (state.broken && !e.broken) continue;
     const r = score(e, terms); if (!r) continue;
     out.push({ e, ...r });
   }
@@ -504,7 +502,6 @@ document.addEventListener("click", ev => {
 });
 let deb; $("#q").addEventListener("input", e => { clearTimeout(deb); deb = setTimeout(() => { state.q = e.target.value; LIMIT = 120; render(); }, 120); });
 for (const id of ["drive","group","pipe","sort"]) $("#" + id).addEventListener("change", e => { state[id] = e.target.value; LIMIT = 120; render(); });
-$("#brokenOnly").addEventListener("change", e => { state.broken = e.target.checked; LIMIT = 120; render(); });
 document.addEventListener("keydown", e => {
   if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); $("#q").select(); }
   if (e.key === "Escape") { if ($("#zoom").classList.contains("open")) $("#zoom").classList.remove("open"); else close(); }
