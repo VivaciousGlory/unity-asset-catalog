@@ -16,7 +16,7 @@
 
   var CONFIG = {
     // From Google Cloud Console > Google Auth Platform > Clients
-    clientId: 'PASTE_YOUR_CLIENT_ID.apps.googleusercontent.com',
+    clientId: '380084324088-l8uk1jeqjgjhbhvcdlvci4hbve41kn31.apps.googleusercontent.com',
     // Your Apps Script web app link (Deploy > Manage deployments), ending in /exec
     apiUrl: 'https://script.google.com/macros/s/AKfycbx8iJ4uCU2wzBT4A3WxO4_RQLmoEjZ5PTtZtrsiCAFpg5bpMmL4V3PsCtwt4GYlg58/exec'
   };
