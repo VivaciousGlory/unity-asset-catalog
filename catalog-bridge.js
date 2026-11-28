@@ -20,6 +20,11 @@
     // Your Apps Script web app link (Deploy > Manage deployments), ending in /exec
     apiUrl: 'https://script.google.com/macros/s/AKfycbx8iJ4uCU2wzBT4A3WxO4_RQLmoEjZ5PTtZtrsiCAFpg5bpMmL4V3PsCtwt4GYlg58/exec'
   };
+  // When the page is opened through the one short link, the Cloudflare worker sets
+  // window.UAC_CONFIG = {apiUrl, noSignIn: true}: no sign-in, the worker adds the key.
+  var PAGE_CFG = window.UAC_CONFIG || {};
+  if (PAGE_CFG.apiUrl) CONFIG.apiUrl = PAGE_CFG.apiUrl;
+  var NO_SIGNIN = PAGE_CFG.noSignIn === true;
 
   var THUMB_MAX_AGE = 7 * 24 * 3600 * 1000; // keep screenshots in the browser for a week
   var TOKEN_KEY = 'uac:token';
@@ -104,6 +109,7 @@
   }
 
   function getToken() {
+    if (NO_SIGNIN) return Promise.resolve('link');
     if (validToken(token)) return Promise.resolve(token);
     token = null;
     if (!gate || gate.style.display !== 'flex') showGate(); // keep any message already on screen
@@ -197,6 +203,7 @@
       }).then(function (r) { return r.json(); });
     }).then(function (data) {
       if (data.ok) { rememberSession(data.session); return data.result; }
+      if (NO_SIGNIN) throw new Error('The catalog link was rejected (' + (data.error || 'error') + '). The link code may have changed.');
       if (data.error === 'auth') {
         if (authFailures >= 2) throw new Error('Sign-in was rejected by the catalog server (check that CLIENT_ID matches in Code.gs and catalog-bridge.js).');
         signOut('Please sign in again.');
@@ -294,11 +301,13 @@
   /* ---------- start ---------- */
 
   attachScriptApi();
-  loadGoogleSignIn();
-  if (!validToken(token)) showGate();
+  if (!NO_SIGNIN) {
+    loadGoogleSignIn();
+    if (!validToken(token)) showGate();
+  }
 
-  // Small "Switch account" link, bottom-left
-  document.addEventListener('DOMContentLoaded', function () {
+  // Small "Switch account" link, bottom-left (only on the sign-in version)
+  if (!NO_SIGNIN) document.addEventListener('DOMContentLoaded', function () {
     var a = document.createElement('a');
     a.href = '#';
     a.textContent = 'Switch account';
