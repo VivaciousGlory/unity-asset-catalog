@@ -54,6 +54,8 @@ main{padding:16px 0 60px}
 .sub{color:var(--muted);font-size:12px}
 .sum{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .drv{font-size:11.5px;color:var(--muted)}
+.store{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.storebtn{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none;font-weight:600}
 .why{font-size:11.5px;color:var(--text);background:var(--hit);border-radius:5px;padding:2px 6px;align-self:flex-start;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pipes{display:flex;gap:4px;margin-top:auto;padding-top:4px}
 .pipe{font-size:10.5px;font-weight:600;border:1px solid currentColor;border-radius:4px;padding:0 5px}
@@ -475,7 +477,7 @@ function open(id) {
         <div>Installs to</div><div class="path">${(e.top||[]).map(t => "Assets/" + esc(t)).join("<br>") || "—"}</div>
         <div>Hard drive</div><div><b>💽 ${esc(e.drive)}</b></div>
         <div>On the drive</div><div class="path">${esc(drivePath(e.drive, e.folder))} <button class="btn copy" data-copy="${esc(drivePath(e.drive, e.folder))}">Copy</button></div>
-        <div>Asset Store</div><div><a href="https://assetstore.unity.com/search?q=${encodeURIComponent(e.name.replace(/\bv?\d+(\.\d+)+.*/,""))}" target="_blank" rel="noopener">Search for it ↗</a></div>
+        <div>Asset Store</div><div class="store">${/^https:\/\/assetstore\.unity\.com\/packages\//.test(e.store||"") ? `<a class="btn storebtn" href="${esc(e.store)}" target="_blank" rel="noopener">Open on Asset Store ↗</a> ` : ""}<a href="https://assetstore.unity.com/search?q=${encodeURIComponent(e.name.replace(/\bv?\d+(\.\d+)+.*/,""))}" target="_blank" rel="noopener">Search for it ↗</a></div>
       </div>
       <h3>Package files</h3>
       <ul class="files">${e.files.map(f => `<li><span class="path">${esc(f.n)}</span> · ${(f.s/1048576).toFixed(1)} MB · ${esc(f.d)} <button class="btn copy" data-copy="${esc(drivePath(e.drive, f.p))}" title="${esc(drivePath(e.drive, f.p))}">Copy path</button></li>`).join("") || "<li>Unity project folder</li>"}</ul>
