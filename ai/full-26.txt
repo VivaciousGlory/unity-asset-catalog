@@ -30,6 +30,7 @@ Scenes (1): Demo
 Keywords (15): stunt, racing, ramps, concrete, parking, ramp, spec, smooth, roadlight, lot, wire, asphalt, road, lamp, emit
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/20ef501d4f28e21d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=626#626
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/roadways/stunt-race-track-ramp-pack-76133
 Asset Store search: https://assetstore.unity.com/search?q=Stunt%20Race%20Track%20Ramp%20Pack
 
 ## #627 Stylized Medieval Props
@@ -47,6 +48,7 @@ Scenes (2): SMP_Demo_04, SMP_ Library
 Keywords (60): stylized, medieval, props, smp, colliders, collider, construction, cluster, wood, clusters, fence, wall, plank, chest, park, trunk, transparency, cart, fire, small, big, lamp, smoothness, stone, ground, crate, camp, beam, bag, haystack, gold, hammer, well, cauldron, wheelbarrow, smoke, log, basket, food, closed, table, anvil, plate, street, stake, pot, pavement, bottom, vase, torch, sword, opening, open, ladder, vfx, treasure, amphora, bucket, marrow, pitcher
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0ef0f3f5f1e92bc6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=627#627
+Asset Store page: https://assetstore.unity.com/packages/3d/props/stylized-medieval-props-pack-208963
 Asset Store search: https://assetstore.unity.com/search?q=Stylized%20Medieval%20Props
 
 ## #628 Supermarket Gluttony Pack
@@ -63,6 +65,7 @@ Prefabs (80): SMGP_PRE_Candy_bar_512, SMGP_PRE_Soda_256, SMGP_PRE_Mayonnaise_256
 Keywords (60): smgp, supermarket, gluttony, tex, pre, mod, sushi, canned, soda, cream, cheese, potato, salt, butter, chicken, meat, dinner, items, chocolate, syrup, chips, crackers, candy, bar, lollipop, beer, creme, fraiche, rice, salami, sugar, foods, metal, coffee, french, fries, bottle, six, nuggets, cookies, ice, pasta, flour, egg, carton, whipped, pudding, bread, macaroni, juice, can, condiments, bubblegum, fish, sticks, milk, cereal, jam, instant, peanut
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/97cc4ac37d1bf6c4.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=628#628
+Asset Store page: https://assetstore.unity.com/packages/3d/props/food/supermarket-gluttony-pack-12042
 Asset Store search: https://assetstore.unity.com/search?q=Supermarket%20Gluttony%20Pack
 
 ## #629 Tool Pack 14 Tools
@@ -112,6 +115,7 @@ Scenes (1): Demo
 Keywords (29): torches, torch, ground, stone, metal, fire, hand, group, candles, hanging, lantern, wall, flare, walltorch, handtorch, initial, shading, dark, lambert, metalground, light, flicker, big, rotate, cam, roundmask, haning, surface, round
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/058832151cb3e3bd.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=631#631
+Asset Store page: https://assetstore.unity.com/packages/3d/props/torches-306624
 Asset Store search: https://assetstore.unity.com/search?q=Torches
 
 ## #632 Treasure Chest v1.0
@@ -130,6 +134,7 @@ Audio clips (3): Footstep04, Land, Jump
 Keywords (60): chest, treasure, characters, person, character, input, platform, cross, third, flares, light, toon, ball, gold, roller, bloom, first, blur, projectors, depth, tessellation, field, shading, button, glass, humanoid, correction, noise, antialiasing, money, contrast, refraction, motion, mobile, projector, cookies, camera, grain, control, stretch, flare, lit, turn, guidelines, tilt, ethan, controller, sun, cookie, bars, screen, curves, shadow, outline, jar, coins, specific, footstep, basic, vignette
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3d8a595c51ca44fe.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=632#632
+Asset Store page: https://assetstore.unity.com/packages/3d/props/treasure-chest-35222
 Asset Store search: https://assetstore.unity.com/search?q=Treasure%20Chest
 
 ## #633 Ultimate Construction
@@ -178,6 +183,7 @@ Scenes (1): VilagePropsPackLite
 Keywords (20): vilage, props, wood, tiled, cora, bark, mix, planks, metall, ambient, fense, drova, wrata, trunk, board, logs, boards, map, pbr, log
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3b78eaac195203f0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=635#635
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/village-package-props-15160
 Asset Store search: https://assetstore.unity.com/search?q=Village%20Props
 
 ## #636 Warehouse Props Vol 1
@@ -195,6 +201,7 @@ Scenes (1): Assets
 Keywords (60): cybernetic, walrus, props, warehouse, box, truck, rack, reach, pallet, colliders, collider, bag, mads, long, mezzanine, large, decal, office, barrel, stack, drum, wire, partition, cable, cart, small, wrapping, machine, industrial, scale, table, shipping, crate, beer, keg, scanners, rail, door, front, scanner, decals, floor, rig, wall, chain, shared, middle, shelf, bottom, holder, spacer, top, stairs, dock, tie, column, guard, beam, roof, frame
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5b33485f2c798002.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=636#636
+Asset Store page: https://assetstore.unity.com/packages/3d/props/warehouse-props-vol-1-258744
 Asset Store search: https://assetstore.unity.com/search?q=Warehouse%20Props%20Vol%201
 
 ## #637 100 Special Skills Effects Pack
@@ -212,6 +219,7 @@ Scenes (1): EffectsScene
 Keywords (60): special, skills, all, based, not, parts, slash, sphere, simple, ring, explosion, shot, hit, cyber, beam, flame, impact, fire, lightning, air, multiple, arrow, big, smoke, troop, invader, mark, strike, energy, part, wind, shell, shield, patch, sword, noise, intangible, field, attack, decal, space, bullet, guide, shock, ice, chain, holo, fist, paper, wave, tornado, body, shockwave, crash, planet, laser, storm, dark, glory, cross
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/57d1100491eff752.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=637#637
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/spells/100-special-skills-effects-pack-171146
 Asset Store search: https://assetstore.unity.com/search?q=100%20Special%20Skills%20Effects%20Pack
 
 ## #638 AAA Stylized Projectile
@@ -261,6 +269,7 @@ Scenes (2): TestMechanim_Unity5.3, Test
 Keywords (21): bezier, flow, animated, curved, utilities, mechanim, curve, point, gizmos, code, inspector, informer, drawing, helper, logic, simple, smoke, heart, controller, tutorial, spring
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/48097bd9be52f549.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=640#640
+Asset Store page: https://assetstore.unity.com/packages/tools/animation/animated-bezier-flow-of-particles-53384
 Asset Store search: https://assetstore.unity.com/search?q=Animated%20Bezier%20Flow%20Of%20Particles
 
 ## #641 Background Effects
@@ -277,6 +286,7 @@ Scenes (1): Demo backgrounds
 Keywords (58): background, hovl, studio, vfx, debris, smoke, flow, aura, glow, blue, side, blurred, flare, paint, text, ember, expl, ski, quad, funnel, yellow, backgrounds, green, trails, points, path, splat, heart, violet, point, net, meteor, orange, highlights, cartoon, cloud, coffee, hacker, type, star, trip, snow, changer, red, clouds, turquoise, bubbles, love, sparkles, fire, circle, distortion, pink, fumes, underwater, dark, hole, blood
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a5931fec756e59e0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=641#641
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/background-effects-198996
 Asset Store search: https://assetstore.unity.com/search?q=Background%20Effects
 
 ## #642 Balloon FX
@@ -294,6 +304,7 @@ Scenes (1): BalloonFX02
 Keywords (26): balloon, single, release, falling, looping, loop, mix, pink, red, blue, white, green, black, yellow, background, popping, shrink, out, simple, balloonpopdebris, pop, debris, canvas, fxscene, select, name
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d940af9a1897a6d4.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=642#642
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/balloon-fx-101797
 Asset Store search: https://assetstore.unity.com/search?q=Balloon%20FX
 
 ## #643 Bat Particles
@@ -310,6 +321,7 @@ Scenes (1): Bat Particles SCN
 Keywords (18): bat, red, eyes, store, tex, skybox, blue, gradient, twister, twist, stream, smooth, camera, orbit, small, scn, extra, glow
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dcd078a588d8f595.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=643#643
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/environment/bat-particles-6998
 Asset Store search: https://assetstore.unity.com/search?q=Bat%20Particles
 
 ## #644 Bird Flock Crow
@@ -327,6 +339,7 @@ Scenes (8): Crow Flock - Avoidance Example, Crow Flock - Wild Synced, Crow Flock
 Keywords (32): crow, flock, feather, included, unluck, software, skyboxes, wild, graysky, landing, synced, spot, mdl, controller, tex, few, avoidance, ultra, roam, sequence, feathers, soar, scn, flap, workfile, child, idle, brown, skybox, gray, sky, buttons
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/45347eb6f70b7ea9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=644#644
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/birds/bird-flock-crow-4022
 Asset Store search: https://assetstore.unity.com/search?q=Bird%20Flock%20Crow
 
 ## #645 Butterfly Particle System
@@ -343,6 +356,7 @@ Scenes (6): Preview SCN 2 - Texture Color, Preview SCN 3 - Texture Color, Previe
 Keywords (9): butterfly, butter, fly, skybox, grayscale, tex, graysky, preview, scn
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/586ce30c5ea8fa3c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=645#645
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/environment/butterfly-particle-system-4000
 Asset Store search: https://assetstore.unity.com/search?q=Butterfly%20Particle%20System
 
 ## #646 Cartoon FX Pack 3
@@ -411,6 +425,7 @@ Scenes (1): Auras 3 demo scene
 Keywords (60): hovl, studio, hsfiles, auras, trail, bcg, noise, aura, smoke, circle, graph, point, gradient, flare, glow, leaf, distortion, blend, shock, wave, concrete, slab, flash, path, map, confetti, stone, two, sides, romb, rainbow, heart, moon, hslit, motion, add, plane, repeat, cell, manifest, yang, hovlcrystal, piese, autumn, ground, star, dissolve, line, bts, fast, wind, smoothness, cylinder, from, center, heal, ice, blood, love, fire
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1f2d418b136edf5e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=649#649
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/spells/character-auras-3-247698
 Asset Store search: https://assetstore.unity.com/search?q=Character%20Auras%203
 
 NEXT PAGE (27 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-27.txt

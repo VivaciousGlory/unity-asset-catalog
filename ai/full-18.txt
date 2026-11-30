@@ -33,6 +33,7 @@ Scenes (1): Example
 Keywords (60): environment, desert, props, water, barrel, container, flares, barrier, house, crate, pots, bloom, rocks, blur, light, wooden, systems, depth, vegetation, field, well, ammo, box, grenade, pressure, tank, ground, genorators, palm, tree, correction, jerrycan, noise, tire, antialiasing, tires, red, lights, oil, ladders, contrast, wall, motion, genorator, ladder, damaged, blue, grain, stretch, screen, rock, green, sun, small, mid, tall, jug, basic, camera, curves
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c8310b1f44dc5877.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=426#426
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/environment-pack-desert-217398
 Asset Store search: https://assetstore.unity.com/search?q=desert-environment
 
 ## #427 Detailed Modern City v2
@@ -50,6 +51,7 @@ Scenes (2): Scene day, Scene Night
 Keywords (42): city, house, props, befor, lightmap, road, buildings, high, rise, skyscraper, scale, near, far, front, canopi, dumster, drumster, fench, tree, building, door, overhead, sign, berk, stand, branch, light, block, phonebooth, garbage, barrier, gas, station, concret, crane, trashcan, trash, can, pilar, day, night, document
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6b85dd91b4c89f16.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=427#427
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/detailed-modern-city-30656
 Asset Store search: https://assetstore.unity.com/search?q=Detailed%20Modern%20City%20v2
 
 ## #428 Dockyard Containers
@@ -67,6 +69,7 @@ Scenes (1): Dockyard_sample
 Keywords (47): dockyard, containers, container, water, sources, sunny, lightmap, far, basic, white, ware, house, skyboxes, character, simple, box, controllers, wooden, storage, pallet, drums, controller, mission, daylight, plane, wood, fallback, misstion, skybox, mouse, look, tyre, motor, first, person, oceangradientcube, bit, fpsinput, front, oceangradient, lambert, down, nightgradient, waterbump, left, right, back
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5523e30ab7415927.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=428#428
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/industrial/dockyard-containers-36357
 Asset Store search: https://assetstore.unity.com/search?q=Dockyard%20Containers
 
 ## #429 Drift Maps - Winter Edition
@@ -102,6 +105,7 @@ Audio clips (6): DecelerationHigh, AccelerationLow, Crowd, DecelerationLow, Skid
 Keywords (60): daga, studio, racing, circuits, platforms, high, end, modular, mobile, props, track, characters, team, vehicles, vehicle, architecture, car, garage, crew, pitlane, audience, billboard, character, audiences, box, marshall, lights, ontrack, pit, flags, grand, group, speed, signs, flag, electric, screens, light, asphalt, trees, grass, tree, garages, pitwalls, camera, stand, platform, input, fence, can, mrao, stands, lightmap, comp, map, wall, cross, cap, grandstands, work
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0d7396570bd6648a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=430#430
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/roadways/dsrc-track01-mobile-pc-standard-80540
 Asset Store search: https://assetstore.unity.com/search?q=DSRC%20-%20Track01%20-%20Mobile%20PC%20(Standard)
 
 ## #431 Egyptian Cartoon Pack Interior Exterior - VR Mobile
@@ -210,6 +214,7 @@ Scenes (2): Scene-Demo 1, Scene-Mobile
 Keywords (60): generator, city, fantastic, buildings, flowerbed, trees, bases, others, traffic, light, roads, street, system, double, player, parkbench, block, lights, back, tree, water, bus, mobile, signs, grounds, trash, corner, park, box, sky, garden, barrier, two, border, stop, palm, three, background, way, car, seven, six, electrical, img, basket, five, chairs, four, hydrant, ten, grade, eight, knob, rev, basic, wins, grass, control, splat, vase
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/83ac6f0351a58913.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=437#437
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/fantastic-city-generator-157625
 Asset Store search: https://assetstore.unity.com/search?q=Fantastic%20City%20Generator
 
 ## #438 Fishing Village v1.0
@@ -228,6 +233,7 @@ Audio clips (16): boat sound, Footstep04, gull1 sound, saw OFF sound, saw ON sou
 Keywords (60): village, fishing, plants, water, tree, environment, characters, person, character, input, platform, cross, terrain, sawmill, third, tent, basic, flares, house, wood, kitchen, roller, light, toon, ball, crane, tower, grass, bloom, brush, fishes, first, houseland, blur, ground, trunk, fence, projectors, camera, mech, items, depth, field, pier, tessellation, peak, cameras, skies, shading, button, carpets, mountain, chair, boat, fishnet, branch, crest, bis, shadow, glass
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/431af2d765610b36.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=438#438
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/landscapes/fishing-village-41771
 Asset Store search: https://assetstore.unity.com/search?q=Fishing%20Village
 
 ## #439 Forest Environment
@@ -278,6 +284,7 @@ Scenes (18): Autumn_6_night, Summer_6_day, Summer_6_night, Winter_4_day, Summer_
 Keywords (42): track, mountain, winter, summer, autumn, tree, road, day, night, tracks, sign, ground, transparency, light, block, smoothness, norm, cliff, tunnel, props, repentance, stop, turn, signs, beam, sky, spec, bridge, wall, closed, unlit, transparent, emit, diff, curve, lamps, white, transp, gradient, left, sing, right
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6c1fa29ec98be4d4.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=441#441
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/roadways/hill-track-roads-mountain-vol-2-82063
 Asset Store search: https://assetstore.unity.com/search?q=Hill%20Track%20Roads%20Mountain%20Vol%202
 
 ## #442 Horror Environment Pack 1
@@ -293,6 +300,7 @@ Prefabs (80): Basement_Stair, Common_DoorFrame_White, Door_Metal_Grid, Door_Old_
 Keywords (60): props, office, architectural, hall, toilet, wood, hospital, basement, wall, paper, furniture, large, desk, glass, wards, floor, books, corner, box, pile, bottle, surgery, corridor, doorway, book, small, lights, instrument, medium, pipe, magazine, folders, door, connector, med, electric, pipes, frame, instruments, ceiling, cardboard, window, wide, wires, wal, stand, power, bed, magazines, metal, thin, out, sided, top, table, pencil, heater, smal, structural, alb
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e19d7d0f1cd2a54b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=442#442
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/historic/horror-environment-pack-1-73982
 Asset Store search: https://assetstore.unity.com/search?q=Horror%20Environment%20Pack%201
 
 ## #443 Horror Environment Pack 2
@@ -325,6 +333,7 @@ Scenes (1): Medic Shop
 Keywords (11): medic, building, build, precise, bld, level, shop, spe, big, ill, small
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1c8417d21fbad95b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=444#444
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/hospital-63435
 Asset Store search: https://assetstore.unity.com/search?q=Hospital
 
 ## #445 HQ Apocalyptic Environment
@@ -342,6 +351,7 @@ Scenes (1): DemoScene_PBR
 Keywords (45): apocalyptic, environment, statue, concrete, pavement, pbs, tree, stump, building, column, block, fence, spec, sewer, playground, stairs, debris, trash, can, big, sandbox, molding, stand, tire, phone, cabinet, ventilation, swing, danger, pyramid, window, stones, broken, pbr, vegetation, ivy, asphalt, labyrinth, details, lighting, sky, reflection, probe, floor, glass
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1599fb5901e562df.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=445#445
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/hq-apocalyptic-environment-37462
 Asset Store search: https://assetstore.unity.com/search?q=HQ%20Apocalyptic%20Environment
 
 ## #446 Industrial Area
@@ -376,6 +386,7 @@ Scenes (2): scene_day, scene_night
 Keywords (41): industrial, zone, building, road, light, skybox, smoke, container, gate, night, vegetation, fog, train, sign, tree, vent, block, day, electricbox, scafold, fence, sparks, grass, man, whole, cone, cylinder, concreate, truck, van, soil, rail, props, lock, chemny, garbage, dusk, dumpstar, bulduzer, ground, airconditioner
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cc71af06361d2af0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=447#447
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/industrial/industrial-zone-mobile-optimized-191932
 Asset Store search: https://assetstore.unity.com/search?q=Industrial%20Zone%20-%20Mobile%20optimized
 
 ## #448 Japanese Alley
@@ -410,6 +421,7 @@ Scenes (1): Demo Scene Market district
 Keywords (60): village, japanese, roof, wall, walls, floors, shopping, streets, exterior, roofs, balcony, props, corner, end, shop, window, top, fence, interior, paving, smoothness, bamboo, transparency, fences, waterway, chabudai, lamp, ground, dirt, street, stairs, door, pottery, rocks, noren, rail, ceiling, inuyarai, tatami, wood, sign, cart, floor, column, kakemono, small, gate, side, garden, narrow, kuniyakimono, ornaments, wide, torch, sake, store, tray, half, irori, ornament
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/40536c08439c91a6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=449#449
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/historic/japanese-village-kit-33052
 Asset Store search: https://assetstore.unity.com/search?q=Japanese%20Village%20Kit
 
 NEXT PAGE (19 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-19.txt

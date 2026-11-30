@@ -33,6 +33,7 @@ Scenes (1): Pack02-Demo
 Keywords (40): buildings, urban, trees, sky, back, vehicles, grounds, flowerbed, roads, box, tree, bases, others, player, grade, park, traffic, car, tires, background, fern, ubp, wins, grass, street, metal, palm, trash, electrical, soul, move, alpha, license, plants, vesta, lamp, fiat, cliff, first, person
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/04016c0d7f290d16.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=301#301
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/urban-buildings-pack-02-199555
 Asset Store search: https://assetstore.unity.com/search?q=Urban%20Buildings%20Pack%2002
 
 ## #302 3D Scifi Base Vol 1
@@ -51,6 +52,7 @@ Audio clips (2): DoorPump, Machine
 Keywords (60): barking, dog, scifi, wall, broadleaf, build, speed, tree, props, desktop, conifer, roof, legos, angle, small, dif, cache, norm, metal, corridor, big, fence, mobile, splat, computer, branches, ring, rock, floor, pipes, insert, screen, door, laser, leaves, window, plateform, reactor, end, light, table, broadleaves, grid, tower, force, field, char, tube, dome, illum, half, grass, sand, plateforme, bed, billboards, hall, terrain, glass, room
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3eef44d63e271f54.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=302#302
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/sci-fi/3d-scifi-base-vol-1-84913
 Asset Store search: https://assetstore.unity.com/search?q=3D%20Scifi%20Base%20Vol%201
 
 ## #303 3D Scifi Kit Vol 2
@@ -69,6 +71,7 @@ Audio clips (3): DoorPump, Plasma, Machine
 Keywords (60): creepy, cat, scifi, wall, corridor, small, walls, insert, floor, legos, style, shit, column, props, large, window, stuff, spaceship, bottom, plateform, roof, simple, room, floors, top, door, long, half, roofs, pipes, design, part, coin, plateforms, line, sofa, metal, ring, angle, rock, big, turn, norm, anim, double, chair, interior, exterior, arc, tube, windows, dif, exteriors, doors, fence, flat, pillar, table, illum, case
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7a18d58b4b00b9dc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=303#303
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/sci-fi/3d-scifi-kit-vol-2-56794
 Asset Store search: https://assetstore.unity.com/search?q=3D%20Scifi%20Kit%20Vol%202
 
 ## #304 3DRT-Toonworld Interiors
@@ -100,6 +103,7 @@ Scenes (1): Demo 2
 Keywords (48): anime, rooms, book, shelf, case, light, cushion, carpet, window, floor, clock, cell, phone, paper, wall, door, bed, pillow, wardrobe, books, screen, chair, desk, ottoman, off, cupboard, electronics, mousepad, drawer, green, blue, black, keyboard, red, trash, can, cases, furniture, curtain, ceiling, switch, corner, monitor, table, lamp, mouse, read, cookie
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4f2ceb59e2349654.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=305#305
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/anime-rooms-75722
 Asset Store search: https://assetstore.unity.com/search?q=Anime%20Rooms
 
 ## #306 Aquarius Series - FAE
@@ -168,6 +172,7 @@ Audio clips (3): Footstep04, Land, Jump
 Keywords (60): halloween, cartoon, systems, characters, person, character, diff, input, platform, house, cross, third, flares, rock, light, toon, ball, roller, grave, first, tree, blur, group, projectors, bloom, mobile, road, tessellation, shading, button, depth, skybox, field, mushroom, sky, market, glass, humanoid, yard, fence, piece, grass, skull, noise, antialiasing, contrast, correction, refraction, flare, projector, motion, smoke, cookies, pond, pumpkin, bat, paddy, guidelines, jac, control
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/68e92c2f9dbb9820.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=309#309
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/cartoon-halloween-farm-10574
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Halloween%20Farm
 
 ## #310 Cartoon Town - Low Poly Assets
@@ -185,6 +190,7 @@ Scenes (14): Demo_Beach, Demo_MagicShop-MiscShop_1, Demo_FruitShop-MiscShop_2, D
 Keywords (60): town, cartoon, props, buildings, floor, balloon, path, flowers, shop, trees, tree, roads, stone, grass, shops, blue, balloons, sand, green, aliasing, train, pink, houses, yellow, house, anti, locations, stones, purple, flower, red, field, railway, animals, idle, beach, rooms, tonemapping, grading, slope, clock, depth, crowns, ambient, light, garbage, bloom, box, bunny, umbrellas, farming, smaa, gifts, screen, space, station, reflection, corner, big, dark
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/43eca462f0cce989.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=310#310
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/cartoon-town-low-poly-assets-74020
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Town%20-%20Low%20Poly%20Assets
 
 ## #311 CASTLE BATTLE ARENA ASSET PACK
@@ -215,6 +221,7 @@ Scenes (2): Scene, SampleScene
 Keywords (60): christmas, farm, map, noel, gift, house, character, diff, balloon, tree, rock, controllers, xmas, orb, sources, snow, pine, small, paddy, mushroom, market, box, ribbon, icehill, grass, orbs, balls, decorated, group, stall, bell, church, santa, fence, skybox, defaultg, candy, road, prototype, defaultss, decoration, pond, matroska, fruit, christmassky, igloo, winter, controller, defaulft, ponsettia, mountain, piece, circus, windmill, snowman, moutntain, lamp, board, person, man
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5fc90988f2393503.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=312#312
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/christmas-cartoon-farm-11827
 Asset Store search: https://assetstore.unity.com/search?q=Christmas%20Cartoon%20Farm
 
 ## #313 Christmas Log Village Pack
@@ -250,6 +257,7 @@ Scenes (5): DemoMap, DemoScen_V2.0, Showcase, TestScene, DemoScene
 Keywords (60): polyart, studio, dreamscape, mountains, shared, stones, rock, foliage, ruins, terrain, trees, water, standing, conifer, formation, pillar, critias, detail, grass, door, code, functions, deprecated, group, wall, dust, leaf, medium, cliff, noise, wind, fern, flower, boat, red, small, top, large, card, grid, fog, cloud, frame, stairs, single, ground, fire, cart, trunk, pine, smoke, foam, splash, dirt, hollow, plane, scroll, firewood, tree, flowers
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ee8c659cdf431127.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=314#314
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/dreamscape-nature-mountains-stylized-open-world-environment-264352
 Asset Store search: https://assetstore.unity.com/search?q=Dreamscape%20Nature%20Mountains%20-%20Stylized%20Open%20World%20Environment
 
 ## #315 FANTASTIC - Halloween Pack
@@ -267,6 +275,7 @@ Scenes (2): demoscene_halloween_assets, demoscene_halloween
 Keywords (60): halloween, fantastic, prop, props, gravestone, env, terrain, skeleton, graveyard, shroom, candle, pumpkin, carved, stonegrave, skull, spiderweb, column, dirtpile, wood, leafpile, coffin, small, bone, fire, dirt, bucket, metal, tree, dead, clr, witchhat, ribs, jaw, layers, dark, demoscene, lantern, pelvis, scythe, broom, candy, planks, streetlamp, cookingpot, pointlight, dirthole, big, wheelbarrow, layer, fog, shovel, light, well, skybox, grave, candybucket, glow, www, unityassetcollection, com
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/83a38461a52ecdd2.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=315#315
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/fantastic-halloween-pack-154321
 Asset Store search: https://assetstore.unity.com/search?q=FANTASTIC%20-%20Halloween%20Pack
 
 ## #316 Fantasy Environment - Summer Pond
@@ -285,6 +294,7 @@ Audio clips (2): zapsplat_nature_canal_water_lap_wind_palm_trees_birds-region-1,
 Keywords (60): pond, fine, environment, summer, bush, green, tree, big, leafes, prop, brown, wooden, translucency, gloss, shadow, decals, surface, plank, waterlily, berries, col, cloud, terrain, flower, clouds, detail, vegetation, small, tile, bark, generic, reed, light, rock, grass, water, flares, branch, medium, wood, layer, dark, skies, branches, impact, ring, godrays, day, pole, sky, sunset, long, night, orange, gradient, circle, purple, blue, flare, dust
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0c3857f5c3fb6693.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=316#316
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy-environment-summer-pond-203959
 Asset Store search: https://assetstore.unity.com/search?q=Fantasy%20Environment%20-%20Summer%20Pond
 
 ## #317 fantasy world
@@ -319,6 +329,7 @@ Scenes (2): Scene_Prefabs, Scene_Demo
 Keywords (60): fantasy, town, reflection, probe, wall, props, roof, wood, furniture, walls, assemblies, trim, window, roofs, stone, floor, basecolor, trims, shutter, pottery, assembly, extension, scaffold, stones, windows, section, building, metal, structural, terrain, buildings, auto, upgrade, city, layer, door, overlay, detail, board, offset, plank, tiles, sign, table, gate, bricks, glass, basement, wing, carpet, stair, lantern, doors, planks, bed, cloth, chair, stairs, ceramic, closet
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ff1629fdc496cb81.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=318#318
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/fantasy-town-131371
 Asset Store search: https://assetstore.unity.com/search?q=Fantasy%20Town
 
 ## #319 Halfling Village – Environment Package
@@ -353,6 +364,7 @@ Scenes (3): forest scene, Assets mobile scene, Assets scene
 Keywords (60): forest, only, sources, foliage, mobile, terrain, props, rock, character, tree, clifs, bloom, controllers, flares, cliff, blur, pine, skybox, grass, water, correction, ruin, prototype, collider, willow, motion, bark, leaves, treeb, stairs, noise, waterfall, controller, temple, statue, camera, constructor, blend, flower, person, sun, shafts, glow, post, curly, pollen, splash, top, ring, entrance, curves, lens, pass, grain, small, contrast, depth, vegetation, daisies, background
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2c6491c11ec948b5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=320#320
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/hand-painted-forest-pack-49220
 Asset Store search: https://assetstore.unity.com/search?q=Hand%20Painted%20Forest%20Pack
 
 ## #321 Low Poly City Asheville
@@ -404,6 +416,7 @@ Scenes (2): SampleScene, Overview
 Keywords (60): stylized, leartes, studios, medieval, town, wall, wood, grass, roof, moss, brick, trimsheet, beam, rope, flag, sign, window, lotus, stone, prop, tower, foliage, flower, meat, graphs, ivy, cabin, rooftiles, plane, cloth, cloud, handle, trim, inst, shirt, ham, door, plaster, anim, water, flowers, sausage, piece, apple, cart, clouds, splines, orm, signs, modular, barrell, fabric, moving, dark, leaf, props, correct, pivot, master, chimney
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e020c623f166d093.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=323#323
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/modular-stylized-medieval-town-253793
 Asset Store search: https://assetstore.unity.com/search?q=Modular%20Stylized%20Medieval%20Town
 
 ## #324 Platformer 2 Obstacles - Low Poly Asset Pack by ithappy

@@ -50,6 +50,7 @@ Scenes (1): CharacterPack02
 Keywords (12): character, man, diff, woman, max, idle, walk, body, head, background, booth, info
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/25c6006ddcc91769.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=152#152
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/character-pack-02-16577
 Asset Store search: https://assetstore.unity.com/search?q=Character%20Pack%2002
 
 ## #153 Citizens Pro 2019
@@ -131,6 +132,7 @@ Prefabs (19): SK_SurvGirl_Combination01 Variant, SK_SurvMan_Comb06 Variant, SK_S
 Keywords (40): survman, survivors, girl, surv, survival, jacket, pants, body, smoothness, tshirt, dirt, man, head, shoes, gray, hat, variant, nodirt, combination, comb, vest, darkpants, hair, eyes, glasses, backpack, teeth, stand, blue, beard, eyeshadow, cornea, eyelashes, lashes, nude, two, sided, cylinder, alpha, basecolor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/31f55c3310df6cb1.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=157#157
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/customizable-survivors-pack-202059
 Asset Store search: https://assetstore.unity.com/search?q=Customizable%20Survivors%20Pack
 
 ## #158 Customizeable Soldiers Pack Inclu. Weapons
@@ -259,6 +261,7 @@ Scenes (1): DemoScene
 Keywords (15): gangsters, mob, suit, coat, gangster, vest, gun, thompson, camera, gang, ground, upperbody, hand, rgun, animated
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e7669186ad103781.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=165#165
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/gangsters-84907
 Asset Store search: https://assetstore.unity.com/search?q=Gangsters
 
 ## #166 Human Males Pack
@@ -338,6 +341,7 @@ Package files: Marine Assault Troop Pack v1.1.unitypackage (17.4 MB, 2019-02-08)
 Keywords (16): marine, weapons, all, troop, complete, gun, notes, flame, thrower, rifle, rocket, pistol, rock, lancher, allweapons, motiondata
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e1a6b632713e3b4a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=170#170
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/marine-assault-troop-pack-6945
 Asset Store search: https://assetstore.unity.com/search?q=Marine%20Assault%20Troop%20Pack
 
 ## #171 MB1 Fisherman
@@ -400,6 +404,7 @@ Scenes (1): Demo
 Keywords (24): characters, hayq, middle, ages, chubby, traider, knight, woodcutter, girl, elf, peasant, toon, gobiln, goblin, tall, ramp, www, unityassetcollection, com, ground, more, sky, camera, profile
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9090511ebb02144f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=174#174
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/lowpoly-medieval-characters-59770
 Asset Store search: https://assetstore.unity.com/search?q=Medieval%20Lowpoly%20Characters
 
 NEXT PAGE (8 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-8.txt

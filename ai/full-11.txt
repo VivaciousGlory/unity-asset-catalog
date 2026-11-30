@@ -32,6 +32,7 @@ Audio clips (3): select, merge, pop
 Keywords (60): hex, ilumisoft, game, tile, selection, manager, grid, fonts, score, input, board, validators, operations, savesystem, level, behaviour, menu, mode, overlay, canvas, button, sfx, operation, factories, events, igame, upgrade, options, validator, playables, liberation, sans, animators, yield, instructions, over, move, factory, movement, merge, bundle, return, sdf, ofl, iselection, handler, components, line, highscore, info, type, management, loader, utilities, check, ican, process, load, savegame, comfortaa
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f72e6d2dc7ba586d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=251#251
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/hex-game-template-176668
 Asset Store search: https://assetstore.unity.com/search?q=Hex%20-%20Game%20Template
 
 ## #252 Highway Racer
@@ -50,6 +51,7 @@ Audio clips (30): GearShifting4, TurboBlow1, AsphaltSkid, MuscleEngineOff, Exhau
 Keywords (60): highway, racer, car, controller, realistic, player, traffic, cars, only, input, platform, road, cross, light, rcc, sources, button, engine, dashboard, skyboxes, wheel, body, mobile, animators, exhaust, flares, vehicles, dawn, dusk, camera, projectors, overcast, asphalt, systems, bloom, physics, gear, windows, headlight, grass, bomb, wheels, black, menu, turbo, manager, reflection, sunny, smoke, projector, rainy, lightmap, comp, night, correction, headlights, lens, blur, signals, power
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ecb060c39dc8f7d9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=252#252
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/highway-racer-50866
 Asset Store search: https://assetstore.unity.com/search?q=Highway%20Racer
 
 ## #253 Jigsaw puzzle
@@ -86,6 +88,7 @@ Audio clips (8): ClickSFX, DesplegarSFX, Barajar, ErrorSFX, PauseSFX, FixGrupoSF
 Keywords (60): puzzle, pieces, tiled, imagen, sfx, anims, editable, manager, offline, screenshots, ppuz, screen, language, botones, hex, fonts, input, text, guide, sombra, carga, hexagonal, menu, helper, complete, fix, nav, areas, vmat, door, panel, control, click, frame, download, manifest, parrot, physics, dsettings, blanco, reagrupar, cluster, prev, background, hint, video, desplegar, build, sheet, barajar, attach, pieza, tick, recuadro, grobold, koi, fish, marco, nota, quality
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/168f56c9f3bf7856.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=254#254
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/jigsaw-puzzle-template-game-with-ads-140272
 Asset Store search: https://assetstore.unity.com/search?q=Jigsaw%20Puzzle%20-%20Template%20game%20with%20ads
 
 ## #255 Kids Coloring Book With Magin Pen
@@ -144,6 +147,7 @@ Audio clips (3): card, ding, hooray
 Keywords (42): game, kids, memory, insects, manager, btn, level, card, learning, hard, easy, input, nav, areas, off, physics, dsettings, blue, help, cluster, splash, title, build, red, home, quality, preset, open, time, play, ding, vfxmanager, dynamics, connect, hooray, back, android, controller, project, tag, camera, aspect
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4a2ff80b7fd82a27.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=258#258
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/kids-memory-game-insects-74538
 Asset Store search: https://assetstore.unity.com/search?q=Kids%20Memory%20Game%20-%20Insects
 
 ## #259 Line Color - Unity Complete Game Source Code
@@ -396,6 +400,7 @@ Audio clips (2): Run, Attack
 Keywords (60): battle, rts, characters, multiplayer, photon, castle, character, animators, knight, fractured, archer, skybox, goblin, enemy, shield, parts, wizard, ragdolls, ragdoll, cavalry, button, skeleton, giant, manager, bot, tower, unarmed, arrow, sky, unit, ground, wall, camera, shirt, horse, metal, game, viking, spawn, round, bridge, shop, target, sword, background, start, spear, boat, boots, minimap, ads, mobile, catapult, lance, front, helmet, gate, skin, circle, grass
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3179af4e56ecbeda.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=273#273
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/rts-battle-kit-60079
 Asset Store search: https://assetstore.unity.com/search?q=RTS%20Battle%20Kit
 
 ## #274 SFX Retro Police Station wav mp3

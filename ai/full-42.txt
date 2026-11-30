@@ -32,6 +32,7 @@ Scenes (5): Islands_Prefabs, Islands_Demo, Scene_Prefabs, Scene_Oasis_Night, Sce
 Keywords (60): pure, nature, oasis, islands, trees, deadtree, underwater, desert, impostor, coconut, palm, datepalm, plants, rocks, olivetree, boulder, cliff, surfaces, cliffs, pandanace, boulders, bush, olivebush, water, sand, imp, props, rock, leaves, clouds, trunk, grass, high, island, mud, rubble, layers, arch, malcomia, pirate, shells, terrain, reflection, probe, fine, reeds, seashells, dry, kelp, buttercup, night, day, barrels, barrel, fall, dev, large, frondura, plaveina, escala
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c53ae8ba02881df7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1025#1025
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/pure-nature-2-islands-269112
 Asset Store search: https://assetstore.unity.com/search?q=Pure%20Nature%202%20Islands
 
 ## #1026 Quirky Series - River Animals Vol1
@@ -49,6 +50,7 @@ Scenes (1): Demo_River_01
 Keywords (45): river, quirky, series, ultimate, mega, single, shapekey, eyes, crocodile, snapping, turtle, arowana, beaver, manatee, carp, frog, kingfisher, swan, look, sweat, teardrop, soft, surface, happy, shrink, annoyed, dead, trauma, out, rotate, scroll, excited, plane, squint, down, controller, spin, rabid, toon, ramp, graph, sleep, sad, cry, blink
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7294c8b2763fc0eb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1026#1026
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/quirky-series-river-animals-vol-1-183279
 Asset Store search: https://assetstore.unity.com/search?q=Quirky%20Series%20-%20River%20Animals%20Vol1
 
 ## #1027 Realistic 6D Lighting Explosions Pack
@@ -66,6 +68,7 @@ Scenes (1): Realistic 6D Explosions Demo Scene
 Keywords (60): explosions, lighting, realistic, davfx, explosion, details, six, point, smoke, heat, motion, vector, distortion, bbf, tlr, emissive, scattering, soft, debris, ground, shockwave, plane, looping, flash, master, streaks, streak, graph, noise, subgraphs, sky, smoothness, transparency, font, light, map, cloud, profile, read, turret, road, extra, overcast, soil, puresky, global, third, party, notices, multiple, lights, functions, skybox, join, discord, community, distorsion, aerial, now, available
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e7e17021c4c2d5a6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1027#1027
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/fire-explosions/realistic-6d-lighting-explosions-pack-291615
 Asset Store search: https://assetstore.unity.com/search?q=Realistic%206D%20Lighting%20Explosions%20Pack
 
 ## #1028 Realistic FPS Hands
@@ -83,6 +86,7 @@ Scenes (1): FPS Demo Scene
 Keywords (21): fps, hands, realistic, detail, get, more, max, smoothness, transparency, bloody, dev, freedom, blood, grid, damaged, club, developers, community, tutorials, damge, glass
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4e87208d57266e19.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1028#1028
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/realistic-fps-hands-107409
 Asset Store search: https://assetstore.unity.com/search?q=Realistic%20FPS%20Hands
 
 ## #1029 Realistic Magic VFX Pack
@@ -100,6 +104,7 @@ Audio clips (18): Smoke Ball Spawn1, Electric Bolt Hit1, Hit1, Ultra Flash1, Abs
 Keywords (60): dee, shaw, shield, attacks, shields, vfx, sphere, ball, hit, circle, smoke, electric, magic, bolts, line, vector, flash, muzzle, dark, stripes, rage, attack, abstract, grow, fire, ring, crusher, atom, mode, spawn, live, power, bolt, healing, laser, target, fireo, pre, fab, nuclear, shoot, white, smokey, manual, missile, graph, enemy, aim, collision, dissolve, atomic, projectile, camera, destroy, ground, tag, quality, shder, destroyer, spawner
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c677a1493fd82ead.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1029#1029
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/realistic-magic-vfx-urp-278521
 Asset Store search: https://assetstore.unity.com/search?q=Realistic%20Magic%20VFX%20Pack
 
 ## #1030 Realistic water splash
@@ -117,6 +122,7 @@ Scenes (1): DEMO Realistic water splash
 Keywords (25): water, splash, realistic, hovl, studio, smoke, distortion, stone, bricks, circle, bcg, noise, trail, map, center, glow, orb, aura, add, flash, ground, blend, quad, smooth, droplet
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d9abef1e454f0aa9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1030#1030
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/environment/realistic-water-splash-181700
 Asset Store search: https://assetstore.unity.com/search?q=Realistic%20water%20splash
 
 ## #1031 Road Constructor
@@ -134,6 +140,7 @@ Scenes (2): RoadConstructorDemoPlayer, RoadConstructorDemoEditor
 Keywords (60): pampel, games, road, constructor, shared, modules, pginspector, roads, pgeditor, drawer, pgtween, property, execute, pgexecute, uitoolkit, stop, components, pgstop, tween, local, lane, terrain, extensions, traffic, get, intersection, creation, parts, class, birch, grass, system, highway, delay, light, spline, arrow, rural, inspector, middle, splines, bridge, support, pgscheduler, scheduler, trigger, pgdelay, asphalt, key, down, construction, button, collision, enter, invisible, two, uss, became, builder, update
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3986be930997bb98.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1031#1031
+Asset Store page: https://assetstore.unity.com/packages/tools/level-design/road-constructor-287445
 Asset Store search: https://assetstore.unity.com/search?q=Road%20Constructor
 
 ## #1032 Rubble and Debris - Modular Set
@@ -146,6 +153,7 @@ On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Rubble and Debr
 Package files: Rubble and Debris - Modular Set 4.26+.zip (1202.5 MB, 2025-09-18)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/30516a02ae06a784.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1032#1032
+Asset Store page: https://assetstore.unity.com/packages/3d/props/exterior/rubble-and-debris-modular-set-116330
 Asset Store search: https://assetstore.unity.com/search?q=Rubble%20and%20Debris%20-%20Modular%20Set
 
 ## #1033 Runner Games Sound Effects and Music Pack Vol 1 v2 0
@@ -178,6 +186,7 @@ Scenes (2): ShowcaseScene, RoomScene
 Keywords (60): sci, apartment, bedroom, bed, ambient, table, crate, room, small, window, pad, screen, door, prop, floor, chair, modular, sofa, holo, desk, book, coffee, frame, plant, green, items, wall, shelf, metal, nightstand, blue, corner, covers, lightmap, comp, light, reflection, probe, cover, bookshelf, flower, holder, purple, unlit, foliage, simple, black, lamp, painting, spec, ceiling, paper, map, dir, water, lily, fern, wood, nighstand, showcase
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8dabc1b02dd8358d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1034#1034
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-apartment-85211
 Asset Store search: https://assetstore.unity.com/search?q=Sci-Fi%20Apartment
 
 ## #1035 Sci Fi Space Stations Creator
@@ -195,6 +204,7 @@ Scenes (4): Examples, Modules, ModularExamples, Catalog
 Keywords (60): space, stations, creator, modules, debris, bonus, station, parts, crates, part, modular, panels, red, extra, black, iiparts, turrets, smoothness, white, green, masks, grey, brown, blue, piece, warp, sensor, array, substance, painter, purple, ship, gate, silver, arm, shipyard, crate, control, center, cyan, big, power, yellow, antenna, turret, gray, yard, hangar, dark, military, facilities, violet, gates, catalog, sphere, spaceships, generator, hangars, pink, solar
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/264d7e5243db6fe5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1035#1035
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/space/sci-fi-space-stations-creator-280237
 Asset Store search: https://assetstore.unity.com/search?q=Sci%20Fi%20Space%20Stations%20Creator
 
 ## #1036 Scythe girl
@@ -246,6 +256,7 @@ Prefabs (68): small4x4_green_seperate_prefab , forklift_prefab, family_van_blue_
 Keywords (35): simple, cars, vehicle, truck, seperate, limo, car, blue, family, van, red, sedan, regular, large, old, tow, white, small, green, station, wagon, black, milk, mail, swat, icecream, forklift, cab, container, aqua, yellow, window, seat, interior, limmo
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3c793f55a96d1d4b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1038#1038
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/simple-cars-cartoon-vehicles-26537
 Asset Store search: https://assetstore.unity.com/search?q=Simple%20Cars%20-%20Cartoon%20Vehicles
 
 ## #1039 Simple Space Interiors - Cartoon Assets
@@ -263,6 +274,7 @@ Scenes (1): Demo
 Keywords (60): space, interiors, simple, prop, env, props, environments, wall, item, construction, panel, items, desk, control, ceiling, vintage, console, block, book, vents, light, plants, curved, floor, food, window, lockers, button, room, door, computer, swivel, chair, server, monitor, tube, container, corner, seat, hatch, rail, cables, rack, world, map, consoles, lab, stairs, pipe, transition, plant, cable, bed, cabinets, tape, ladder, centrifuge, phone, sprinkler, doorway
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e6981b203c51cd2e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1039#1039
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/sci-fi/simple-space-interiors-cartoon-assets-87964
 Asset Store search: https://assetstore.unity.com/search?q=Simple%20Space%20Interiors%20-%20Cartoon%20Assets
 
 ## #1040 Speedlines
@@ -296,6 +308,7 @@ Scenes (1): StableEnvironment
 Keywords (60): stable, environment, leartes, studios, spider, webs, hay, terrain, rom, rope, dom, hdrpdefault, grass, metals, bale, plane, wheelbarrow, graphs, sky, fol, wood, lamb, scatered, door, front, side, pillar, master, foliage, rake, ceiling, log, fill, pbr, shovel, shoe, back, lamp, supports, reflection, probe, bucket, hdrisky, sss, dirt, root, cylinder, opaque, sphere, vfxresources, vegetation, cloudy, skyy, fog, profile, hdrpasset, layer, stars, fence, blue
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/69e3f80a6f41ccd5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1041#1041
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/stable-environment-217322
 Asset Store search: https://assetstore.unity.com/search?q=Stable%20Environment
 
 ## #1042 Stealth Kills animations (Motion Cast#10
@@ -325,6 +338,7 @@ Scenes (1): Warehouse
 Keywords (36): steel, mill, dmodels, frame, roof, machine, screen, podium, trolley, beam, door, floor, generator, wals, control, house, column, rails, coil, big, small, roller, cranel, wall, post, metal, frames, static, window, front, walls, warehouse, bump, portal, crane, hatch
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/eb6e157c9c7ca85c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1043#1043
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/industrial/steel-mill-warehouse-17718
 Asset Store search: https://assetstore.unity.com/search?q=Steel%20Mill%20Warehouse
 
 ## #1044 STYLE CharacterCustomizationKit
@@ -353,6 +367,7 @@ On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Stylized Lowpol
 Package files: Stylized Lowpoly Cyberpunk City v1.0.zip (76.5 MB, 2025-07-09)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6731cada4b66ebc0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1045#1045
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/stylized-lowpoly-cyberpunk-city-267030
 Asset Store search: https://assetstore.unity.com/search?q=Stylized%20Lowpoly%20Cyberpunk%20City
 
 ## #1046 Summer Forest - Stylized Nature Environment
@@ -370,6 +385,7 @@ Scenes (2): Showcase, Demo
 Keywords (60): ilumisoft, summer, forest, rocks, grass, terrain, map, flower, rock, leaves, pebbles, water, sub, graphs, trees, bark, nature, foliage, ground, tree, mountain, butterfly, rockset, bird, reflection, probe, dust, layer, billboard, bush, patch, red, system, floating, vista, lightmap, comp, yellow, face, mountains, fade, lighting, basecolor, highlights, skybox, dir, showcase, leaf, light, refract, clouds, global, wind, green, subsurface, scattering, cloud, foam, out, surface
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6055c33341778335.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1046#1046
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/landscapes/summer-forest-stylized-nature-environment-315035
 Asset Store search: https://assetstore.unity.com/search?q=Summer%20Forest%20-%20Stylized%20Nature%20Environment
 
 ## #1047 Swimming Pool
@@ -384,6 +400,7 @@ Package files: Swimming_Pool_V4.zip (63.5 MB, 2025-07-09)
 Keywords (11): stone, perfect, pool, vein, gray, group, arch, leaf, puro, istockphoto, palmbrk
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/444691a43132ab03.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1047#1047
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/swimming-pool-93415
 Asset Store search: https://assetstore.unity.com/search?q=Swimming%20Pool
 
 ## #1048 Target Training Dummy Evolution Pack Cute Series

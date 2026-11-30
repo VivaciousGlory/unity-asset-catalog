@@ -16,6 +16,7 @@ Scenes (1): Example Scene
 Keywords (10): mobile, family, parabole, female, male, girl, boy, hair, blond, character
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f92d35b992eda47a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=175#175
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/mobile-family-pack-15482
 Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Family%20Pack
 
 ## #176 Modern character 3 v1.0
@@ -84,6 +85,7 @@ Scenes (1): Soldier_Scene
 Keywords (15): soldier, pbr, customized, body, head, automatic, rifle, heads, stand, grenade, gun, mech, weapon, curvature, emissive
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0939010d316923b7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=179#179
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/pbr-customized-soldier-111945
 Asset Store search: https://assetstore.unity.com/search?q=PBR%20Customized%20Soldier
 
 ## #180 PBR Fighters Pack
@@ -168,6 +170,7 @@ Scenes (1): Soldier_russian
 Keywords (17): soldier, body, bags, helmet, vest, black, green, khaki, gorka, forest, surpat, desert, jungle, winter, customazible, russian, police
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6aa9d1e13dfcdf83.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=184#184
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/russian-soldier-camo-pack-69069
 Asset Store search: https://assetstore.unity.com/search?q=Russian%20Soldier%20Camo%20Pack
 
 ## #185 Skinny Guy
@@ -280,6 +283,7 @@ Package files: US Marines.zip (64.7 MB, 2023-07-05)
 Keywords (2): usmarine, anim
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/018d729d840f6ec4.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=191#191
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/us-marines-6727
 Asset Store search: https://assetstore.unity.com/search?q=US%20marines
 
 ## #192 WesternGirl FBX
@@ -345,6 +349,7 @@ Scenes (2): PresetsDemo, DemoScene
 Keywords (60): advanced, people, system, outfit, male, female, civil, hair, shoes, shirt, pants, accesory, everyday, special, outfits, police, character, hat, beard, backpack, worker, firefighter, generator, doctor, accessory, body, faceless, pre, built, customization, generators, palette, idle, profiles, button, picker, stend, presets, walk, baked, app, assembly, glass, outline, edit, game, profile, blender, sources, help, menu, circle, customizable, skin, peasant, roman, colors, save, element, updater
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/544ca17915370ccb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=195#195
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/advanced-people-pack-2-170756
 Asset Store search: https://assetstore.unity.com/search?q=Advanced%20People%20Pack%202
 
 ## #196 Akane v1.1
@@ -362,6 +367,7 @@ Scenes (2): Animation_mecanim, Animation_Check
 Keywords (60): akane, project, only, sources, character, student, blur, bloom, emotion, flares, phoenix, depth, camera, chara, field, unitychan, noise, antialiasing, correction, contrast, eye, blend, walk, bikini, motion, hair, sword, stretch, skin, grain, pos, idle, atk, skirt, ang, glow, post, curves, grayscale, lens, pass, run, general, cry, floor, separable, sun, shafts, fxaa, jump, fxaapreset, mecanim, check, tilt, shift, hdr, ramp, hada, global, fog
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d4204514ed53b71d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=196#196
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/akane-38757
 Asset Store search: https://assetstore.unity.com/search?q=Akane
 
 ## #197 Anime Girls Pack
@@ -379,6 +385,7 @@ Scenes (17): Aki, Ai, Hoshi, Emika, Kazuko, Zombie01, Hara, Naoko, Masa, Fumiko,
 Keywords (60): suriyun, characters, character, bikini, eri, masa, kaoru, rin, emika, kazuko, aki, sensei, hoshi, fumiko, tsuyu, riko, naoko, wing, hara, sakura, pajama, skin, eye, zombie, face, anim, cheek, hair, eyeline, school, uniform, schooluniform, dress, testure, floor, nobra, lash, camera, light, cloth, suit, emotions, environments, butterfly, emo, all, ears, sweater, cam, atk, katana, body, run, idle, hat, pose, horn, last, fox, separate
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/06a15e96ee892e18.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=197#197
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/anime-girls-pack-263442
 Asset Store search: https://assetstore.unity.com/search?q=Anime%20Girls%20Pack
 
 ## #198 Anime High School Girl v1.0
@@ -395,6 +402,7 @@ Scenes (1): KH_Girl
 Keywords (31): girl, final, school, body, attack, skill, nosock, code, spear, bow, setup, hair, eye, face, control, neutral, background, idle, chr, ssr, archer, weapon, khgirl, anim, dead, dow, skybox, kute, run, camera, walk
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d9cd7a957758ce60.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=198#198
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/anime-high-school-girl-112985
 Asset Store search: https://assetstore.unity.com/search?q=Anime%20High%20School%20Girl
 
 ## #199 Aoi Character Pack
@@ -411,6 +419,7 @@ Scenes (1): aoi_viewer
 Keywords (60): aoi, character, ver, mecanim, schoolwear, blazer, viewer, swimwear, bathtowel, jump, kick, leotard, casualwear, gui, damage, back, face, down, punch, grounds, btn, liedown, guard, gymclothes, uniform, pajamas, apron, sit, naked, idle, cam, greet, special, crouch, pose, grid, salute, thrown, nod, refuse, cursol, throw, hair, forward, getup, embar, list, plane, left, run, right, crawl, tex, background, pan, walk, slider, sprint, zoom, sansyou
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5081b13fe098c852.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=199#199
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/aoi-character-pack-12495
 Asset Store search: https://assetstore.unity.com/search?q=Aoi%20Character%20Pack
 
 NEXT PAGE (9 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-9.txt

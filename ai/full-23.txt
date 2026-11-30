@@ -83,6 +83,7 @@ Scenes (1): SampleScene
 Keywords (45): scifi, gun, cammo, magazine, ara, grenade, scope, foregrip, launcher, grip, pistol, reflex, dark, light, flashlight, large, laser, combo, sra, grey, drum, screens, blue, flir, red, acog, green, holo, dmra, bipod, smga, sha, white, black, brown, olive, orange, neon, pink, www, unityassetcollection, com, yellow, glass, lambert
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/30ded66af92008c8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=554#554
+Asset Store page: https://assetstore.unity.com/packages/3d/props/guns/sci-fi-gun-pack-95956
 Asset Store search: https://assetstore.unity.com/search?q=Scifi%20Gun%20Pack
 
 ## #555 SCIFI Weapons Pack 1
@@ -99,6 +100,7 @@ Prefabs (12): Rail Rifle GREEN, Rail Rifle Yellow, Carbine Blue, Carbine YELLOW,
 Keywords (13): sci, weapons, diff, carbine, rail, rifle, pulse, pistol, blue, red, green, yellow, nrm
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/79918dfb9e8dba9b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=555#555
+Asset Store page: https://assetstore.unity.com/packages/audio/sound-fx/weapons/sci-fi-weapons-pack-1-218039
 Asset Store search: https://assetstore.unity.com/search?q=SCIFI%20Weapons%20Pack%201
 
 ## #556 Advertising Panel 1
@@ -116,6 +118,7 @@ Scenes (1): AdvPanel1
 Keywords (11): adv, panel, pannel, cilind, poster, autorotate, cylinder, trigger, pied, display, current
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/205ebe78c8c679d7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=556#556
+Asset Store page: https://assetstore.unity.com/packages/3d/props/exterior/advertising-panel-1-188826
 Asset Store search: https://assetstore.unity.com/search?q=Advertising%20Panel%201
 
 ## #557 AFS - Ultimate Workshops and Crafting
@@ -134,6 +137,7 @@ Audio clips (1): Curious Adventure
 Keywords (60): workshops, aquarius, fantasy, ultimate, themed, props, small, tabletop, raw, workshop, books, wood, general, paint, rgb, smoothness, gardener, transparency, farmer, herbalist, bust, environment, furniture, large, gears, creature, painter, jar, supply, table, stacks, rice, clean, canvas, nuts, bolts, busts, shelving, hanging, book, scale, urn, crystal, growth, alchemist, coins, lumberjack, animals, jeweler, old, smithy, lockboxes, pots, crystals, pottery, herbs, urns, lantern, baskets, buckets
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ef417167488a9594.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=557#557
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/afs-ultimate-workshops-and-crafting-246182
 Asset Store search: https://assetstore.unity.com/search?q=AFS%20-%20Ultimate%20Workshops%20and%20Crafting
 
 ## #558 Alchemy Lab
@@ -150,6 +154,7 @@ Scenes (1): Alchemy_Lab
 Keywords (47): lab, alchemy, alc, retort, potions, bulb, vase, potion, skull, stove, bulbs, crystall, furniture, artefacts, containers, retorts, crystalls, tube, paper, root, big, stand, table, notes, sand, clock, ladle, telescope, glass, coal, pounder, small, poker, forcepc, scissors, scales, bellows, broken, scraper, ball, hook, shelf, dragon, egg, shelving, gold, brocken
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/851cb33768ef79d6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=558#558
+Asset Store page: https://assetstore.unity.com/packages/3d/props/alchemy-lab-19396
 Asset Store search: https://assetstore.unity.com/search?q=Alchemy%20Lab
 
 ## #559 Alphabetic Neon Props
@@ -184,6 +189,7 @@ Scenes (1): aquarium
 Keywords (60): aquarium, sources, fish, mod, smoke, anim, parent, flame, paths, water, fire, path, dust, nmap, sparkles, ground, splash, explosion, wood, stop, emitting, sec, light, seaweed, deco, body, rock, large, flames, soap, fluffy, poof, sparks, snowflake, bubble, trail, small, spark, aqua, fall, bubbles, soapbubble, name, timed, destructor, alpha, blend, queue, smoketest, fountain, sparkle, rising, snow, fairy, steam, blur, poisson, flare, surface, metal
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/05ec9b0d934ca379.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=560#560
+Asset Store page: https://assetstore.unity.com/packages/3d/props/furniture/aquarium-19979
 Asset Store search: https://assetstore.unity.com/search?q=Aquarium
 
 ## #561 Barrel and Box
@@ -201,6 +207,7 @@ Scenes (1): Technical station
 Keywords (27): technical, station, barrel, box, wood, rusty, clean, red, light, dark, drawer, transparency, smoothness, sky, wooden, made, cardboard, cone, bright, green, blue, wispy, black, concrete, asphalt, drak, skybox
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9293a11b46e92881.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=561#561
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/barrel-and-box-114929
 Asset Store search: https://assetstore.unity.com/search?q=Barrel%20and%20Box
 
 ## #562 Baseball bat Postapocalypse
@@ -287,6 +294,7 @@ Scenes (1): game_coins
 Keywords (9): coin, gold, bag, cash, dollar, bad, bar, game, coins
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8de03e03cf6a9133.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=566#566
+Asset Store page: https://assetstore.unity.com/packages/3d/props/coin-dollar-bag-and-gold-16965
 Asset Store search: https://assetstore.unity.com/search?q=Coin%20Dollar%20Bag%20and%20Gold
 
 ## #567 Construction Props Set
@@ -304,6 +312,7 @@ Scenes (1): DEMO
 Keywords (29): construction, props, gen, const, pbr, mobile, barricade, signs, hywy, barrels, tires, bollard, sandbag, cones, str, roadstrips, portablepotty, parkingblock, trafficboard, lit, light, lights, smoothness, emissive, parking, block, www, unityassetcollection, com
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b5484097f00d2504.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=567#567
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/construction-props-set-57105
 Asset Store search: https://assetstore.unity.com/search?q=Construction%20Props%20Set
 
 ## #568 Customizeable Deadly Traps
@@ -348,6 +357,7 @@ Prefabs (50): DHP_PRE_Macarone_256, DHP_PRE_Waffle_1024, DHP_PRE_Meringue_256, D
 Keywords (60): dhp, dessert, heaven, tex, pre, cake, mod, chocolate, ice, cream, cupcake, pie, cone, tart, roll, macarone, mega, waffle, meringue, trifle, pancakes, keylime, milkshake, brownie, popsicle, cotton, candy, whoopie, cinnamon, sandwich, mousse, rainbow, cheesecake, cherry, apple, jelly, pink, eclair, donut, cannoli, danish, melon, salad, treat, melty, moment, banana, split, cookie, sundae, lime, fruit, tiramisu, panna, cotta, crumble, peach, birthday, jello, pound
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d6f11e7b6a562e8b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=570#570
+Asset Store page: https://assetstore.unity.com/packages/3d/props/food/dessert-heaven-pack-9838
 Asset Store search: https://assetstore.unity.com/search?q=Dessert%20Heaven%20Pack
 
 ## #571 Destructible Props Pack
@@ -366,6 +376,7 @@ Audio clips (12): PlantsCrush, WoodenBox, LampCrush, BottleCrush, LaptopCrush, F
 Keywords (60): destructible, props, wooden, lamp, barrel, box, vase, bottle, broken, desk, watermelon, spec, indestructible, corridor, pallet, table, ware, plant, metal, plants, laptop, cup, old, statues, plate, crush, melon, antialiasing, plates, exp, rabbit, statue, girl, small, bullet, fire, depth, field, reflective, red, fresnel, flare, asphalt, light, smoke, bullets, rays, illumination, fxaa, cube, fxaapreset, drops, cam, anim, simple, glass, pbr, global, fog, floor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/25127e7faf62eba0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=571#571
+Asset Store page: https://assetstore.unity.com/packages/3d/props/destructible-props-219879
 Asset Store search: https://assetstore.unity.com/search?q=Destructible%20Props%20Pack
 
 ## #572 Doctor Nurse Pack with Props

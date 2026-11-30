@@ -51,6 +51,7 @@ Scenes (1): Scene02
 Keywords (22): confetti, explosion, fountain, directional, purple, green, yellow, white, black, orange, blue, romantic, rainbow, magic, mix, halloween, trail, background, confettiblurred, dark, doublesided, name
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0e42389f767a7083.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=652#652
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/confetti-fx-82497
 Asset Store search: https://assetstore.unity.com/search?q=Confetti%20FX
 
 ## #653 Confetti Particle 2 v1.1
@@ -83,6 +84,7 @@ Scenes (1): Volcanic Rock
 Keywords (60): elementals, media, mobile, desktop, fire, thunder, water, ray, ice, fog, rain, ring, sparkle, burst, light, mud, stream, wind, lightning, earth, ripple, explode, dark, glow, cloud, smoke, snow, rock, floor, darkness, lava, flame, ground, terrains, dust, crack, splash, holy, storm, eternal, heat, mist, snowfall, spray, flake, raindrop, lightmaps, flagment, strike, field, life, blast, magma, burning, meteor, snowstorm, heavy, volcanic, flow, shine
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e23ad0b19c83563e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=654#654
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/elementals-115596
 Asset Store search: https://assetstore.unity.com/search?q=Elementals
 
 ## #655 Energy Effect
@@ -100,6 +102,7 @@ Scenes (1): test scene
 Keywords (40): energy, vfx, spikey, burst, circle, rune, ring, frames, plasma, phase, spotcloud, smallglow, shimmer, part, tightglow, rotate, electricring, aurora, diffuseglow, spotcloudblur, small, largeglow, ringdiffuse, ringtight, orb, ball, ground, vortex, lighteningorb, warp, blast, blue, red, auroraspikeyring, lightning, power, explosion, auroraring, proton, bolt
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d305b2a9e8286ce1.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=655#655
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/energy-effect-40760
 Asset Store search: https://assetstore.unity.com/search?q=Energy%20Effect
 
 ## #656 Epic Victory Effects
@@ -117,6 +120,7 @@ Scenes (2): Demo_Scene_Mobile, Demo_Scene
 Keywords (42): epic, victory, star, anim, dot, sun, shines, god, ray, cash, light, glow, ring, coin, spark, sakura, grid, tiling, controller, hit, feather, fonts, firework, confetti, smoke, fire, embers, template, cube, cursor, handle, mobile, dropdown, vfx, logo, splash, screen, none, arrow, calibril, checkmark, banner
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3d8127cb1e7e6660.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=656#656
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/epic-victory-effects-88115
 Asset Store search: https://assetstore.unity.com/search?q=Epic%20Victory%20Effects
 
 ## #657 Fantastic Fires
@@ -151,6 +155,7 @@ Scenes (1): Demo
 Keywords (60): rubfish, vfx, fire, flipbook, flipbooks, impact, simple, loop, shared, flames, flame, ground, gradient, gum, cosmic, lateral, burst, glow, noise, traveling, green, timelines, projectile, fireground, head, firewall, fireloop, directional, small, character, radial, shapes, slash, char, tiled, add, transparencies, cylinder, shape, sparks, env, dummy, vertical, vertex, offset, orb, dissolve, sphere, curvy, trail, spikes, grid, ramp, basic, grayscale, torch, transparency, necro, lens, firetorch
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f59d0995f1b31f0b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=658#658
+Asset Store page: https://assetstore.unity.com/packages/vfx/fire-assets-for-vfx-03-251429
 Asset Store search: https://assetstore.unity.com/search?q=Fire%20-%20Assets%20for%20VFX%2003
 
 ## #659 Fireworks Collection
@@ -168,6 +173,7 @@ Audio clips (3): Fireworks - Crackle003, Fireworks - Pow003, Fireworks - Swoosh0
 Keywords (36): fireworks, rocket, optimized, mobile, update, burning, twinkle, simple, lingering, flashes, explosive, blue, rain, crackle, pink, snap, rainbow, sparkle, pow, scaler, glow, additive, swoosh, trail, tex, mob, controller, gui, smooth, camera, orbit, keys, system, old, game, spawner
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5d1fcc7d9cb83f5a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=659#659
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/fire-explosions/fireworks-collection-6037
 Asset Store search: https://assetstore.unity.com/search?q=Fireworks%20Collection
 
 ## #660 Jiggly Bubble
@@ -254,6 +260,7 @@ Scenes (1): PC Demo
 Keywords (60): magic, circles, ordos, sources, circle, props, build, optimized, buildings, prop, character, tower, building, fence, sword, shield, paladin, crane, terrain, mobile, light, cir, wood, point, tiled, barrel, circ, fire, bloom, plank, shovel, halberd, sparks, barrack, eff, runes, cborder, village, nordstrom, border, dragonblade, card, strawroofs, smoke, boat, boardwalk, floor, flower, blended, wetmud, boulder, torch, pillar, text, darker, wall, skull, calibration, scaffold, ring
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1c2c4397a47cc489.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=664#664
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/magic-circles-fx-114751
 Asset Store search: https://assetstore.unity.com/search?q=Magic%20Circles%20FX
 
 ## #665 Magic Effects Pack 1
@@ -272,6 +279,7 @@ Audio clips (30): Fly3, LoopWave4, InFire2, InWave1, Wind, LoopBlood1, LoopFire7
 Keywords (60): kripto, magic, character, props, rfx, shield, decal, collision, loop, distortion, water, build, explosion, optimized, smoke, buildings, trail, fire, parts, prop, wave, terrain, lightning, mobile, splashes, add, trails, fog, curves, tower, ice, sphere, building, fence, tiled, light, challenger, splash, crane, point, blend, wood, ghost, rock, ball, sword, barrel, tile, shovel, halberd, plank, barrack, lava, rendering, wetmud, cutout, robot, energy, fringe, village
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4edd852550e7c6ed.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=665#665
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/spells/magic-effects-pack-1-99856
 Asset Store search: https://assetstore.unity.com/search?q=Magic%20Effects%20Pack%201
 
 ## #666 Magic Portals and Props
@@ -284,6 +292,7 @@ On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/M
 Package files: Magic Portals and Props v1.0.zip (66.3 MB, 2024-09-23)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1e183cc59eec4e1c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=666#666
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/spells/magic-portals-and-props-168472
 Asset Store search: https://assetstore.unity.com/search?q=Magic%20Portals%20and%20Props
 
 ## #667 Magic Spells FX Pack
@@ -368,6 +377,7 @@ Scenes (1): Test_Scene
 Keywords (20): rain, snow, sky, cube, map, snowflake, snowsystem, level, fog, capsule, ripples, ripple, glow, without, combined, tommy, www, unityassetcollection, com, flake
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8200b6e7585bf025.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=671#671
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/environment/rain-and-snow-pack-135463
 Asset Store search: https://assetstore.unity.com/search?q=Rain%20and%20Snow%20Pack
 
 ## #672 Realistic Effects Pack 4
@@ -386,6 +396,7 @@ Audio clips (30): Explosion1, Hand1, FireExplosion, PortalOut, PostEffect6, Root
 Keywords (60): kripto, realistic, sources, character, props, rfx, decal, characters, mobile, hand, build, anim, rock, explosion, trail, optimized, fire, parts, collision, buildings, fog, prop, attack, animators, portal, distortion, smoke, lightning, tower, distort, building, crater, fence, curves, light, crack, challenger, crane, terrain, shot, wave, wood, ice, point, shield, tiled, tornado, sword, barrel, post, blood, loop, shovel, halberd, tile, splash, plank, barrack, icicles, sysem
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/06de812ba90a3270.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=672#672
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/spells/realistic-effects-pack-4-85675
 Asset Store search: https://assetstore.unity.com/search?q=Realistic%20Effects%20Pack%204
 
 ## #673 Shapes FX Pack
@@ -403,6 +414,7 @@ Scenes (1): ShapesFX_Pack_Scene
 Keywords (55): shapes, torus, hex, geo, icosahedron, octahedron, res, tex, cube, lowres, sphere, dodecahedron, cap, outlines, outline, geometries, dynamic, red, spec, green, skin, jade, ramp, noise, black, target, grey, ghost, contour, polyhedra, welcome, amb, post, import, process, neutral, blue, ocean, show, case, grayscale, correction, matcap, mashrim, control, contrast, enhanced, shape, wine, read, grad, rotator, util, toon, gradient
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/452360de8116c3b8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=673#673
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/shapes-fx-pack-156638
 Asset Store search: https://assetstore.unity.com/search?q=Shapes%20FX%20Pack
 
 ## #674 Shuriken Magic Effect Pack

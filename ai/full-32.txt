@@ -17,6 +17,7 @@ Audio clips (30): RPG@Fire, Knife Hit Wall 3, bensound-epic, Sniper@Shot, EmptyC
 Keywords (60): invector, controller, person, basic, locomotion, aicontroller, shooter, melee, fsm, dmodels, combat, generic, weapons, decal, manager, system, others, bot, impact, weapon, prototype, bullet, damage, shield, barrel, characters, actions, health, rifle, props, archery, body, decisions, difuse, sword, fpscontroller, target, attributes, vboss, bow, action, metal, vases, virtual, explosion, fire, control, katana, revive, snap, arrow, attribute, behaviours, mini, decals, glass, smoke, ragdoll, drawer, gun
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/66ccc1f55ffb332f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=775#775
+Asset Store page: https://assetstore.unity.com/packages/tools/behavior-ai/invector-fsm-ai-template-123618
 Asset Store search: https://assetstore.unity.com/search?q=Invector%20FSM%20AI%20Template
 
 ## #776 Invector Third Person Controller - Shooter Template
@@ -35,6 +36,7 @@ Audio clips (30): EmptyClip_C, RPG@Fire, Knife Hit Wall 3, MediumWeaponShot2, gr
 Keywords (60): invector, controller, person, basic, locomotion, shooter, melee, item, dmodels, manager, combat, weapons, generic, weapon, others, target, inventory, training, game, environment, mini, bot, system, decal, simple, foot, character, rifle, shared, shield, characters, props, bullet, impact, step, prototype, health, wall, sword, ammo, damage, archery, floor, hud, metal, door, barrel, camera, custom, black, body, statue, control, surfaces, bow, elements, difuse, katana, collectable, vbot
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9013b3a47237e838.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=776#776
+Asset Store page: https://assetstore.unity.com/packages/tools/game-toolkits/invector-third-person-controller-shooter-template-84583
 Asset Store search: https://assetstore.unity.com/search?q=Invector%20Third%20Person%20Controller%20-%20Shooter%20Template
 
 ## #777 IRDS Intelligent Race Driver System
@@ -53,6 +55,7 @@ Audio clips (17): TurboSFX, Collision1, Gravel, Buzz-KP 2, Break Squeak, Scratch
 Keywords (60): rds, environment, game, cars, ready, dmodels, required, car, sscr, mobile, offrd, terrain, mscl, gui, pictures, extra, skins, tutot, controls, nissan, wheels, wheeltyre, vfx, based, trees, ambient, type, road, nsx, honda, water, terrains, complete, lightmap, glass, guitextures, fence, uicomponents, setup, control, tunnel, mission, celica, bump, wall, wrt, grass, aisystem, skidmarks, light, tree, pine, tile, track, tires, parts, champion, ship, sky, sunny
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fcfa63208f437311.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=777#777
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/irds-intelligent-race-driver-system-7294
 Asset Store search: https://assetstore.unity.com/search?q=IRDS%20Intelligent%20Race%20Driver%20System
 
 ## #778 ISmart - A Smart Car AI v1.4
@@ -85,6 +88,7 @@ Package files: iStep v1.3.5.unitypackage (350.1 MB, 2023-10-09)
 Keywords (19): step, hoax, games, grounded, result, global, iktarget, corrector, ikresult, foot, build, terrain, detector, addon, adapt, surface, slope, player, manual
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/65f3e31c49438e56.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=779#779
+Asset Store page: https://assetstore.unity.com/packages/tools/animation/istep-215843
 Asset Store search: https://assetstore.unity.com/search?q=iStep
 
 ## #780 Keeree Car Constructor
@@ -119,6 +123,7 @@ Audio clips (1): loadingSfx
 Keywords (11): loading, component, bar, empty, load, level, click, sfx, font, background, inspector
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4c74ba883dd473c6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=781#781
+Asset Store page: https://assetstore.unity.com/packages/tools/loading-component-7885
 Asset Store search: https://assetstore.unity.com/search?q=Loading%20Component
 
 ## #782 Lunar Mobile Console
@@ -134,6 +139,7 @@ Prefabs (1): LunarConsole
 Keywords (60): console, lunar, controllers, log, button, luconsole, controller, actions, view, plugin, variables, table, cell, lucvar, luaction, resize, warning, entry, action, overlay, popup, handle, large, background, list, entries, registry, more, help, automation, luentry, menu, clear, email, vertical, details, selected, variable, reset, lock, input, edit, unlock, horizontal, string, empty, close, clipboard, error, luexception, collapse, android, boolean, filter, lunotification, center, luview, luobject, lookup, luslider
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c119beb6503db1bc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=782#782
+Asset Store page: https://assetstore.unity.com/packages/tools/gui/lunar-mobile-console-free-82881
 Asset Store search: https://assetstore.unity.com/search?q=Lunar%20Mobile%20Console
 
 ## #783 Lunar Mobile Console Pro
@@ -149,6 +155,7 @@ Prefabs (1): LunarConsole
 Keywords (60): console, lunar, controllers, log, button, luconsole, controller, actions, view, plugin, variables, table, cell, lucvar, luaction, resize, warning, entry, action, overlay, popup, handle, large, background, list, entries, registry, more, help, automation, luentry, menu, clear, email, vertical, details, selected, variable, reset, lock, input, edit, unlock, horizontal, string, empty, close, clipboard, error, luexception, collapse, android, boolean, filter, lunotification, center, luview, luobject, lookup, luslider
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fb79bacfa5165337.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=783#783
+Asset Store page: https://assetstore.unity.com/packages/tools/gui/lunar-mobile-console-pro-43800
 Asset Store search: https://assetstore.unity.com/search?q=Lunar%20Mobile%20Console%20Pro
 
 ## #784 Map
@@ -214,6 +221,7 @@ Scenes (20): MDExample_MobileMeshPainting, MDExample_FFD, MDExample_MeltControll
 Keywords (60): mdexample, modifiers, shapes, mobile, advanced, mdm, lighting, reflection, probe, sculpting, surface, creator, mdexamples, simple, tunnel, tracking, utilities, painting, vrpack, melt, complex, fit, def, startup, slime, controller, path, paint, interactive, damage, morpher, effector, hexagon, grid, vertex, ffd, win, essentials, ver, platform, dependencies, axis, terrain, plane, node, mdinput, collider, anim, morph, decal, discord, refresher, window, track, raycast, event, bend, introduction, lightmap, comp
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/748b45031edf4aeb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=787#787
+Asset Store page: https://assetstore.unity.com/packages/tools/modeling/mesh-deformation-full-collection-47061
 Asset Store search: https://assetstore.unity.com/search?q=Mesh%20Deformation%20Full%20Collection
 
 ## #788 Mesh Editor
@@ -244,6 +252,7 @@ Scenes (3): Gravity, Demo, Physics
 Keywords (17): explosion, internal, destroy, fade, exploder, gravity, after, time, click, tap, explode, ground, read, icosphere, completion, reload, physics
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7c65b6ad57446641.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=789#789
+Asset Store page: https://assetstore.unity.com/packages/tools/particles-effects/mesh-explosion-5471
 Asset Store search: https://assetstore.unity.com/search?q=Mesh%20Explosion
 
 ## #790 Meshinator
@@ -295,6 +304,7 @@ Audio clips (2): Throw, StartGrappling
 Keywords (27): rope, grappling, mis, melee, throw, collectable, shooter, spring, basic, move, hanging, screen, crosshair, place, documents, misgrappling, aiming, upperbody, start, selector, setup, release, history, twist, flip, upper, body
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/84a95c799ba74e22.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=792#792
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/mis-grapplingrope-201935
 Asset Store search: https://assetstore.unity.com/search?q=MIS-GrapplingRope
 
 ## #793 MK Glow - Bloom & Lens & Glare
@@ -362,6 +372,7 @@ Audio clips (5): floor_ring, door_close, door_open, move_loop, button_press
 Keywords (53): elevator, screenshots, first, person, characters, skybox, floor, character, button, car, buttons, railings, floorsign, panel, led, box, floors, door, bob, controller, frame, windows, cubemaps, controlled, glow, player, close, open, sunset, curve, trigger, medium, ring, move, loop, mid, section, mouse, look, head, fovkick, lerp, control, xlarge, facebook, press, bottom, large, rigged, call, small, rigidbody, top
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3b13a608e97d688c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=796#796
+Asset Store page: https://assetstore.unity.com/packages/3d/props/electronics/moving-elevator-system-fully-functional-99115
 Asset Store search: https://assetstore.unity.com/search?q=Moving%20Elevator%20System%20(Fully%20functional)
 
 ## #797 Multiplayer Car
@@ -396,6 +407,7 @@ Scenes (8): 08 Ownership, 05 Spawn Beds, 03 Fuchsalarm, 07 Evaluation Callback, 
 Keywords (60): needsim, animals, water, simple, agent, spritesheets, bunny, fox, time, deer, slot, game, spawn, room, plants, nav, beds, naturleben, sleep, fuchsalarm, floor, waves, pond, ownership, lake, tree, drinking, fern, decide, statemachine, dinner, table, type, evaluation, callback, editing, goal, idle, enter, hasenjagd, background, walk, homework, toys, bed, needsimmanager, simulation, eating, input, field, party, eat, living, closest, value, manager, satisfy, needsimnode, kid, switcher
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/32ba352ac72f8e6a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=798#798
+Asset Store page: https://assetstore.unity.com/packages/tools/behavior-ai/needsim-life-simulation-46226
 Asset Store search: https://assetstore.unity.com/search?q=NEEDSIM%20Life%20Simulation
 
 ## #799 NPC Populator

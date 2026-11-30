@@ -16,6 +16,7 @@ Scenes (1): Demo
 Keywords (32): fast, cars, wheel, body, megan, fury, thunder, zegato, diesel, lagoon, caravan, stranger, car, lights, glass, tyre, interior, shadow, detail, plastic, chrome, window, front, back, chassis, mirror, details, mirrors, paint, radiator, carpaint, pipes
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/26d61fa98980b458.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=875#875
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/8-fast-cars-pack-79035
 Asset Store search: https://assetstore.unity.com/search?q=8%20Fast%20Cars%20Package
 
 ## #876 9 Go-Karts & 1 Race Track for Mobile Games
@@ -51,6 +52,7 @@ Scenes (2): All Assets, Balloons
 Keywords (22): air, balloons, pbr, story, balloon, airship, basket, puffy, engine, transparency, gondola, smoothness, ballon, vintage, airballoon, ballons, sky, boxes, box, all, skybox, ocean
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/42faf081026d4496.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=877#877
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/air/air-balloons-set-125095
 Asset Store search: https://assetstore.unity.com/search?q=Air%20Balloons%20Set
 
 ## #878 Ambulance With Interior
@@ -68,6 +70,7 @@ Scenes (1): scene
 Keywords (15): interior, ambulance, light, spe, front, white, ceiling, metal, asphalt, pavment, nor, red, head, glass, map
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/07cd5c8c73cf7494.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=878#878
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/ambulance-with-interior-135694
 Asset Store search: https://assetstore.unity.com/search?q=Ambulance%20With%20Interior
 
 ## #879 Bus Pack
@@ -83,6 +86,7 @@ Scenes (1): bus
 Keywords (42): bus, sunny, skyboxes, outside, wheel, glass, terrain, neon, grass, skybox, teker, cman, head, rock, neoplan, out, hill, cubemap, left, copy, lizardsk, flare, brick, bump, skylinerrr, front, down, bwom, body, good, dirt, info, mirror, cliff, layered, door, jetliner, back, gosterge, right, multi, slot
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7730dd226e64fe4b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=879#879
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/bus-pack-68451
 Asset Store search: https://assetstore.unity.com/search?q=Bus%20Pack
 
 ## #880 Car Wheel Tire With Disk Pack 30 Wheels
@@ -100,6 +104,7 @@ Scenes (1): Demo
 Keywords (6): wheel, wheels, rubber, metal, norm, ground
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cec869af8bf8c573.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=880#880
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/car-wheel-tire-with-disk-pack-30-wheels-96417
 Asset Store search: https://assetstore.unity.com/search?q=Car%20Wheel%20Tire%20With%20Disk%20Pack%2030%20Wheels
 
 ## #881 Cars And Truck Collection
@@ -149,6 +154,7 @@ Scenes (3): cars3_scene, cars2_scene, cars1_scene
 Keywords (35): cars, cartoon, mega, car, all, camper, armored, vehicle, truck, fire, blinkers, taxi, attachments, detective, police, ambulance, asfalt, red, blue, bus, white, grey, long, ladder, black, yellow, ventilation, hatch, green, binding, school, city, tour, trunk, orange
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9004e38d03d51ad5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=883#883
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/cartoon-cars-mega-pack-24562
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Cars%20Mega-Pack
 
 ## #884 Cartoon Vehicle Pack Volume 1
@@ -166,6 +172,7 @@ Scenes (6): CartoonVehicleVol1_stylizedToonyShader, CartoonVehicleVol1_toonyColo
 Keywords (60): cartoon, vehicle, toony, colors, jmo, tcf, stylized, copy, camper, tex, road, toggle, grp, military, jeep, fastback, wall, van, dragster, environment, toon, ramp, turn, rim, hull, zom, glass, hellephant, blox, over, active, button, arches, player, city, long, wide, preview, slabs, back, bear, zombunny, gun, inspector, alpha, bunny, star, title, zombear, guiskin, lighting, compare, eyes, zmaterial, borders, box, helveti, hand, boy, planks
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/86d02f08bd3e811d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=884#884
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/cartoon-vehicle-pack-volume-1-153252
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Vehicle%20Pack%20Volume%201
 
 ## #885 Cartoon Vehicles Full Pack - Low Poly Cars 80 Cars
@@ -183,6 +190,7 @@ Scenes (1): Demo Scene
 Keywords (10): mighty, handful, cars, large, car, tank, post, processing, profile, floor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0839f755e7155719.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=885#885
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/cartoon-vehicles-full-pack-low-poly-cars-80-cars-168856
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Vehicles%20Full%20Pack%20-%20Low%20Poly%20Cars%2080%20Cars
 
 ## #886 Classic Car
@@ -199,6 +207,7 @@ Prefabs (1): DZClassic
 Keywords (24): realistic, car, controller, dzclassic, all, star, character, library, vehicles, light, tire, rim, environmental, sky, box, cubemap, windows, black, chassis, exhaust, glass, window, silver, name
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cf6db2781ad365ff.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=886#886
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/classic-car-38790
 Asset Store search: https://assetstore.unity.com/search?q=Classic%20Car
 
 ## #887 Classic Motor Bike
@@ -216,6 +225,7 @@ Scenes (2): Demo Scene, SampleScene
 Keywords (60): open, cvfor, wsa, uwp, opencv, arm, bike, classic, motor, streaming, blitz, games, calibration, left, text, facerec, face, dnn, opencvforunity, features, warrior, leather, objdetect, tracking, bioinspired, structured, light, flann, alpha, bgsegm, aruco, highgui, img, hash, xphoto, imgcodecs, metal, videoio, imgproc, calib, videostab, plot, xfeatures, ximgproc, photo, video, phase, unwrapping, trained, classifier, windows, ocrhmm, harley, davidson, frontalface, facemark, sky, box, sunset, setup
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/17ed2a8825ef40af.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=887#887
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/land/classic-motor-bike-202841
 Asset Store search: https://assetstore.unity.com/search?q=Classic%20Motor%20Bike
 
 ## #888 Complete Vehicle Pack
@@ -316,6 +326,7 @@ Audio clips (9): Car_skid1, PropellerEngine, AccelerationLow, FlightWind, Accele
 Keywords (60): all, character, star, library, vehicles, tommy, blue, characters, root, male, anims, jay, environmental, bezerker, female, name, boomslang, gyrocopter, car, paraglider, stang, aircraft, van, city, romaro, zed, phantom, original, bus, cyclone, matador, roadster, lux, sport, goat, stepvan, dzclassic, sedan, white, palamino, pickup, thrasher, ambulance, marketing, sky, exit, police, mako, minari, black, enter, suv, slr, fastback, unidle, ultralight, driver, step, passenger, striped
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d996361a6794678b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=893#893
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/get-in-out-vehicle-collection-141625
 Asset Store search: https://assetstore.unity.com/search?q=Get%20In%20Out%20Vehicle%20Collection
 
 ## #894 GR3D Offroad Truck 021215OFFRD
@@ -384,6 +395,7 @@ Scenes (1): demo
 Keywords (23): eruptio, wheel, hub, erlogo, road, light, window, out, tire, parts, reflection, probe, nrm, brakepads, part, police, tires, lighting, glass, ground, metal, logo, mirror
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0d2f1cba5b995712.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=897#897
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/high-quality-sports-car-65179
 Asset Store search: https://assetstore.unity.com/search?q=High%20Quality%20Sports%20Car
 
 ## #898 Low Poly Destructible Cars 2
@@ -415,6 +427,7 @@ Prefabs (5): Classic_15, Sport_11, Bus_10, Tank_17, MT_02
 Keywords (60): destructible, cars, sport, classic, glass, bus, window, body, door, matte, light, dashboard, bumper, seat, tailights, tank, roof, lights, modern, hood, reverse, taillights, side, panel, wheel, trunk, classical, small, interior, cubemap, med, rim, tire, tracks, barrel, sidepanel, revers, www, unityassetcollection, com, tilights, reverselights, finishes, ceilings, acoustical, tile, exposed, grid, pebble, white, cylinder, camo, air, conditioner, ferrari, korpus, track, cover, untitled, taillight
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6a27e300092d1ba3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=899#899
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/low-poly-destructible-cars-44832
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Destructible%20Cars
 
 NEXT PAGE (37 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-37.txt

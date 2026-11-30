@@ -68,6 +68,7 @@ Prefabs (1): abandonedcity
 Keywords (53): abandonedcity, cra, bldg, tile, sign, grass, weed, crete, signs, ply, sub, way, paving, awning, straight, pave, dark, metal, ivy, hedge, leaves, pwrpole, cornice, cramail, decal, street, fence, tall, barriers, brick, long, windose, plaster, props, crapave, tiles, floor, trunk, vents, beam, road, tower, crnr, acunit, barrier, broke, glass, bark, door, trash, cables, water, skydome
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/36af385657a0f005.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=403#403
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/abandoned-city-1-176646
 Asset Store search: https://assetstore.unity.com/search?q=Abandoned%20City%201
 
 ## #404 Arabic City
@@ -84,6 +85,7 @@ Prefabs (26): House 2, Tire 1, Banner , Pick up, Banner 4, Road sing 2, Pallate 
 Keywords (60): destroyed, city, add, house, norm, container, cone, tex, block, ground, banner, road, env, iraq, barrier, tire, sing, oil, barrels, tree, seamless, barrel, red, leadder, cable, plants, sans, trans, palm, blue, grey, green, tower, texfile, box, hairpin, pick, gate, crashbarrel, post, wall, fine, sand, dirt, traffic, arrow, left, ladder, roads, tank, final, groep, component, pallate, conatiner, materialz, palate, upp, pilar, lamp
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/356beb20c1e80cba.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=404#404
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/arabic-city-24091
 Asset Store search: https://assetstore.unity.com/search?q=Arabic%20City
 
 ## #405 Autumn Valley - Level
@@ -101,6 +103,7 @@ Scenes (1): Autumn Valley Scene
 Keywords (60): autumn, valley, nature, manufacture, rock, beech, leaves, reflection, probe, road, roots, trees, tree, terrain, grass, big, mountain, stones, bushes, ground, forest, cross, slope, barrier, ram, layers, plant, river, black, cherry, stump, layer, pine, rocks, small, hazel, dead, lightmap, comp, stone, tunel, ending, log, support, packs, flat, branch, sandy, scarp, overpaint, profiles, fern, light, dir, wall, spline, dry, lighting, old, bush
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b11840cfa10a4949.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=405#405
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/landscapes/autumn-valley-level-231538
 Asset Store search: https://assetstore.unity.com/search?q=Autumn%20Valley%20-%20Level
 
 ## #406 beach assets
@@ -118,6 +121,7 @@ Scenes (1): test1
 Keywords (49): beach, iteams, sunny, skyboxes, lightmap, comp, water, light, chair, dir, icebox, umbarella, tree, trees, shade, wine, bottle, hut, tin, drink, bottles, towel, palm, diff, sea, cfx, wiggle, umbrella, wood, wooden, floor, ground, safety, tube, plane, lighting, skybox, front, table, sand, ice, box, down, left, right, ball, reflection, probe, back
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/442917c1efb93bc0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=406#406
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/beach-assets-87367
 Asset Store search: https://assetstore.unity.com/search?q=beach%20assets
 
 ## #407 Big Environment Pack
@@ -135,6 +139,7 @@ Scenes (11): Inv_Grass_Plants, Inv_Rock_Stones_Wood, Inv_Buildings_Props, Inv_Tr
 Keywords (60): environment, big, vegetation, trees, bush, buildings, building, elements, rock, bep, plants, beech, stones, rocks, bushes, plant, wood, props, only, conifer, dead, oak, tower, dif, sources, water, vcta, flowers, reed, flower, tree, hogweed, nor, stone, palm, spec, wall, skyboxes, autumn, isle, collision, ruin, castle, grass, dry, terrain, old, ground, fog, grouped, fence, brench, cams, fire, sand, sunny, planks, house, cam, fern
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0bda110350d6b1a1.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=407#407
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/big-environment-pack-3277
 Asset Store search: https://assetstore.unity.com/search?q=Big%20Environment%20Pack
 
 ## #408 Cartoon Town and Farm
@@ -152,6 +157,7 @@ Scenes (3): Demo2, Demo3_Mobile, Demo4_test scene
 Keywords (60): farm, cartoon, town, only, sources, car, house, origin, road, fence, tree, bloom, blur, cars, rock, flares, brickwall, depth, ground, field, streetlight, swarm, barrel, gas, camera, correction, noise, antialiasing, signboard, pipe, birds, street, contrast, shed, motion, straw, pumpkin, garage, metal, corn, part, windmill, bridge, wood, grain, powerpole, well, stretch, cam, bush, post, sunflower, grup, box, curves, carrot, container, lens, conf, trash
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/00094f0c384846f8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=408#408
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/cartoon-town-and-farm-17254
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Town%20and%20Farm
 
 ## #409 City Builder Urban
@@ -166,6 +172,7 @@ Package files: City Builder Urban v2.1.1.unitypackage (3753.7 MB, 2024-10-28)
 Keywords (12): city, builder, urban, reversed, get, more, dev, freedom, club, developers, community, tutorials
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/01a3c3a28e98dd48.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=409#409
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/city-builder-urban-180722
 Asset Store search: https://assetstore.unity.com/search?q=City%20Builder%20Urban
 
 ## #410 city environment
@@ -200,6 +207,7 @@ Audio clips (3): Footstep04, Land, Jump
 Keywords (60): city, atlased, barna, sky, person, closed, probe, character, reflection, venice, platform, characters, metal, input, light, cross, houses, barcelona, warehouse, lightmap, third, comp, flares, skyscrapers, robot, boy, sources, toon, water, first, bcn, bonus, basic, blur, projectors, bloom, france, antialiasing, dir, skyscraper, diff, bump, house, tessellation, cameras, jump, shading, button, depth, field, camera, trees, glass, humanoid, only, noise, tree, contrast, correction, croatia
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ad386961c97ef4b2.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=411#411
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/city-low-poly-67910
 Asset Store search: https://assetstore.unity.com/search?q=City%20Low%20Poly
 
 ## #412 City Night Construction Set
@@ -217,6 +225,7 @@ Scenes (1): city
 Keywords (60): city, night, buildings, conifer, tree, light, environment, speed, desktop, banners, banner, props, signs, grass, lightmap, comp, nrm, box, road, billboard, roads, billboards, dir, sign, branches, mainbuild, broadleaf, bench, skybox, tunnel, hedges, map, sidewalk, turn, illm, frame, gride, bark, lightpost, busstation, post, leaves, fire, hydrants, metal, tunnelcollider, rails, fronds, round, collider, fountain, dumpster, traffic, fence, dif, dumpsters, stop, basketground, ceramic, bus
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/977e1eb0ecbaf46d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=412#412
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/city-night-construction-set-67248
 Asset Store search: https://assetstore.unity.com/search?q=City%20Night%20Construction%20Set
 
 ## #413 City Yard Scene
@@ -234,6 +243,7 @@ Scenes (1): scene
 Keywords (60): city, yard, speed, tree, broadleaf, desktop, playground, conifer, palm, fence, myho, mobile, elektr, branches, swings, sandbox, leaves, sunny, trash, home, asphalt, garages, slide, skyboxes, kid, broadleaves, stop, bark, fronds, billboards, merry, round, seesaw, line, sumk, play, pasilhome, krutil, grass, kach, spec, frond, sumka, billboard, zir, cap, modular, auks, needles, spusk, facing, ground, house, card, bump, zim, detail, sand, thumb, clipped
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/20f42b21f6387abb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=413#413
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/city-yard-scene-22774
 Asset Store search: https://assetstore.unity.com/search?q=City%20Yard%20Scene
 
 ## #414 Classic Downtown
@@ -251,6 +261,7 @@ Scenes (2): demo lightmap, demo
 Keywords (60): lightmap, classic, downtown, demoscene, comp, light, dir, building, props, road, sideways, roads, buildings, signboards, markings, signboard, traffic, straight, back, floor, sidewalk, sign, car, arrow, street, overpass, signal, block, tower, tank, prop, rooftop, billboard, end, guardrail, sewer, lid, corner, cone, vehicles, bus, wait, piller, metal, fence, stump, fire, hydrant, stop, line, mailbox, newsbox, man, sky, reflection, day, read, curved, bike, marking
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6ef7c11f2ee4801b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=414#414
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/classic-downtown-184370
 Asset Store search: https://assetstore.unity.com/search?q=Classic%20Downtown
 
 ## #415 Classical City Mobile
@@ -268,6 +279,7 @@ Scenes (3): scene_night, scene_overcast, scene_day
 Keywords (60): city, classical, building, lens, flares, rain, background, tree, light, drops, road, props, sky, subtle, glass, day, night, smoke, plane, vegetation, box, barrier, grass, drop, ground, camera, overcast, banner, refraction, trash, street, block, sun, concert, cone, pole, news, mmflare, map, trail, small, yellow, black, waterdrop, bench, pot, halogen, digicam, cheap, plastic, laser, bag, lamp, dumpstar, cold, clear, weld, round, bus, stand
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/30cc600718272c8d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=415#415
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/classical-city-mobile-192442
 Asset Store search: https://assetstore.unity.com/search?q=Classical%20City%20Mobile
 
 ## #416 Coast Landscape Racing Track 1.5
@@ -285,6 +297,7 @@ Scenes (1): main_scene
 Keywords (60): coast, landscape, dobjects, tankstelle, motel, trees, wand, leuchtturm, beton, metal, tree, pool, bruecken, landschaft, mauer, broadleave, colmesh, werkstatt, wiese, schilder, innenwand, tunnel, decke, brueckengelaender, betonplatten, boden, water, kachelboden, zaun, innen, fundamente, wasser, tunnelwand, aussenwand, holzbretter, schild, bad, fahrbahn, metaltuere, skydome, leitplanken, fensterscheiben, fensterrahmen, lampen, felsen, leaves, leuchtmittel, uebergang, blendtexture, tuere, rot, floor, trunk, gitter, holztuere, tunneleingaenge, gelaender, dach, zapfs, ule
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f2adee3f9fae2995.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=416#416
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/landscapes/coast-landscape-racing-track-6416
 Asset Store search: https://assetstore.unity.com/search?q=Coast%20Landscape%20Racing%20Track
 
 ## #417 Complete City - Mobile Friendly
@@ -319,6 +332,7 @@ Scenes (4): Night, Snow, Day, Autumn
 Keywords (60): lightmap, comp, light, dir, night, day, snow, autumn, classical, modern, city, props, building, banner, tree, skybox, industrial, floor, vegetation, pillar, road, container, drift, bannar, veg, reflection, probe, construction, winter, gate, plane, statue, lighting, wall, red, wet, barrier, stand, white, tunnel, flyover, stage, direction, tractor, tower, cons, park, bed, entering, flood, blue, fence, dust, green, star, metalic, aas, lamp, stunnt, street
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7acb29d8b2377a5d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=418#418
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/complete-city-asset-pack-281199
 Asset Store search: https://assetstore.unity.com/search?q=Complete%20City%20Pack
 
 ## #419 Countryside Racing Track
@@ -371,6 +385,7 @@ Audio clips (2): AmbientDesert1, WindDesert2
 Keywords (60): desert, environment, rocks, cliffs, rock, detail, cliff, only, stones, lodgroup, straight, stone, sources, bushes, energy, poles, american, bush, corner, ground, cactus, terrain, grass, left, right, inner, short, sand, flares, rough, blur, bloom, depth, field, sunny, storm, skyboxes, correction, noise, antialiasing, plane, character, contrast, controllers, motion, light, lightmaps, grain, lightmap, stretch, camera, edge, detect, post, curves, blend, concrete, tile, crossbar, sun
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cf629bb456905cad.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=421#421
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/environment-pack-desert-217398
 Asset Store search: https://assetstore.unity.com/search?q=Desert%20Environment
 
 ## #422 desert oasis 2
@@ -420,6 +435,7 @@ Audio clips (5): WindCalm, Footstep01, Land, WindHeavy, Jump
 Keywords (60): desert, town, props, wall, fence, fences, short, brick, generic, reflection, probe, rock, buildings, picket, road, metal, long, cactus, med, foilage, var, corner, number, medium, light, tall, dirt, roof, gas, mobile, mdl, wires, grass, home, building, small, bush, motel, bathroom, rocks, broken, car, end, large, palm, wooden, awning, wind, flares, powerlines, trailer, skirt, balcony, garbage, bag, powerline, box, roads, propane, tank
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/22ce6617f7571496.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=424#424
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/desert-town-60471
 Asset Store search: https://assetstore.unity.com/search?q=Desert%20Town
 
 NEXT PAGE (18 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-18.txt

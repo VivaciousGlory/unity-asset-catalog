@@ -49,6 +49,7 @@ Scenes (1): Demo
 Keywords (20): cartoon, characters, evolution, mega, crabik, pincerdeer, bizun, spiderbat, blueberry, owl, armadil, worm, cactus, lvl, tex, www, unityassetcollection, com, background, kaktus
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ff88c9f767c4716b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=2#2
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/cartoon-characters-mega-pack-223446
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Characters%20-%20Mega%20Pack
 
 ## #3 Cartoon Cute Animals Low Poly-Pack
@@ -83,6 +84,7 @@ Scenes (1): SampleScene
 Keywords (20): doggy, lil, pupinduy, character, clips, anim, studio, idle, jump, controller, slide, walk, run, map, lose, landing, dash, fall, hit, battle
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8a831ee08d6b4326.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=4#4
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/doggy-211702
 Asset Store search: https://assetstore.unity.com/search?q=Doggy
 
 ## #5 FANTASY LIZARDS PACK
@@ -99,6 +101,7 @@ Prefabs (10): Dragonide_Legacy, MountainDragon_Legacy, LizardWarrior_PBR, Hydra_
 Keywords (60): fantasy, heroic, creatures, lizards, dragonide, dragon, lizard, warrior, wyvern, hydra, moutain, mountain, hit, combo, spear, forward, turn, attack, left, right, weapon, get, walk, strafe, unarmed, fly, run, stationary, bite, idle, body, spit, glide, death, claws, warhammer, props, smoothness, fire, toxic, falling, spread, controller, pbr, landing, defense, special, front, around, roar, take, off, blocked, fireball, runarmed, breathe, look, backwards, spinning, tail
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d5013f1ee7b4f1bb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=5#5
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-lizards-pack-7614
 Asset Store search: https://assetstore.unity.com/search?q=FANTASY%20LIZARDS%20PACK
 
 ## #6 Frogs Pack
@@ -116,6 +119,7 @@ Scenes (1): Scene
 Keywords (60): frogs, seamless, cubemaps, ground, ase, standart, diff, frog, beach, photo, rock, soil, wet, layer, gloss, bump, terrain, clay, rough, sky, august, mud, gravel, lava, moss, details, damage, bed, sandstone, die, swamp, noise, sided, walls, inner, glow, sunshafts, stone, blocks, right, left, bunp, snow, dots, plants, vertex, jump, transparent, cutout, masked, ice, web, biomass, sunset, rotate, rockdetail, marble, simple, look, caustic
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d6001c042a83420c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=6#6
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/frogs-pack-194854
 Asset Store search: https://assetstore.unity.com/search?q=Frogs%20Pack
 
 ## #7 Jurassic Park Vol 1
@@ -152,6 +156,7 @@ Audio clips (19): Flesh Hit, Wing Flap Big1, Hit Grave, Stump, Grass Step 02, Fi
 Keywords (60): malbers, dragons, eyes, tiger, drago, dragon, little, realistic, eye, toon, eggs, egg, simple, fire, cat, green, animators, big, blue, blink, open, environment, round, sans, red, dilated, colors, steps, wide, ground, hits, breath, track, pink, hit, wings, fonts, scales, thin, yellow, wing, flap, grass, exotic, purple, orange, rocks, real, transparency, step, lemon, white, bright, blend, shapes, ball, direction, soft, sprit, menu
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b79b623de2cc0f3f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=8#8
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/little-dragons-tiger-64248
 Asset Store search: https://assetstore.unity.com/search?q=Little%20Dragons%20Tiger
 
 ## #9 Low Poly Monster Cartoon Collection 02
@@ -220,6 +225,7 @@ Scenes (10): example_pet, Zoo_Showcase1, Cute Zoo 4 Prefab, Cute Zoo2 Prefab, Cu
 Keywords (60): suriyun, cute, zoo, pet, animals, addon, animal, anim, agent, type, camel, monkey, squirrel, chameleon, platypus, armadillo, gorilla, crocodile, anteater, peacock, meerkat, sloth, turtle, pangolin, flamingo, possum, ostrich, malayan, rest, otter, mole, eat, mecanim, kangaroo, die, attack, damage, jump, idle, run, walk, goat, sheep, tiger, owl, elephant, alpaca, bear, horse, boar, bull, leopard, buffalo, wolf, cat, rabbit, iguana, duck, dog, mule
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3eeb1554705024e2.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=12#12
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/mega-cute-pet-zoo-200782
 Asset Store search: https://assetstore.unity.com/search?q=MEGA%20Cute%20Pet%20Zoo
 
 ## #13 MONSTER PACK VOL 10
@@ -236,6 +242,7 @@ Prefabs (7): Occisodonte, Funglicane, Carcinoptera, Scolokarck_Tint1, Kentriplok
 Keywords (52): monster, funglicane, carcinoptera, scolokarck, occisodonte, kentriplokame, left, right, hit, get, crawl, turn, forward, attack, fly, walk, bite, backwards, jump, claws, death, tentacle, smash, tint, swim, idle, front, controller, smoothness, back, falling, under, water, emissive, taunt, stationary, concentrated, electro, blast, freeze, ground, roar, run, variant, www, unityassetcollection, com, stinger, spit, emississive, wings, boomer
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2f4b0e4fe7764219.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=13#13
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/monster-pack-vol-10-241031
 Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%2010
 
 ## #14 MONSTER PACK VOL 11
@@ -252,6 +259,7 @@ Prefabs (12): CrustaspikanLarvae, Kupolobrach_Tint_Orange, Venodonte_Tint3 Varia
 Keywords (60): monster, kupolobrach, crustaspikan, venodonte, larvae, juvenile, kupolojuve, attack, right, left, fly, hit, walk, turn, forward, tint, get, claws, backwards, shot, emissive, jump, bite, combo, death, hand, crawl, green, blue, variant, rock, foot, stomp, idle, controller, roar, smoothness, freeze, electro, back, front, smash, spitter, falling, orange, sprint, feeler, acid, hands, ground, stationary, sacks, spray, gas, dissolve, spit, projectiles, dash, spike, taunt
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f10e0499674fbcb3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=14#14
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/monster-pack-vol-11-245865
 Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%2011
 
 ## #15 MONSTER PACK VOL 12
@@ -268,6 +276,7 @@ Prefabs (9): Venosaur_Tint_Purple Variant, Arathrox, Limadon, Venosaur_Tint_Grey
 Keywords (57): monster, venosaur, fulgurodonte, limadon, arathrox, serpmare, attack, hit, left, claws, right, forward, walk, get, turn, tint, combo, backwards, crawl, bite, idle, controller, back, death, front, roar, smoothness, emissive, jump, variant, out, ground, spit, pink, purple, grey, freeze, ram, run, brown, green, www, unityassetcollection, com, spinning, spread, gas, red, feeler, concentrated, shot, sweep, electro, blast, underground, shoot, projectile
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/48389df8c099711c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=15#15
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/monster-pack-vol-12-249013
 Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%2012
 
 ## #16 MONSTER PACK VOL 8
@@ -284,6 +293,7 @@ Prefabs (5): Caniathrox, Serparmat, Cephalonops, Pistriptere, Xenokarce
 Keywords (47): monster, xenokarce, pistriptere, caniathrox, cephalonops, serparmat, attack, walk, left, hit, right, forward, get, turn, bite, claws, jump, smash, backwards, idle, combo, roar, death, smoothness, controller, run, crawl, back, front, freeze, take, off, spit, landing, high, falling, air, www, unityassetcollection, com, ground, rigth, angry, swim, fly, emissive, glide
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d1d8cae493368945.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=16#16
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/monster-pack-vol-8-234935
 Asset Store search: https://assetstore.unity.com/search?q=MONSTER%20PACK%20VOL%208
 
 ## #17 Mouse Critter
@@ -316,6 +326,7 @@ Scenes (1): nature_elemental
 Keywords (9): elemental, nature, arts, monsters, leaves, final, emissive, skybox, floor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/70fd2f0e6d3d28ac.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=18#18
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/nature-elemental-epic-creature-65388
 Asset Store search: https://assetstore.unity.com/search?q=Nature%20Elemental%20Epic%20Creature
 
 ## #19 Teddy Bear
@@ -333,6 +344,7 @@ Scenes (2): Teddys, Variations
 Keywords (29): teddybear, tshirt, ribbon, hat, ragdolls, teddy, misha, turn, panda, polar, idle, fall, bear, wave, land, jump, standup, sitidle, runjump, run, teddys, variations, sit, walk, idlesad, avatar, floor, clap, freefall
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1221990c637d5031.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=19#19
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/teddy-bear-65748
 Asset Store search: https://assetstore.unity.com/search?q=Teddy%20Bear
 
 ## #20 Vendor Character
@@ -382,6 +394,7 @@ Prefabs (30): Rhino 1, Lioness_HP, RhinoLP, Lion_MR_LP_D, ElephantLP 2, crocodil
 Keywords (14): african, animal, crocodile, lion, lioness, elephant, zebra, hippo, rhinoceros, rhino, slp, lambert, tex, dark
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b4fe2bc4fa6a47b7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=22#22
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/african-animal-pack-1-24310
 Asset Store search: https://assetstore.unity.com/search?q=African%20Animal%20Pack%201
 
 ## #23 African Animal Pack 2

@@ -32,6 +32,7 @@ Scenes (1): Sample
 Keywords (39): nature, flora, tree, rock, grass, conifer, water, bush, bark, pine, ground, poaceae, plant, flower, moss, branch, chamomile, dandelion, nettle, anise, fireweed, terrain, wheat, trees, layer, dground, flowers, foam, detail, profile, www, unityassetcollection, com, gray, caustic, diffusion, sky, fog, alpha
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f4b3cec264e00472.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=701#701
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/nature-package-42225
 Asset Store search: https://assetstore.unity.com/search?q=Nature%20Package
 
 ## #702 Oak Trees Package
@@ -49,6 +50,7 @@ Scenes (5): Oak Trees Terrain, oak_trees_demoScene simple, Oak Trees Lighting, O
 Keywords (60): oak, trees, billboard, sources, cti, components, tall, tree, big, creator, medium, small, terrain, wide, bare, oaks, smoothness, trans, additional, donotdelete, bark, shared, thin, oakbranch, simple, single, game, procedural, wind, engine, branch, lighting, demoscene, fully, novface, includes, very, old, white, shadow, plus, sky, branches, leaves, fat, highres, translucency, camera, spec, spherical, gloss, alpha, internal, deferred, darray, mediumres, double, gui, custom, array
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c9947b6daf455808.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=702#702
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/trees/oak-trees-package-1056
 Asset Store search: https://assetstore.unity.com/search?q=Oak%20Trees%20Package
 
 ## #703 Realistic Trees Ultimate Pack
@@ -66,6 +68,7 @@ Scenes (1): Demo_01
 Keywords (19): hipernt, spruce, banana, palm, bamboo, tree, pine, maple, beech, willow, bark, leaf, branch, plant, floor, coconut, plantblend, ultimate, trees
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/da8453abc9991951.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=703#703
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/realistic-trees-ultimate-pack-235926
 Asset Store search: https://assetstore.unity.com/search?q=Realistic%20Trees%20Ultimate%20Pack
 
 ## #704 Stylized Trees and Foliage
@@ -115,6 +118,7 @@ Package files: Animation Preview v1.2.0.unitypackage (15.3 MB, 2024-07-24)
 Keywords (12): preview, rowlan, menu, managers, styles, controllers, clip, manager, guistyles, play, controller, extension
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2f43ebe55436e05d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=706#706
+Asset Store page: https://assetstore.unity.com/packages/tools/animation/animation-preview-224321
 Asset Store search: https://assetstore.unity.com/search?q=Animation%20Preview
 
 ## #707 Build Report Tool
@@ -129,6 +133,7 @@ Package files: Build Report Tool v3.11.9.unitypackage (0.5 MB, 2024-06-12)
 Keywords (60): report, build, gui, native, skin, dark, light, brt, active, button, toolbar, screen, big, extra, window, tab, sort, left, right, fuzzy, string, column, brtskin, header, mid, scrollbar, bar, mini, down, options, pressed, list, desc, asc, expand, generation, util, search, text, vertical, horizontal, popup, distance, field, generator, dld, simple, box, rounded, checkbox, help, info, json, open, save, reader, hovered, outlined, panel, coefficient
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2e614a6780761549.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=707#707
+Asset Store page: https://assetstore.unity.com/packages/tools/utilities/build-report-tool-8162
 Asset Store search: https://assetstore.unity.com/search?q=Build%20Report%20Tool
 
 ## #708 DoTween Pro
@@ -144,6 +149,7 @@ Scenes (3): DOTweenAnimation_Basics, DOTweenPath, DOTweenAnimation_Advanced
 Keywords (60): demigiant, demi, lib, imgs, dotween, ico, square, border, project, align, alpha, white, empty, curved, modules, module, black, dark, manager, tile, play, upgrade, star, cog, dot, bars, borders, heart, skull, visibility, lock, thick, foldout, open, light, corners, comment, grid, camera, physics, distribute, circle, slanted, footer, green, fonts, end, doing, todo, terrains, bright, thicker, dotweenpro, logo, header, yellow, orange, cross, closed, halign
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/880df41d4138d73f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=708#708
+Asset Store page: https://assetstore.unity.com/packages/tools/visual-scripting/dotween-pro-32416
 Asset Store search: https://assetstore.unity.com/search?q=DoTween%20Pro
 
 ## #709 Play Mode Save
@@ -172,6 +178,7 @@ Package files: vFavorites 2 v2.0.7.unitypackage (0.6 MB, 2024-06-28)
 Keywords (7): favorites, vfavorites, menu, libs, items, manual, state
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c878c2d7f88bb782.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=710#710
+Asset Store page: https://assetstore.unity.com/packages/tools/utilities/vfavorites-2-263643
 Asset Store search: https://assetstore.unity.com/search?q=vFavorites%202
 
 ## #711 vTabs 2
@@ -186,6 +193,7 @@ Package files: vTabs 2 v2.0.13.unitypackage (0.7 MB, 2024-06-28)
 Keywords (6): tabs, vtabs, menu, items, libs, manual
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0e801116634e0432.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=711#711
+Asset Store page: https://assetstore.unity.com/packages/tools/utilities/vtabs-2-429110
 Asset Store search: https://assetstore.unity.com/search?q=vTabs%202
 
 ## #712 ABC Integration Game Creator 2
@@ -200,6 +208,7 @@ Package files: ABC Integration Game Creator 2 v1.0.16.unitypackage (56.5 MB, 202
 Keywords (25): game, abc, integration, creator, instruction, abctoggle, ability, abcactivate, weapon, event, activation, basic, abcability, collision, idle, mode, utilities, parry, abctarget, condition, abcsave, abcload, block, abcset, target
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/db8f36046c8dfbea.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=712#712
+Asset Store page: https://assetstore.unity.com/packages/tools/game-toolkits/abc-integration-game-creator-2-218546
 Asset Store search: https://assetstore.unity.com/search?q=ABC%20Integration%20Game%20Creator%202
 
 ## #713 Adaptive Split Screen
@@ -216,6 +225,7 @@ Scenes (6): HDRP, Builtin, URP, SplitScreenDraw, Tanks, VoronoiDraw
 Keywords (60): com, projectdawn, tanks, project, dawn, screen, split, player, voronoi, tank, complete, geometry, property, building, line, modifier, circle, draw, max, shell, checker, high, definition, attributes, explosion, drawers, drawer, modifiers, managers, manager, ground, rocks, range, gizmos, bowlby, one, grey, white, dust, dunes, yellow, renderer, reload, value, convex, region, min, smoke, column, isplit, fonts, balancing, relaxation, health, circular, background, oil, pump, jack, tree
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1b4d954ca7e394e9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=713#713
+Asset Store page: https://assetstore.unity.com/packages/tools/camera/adaptive-split-screen-223436
 Asset Store search: https://assetstore.unity.com/search?q=Adaptive%20Split%20Screen
 
 ## #714 Advanced Footstep System
@@ -252,6 +262,7 @@ Audio clips (8): Rope Swing 1, AimAssistSound, Rope Woosh, GrappleHook, blaster 
 Keywords (60): grappling, alpha, advanced, system, gun, rope, grapple, tree, car, point, katana, blaster, crate, classic, city, metal, body, grabbable, assist, points, manager, hook, player, painted, interior, map, batman, debug, plates, aim, sphere, pony, cartoon, speed, branch, buildings, orange, input, tall, building, metalness, skyboxes, day, project, nav, areas, yellow, swing, blue, grid, blade, illumination, physics, dsettings, crosshair, cliparts, displacement, cluster, ags, linefollow
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/46beec85f838667a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=715#715
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/advanced-grappling-system-199785
 Asset Store search: https://assetstore.unity.com/search?q=Advanced%20Grappling%20System
 
 ## #716 Advanced Horror FPS Kit for Mobile and PC - First Person Shooter Horror v5.2.1 (17 Jul 2024)
@@ -306,6 +317,7 @@ Audio clips (30): Player_Footstep_07, GunTypeRifleSound2, A-10EchoFadeOut, JetEn
 Keywords (60): advanced, multiplayer, template, third, party, mirror, car, starter, transport, weapon, character, server, kcp, inventory, system, sedan, network, controller, plane, person, city, components, slot, empty, master, machine, type, bullet, player, impact, rifle, explosion, item, police, net, weaver, door, telepathy, man, web, tmpro, muscular, stylized, sport, simple, outfit, environment, mobile, fire, bsystem, terrain, code, gun, aircraft, blood, casino, sos, nav, vehicles, jet
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/03affecce56e64b4.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=718#718
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/advanced-multiplayer-game-template-241288
 Asset Store search: https://assetstore.unity.com/search?q=Advanced%20Multiplayer%20Game%20Template
 
 ## #719 Agents Navigation
@@ -322,6 +334,7 @@ Scenes (11): Circle Target, Separation, Group Exchange, Hallway, Flock, LowLevel
 Keywords (60): com, projectdawn, project, dawn, zerg, navigation, agent, system, nav, mass, scenarios, environment, gizmos, selection, avoid, confirmation, group, unit, authoring, locomotion, hybrid, circle, sonar, variant, groups, tank, transform, flock, life, bar, reciprocal, collider, rocks, smart, stop, avoidance, steering, query, separation, units, spatial, blobs, level, dunes, partitioning, zergling, rectangle, geometry, surface, shape, tree, mouse, toggle, target, obstacle, ramp, boundary, seeking, cactus, draw
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/db0c9ab9f91f8d22.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=719#719
+Asset Store page: https://assetstore.unity.com/packages/tools/behavior-ai/agents-navigation-239233
 Asset Store search: https://assetstore.unity.com/search?q=Agents%20Navigation
 
 ## #720 Arc Target
@@ -339,6 +352,7 @@ Scenes (1): ArcTarget
 Keywords (11): arc, target, halo, read, bolt, spot, basic, obj, decal, name, cookie
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5e4005a2809f7548.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=720#720
+Asset Store page: https://assetstore.unity.com/packages/tools/particles-effects/arc-target-17953
 Asset Store search: https://assetstore.unity.com/search?q=Arc%20Target
 
 ## #721 Ariel+Voice+Generation+
@@ -353,6 +367,7 @@ Package files: Ariel+Voice+Generation+v1.4.2.unitypackage (7.5 MB, 2023-04-24)
 Keywords (11): voice, ariel, generation, synthesis, glossary, notice, third, party, notices, sav, wav
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/255bb52b8a6d62b7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=721#721
+Asset Store page: https://assetstore.unity.com/packages/audio/sound-fx/voices/ariel-voice-generation-220646
 Asset Store search: https://assetstore.unity.com/search?q=Ariel+Voice+Generation+
 
 ## #722 Bicycle Pro Kit
@@ -388,6 +403,7 @@ Audio clips (16): Distraction location, Distraction Sound, Hit Audio, Hit, hmm, 
 Keywords (60): blaze, audios, character, cover, behaviours, behaviour, death, shooter, hit, nav, distractions, attack, state, inspector, additive, gun, guard, alert, avatars, combat, distracted, turn, classes, warrior, distraction, right, left, location, surprised, red, patrol, enemies, shoot, manager, turning, back, cube, hood, idle, walking, walk, black, player, controller, health, strafe, strafing, companion, backwards, going, battlecry, aiget, tag, sigh, invisible, ground, tags, layers, aidistance, culling
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d6e474e237e94563.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=723#723
+Asset Store page: https://assetstore.unity.com/packages/tools/behavior-ai/blaze-ai-engine-194525
 Asset Store search: https://assetstore.unity.com/search?q=Blaze%20AI%20Engine
 
 ## #724 Camera Orbit Tool81

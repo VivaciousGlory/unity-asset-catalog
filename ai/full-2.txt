@@ -16,6 +16,7 @@ Scenes (1): Demo_scene
 Keywords (60): animal, deluxe, anim, col, idle, elephant, pig, cattle, horse, domestic, turtle, nrml, cane, corso, controllers, controller, walk, hellenic, hound, celtic, wolfhound, beagle, pug, run, green, lizard, mud, cat, chick, longhorn, zebra, tucano, bird, tiger, eat, african, indian, leopard, attack, die, penguin, comodo, dragon, cape, buffalo, sheep, box, camel, goliath, spider, snapping, bat, rig, skeleton, rhinoceros, sit, bite, scotland, death, scottland
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fb8b883890fdba5d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=25#25
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/animal-pack-deluxe-99702
 Asset Store search: https://assetstore.unity.com/search?q=Animal%20Pack%20Deluxe
 
 ## #26 Big Cats Bundle
@@ -47,6 +48,7 @@ Package files: BIRDS_PACK_v1.02.unitypackage (67.7 MB, 2022-11-23)
 Keywords (31): animals, birds, eagle, great, horned, owl, duck, crow, sparrow, seagull, pigeon, idle, golden, fly, floor, death, glide, branch, landing, fall, air, hop, hit, walk, prey, falling, water, grounded, catch, ground, swim
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0485e410086e5e90.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=27#27
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/birds/birds-pack-15567
 Asset Store search: https://assetstore.unity.com/search?q=Birds%20Pack
 
 ## #28 Cartoon Cats pack
@@ -64,6 +66,7 @@ Scenes (2): Toon_Cats_Scene_Object, Toon_Cats_Scene_Demo
 Keywords (8): toon, cats, cat, simple, fat, thin, all, acontr
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a7efcd64b9de3c27.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=28#28
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/cartoon-cats-pack-182287
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Cats%20pack
 
 ## #29 Complete J Suko Animals Pack
@@ -82,6 +85,7 @@ Audio clips (3): pocha, FrogVoice, basi
 Keywords (60): jsall, animals, vertebrata, reptiles, birds, turtles, fishes, invertebrate, turtle, baked, tortoise, eagle, frog, skeleton, allosaurus, ammonite, red, bird, amphibians, mammals, alligator, dinosaurus, snapping, bower, lizards, bald, sea, dunkleosteus, crab, two, freshwater, harpy, maned, wolf, sardine, giant, footed, secretarybird, penguin, ostrich, anomalocaris, box, old, ceratocanthus, cassowary, komododragon, capybara, owl, snow, archaeopteryx, iguana, barn, poison, dart, place, ver, shrimp, mosasaurus, gallimimus, controller
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4238b1e222227a3f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=29#29
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/complete-j-suko-animals-pack-64924
 Asset Store search: https://assetstore.unity.com/search?q=Complete%20J%20Suko%20Animals%20Pack
 
 ## #30 Dog Pack
@@ -98,6 +102,7 @@ Prefabs (16): dogHP, GermanShepherd 1, Bulldog, dogMonster, DachschundLP, Wolf 2
 Keywords (23): dog, wolf, german, shepherd, chart, dachshund, sheep, dobermann, dalmatian, bulldog, dachschund, tex, high, resolution, armor, monster, hires, dalmatain, keyboard, doberman, shhep, gray, hound
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/21163017afeb2a2b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=30#30
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/dog-pack-19688
 Asset Store search: https://assetstore.unity.com/search?q=Dog%20Pack
 
 ## #31 Dog Tatra Sheepdog
@@ -115,6 +120,7 @@ Scenes (1): Tatra Sheepdog
 Keywords (12): tatra, sheepdog, dog, highpoly, polish, tatrasheepdog, super, sheep, controller, black, wite, gloss
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/27831eaf3420692a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=31#31
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/dog-tatra-sheepdog-18016
 Asset Store search: https://assetstore.unity.com/search?q=Dog%20Tatra%20Sheepdog
 
 ## #32 Dogs Big Pack
@@ -132,6 +138,7 @@ Scenes (20): Bull_terrier_Scene_Object, Labrador_Scene_Object, Dalmatian_Scene_D
 Keywords (22): dogs, realistic, terrier, labrador, husky, pitbull, pug, bull, doberman, corgi, shepherd, dalmatian, akita, toy, collie, retriever, anim, high, border, acontr, dog, retiever
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5de82fe492969ce6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=32#32
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/dogs-big-pack-194698
 Asset Store search: https://assetstore.unity.com/search?q=Dogs%20Big%20Pack
 
 ## #33 Domestic Animal Pack 1
@@ -148,6 +155,7 @@ Prefabs (22): Cat_Highpoly, Horse_Arab_HP 1, Cow_Highpoly, Horse_Arab_LP, Rabbit
 Keywords (32): domestic, animal, goat, german, rabbit, cow, horse, bull, shepherd, dog, cat, pig, hog, highpoly, arab, black, brown, shephard, spec, sheppard, red, sadle, bridle, alpha, white, bump, super, horns, mane, dif, ambient, rabit
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4dd71b033f66e328.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=33#33
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/domestic-animal-pack-1-40894
 Asset Store search: https://assetstore.unity.com/search?q=Domestic%20Animal%20Pack%201
 
 ## #34 FARM ANIMALS PACK
@@ -164,6 +172,7 @@ Prefabs (20): Cow2_Legacy, Pig_Legacy, Chicken3_PBR, Cow3_PBR, Chicken2_PBR, Cow
 Keywords (43): animals, farm, cow, pig, goat, sheep, chicken, turn, run, walk, idle, fur, dirty, rest, pbr, attack, back, angry, smoothness, get, hit, sleep, controller, death, look, around, chew, breathe, hair, graze, jump, ram, baaa, combo, forward, lay, www, unityassetcollection, com, resting, snifflefor, food, sleeping
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/30895534920dc5f9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=34#34
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/farm-animals-pack-5031
 Asset Store search: https://assetstore.unity.com/search?q=FARM%20ANIMALS%20PACK
 
 ## #35 Fish Pack v1.0
@@ -180,6 +189,7 @@ Prefabs (6): Redbanded Fish, BlueBarred Fish, Pocketbutterfly Fish, Lunar Fish, 
 Keywords (16): fish, swim, idle, redbanded, raise, blue, barred, pocketbutterfly, gravel, copy, place, eat, lunar, needlenose, loop, redbreasted
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6c051aaf48396098.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=35#35
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/fish-pack-11254
 Asset Store search: https://assetstore.unity.com/search?q=Fish%20Pack
 
 ## #36 Forest Animal - Deer Moose Family Pack
@@ -196,6 +206,7 @@ Prefabs (36): MooseCalf_SuperHighpoly, Moose_Lowpoly_RM, DeerDoe_Lowpoly_RM, Dee
 Keywords (21): forest, animal, deer, moose, family, fawn, doe, young, elk, stag, cow, calf, hind, buck, highpoly, bull, super, spec, baby, black, moosecalf
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/134847b5c52a3f53.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=36#36
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/forest-animal-deer-moose-family-pack-45710
 Asset Store search: https://assetstore.unity.com/search?q=Forest%20Animal%20-%20Deer%20Moose%20Family%20Pack
 
 ## #37 Forest Animals
@@ -213,6 +224,7 @@ Scenes (20): Moose_cow_Objects, Moose_family_Objects, Moose_family_Demo, Fox_mal
 Keywords (33): forest, animals, realistic, family, deer, male, bear, cub, moose, boar, wolf, fox, hare, deers, female, calf, stag, cow, red, doe, bull, high, plane, mobile, metall, highpoly, root, motion, metal, short, place, samec, inplace
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/917061ed0cad99e5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=37#37
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/forest-animals-142554
 Asset Store search: https://assetstore.unity.com/search?q=Forest%20Animals
 
 ## #38 horseJocky
@@ -246,6 +258,7 @@ Scenes (1): Demo
 Keywords (23): komododragon, jslizards, baked, komodo, two, soil, dragon, walking, attack, hit, small, friction, basic, eat, death, rebirth, camera, character, swim, doragon, idle, user, controller
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/16e7f629deb8717b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=39#39
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/reptiles/komodo-dragon-57460
 Asset Store search: https://assetstore.unity.com/search?q=Komodo%20Dragon
 
 ## #40 North American Elk
@@ -278,6 +291,7 @@ Scenes (1): Puppy
 Keywords (21): resource, sichu, cocker, bull, dog, generic, malamute, custom, unlit, button, puppy, ramp, change, player, mera, click, play, anim, plane, wrap, mala
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/aade7bdff9d90382.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=41#41
+Asset Store page: https://assetstore.unity.com/packages/3d/puppy-set-67056
 Asset Store search: https://assetstore.unity.com/search?q=Puppy%20Set
 
 ## #42 Realistic Wolf
@@ -296,6 +310,7 @@ Audio clips (23): Flesh Hit, Wing Flap Big1, Whining, Hit Grave, Stump, Grass St
 Keywords (60): malbers, wolf, animals, forest, packs, wolfr, realistic, stances, anims, actions, swim, combat, canine, magic, forward, sneak, fall, locomotion, idle, walk, right, left, fur, damage, injured, turn, black, trot, fire, open, sans, steps, hits, run, idles, skin, gray, attacks, fluffy, lie, hit, wings, body, sit, eye, mouth, fonts, jump, white, attack, wing, flap, backwards, jumps, environment, grass, step, howl, look, sleep
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/03c7cea222f64faf.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=42#42
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/wolf-realistic-135224
 Asset Store search: https://assetstore.unity.com/search?q=Realistic%20Wolf
 
 ## #43 Rigged Sea Animals
@@ -326,6 +341,7 @@ Prefabs (1): Sheep
 Keywords (2): sheep, sharedassets
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8fb0ca53bc1cea2c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=44#44
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/mammals/sheep-58178
 Asset Store search: https://assetstore.unity.com/search?q=Sheep
 
 ## #45 Wild Life - Insects
@@ -343,6 +359,7 @@ Scenes (2): Demo, Main
 Keywords (41): wild, life, polygonmaker, series, insects, fly, dragonfly, mosquito, wasp, characters, scarab, toon, bee, golem, skin, ground, crystal, basic, double, forward, sided, hover, walk, attack, lit, skybox, cutout, defered, outline, ice, rotation, hdri, gray, pbr, cubemap, glass, modified, gradient, camera, profile, instructions
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/82942cf8e4b7bf23.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=45#45
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/wild-life-insects-12335
 Asset Store search: https://assetstore.unity.com/search?q=Wild%20Life%20-%20Insects
 
 ## #46 14 Arrow Animations
@@ -377,6 +394,7 @@ Scenes (1): Demo
 Keywords (11): use, phone, animo, controller, stand, sit, walk, lie, down, robot, running
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/42dc623b554e1d9f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=47#47
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/aa-use-phone-animations-package-243300
 Asset Store search: https://assetstore.unity.com/search?q=AA%20Use%20Phone%20Animations%20Package
 
 ## #48 AA Audience Cheer
@@ -411,6 +429,7 @@ Scenes (1): scene
 Keywords (10): arrows, animated, racing, arrow, zigzag, left, animationtexture, black, floormaterial, glow
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fbb4083366da9985.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=49#49
+Asset Store page: https://assetstore.unity.com/packages/3d/props/animated-racing-arrows-78717
 Asset Store search: https://assetstore.unity.com/search?q=Animated%20Racing%20Arrows
 
 NEXT PAGE (3 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-3.txt

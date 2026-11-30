@@ -64,6 +64,7 @@ Scenes (1): Loot_Anim_Set
 Keywords (60): loot, anim, controllers, props, inspect, dresser, grab, item, prop, back, hand, text, corpse, pick, floor, loop, kneel, treasure, chest, rummage, keep, open, left, right, generic, enter, table, top, exit, over, tmp, only, sdf, upright, door, paired, flip, shelf, standing, crouching, locker, small, box, cabinet, sliding, fridge, trunk, search, skel, fonts, start, close, end, vic, trashcan, mobile, pose, liberation, sans, high
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/31dd0a706abaf086.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=78#78
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/loot-anim-set-218716
 Asset Store search: https://assetstore.unity.com/search?q=Loot%20Anim%20Set
 
 ## #79 LOW POLY ASSETS - Animated Traps Obstacles
@@ -133,6 +134,7 @@ Scenes (1): Scene_Demo_MAIN
 Keywords (60): cap, central, idles, mcu, idle, stand, lean, wall, loop, look, shift, stretch, breathe, smoke, greet, arms, brush, off, fidget, hot, crossed, ctrl, waiting, around, listen, music, tired, wide, mcunity, characters, cold, right, trans, need, toilet, nails, rfoot, stop, start, grab, wave, knees, leg, rhand, lhand, scratch, left, body, tap, neck, back, check, watch, head, come, here, over, bend, inhale, arm
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6060278669e8763e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=82#82
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/mc-idles-believable-3d-animations-by-mocap-central-290208
 Asset Store search: https://assetstore.unity.com/search?q=MC%20Idles%20-%20Believable%203D%20Animations%20by%20MoCap%20Central
 
 ## #83 Mega Animations Pack
@@ -197,6 +199,7 @@ Package files: MOBILITY- Conversations Mocap Animations.rar (580.8 MB, 2023-11-0
 Keywords (9): cmu, mocap, index, spreadsheet, text, ods, xls, rtf, txt
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d7a5395186db48da.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=86#86
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/mobility-conversations-mocap-animations-116833
 Asset Store search: https://assetstore.unity.com/search?q=MOBILITY-%20Conversations%20Mocap%20Animations
 
 ## #87 Ninja Animset
@@ -213,6 +216,7 @@ Scenes (2): NinjaMale, Ninja
 Keywords (42): attack, basic, nin, attk, ninja, get, hard, sword, run, light, floor, stage, eye, lash, hurt, guard, jump, charge, inplace, dead, idle, gray, wood, white, tile, hit, place, forward, male, turn, dash, release, controller, start, out, break, falling, combo, guide, swor, opacity, fight
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7aa725bb5698d714.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=87#87
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/ninja-animset-100657
 Asset Store search: https://assetstore.unity.com/search?q=Ninja%20Animset
 
 ## #88 PISTOL PRO MoCap Animation Pack
@@ -229,6 +233,7 @@ Scenes (1): Default_Setup
 Keywords (60): pistol, military, mil, aim, stand, walk, loop, crouch, jog, relaxed, jump, point, run, cir, fgt, motus, man, idle, death, setting, fire, spine, mcg, colt, holster, diff, unholster, single, center, unjam, average, velocity, change, chest, reload, continuous, fly, mocap, online, mecanim, skeleton, original, back, into, pose, read, unmask, transform, info, offset, list, part, spec, create, from, this, humanoid, avatar, setup, controller
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b3c2dc4cd3372b74.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=88#88
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/pistol-pro-mocap-animation-pack-46984
 Asset Store search: https://assetstore.unity.com/search?q=PISTOL%20PRO%20MoCap%20Animation%20Pack
 
 ## #89 Ragdoll Animator
@@ -275,6 +280,7 @@ Scenes (1): Default_Setup
 Keywords (60): rifle, mil, aim, walk, stand, crouch, loop, jog, relaxed, jump, fwd, run, cir, point, look, idle, motus, man, fgt, mob, fire, unholster, death, holster, center, setting, spine, mcg, unmask, transform, unjam, single, diff, burst, continuous, average, velocity, change, chest, reload, setup, mocap, online, mecanim, skeleton, original, back, into, pose, list, rif, basic, military, info, offset, part, avatar, spec, read, create
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/423eda77e705ed53.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=91#91
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/rifle-pro-mocap-animation-pack-46160
 Asset Store search: https://assetstore.unity.com/search?q=RIFLE%20PRO%20MoCap%20Animation%20Pack
 
 ## #92 Rogue Finisher Animset
@@ -291,6 +297,7 @@ Scenes (1): Rogue_Finisher_Animset
 Keywords (13): finisher, rogue, animset, inplace, humanoid, generic, reversal, ect, contrl, idle, victim, reverse, dome
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fa4b07dc19e3a671.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=92#92
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/rogue-finisher-animset-200417
 Asset Store search: https://assetstore.unity.com/search?q=Rogue%20Finisher%20Animset
 
 ## #93 Runner Action Animation Pack
@@ -307,6 +314,7 @@ Scenes (9): Scene05_ClazyCollision, Scene06.1_ClazyWall_Climb&Jump, Scene01.0_Cl
 Keywords (60): clazy, runner, action, anim, wall, mvm, dash, controller, run, root, boost, movement, jump, esc, way, air, jmp, front, attack, escape, turn, charge, back, dam, jog, side, all, hand, arc, roll, slide, tum, spring, die, walk, cross, right, fwd, left, loop, collision, end, start, stop, dodge, boot, stand, move, idle, vertical, keep, down, high, over, climb, land, jattack, swing, rdash, ldash
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/110207b23fe3cea3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=93#93
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/runner-action-animation-pack-153906
 Asset Store search: https://assetstore.unity.com/search?q=Runner%20Action%20Animation%20Pack
 
 ## #94 SCARED - Mocap Animation Pack
@@ -323,6 +331,7 @@ Scenes (1): Default_Scene
 Keywords (60): scared, scr, loop, stand, fwd, walk, start, creeping, hands, left, spooked, right, back, gunpoint, fall, stop, hide, crying, over, body, look, beg, life, standing, scramble, head, front, handcuffs, tied, kneel, hostage, mcg, lay, ground, under, crouching, kneeling, locked, corner, runaway, knees, walking, end, away, diff, behind, closet, desk, wall, chair, around, bed, run, down, motus, man, gagged, controller, spec, cap
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/44e70e06598f8992.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=94#94
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/scared-mocap-animation-pack-101740
 Asset Store search: https://assetstore.unity.com/search?q=SCARED%20-%20Mocap%20Animation%20Pack
 
 ## #95 Screen Space Reflections
@@ -353,6 +362,7 @@ Scenes (1): Small_Boat_Anim_Set
 Keywords (60): boat, small, anim, text, controllers, side, double, paddle, tmp, left, sdf, right, enter, from, fonts, exit, high, platform, idle, row, mobile, napping, liberation, sans, abandon, ship, hit, reaction, tmpro, emoji, one, climb, turn, oar, hand, look, bitmap, surface, style, loop, push, out, sea, ssd, end, start, rower, line, breaking, characters, pull, shore, around, sheets, overlay, custom, floor, simple, camera, controller
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a3ec6fa776c97d12.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=96#96
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/small-boat-anim-set-222836
 Asset Store search: https://assetstore.unity.com/search?q=Small%20Boat%20Anim%20Set
 
 ## #97 Survival Animations
@@ -369,6 +379,7 @@ Scenes (1): Survival_Animations
 Keywords (60): survival, fire, controllers, fishing, camp, build, prop, sit, legs, loop, primitive, kneel, cross, spear, down, start, hammering, sticks, crafting, canteen, end, wooden, pole, enter, rub, drinking, exit, idle, instant, catch, bamboo, floor, tanning, leather, wall, skinning, tree, chop, fish, generic, movements, warm, hands, cooking, axe, root, meat, mortar, pestle, throw, attach, standing, ground, water, cast, healing, bandage, skel, eat, sleep
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9401d2fa4cf19aa7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=97#97
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/survival-animations-220100
 Asset Store search: https://assetstore.unity.com/search?q=Survival%20Animations
 
 ## #98 Sword Animset Pro
@@ -401,6 +412,7 @@ Scenes (2): Gallery_01, Demo_01
 Keywords (60): locomotion, synty, polygon, feminine, masculine, femn, run, walk, strafe, idle, masc, crouch, motion, root, transitions, bck, fwd, shuffle, air, turn, sprint, crouching, standing, runs, walks, jump, stand, obstacle, start, land, shuffles, turns, down, lroot, rroot, rfoot, collision, lfoot, additive, neutral, sprinting, fall, running, stop, walking, sprints, medium, hard, idles, soft, vertical, look, input, large, froot, fup, neut, fdown, system, short
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/10581633d4ede0ee.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=99#99
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/synty-animation-base-locomotion-character-animset-280764
 Asset Store search: https://assetstore.unity.com/search?q=Synty%20ANIMATION%20-%20Base%20Locomotion%20-%20Character%20Animset
 
 NEXT PAGE (5 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-5.txt

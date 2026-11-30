@@ -17,6 +17,7 @@ Audio clips (30): MeleeSlash2, HealthPackPickup, BowUnequip, ShellTile5, PunchKi
 Keywords (60): character, controller, ultimate, opsive, items, shooter, melee, crouch, aim, abilities, rifle, idle, from, surface, pistol, bow, item, person, third, shotgun, sniper, presets, walk, sword, props, assault, system, jump, rocket, run, attack, room, launcher, inspectors, preset, left, turn, right, movement, shield, hall, knife, fall, grenade, katana, fwd, bwd, inspector, camera, frag, bullet, strafe, stop, reload, equip, body, shell, unequip, dual, blitz
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e0a17bef108eae2e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=825#825
+Asset Store page: https://assetstore.unity.com/packages/tools/game-toolkits/third-person-controller-233712
 Asset Store search: https://assetstore.unity.com/search?q=Third%20Person%20Controller
 
 ## #826 Third Person Controller - Shooter Template
@@ -103,6 +104,7 @@ Scenes (1): TITLEFX_SampleScene
 Keywords (22): title, oranged, keys, noise, tfx, random, text, titlefx, gui, profiles, lens, post, process, outline, show, case, welcome, dirt, import, profile, dir, read
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1f5e79b07204f7d6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=830#830
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/title-fx-pack-224359
 Asset Store search: https://assetstore.unity.com/search?q=Title%20FX%20Pack
 
 ## #831 Tropical South-East Asia Rainforest Jungle Pack
@@ -186,6 +188,7 @@ Scenes (4): 03 - Rope with coil, 01 - Simple Rope, 02 - Lamp, 04 - Breakable rop
 Keywords (29): rope, ultimate, game, lamp, crate, ring, logic, coil, sphere, ropes, simple, physic, breakable, diffuseheight, slippery, ground, die, timer, gray, global, fpsobject, shooter, link, black, cable, yellow, white, cromado, relieve
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/af446ebce0f9d532.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=835#835
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/ultimate-rope-editor-7279
 Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Rope%20Editor
 
 ## #836 Ultimate Selector
@@ -203,6 +206,7 @@ Scenes (20): Active Meshes Example, Characters Right Radial, Characters Grid, Wo
 Keywords (60): malbers, selector, ultimate, animals, card, camera, radial, variables, transform, compatible, items, selectors, reflection, probe, linear, events, cards, chest, front, character, open, characters, canvas, var, flip, world, sans, right, physic, accesories, grid, input, look, circular, selected, idle, fonts, screen, word, float, reference, first, person, custom, active, blend, event, male, map, manager, drawer, controller, tiger, mevent, messages, wrist, enter, original, blue, vertical
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/84885623a9fe368b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=836#836
+Asset Store page: https://assetstore.unity.com/packages/tools/game-toolkits/ultimate-selector-55454
 Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Selector
 
 ## #837 UMotion Pro - Animation Editor
@@ -219,6 +223,7 @@ Scenes (1): UMotionExampleScene
 Keywords (60): umotion, manual, pages, clip, miscellaneous, internal, pose, robot, lesson, playback, styles, kyle, layers, button, mac, bar, sdk, menu, application, windows, native, export, property, view, dialog, setup, issue, iksetup, wizard, custom, assistant, exported, projects, delete, edit, mode, unlit, controller, configuration, controllers, bone, line, practice, event, constraint, mirror, mapping, child, play, character, logo, window, license, add, channels, import, idle, walk, curve, animated
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b3b761d33f5ec601.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=837#837
+Asset Store page: https://assetstore.unity.com/packages/tools/animation/umotion-pro-animation-editor-95991
 Asset Store search: https://assetstore.unity.com/search?q=UMotion%20Pro%20-%20Animation%20Editor
 
 ## #838 Universal Fighting Engine (Basic) v1.8.1
@@ -341,6 +346,7 @@ Scenes (10): [Demo] Kitchenware_Materials_02_Glossy_Blends_Vibrant, [Demo] Kitch
 Keywords (60): quibli, kitchenware, city, foliage, plants, attributes, nature, ellen, carrier, clouds, building, props, sets, grass, generator, mugs, bush, generated, contour, vibrant, cloud, fill, vase, billboard, plant, property, take, attribute, drawer, party, presets, fixed, glossy, plastic, block, light, mug, paint, metal, post, process, trash, exported, part, smoothness, mball, wall, pillar, bushes, toony, monochrome, drawers, matte, road, blends, occulusion, validator, sphere, shared, skybox
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0ad15e6185f3241e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=844#844
+Asset Store page: https://assetstore.unity.com/packages/vfx/quibli-anime-shaders-and-tools-203178
 Asset Store search: https://assetstore.unity.com/search?q=Quibli%20Anime%20Shaders%20and%20Tools
 
 ## #845 See-through Shader
@@ -357,6 +363,7 @@ Scenes (20): 00_OverviewAllMethods, 03_MassPlacement_DefaultEffectRadius, 02_Pre
 Keywords (60): com, shadercrew, seethroughshader, ref, combined, house, player, see, medieval, gui, through, person, stsshader, trigger, third, curve, stsreference, customization, sts, custom, based, curves, independent, leaf, characters, character, graph, triggers, toggles, components, lit, replacement, cross, section, zoning, native, extension, throug, group, unlit, handwritten, logo, uiblock, zone, wood, dissolve, uiblocks, humanoid, pine, parent, synchronization, floor, raycast, box, toggle, transition, collider, stscustom, tree, stackable
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4e5d727d9bcbe20b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=845#845
+Asset Store page: https://assetstore.unity.com/packages/tools/particles-effects/see-through-shader-193955
 Asset Store search: https://assetstore.unity.com/search?q=See-through%20Shader
 
 ## #846 5 Night Skyboxes
@@ -373,6 +380,7 @@ Scenes (1): LS SkyBox Nigth 04
 Keywords (13): nigth, lucirgo, soft, lcrg, skyboxes, out, prev, box, sky, camera, sbky, nigths, skybox
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b9854f0626f6b1e7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=846#846
+Asset Store page: https://assetstore.unity.com/packages/2d/textures-materials/sky/5-night-skyboxes-104476
 Asset Store search: https://assetstore.unity.com/search?q=5%20Night%20Skyboxes
 
 ## #847 AzureSky Dynamic Skybox
@@ -390,6 +398,7 @@ Audio clips (8): Light Wind Forest Sound, Heavy Wind Sound, Heavy Rain Sound, Th
 Keywords (60): azure, sky, dynamic, skybox, static, profiles, clouds, utilities, rain, cloud, forest, tropical, controller, thunder, weather, override, mars, transparent, inspector, light, heavy, wind, fogness, medium, fog, replacements, scripting, properties, alpha, profile, time, snow, beta, logo, terrain, thunders, zones, starfield, single, layer, empty, ripple, unlit, clear, sun, environment, multiply, scattering, water, overcast, camera, blend, sphere, support, slider, api, getting, started, disk, plane
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ae24cee00c54e203.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=847#847
+Asset Store page: https://assetstore.unity.com/packages/tools/particles-effects/azure-sky-dynamic-skybox-36050
 Asset Store search: https://assetstore.unity.com/search?q=AzureSky%20Dynamic%20Skybox
 
 ## #848 Day Skyboxes Pack 2
@@ -404,6 +413,7 @@ Package files: Day Skyboxes Pack 2.unitypackage (24.2 MB, 2013-09-28)
 Keywords (7): day, skyboxes, left, front, right, back, down
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4e9f8977d36f00c3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=848#848
+Asset Store page: https://assetstore.unity.com/packages/2d/textures-materials/sky/day-skyboxes-pack-2-2675
 Asset Store search: https://assetstore.unity.com/search?q=Day%20Skyboxes%20Pack%202
 
 ## #849 Night Skyboxes pack 2
@@ -418,6 +428,7 @@ Package files: Night Skyboxes Pack 2.unitypackage (13.5 MB, 2020-09-11)
 Keywords (7): night, skyboxes, left, front, right, back, down
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2602d1f1b232174c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=849#849
+Asset Store page: https://assetstore.unity.com/packages/2d/textures-materials/sky/night-skyboxes-pack-2-2351
 Asset Store search: https://assetstore.unity.com/search?q=Night%20Skyboxes%20pack%202
 
 NEXT PAGE (35 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-35.txt

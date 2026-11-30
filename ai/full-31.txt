@@ -17,6 +17,7 @@ Audio clips (7): rpgExplosion, shotgun, shotgunReload, rpgLaunch, grenadeThrow, 
 Keywords (60): exploder, sources, rpg, wood, piano, chair, smoke, farm, grenade, shotgun, house, robot, platform, frame, sunny, explode, tex, crate, frag, panel, vase, kyle, flame, barrel, wooden, use, skyboxes, simple, click, box, fire, playmaker, floor, dust, railing, bump, wall, explosion, dif, buildings, dark, tiles, stairs, target, ufps, action, diff, stop, emitting, sec, controller, throw, zombie, running, large, flames, woodrailing, water, splash, soap
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d741effd65417406.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=750#750
+Asset Store page: https://assetstore.unity.com/packages/tools/particles-effects/exploder-9771
 Asset Store search: https://assetstore.unity.com/search?q=Exploder
 
 ## #751 Farming Engine + Dialogue and Quests
@@ -87,6 +88,7 @@ Audio clips (30): glassImpact3, smallButtonPress, audioDiaryDemo3ManualPlayback,
 Keywords (60): person, first, exploration, sections, img, door, level, doors, drawers, menu, player, button, drawer, buttons, inventory, journal, custom, gizmos, types, digit, inputs, gamepad, testing, templates, generic, whilefun, interactable, basic, sign, diary, soundbanks, toilet, book, wall, template, trigger, hud, light, simple, glass, clob, afrob, close, reticles, reticle, pickups, items, controller, paper, key, arrow, pickup, box, floor, sliding, keyboard, toggle, handle, open, manager
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/528b7b60abae8842.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=754#754
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/first-person-exploration-kit-60434
 Asset Store search: https://assetstore.unity.com/search?q=First%20Person%20Exploration%20Kit
 
 ## #755 First person narrative adventures complete puzzle engine
@@ -105,6 +107,7 @@ Audio clips (30): 01_Introduction, 10_It reminds me of Andrew Warfolk s painting
 Keywords (60): puzzle, grp, games, puzzles, props, house, var, game, gear, system, sliding, interface, mobile, wall, boards, edit, desktop, logics, use, ready, logic, floor, pawn, code, board, door, obj, checker, window, size, pipe, menu, cylinder, button, slide, diam, ball, ref, planet, roofs, hole, machine, canvas, inventory, half, pyramid, slider, bulb, walls, basic, doors, skull, rock, lever, elements, metal, floors, furnitures, tarot, wardrobe
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/94f5b7a6bbea8298.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=755#755
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/first-person-narrative-adventures-complete-puzzle-engine-131623
 Asset Store search: https://assetstore.unity.com/search?q=First%20person%20narrative%20adventures%20complete%20puzzle%20engine
 
 ## #756 First-Person Parkour System for Playmaker
@@ -152,6 +155,7 @@ Audio clips (4): weapon_hit, rock01, weapon_laser, weapon_shot
 Keywords (60): ultimate, game, fracturing, cdt, triangulation, terrain, delaunay, sunny, rock, sweep, polygon, temple, point, alder, util, bark, dtsweep, weapon, tree, grass, combiner, logic, mimosa, big, sycamore, leaves, bush, fractured, context, white, sphere, floor, columns, sets, arcs, exploding, dust, front, actions, edge, branches, generator, physic, marble, fixed, array, debug, explosion, constraint, terrains, compound, fps, colliding, floortile, wall, smach, advancing, chunk, branch, playmaker
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/35ab669bd22d3793.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=758#758
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/fracturing-destruction-9411
 Asset Store search: https://assetstore.unity.com/search?q=Fracturing%20&%20Destruction
 
 ## #759 FSM AI Controller
@@ -237,6 +241,7 @@ Scenes (1): ExampleScene
 Keywords (27): hand, physics, metal, game, controller, collision, dtext, fonts, table, input, part, cloth, checker, blue, cube, item, cull, back, finger, detector, floor, green, cylinder, souses, lamp, red, sphere
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d12a8731c5ed7d35.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=763#763
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/hand-physics-controller-21105
 Asset Store search: https://assetstore.unity.com/search?q=Hand%20Physics%20Controller
 
 ## #764 Helicopter Controller
@@ -255,6 +260,7 @@ Audio clips (3): expl, 57806__guitarguy1985__aircraftalarm, Helicopter_Sound
 Keywords (52): skyboxes, sunny, overcast, terrain, moon, shine, starry, night, dawn, dusk, eerie, skybox, palm, right, back, left, down, front, trees, ambient, tex, grass, helicopter, rotor, off, camera, project, rock, info, missiles, expl, vehicle, branch, palmbranch, guitarguy, aircraftalarm, hill, bark, input, manager, mashin, move, good, dirt, groundtrigger, cliff, layered, rotate, gui, mode, moverscript, palmbark
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4000a06dfc6c4bb7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=764#764
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/helicopter-controller-10684
 Asset Store search: https://assetstore.unity.com/search?q=Helicopter%20Controller
 
 ## #765 Highlight Plus
@@ -318,6 +324,7 @@ Audio clips (30): Flesh Hit, Wing Flap Big1, Whistle, pistol Shot, Horse Breathi
 Keywords (60): malbers, horse, anim, rider, animal, compatible, clean, change, systems, weapons, combat, mount, person, armor, character, wagon, camera, pistol, behaviors, behavior, mane, third, left, horses, walk, water, abilities, brown, swim, weapon, bow, wagons, turn, right, hap, humanoid, carriage, mine, craft, skin, cow, boy, step, open, animators, fire, black, sans, hair, zone, sword, white, physic, melee, idle, look, mchorse, bullet, hole, reins
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b8cea0ddf6c48f10.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=768#768
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/horse-animset-pro-riding-system-79902
 Asset Store search: https://assetstore.unity.com/search?q=Horse%20Animset%20Pro%20(Riding%20System)
 
 ## #769 Hover Vehicle System
@@ -333,6 +340,7 @@ Scenes (1): Demo
 Keywords (17): dark, demon, game, light, hover, inspector, rotation, lighting, terrain, vehicle, system, reflection, probe, actual, controller, follow, camera
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ad79ecbb04e45452.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=769#769
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/hover-vehicle-system-199601
 Asset Store search: https://assetstore.unity.com/search?q=Hover%20Vehicle%20System
 
 ## #770 HSV-Color-Picker-Unity-master
@@ -365,6 +373,7 @@ Scenes (2): ExampleScene_SkyIsland_Night, ExampleScene_SkyIsland
 Keywords (60): system, hud, navigation, sickscore, games, compass, components, sky, island, hudprefabs, hudnavigation, splash, bar, profiles, map, prism, home, night, utilities, designs, minimap, element, canvas, pick, radar, profile, hnsplayer, item, arrow, player, controller, configurations, indicator, creator, fonts, configuration, manager, camera, physics, configs, hns, skyboxes, overlay, open, sans, hnsminimap, rpg, hnscompass, hnsradar, hnsindicator, hnstexture, day, hnsprefab, hnsmap, hnsscene, border, button, pin, skybox, question
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d9291fcbd2a316f3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=771#771
+Asset Store page: https://assetstore.unity.com/packages/tools/gui/hud-navigation-system-103056
 Asset Store search: https://assetstore.unity.com/search?q=Hud%20Navigation%20System
 
 ## #772 I2 Localization
@@ -382,6 +391,7 @@ Audio clips (3): frances, ingles, espannol
 Keywords (60): localization, language, manager, localize, targets, target, google, references, translation, inspectors, inspector, terms, text, post, features, xcode, ngui, job, callback, parameters, languages, localized, string, svgimporter, renderer, process, build, dropdown, label, configurables, dtool, register, popup, arial, change, export, csv, resource, global, spreadsheet, params, ilocalize, import, android, drawer, reader, notification, merge, auto, culture, info, rtl, callbacks, loc, real, time, event, unload, parse, bundles
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1567aa3d385e1e52.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=772#772
+Asset Store page: https://assetstore.unity.com/packages/tools/localization/i2-localization-14884
 Asset Store search: https://assetstore.unity.com/search?q=I2%20Localization
 
 ## #773 IK Driver Racing Avatar, Vehicle Controller & AI

@@ -32,6 +32,7 @@ Prefabs (7): Cactus, Character Hunter, Characte Beast, Flying_Insect, Character 
 Keywords (36): fantasy, characters, character, flying, insect, hell, hunter, forest, guard, beast, golem, cactus, characte, attack, hit, get, idle, weapons, walk, dead, block, actus, weapon, stone, jump, mec, run, flight, sided, aiming, landing, shot, struck, huntera, blow, takeoff
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/28456fc117eb249e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=126#126
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/fantasy-characters-pack-68474
 Asset Store search: https://assetstore.unity.com/search?q=Fantasy%20Characters%20Pack
 
 ## #127 Fantasy Characters Pack Vol2
@@ -49,6 +50,7 @@ Scenes (1): Scene
 Keywords (9): fantasy, characters, alien, ghost, golem, hippo, octopus, ctopus, screen
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/294c23b906a7b002.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=127#127
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-characters-pack-vol-2-52237
 Asset Store search: https://assetstore.unity.com/search?q=Fantasy%20Characters%20Pack%20Vol2
 
 ## #128 Funny Characters
@@ -83,6 +85,7 @@ Scenes (1): gb1
 Keywords (13): scout, fun, weapon, body, idle, run, death, skin, damage, cloth, clth, wpn, attack
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1b0987b351225f04.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=129#129
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/goblins-invasion-scout-49748
 Asset Store search: https://assetstore.unity.com/search?q=Goblins%20Invasion%20Scout
 
 ## #130 Horror Villains Pack
@@ -100,6 +103,7 @@ Scenes (1): Map_Overview
 Keywords (60): zectorlab, savage, werewolf, brutal, butcher, freaky, lady, crazy, doctor, evil, doll, killer, clown, body, walk, shoes, root, motion, shirt, hit, pants, skirt, head, attack, hair, gloves, belt, idle, jacket, death, tongue, weapon, run, teeth, fwd, knife, variants, apron, hammer, cleaver, react, eyes, pinwheel, left, boots, suit, trousers, wristband, right, map, overview, collar, corsage, bib, bracelet, legs, skin, pant, sprint, bwd
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6b2cc544e0a65cba.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=130#130
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/horror-villains-pack-209200
 Asset Store search: https://assetstore.unity.com/search?q=Horror%20Villains%20Pack
 
 ## #131 Hyper Casual Characters Vol 1
@@ -117,6 +121,7 @@ Scenes (1): Demo
 Keywords (16): hyper, casual, characters, male, character, female, karen, bob, sarah, sofia, david, james, manual, blender, rig, ground
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f837073514dbc60d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=131#131
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/hyper-casual-characters-vol-1-210880
 Asset Store search: https://assetstore.unity.com/search?q=Hyper%20Casual%20Characters%20Vol%201
 
 ## #132 HYPER CASUAL CHARACTERS VOLUME 2
@@ -145,6 +150,7 @@ Package files: HYPER CASUAL CHARACTERS VOLUME 3 - ACTIVITIES.zip (2.4 MB, 2024-0
 Keywords (12): character, hyper, casual, characters, activities, store, thumb, police, engineer, teacher, delivery, dcotor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9b8ec0260c3bdf68.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=133#133
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/hyper-casual-characters-volume-3-activities-227737
 Asset Store search: https://assetstore.unity.com/search?q=HYPER%20CASUAL%20CHARACTERS%20VOLUME%203%20-%20ACTIVITIES
 
 ## #134 Lizard Men
@@ -162,6 +168,7 @@ Scenes (1): Main
 Keywords (60): polygonmaker, lizard, medieval, series, men, man, weapons, anim, horde, shield, mobile, spear, characters, var, golem, skin, crystal, club, tribal, orc, walk, axe, wraith, helmet, primitive, inplace, lizardman, run, strafe, skybox, cutout, pbr, attack, ground, toon, cloth, female, double, sided, detail, camera, profile, basic, instructions, ice, glass, back, rotation, defered, red, granite, www, unityassetcollection, com, gray, cubemap, variant, blue, spearupidle, spearupthrow
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e59913078032d65c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=134#134
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/lizard-men-65216
 Asset Store search: https://assetstore.unity.com/search?q=Lizard%20Men
 
 ## #135 Modular Character - Fantasy RPG Stylized Human Male
@@ -191,6 +198,7 @@ Prefabs (14): Hobgoblin_PBR, Goblin_Legacy, Cyclops_PBR, FatOgre_Legacy, FatOgre
 Keywords (60): fantasy, heroic, creatures, must, have, villains, goblin, kobold, orc, hobgoblin, cyclops, ogre, attack, forward, troll, hit, combo, walk, fat, shield, daggers, sword, left, right, body, get, strafe, slingshot, smoothness, run, idle, gear, axe, turn, backwards, smash, combat, fists, death, morgenstern, pbr, stone, outfit, controller, weapon, props, hand, eye, bforward, aforward, fur, dodge, block, crush, roar, eyes, protected, aim, wolf, front
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e3e457a82cfd87a0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=136#136
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/must-have-fantasy-villains-pack-7608
 Asset Store search: https://assetstore.unity.com/search?q=MUST%20HAVE%20FANTASY%20VILLAINS%20PACK
 
 ## #137 Nightmare pack 1
@@ -208,6 +216,7 @@ Scenes (1): Creature_test
 Keywords (31): horror, true, creatures, creature, thc, zombie, hatchet, environment, nrml, ctrl, hathet, body, ani, gloss, catacombs, catacomb, ghost, metall, emi, smoothness, met, rig, nightmare, hair, col, sculpt, ambient, hor, mon, transparency, orig
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b2a017237a1e7824.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=137#137
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/nightmare-pack-1-94211
 Asset Store search: https://assetstore.unity.com/search?q=Nightmare%20pack%201
 
 ## #138 PBR Creatures Pack
@@ -288,6 +297,7 @@ Scenes (1): Troll_Scene
 Keywords (23): troll, attack, controllers, guimanager, environment, light, rig, mouse, orbit, claw, controller, manager, foot, idle, walk, cycle, camera, target, gui, death, get, hit, run
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9157624d93c78dc7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=142#142
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/troll-283828
 Asset Store search: https://assetstore.unity.com/search?q=Troll
 
 ## #143 Viking
@@ -305,6 +315,7 @@ Scenes (1): Viking
 Keywords (26): viking, separated, torso, legs, head, weapon, nmap, metalness, rough, standart, shield, variant, helmet, skin, floor, crouch, hands, run, controller, beard, roll, sword, pants, walk, axe, all
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2c167e6a8eed6747.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=143#143
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/viking-210435
 Asset Store search: https://assetstore.unity.com/search?q=Viking
 
 ## #144 Zombies Pack V2
@@ -322,6 +333,7 @@ Scenes (2): ZombieAC_Scene, ZombiesScene
 Keywords (21): zombie, zombies, studio, punch, body, smoothness, transparency, head, skin, parts, abv, aev, hair, aov, jiggle, bones, setup, matv, max, camera, terrain
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3884892782262898.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=144#144
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/zombies-pack-102936
 Asset Store search: https://assetstore.unity.com/search?q=Zombies%20Pack%20V2
 
 ## #145 All Star Character Collection
@@ -339,6 +351,7 @@ Scenes (19): TestingD02, TestingB01, TestingF01, TestingG03, TestingA00, Testing
 Keywords (60): character, all, star, library, male, female, root, anims, translation, mecanim, amazing, amazons, ascl, brutes, debonair, dudes, barbaric, future, forces, girls, galactic, idle, death, combat, run, fantasy, walk, civilians, civilian, testing, rifle, chicks, pistol, bow, dual, spear, face, unidle, faces, spacerifle, hcombat, hdeath, eye, attack, pain, skin, advanced, users, only, ssdeath, guard, uncombat, eyes, sscombat, undeath, hair, avatar, noble, colors, farmer
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1c19513b919416ef.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=145#145
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/all-star-character-collection-43181
 Asset Store search: https://assetstore.unity.com/search?q=All%20Star%20Character%20Collection
 
 ## #146 Bank Robber 01
@@ -356,6 +369,7 @@ Scenes (1): Scene_Demo
 Keywords (18): bank, robber, gang, bankrobber, mobile, acc, orm, accessories, walk, variant, controler, hat, gangs, turn, table, character, idle, floor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1973063769897a33.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=146#146
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/bank-robber-01-183209
 Asset Store search: https://assetstore.unity.com/search?q=Bank%20Robber%2001
 
 ## #147 Beggars Model Pack
@@ -387,6 +401,7 @@ Prefabs (5): biker_v3_fbx_Prefab, biker_v4_fbx_Prefab, biker_v2_fbx_Prefab, bike
 Keywords (9): bikers, biker, occ, nrm, spec, controller, mapping, human, template
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9de3f22532e88246.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=148#148
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/bikers-gang-pack-11900
 Asset Store search: https://assetstore.unity.com/search?q=Bikers%20Gang%20Pack
 
 ## #149 Blue Collar Guy

@@ -16,6 +16,7 @@ Scenes (1): showcase
 Keywords (21): fishing, gear, rod, boat, tackle, box, firstaid, hook, bobbers, lambert, transparency, bobber, firstaidtools, faid, showcase, firstaidkit, www, unityassetcollection, com, fistaidtools, fboat
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/32278529fdba9357.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=575#575
+Asset Store page: https://assetstore.unity.com/packages/3d/props/exterior/fishing-gear-pack-pbr-70096
 Asset Store search: https://assetstore.unity.com/search?q=Fishing%20Gear%20Pack%20PBR
 
 ## #576 Food - Fruits Pack
@@ -32,6 +33,7 @@ Prefabs (61): Lemon, Pepper_G_Top, Kiwi_Bottom, Strawberry, Tomato_Half_Top, Hon
 Keywords (41): food, fruits, pepper, whole, half, section, illustrator, apple, stem, plum, top, bottom, coconut, strawberry, pomegranate, orange, pineapple, pear, tomato, kiwi, watermelon, lemon, pointed, banana, honeydew, melon, lime, front, back, leaves, seed, green, red, textural, yellow, inside, www, unityassetcollection, com, rim, read
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9dd68fc317ad3f5e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=576#576
+Asset Store page: https://assetstore.unity.com/packages/3d/props/food/food-fruits-306724
 Asset Store search: https://assetstore.unity.com/search?q=Food%20-%20Fruits%20Pack
 
 ## #577 Food and Drink
@@ -115,6 +117,7 @@ Prefabs (47): GlassCabinetLitFingerprintMetalBrudhed10, GlassCabinet02, GlassCab
 Keywords (60): cabinet, adventure, forge, glassware, pre, fab, glass, lit, metal, fingerprint, brushed, geometry, afglass, chemistry, household, large, small, babinet, brudhed, flask, tube, bowl, medium, specularity, vase, wine, erlenmeyer, racks, measuring, cylinder, beaker, volumetric, flasks, emmision, round, tubes, carafe, jar, glaszylinder, white, tulip, champagne, cordial, radial, old, fashioned, afled, afbrushed, water, petri, dish, highball, brandy, red, cork, empty, shot, funnel, cocktail, pitcher
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/28e6306739afa914.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=581#581
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/glassware-pack-50555
 Asset Store search: https://assetstore.unity.com/search?q=Glassware%20Pack
 
 ## #582 Goblin Towers Pack
@@ -165,6 +168,7 @@ Scenes (1): DemoScene
 Keywords (60): pbr, warehouse, decal, decals, diff, paper, wall, stencil, box, norm, cardboard, pallet, tank, metal, plastic, news, tiling, crate, pipe, warning, conveyor, shipping, wrapped, water, stadium, light, cargo, insulated, tarp, storage, bag, belt, crumpled, wood, papers, aluminum, steel, garage, door, reservoir, ladder, parcel, drain, drum, step, shelving, caution, fertilizer, propane, gas, fire, extinguisher, legal, pad, electric, generator, vat, open, blacksmith, hammer
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c62a02b5a5f4fd4c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=584#584
+Asset Store page: https://assetstore.unity.com/packages/3d/props/industrial/hq-industrial-mega-kit-76003
 Asset Store search: https://assetstore.unity.com/search?q=HQ%20Industrial%20Mega%20Kit
 
 ## #585 Industrial Props Pack - PBR
@@ -182,6 +186,7 @@ Scenes (1): Demo_Scene
 Keywords (53): industrial, props, pipes, box, air, duct, barrel, gas, containers, stair, tank, pipe, wooden, container, blue, bottle, cement, floodlight, red, stand, garbage, shelf, tire, meshs, electric, fuse, water, plastic, cone, pushcart, jerrycan, ladder, yellow, rust, metal, paper, name, door, concrete, jarry, can, wood, suport, fences, orange, white, black, floors, handrail, support, segment, normmal, specula
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/564345f1d9cf7d9c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=585#585
+Asset Store page: https://assetstore.unity.com/packages/3d/props/industrial/industrial-props-pbr-pack-56900
 Asset Store search: https://assetstore.unity.com/search?q=Industrial%20Props%20Pack%20-%20PBR
 
 ## #586 Industry Props Pack 4
@@ -199,6 +204,7 @@ Scenes (1): Sample
 Keywords (24): industry, props, signs, trash, container, can, decal, money, box, dumpster, canister, srm, cap, door, sack, safe, atm, dirt, garbage, sky, fog, profile, gray, alpha
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f6fb8bf4dc10b496.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=586#586
+Asset Store page: https://assetstore.unity.com/packages/3d/props/industrial/industry-props-pack-4-66319
 Asset Store search: https://assetstore.unity.com/search?q=Industry%20Props%20Pack%204
 
 ## #587 Japanese School Lunch
@@ -216,6 +222,7 @@ Scenes (1): School_Lunch
 Keywords (45): lunch, school, food, bowl, milk, container, nrm, mtl, crate, tray, pot, table, dessert, basket, soup, rice, stew, spoon, ladle, bread, cutlery, salad, spinach, bag, pineapple, fish, lid, cover, chopsticks, profiles, kurokke, lightmap, comp, tongs, trans, straw, pps, reflection, probe, dir, ppv, hig, light, lighting, sky
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e0594be0efd21cb8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=587#587
+Asset Store page: https://assetstore.unity.com/packages/3d/props/japanese-school-lunch-141614
 Asset Store search: https://assetstore.unity.com/search?q=Japanese%20School%20Lunch
 
 ## #588 Kettle Grill PBR
@@ -249,6 +256,7 @@ Scenes (1): Demo_scene
 Keywords (10): levers, buttons, switches, button, lever, switcher, wheel, detonator, enviro, old
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/07cab56f72ce7d34.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=589#589
+Asset Store page: https://assetstore.unity.com/packages/3d/props/levers-buttons-switches-272903
 Asset Store search: https://assetstore.unity.com/search?q=Levers%20Buttons%20and%20Switches
 
 ## #590 Liquid Volume Pro
@@ -283,6 +291,7 @@ Scenes (1): demo_scene
 Keywords (16): retro, computers, ibm, anim, adm, emit, key, computer, screen, cable, blue, interface, gray, keyboard, sequence, red
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b7d3a7bb8bca2039.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=591#591
+Asset Store page: https://assetstore.unity.com/packages/3d/props/electronics/low-poly-retro-computers-24814
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Retro%20Computers
 
 ## #592 Low Poly Retro Interior
@@ -315,6 +324,7 @@ Scenes (1): Spaceship scene
 Keywords (10): spaceship, palmov, island, spaceships, tex, blue, yellow, red, green, guide
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c433e61280339cfa.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=593#593
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/space/low-poly-spaceship-pack-208697
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Spaceship%20Pack
 
 ## #594 Lowpoly Fruits & Vegetables
@@ -331,6 +341,7 @@ Prefabs (58): Piece of chocolate cake, Bitten chocolate cookie, Half-eaten piece
 Keywords (60): food, cgaxis, displace, ambient, apple, banana, bitten, pineapple, pumpkin, chocolate, cake, orange, potato, pomegranate, pear, kiwano, cream, roll, kiwi, garlic, mango, pepper, lemon, baked, cheese, piece, cookie, half, eaten, mushrooms, pie, pastry, icing, halved, grapefruit, melon, hokaido, cabbage, broccoli, turnip, jam, baguette, meat, tree, small, coconut, chips, pudding, griddle, pizza, two, donut, slice, bread, muffin, beef, tortilla, green, spinach, triangle
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0137d5f7a773d9de.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=594#594
+Asset Store page: https://assetstore.unity.com/packages/3d/props/food/lowpoly-pack-fruits-vegetables-268128
 Asset Store search: https://assetstore.unity.com/search?q=Lowpoly%20Fruits%20&%20Vegetables
 
 ## #595 Meat Pack
@@ -348,6 +359,7 @@ Scenes (1): ExampleScene
 Keywords (40): meat, cooked, frozen, burnt, raw, catfish, fish, wood, res, groundbeef, sliced, clam, head, porkslab, headless, rackoflamb, bigmeat, long, steak, meatroll, giantsteak, med, slice, chickenleg, butcher, knife, nohead, smallsteak, fishfillet, chickenbreast, chicken, burgermeat, open, closed, rectangle, porkchop, meatchunks, square, cutting, board
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/52e348d6c87a2124.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=595#595
+Asset Store page: https://assetstore.unity.com/packages/3d/props/food/meat-pack-100814
 Asset Store search: https://assetstore.unity.com/search?q=Meat%20Pack
 
 ## #596 Medicine chest - pharmacy set
@@ -365,6 +377,7 @@ Scenes (1): Medicine_chest _Free_pharmacy_set
 Keywords (35): medicine, chest, pharmacy, pills, tex, jar, smoothness, transparency, patch, scissors, stretch, cream, disinfectant, sunscreen, brilliant, green, bandage, first, aid, enema, lightmap, comp, enima, profiles, reflection, probe, glass, light, ppv, profile, dir, unitystr, shadowmask, lighting, ground
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6077ff50bfc42737.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=596#596
+Asset Store page: https://assetstore.unity.com/packages/3d/props/tools/medicine-chest-pharmacy-set-199420
 Asset Store search: https://assetstore.unity.com/search?q=Medicine%20chest%20-%20pharmacy%20set
 
 ## #597 Medieval - VOL 11 - Doors
@@ -411,6 +424,7 @@ Scenes (1): furniture
 Keywords (51): medieval, furniture, bed, village, character, controllers, escape, game, bucket, shelf, sack, book, bowl, books, cabinet, wood, oven, grain, soup, basket, apple, tablecloth, table, candlestick, stool, get, more, fire, podloga, plane, drzwi, sciana, dev, freedom, spoon, chair, box, pillow, carpet, floor, bookcase, fruits, pear, bench, club, developers, community, tutorials, candle, pokoj, buckets
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5beb8370ff81ac35.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=599#599
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/historic/medieval-furniture-and-props-24055
 Asset Store search: https://assetstore.unity.com/search?q=Medieval%20Furniture%20and%20Props
 
 NEXT PAGE (25 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-25.txt

@@ -16,6 +16,7 @@ Scenes (1): Demo
 Keywords (60): simple, fantasy, interiors, prop, prefabbed, props, env, environment, wall, rug, table, floor, stairs, small, book, banner, creased, potion, railing, bed, large, throne, shelf, chair, pillar, cabinets, bookshelf, half, window, barrel, doorway, candle, vase, platform, pile, pot, meal, crystals, fireplace, angle, weapon, ladder, stool, bench, painting, ceiling, kitchen, curtains, short, trapdoor, spiral, drink, door, frame, bar, counter, hook, rack, furnace, rubble
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b84e496ba326dbe9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=325#325
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/simple-fantasy-interiors-cartoon-assets-76478
 Asset Store search: https://assetstore.unity.com/search?q=Simple%20Fantasy%20Interiors%20-%20Cartoon%20Assets
 
 ## #326 Space Station
@@ -34,6 +35,7 @@ Audio clips (3): Footstep04, Land, Jump
 Keywords (60): many, worlds, space, station, sci, maps, person, build, pieces, props, reflection, stuff, probe, deprecated, unused, door, metal, input, library, box, platform, custom, cross, light, sky, cubemap, white, sala, corridor, plastic, screen, mobile, bloom, first, blur, characters, map, bumped, noise, brubber, doors, character, rubber, flares, depth, button, blackrubber, field, generic, nrm, grey, detail, window, bedr, windows, unions, connectors, rim, correction, paint
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/345d9dd92d14c697.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=326#326
+Asset Store page: https://assetstore.unity.com/packages/3d/vehicles/space/space-station-54717
 Asset Store search: https://assetstore.unity.com/search?q=Space%20Station
 
 ## #327 stylized 3d pastel city
@@ -102,6 +104,7 @@ Scenes (2): WizardRoom, Overview
 Keywords (60): wizard, room, leartesstudios, books, scrolls, painting, bricks, engine, walls, jar, book, aorm, carpet, logs, structure, easel, candles, chair, fence, boxes, chimney, desk, table, sky, crystalball, brushes, windows, small, frame, pot, touch, oculus, htcvive, bookshelf, hdrpdefault, basic, jars, window, paintings, focus, overview, grid, pico, gear, controller, valve, index, samsung, fire, candle, flame, reality, glass, plane, world, neo, ground, floor, fill, dust
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e1b7e45b94ef9683.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=330#330
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/stylized-wizard-room-211515
 Asset Store search: https://assetstore.unity.com/search?q=Stylized%20Wizard%20Room
 
 ## #331 Toon Harbor Pack
@@ -116,6 +119,7 @@ Package files: Toon Harbor Pack v1.0.3.rar (131.5 MB, 2024-09-25)
 Keywords (5): toon, harbor, built, read, first
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d959d931be940e98.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=331#331
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/industrial/toon-harbor-pack-188250
 Asset Store search: https://assetstore.unity.com/search?q=Toon%20Harbor%20Pack
 
 ## #332 Wooden Sci-Fi Environment Modular Kit
@@ -167,6 +171,7 @@ Scenes (1): Example
 Keywords (45): office, creepy, cat, paint, desk, case, carpet, fabric, chair, desktop, wood, plant, norm, lightmap, floor, comp, furniture, metal, white, plastic, library, stucco, brown, computer, home, skybox, light, skyball, sky, door, frame, dir, stuff, snapshot, probe, doc, box, glass, lightning, picture, chrome, grey, wall, bottom, screen
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a816dc3a55aba370.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=334#334
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/3d-office-furniture-34262
 Asset Store search: https://assetstore.unity.com/search?q=3d%20Office%20Furniture
 
 ## #335 3d showroom level kit vol 1
@@ -202,6 +207,7 @@ Scenes (1): Example
 Keywords (55): room, creepy, cat, show, wall, roof, half, frieze, legos, plate, form, floor, big, dif, fence, line, module, your, bar, small, angle, door, texts, norm, metal, podium, corridor, part, pilar, hozi, walls, message, window, product, vert, column, flare, turn, post, processing, profile, help, sos, camera, cylinder, lighting, move, light, orange, system, glass, chrome, text, reflection, probe
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/efd4ef8cd505b8a6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=336#336
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/sci-fi/3d-showroom-level-kit-vol-3-76217
 Asset Store search: https://assetstore.unity.com/search?q=3D%20Showroom%20Level%20Kit%20Vol%203
 
 ## #337 3D Virtual Showroom
@@ -236,6 +242,7 @@ Scenes (1): Demo 2
 Keywords (60): mall, amazing, variant, shoes, banner, book, pair, wall, packed, ball, shirt, shop, frame, makeup, shelf, sneakers, holder, ground, interor, mannequin, sale, wine, shops, ceiling, box, star, coffee, big, jewellery, guide, sheet, gate, slippers, towel, high, heel, bra, boot, male, dress, ring, elegant, female, display, floor, desk, shorts, table, sports, pic, clothes, barricade, glass, stand, hanger, gift, pants, escalator, celling, skirt
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/092df8b9aeec7b3a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=338#338
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/amazing-mall-182902
 Asset Store search: https://assetstore.unity.com/search?q=Amazing%20Mall
 
 ## #339 American Football Stadiums Pack
@@ -253,6 +260,7 @@ Scenes (4): Stadium_Daytaime, Stadium_Night, All_Stadium, Stadium_Evening
 Keywords (60): stadium, american, football, stadiums, bundle, people, banner, line, sky, msk, pylon, field, length, box, security, tree, stand, back, team, sign, lightmap, light, all, front, ground, skybox, left, building, right, flag, alpha, road, goal, masking, fence, ball, far, forest, fance, obj, school, net, side, buil, wall, add, kadan, night, trees, fog, down, scrollanimation, daytaime, uvanimator, dungeon, character, ship, mover, controller, uvscroll
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d87ec5cb8cb9a818.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=339#339
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/american-football-stadiums-pack-154437
 Asset Store search: https://assetstore.unity.com/search?q=American%20Football%20Stadiums%20Pack
 
 ## #340 Arcade Room Interior
@@ -287,6 +295,7 @@ Scenes (1): Demo
 Keywords (60): studio, gallery, statue, map, display, cases, amenhotep, iii, moai, egyptian, dog, monkey, frame, anubis, beethoven, attalus, kingdom, sphinx, nefertiti, horus, girl, room, picture, wood, old, profile, plaster, built, bust, air, vent, info, glass, reflection, probe, hdri, extract, global, light, lightmap, comp, diffusion, doors, door, tag, manager, gir, lighting, renderer, outdoor, dir, skin, gray, foliage, sky, look, dev, post, processing, spot
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a5517fdfe5f5c9ed.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=341#341
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/art-gallery-vol-2-230780
 Asset Store search: https://assetstore.unity.com/search?q=Art%20Gallery%20Vol.%202
 
 ## #342 Bank
@@ -304,6 +313,7 @@ Scenes (2): prefabs_01, demo_bank_01
 Keywords (60): bank, pref, props, wall, propses, reflection, probe, out, door, border, money, tex, poster, stairs, light, lightmap, comp, floor, table, chair, column, ceiling, paper, vault, atm, lamp, roof, more, win, deposit, boxes, wood, metal, camera, entrance, alarm, bell, self, proops, chairs, flag, trashcan, exit, arrow, ground, posters, furniture, fence, detector, cash, plaster, frame, extinguisher, cup, hinge, phone, box, keyboard, monitor, lighting
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d53b41ff07c376bf.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=342#342
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/bank-87266
 Asset Store search: https://assetstore.unity.com/search?q=Bank
 
 ## #343 Bank Building Characters & Props
@@ -338,6 +348,7 @@ Scenes (1): Scene_01
 Keywords (60): basement, places, props, water, debris, electricity, floor, pipes, decals, walls, soil, hatcher, ceiling, wire, box, wall, distribution, transparency, doors, pipe, door, wires, smoothness, decal, lamps, window, lamp, can, masks, ladder, manhole, heater, angle, ladders, line, holder, patch, brick, block, concave, convex, red, tile, frame, change, leaks, hose, nut, changer, fill, mass, shards, fittings, msk, metal, plate, insulation, crack, column, body
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5b75de307cf1a7cc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=344#344
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/basement-places-139280
 Asset Store search: https://assetstore.unity.com/search?q=Basement%20Places
 
 ## #345 British Gangsters Pack - Museum
@@ -356,6 +367,7 @@ Audio clips (1): Musee
 Keywords (60): museum, bristish, gangsters, archi, architecture, ark, lvl, public, light, alb, vitrine, arcades, wall, renfort, lightmap, comp, stair, stone, big, age, border, mesa, ankh, side, fence, porte, door, tex, compo, windows, floor, ceiling, corde, stairs, musee, egyptians, ceil, window, buste, wood, etagere, mobile, gallery, sac, lion, pilar, basse, table, carre, momie, conteneur, banc, privee, diplodocus, neon, roof, piedestal, easter, island, statue
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ddc25469b99792de.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=345#345
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/british-gangsters-pack-museum-201920
 Asset Store search: https://assetstore.unity.com/search?q=British%20Gangsters%20Pack%20-%20Museum
 
 ## #346 Cafe Interior
@@ -390,6 +402,7 @@ Scenes (1): chemistry
 Keywords (60): chemistry, transparency, smoothness, skybox, cupboard, lightmap, comp, flask, dispenser, table, props, desk, door, glass, window, light, bottle, poli, dir, extinguisher, school, water, blackboard, laboratory, microplate, floor, flower, periodic, wall, jalousie, ceiling, antibodies, teacher, tube, monitor, white, sphere, stove, lamp, black, solution, cap, red, reflection, probe, weight, metal, www, unityassetcollection, com, blender, top, chair, back, bottom, left, brown, right, keyboard, stand
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d65c326e8276634f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=347#347
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/chemistry-class-school-92668
 Asset Store search: https://assetstore.unity.com/search?q=Chemistry%20Class%20-%20School
 
 ## #348 Cinema hall - interior and props 1.0
@@ -407,6 +420,7 @@ Scenes (1): cinema_2
 Keywords (24): cinema, lightmap, comp, chair, dir, light, wall, floor, transparency, smoothness, profiles, lamp, screen, ppv, profile, glass, cloth, name, ceiling, chrome, lighting, black, reflection, probe
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/102fb256c86c8572.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=348#348
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/industrial/cinema-hall-interior-and-props-93482
 Asset Store search: https://assetstore.unity.com/search?q=Cinema%20hall%20-%20interior%20and%20props
 
 ## #349 Clinic - Operating room
@@ -424,6 +438,7 @@ Scenes (2): object, clinic
 Keywords (56): clinic, skybox, transparency, smoothness, furniture, operating, lamp, ray, surgical, chair, anesthesia, door, truck, table, window, glass, light, instruments, cover, screen, bed, lightmap, comp, exit, tile, brown, eye, interior, reflection, probe, dir, wall, marble, surgica, cupboard, white, top, back, gray, bottom, left, right, metal, monitor, body, ceiling, front, floor, drop, counter, skin, young, lightskinned, female, lighting, black
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5eeef39af1db6815.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=349#349
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/clinic-operating-room-92667
 Asset Store search: https://assetstore.unity.com/search?q=Clinic%20-%20Operating%20room
 
 NEXT PAGE (15 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-15.txt

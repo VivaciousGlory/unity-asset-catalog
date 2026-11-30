@@ -16,6 +16,7 @@ Scenes (2): Gallery_01_Sidekick, Gallery_01_Polygon
 Keywords (60): synty, idles, idl, polygon, sidekick, stances, masculine, feminine, femn, masc, mod, actions, phone, lean, use, hand, loop, arms, folded, exit, enter, timelines, posture, timeline, hands, one, thoughtful, head, wave, look, pray, eat, hips, drink, stretch, point, inspect, two, hip, prop, bored, pick, nose, nod, bone, shake, sway, play, hair, plead, squinting, weight, shift, video, small, call, selfie, hold, grumpy, large
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/137a43b5c9e28c3a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=100#100
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/synty-animation-idles-299700
 Asset Store search: https://assetstore.unity.com/search?q=Synty%20ANIMATION%20-%20Idles
 
 ## #101 Thai Boxing Animset
@@ -65,6 +66,7 @@ Prefabs (1): Campfire
 Keywords (60): animset, protofactor, ultimate, humanoid, motions, right, handed, left, melee, forward, idle, walk, gun, minigun, shotgun, rifle, guns, assault, swords, bazooka, dual, bow, crouch, aiming, cover, run, backwards, hit, weapon, combat, get, fencing, take, wizard, prop, double, back, crowd, arrow, unarmed, crouching, sword, basic, locomotion, standing, shield, attack, fists, injured, creature, hand, bare, heavy, zombie, combo, sit, front, peek, obstacle, campfire
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/bf0c9d7451ceabfa.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=103#103
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/ultimate-animation-collection-195459
 Asset Store search: https://assetstore.unity.com/search?q=ULTIMATE%20ANIMATION%20COLLECTION
 
 ## #104 Ultimate Traversal Anims
@@ -82,6 +84,7 @@ Scenes (1): Ultimate_Traversal_Anims
 Keywords (60): traversal, anims, place, controllers, climb, anim, seq, versions, movement, right, left, wall, run, walk, ledge, jump, forward, loop, slide, start, end, idle, across, leg, down, swing, bar, whole, sequence, from, crouched, corner, balance, beam, hand, updated, back, single, jumps, degree, slope, prop, turn, hanging, leap, hold, platform, ladder, half, distance, gate, narrow, fence, over, squat, step, knee, outward, degrees, sitting
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5a272b8d4ad6670a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=104#104
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/ultimate-traversal-anims-217762
 Asset Store search: https://assetstore.unity.com/search?q=Ultimate%20Traversal%20Anims
 
 ## #105 Vendors and Customers
@@ -149,6 +152,7 @@ Scenes (1): Yoga_MoCap_DemoScene
 Keywords (34): yoga, cap, pose, morro, man, phong, standing, hand, big, toe, smoothness, transparency, sequence, reverse, namaste, bird, paradise, floor, split, eagle, goddess, tree, camera, follow, chair, greyredsquare, description, twisted, black, skybox, dancer, extended, side, bends
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/40f6566c491958ca.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=108#108
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/yoga-mocap-01-107451
 Asset Store search: https://assetstore.unity.com/search?q=Yoga%20MoCap%2001
 
 ## #109 Zombie Animations Set
@@ -165,6 +169,7 @@ Scenes (1): Zombie_Animations
 Keywords (60): zombie, controllers, bite, paired, forward, attempt, crawl, walk, place, idle, att, run, vic, neck, left, right, back, leg, from, loop, behind, attack, start, turn, hit, end, react, jump, sprint, off, crouch, eating, enter, search, fast, elbow, front, trip, over, arm, hand, weap, push, electricuted, death, legs, stand, knee, power, mid, exit, head, walls, android, skeletal, out, ground, pose, skybox, floor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/addef26ea8107521.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=109#109
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/zombie-animations-set-220537
 Asset Store search: https://assetstore.unity.com/search?q=Zombie%20Animations%20Set
 
 ## #110 Zombie MoCap
@@ -228,6 +233,7 @@ Scenes (1): Demo
 Keywords (12): shoes, boots, sandal, sandals, wood, slippers, black, terrain, rotate, move, camera, txt
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/332ea54beac79f53.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=113#113
+Asset Store page: https://assetstore.unity.com/packages/3d/props/clothing/footwear-collection-52313
 Asset Store search: https://assetstore.unity.com/search?q=Footwear%20Collection
 
 ## #114 Hands for VR Basic
@@ -245,6 +251,7 @@ Scenes (1): AnimationTestScene
 Keywords (13): basic, vrhands, hand, male, female, high, hands, left, right, lowest, subdermal, unnamed, controller
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/49bd0553f188ce3e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=114#114
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/hands-for-vr-basic-54532
 Asset Store search: https://assetstore.unity.com/search?q=Hands%20for%20VR%20Basic
 
 ## #115 UMA Hair Pack 01
@@ -309,6 +316,7 @@ Scenes (1): Cretures_MegaPack
 Keywords (53): cretures, mega, creature, attack, slug, mutant, titan, exterminator, ripper, dog, bug, rock, daemon, fat, alien, horned, spider, creepy, hunter, pangolin, nasty, insect, troll, devourer, shell, poisonous, claw, organic, trap, cocoon, creatures, idle, get, hit, shout, walk, death, jump, run, character, reature, stand, name, dead, standardmaterial, down, mettallic, two, sided, emessive, oher, hornet, flying
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dcf69c1b0036cedf.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=118#118
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/20-creatures-megapack-79548
 Asset Store search: https://assetstore.unity.com/search?q=20%20Creatures%20MegaPack
 
 ## #119 20k Animated Fantasy Female Characters
@@ -326,6 +334,7 @@ Scenes (1): 20kFemaleCharacters_scene
 Keywords (36): female, characters, npc, hats, hair, hat, leather, desktop, hairs, straw, bronze, metal, axe, gold, miner, porter, builders, lumberjacks, blacksmiths, basket, fruits, builder, hammer, blacksmith, saw, lumberjack, pick, shovel, stone, bag, wood, fish, name, controller, mecanim, empty
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dae24faf0718b538.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=119#119
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/20k-animated-fantasy-female-characters-28075
 Asset Store search: https://assetstore.unity.com/search?q=20k%20Animated%20Fantasy%20Female%20Characters
 
 ## #120 30k Animated Fantasy Characters
@@ -343,6 +352,7 @@ Scenes (1): 30kAnimatedCharacters_scene
 Keywords (51): characters, animated, npc, hair, beard, hats, hairs, beards, hat, desktop, leather, brown, man, blue, grey, white, black, green, purple, red, straw, blonde, metal, bronze, axe, gold, blond, porter, miner, lumberjacks, builders, lumberjack, blacksmiths, builder, basket, fruits, saw, pick, shovel, blacksmith, hammer, swim, mecanims, fish, bag, stone, wood, backet, empty, controller, all
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d96d3dc85bf97c5d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=120#120
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/30k-animated-fantasy-characters-17925
 Asset Store search: https://assetstore.unity.com/search?q=30k%20Animated%20Fantasy%20Characters
 
 ## #121 3D Character Pack 4 characters LuciSoft
@@ -360,6 +370,7 @@ Scenes (5): Characters demo scene, Eve teen Witch demo scene, Aliens 01 prev sce
 Keywords (60): characters, lcrg, grey, eve, teen, witch, eldra, character, body, transparency, alien, face, camera, smoothness, hair, phong, head, armor, accesories, clothes, profiles, anim, poses, eva, pose, sotana, gray, whead, ody, substance, profile, ead, reflection, probe, spell, magical, gret, rotation, prev, book, acce, love, back, dome, avatar, wand, eyes, broom, green, transp, visor, manifest, plane, name, aliens, lighting, metal, inner, btransp, bitmcg
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/776beb6928383021.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=121#121
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/3d-character-pack-4-characters-lucisoft-155117
 Asset Store search: https://assetstore.unity.com/search?q=3D%20Character%20Pack%204%20characters%20LuciSoft
 
 ## #122 9 Cartoon Characters
@@ -377,6 +388,7 @@ Scenes (2): scene, _ToonShadingSample
 Keywords (18): ppp, cartoon, character, face, cloth, toon, shading, sources, toony, char, desk, lighted, outline, basic, max, project, lighting, ramp
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/828e926e717706fd.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=122#122
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/9-cartoon-characters-6008
 Asset Store search: https://assetstore.unity.com/search?q=9%20Cartoon%20Characters
 
 ## #123 Cartoon Zombies Pack
@@ -394,6 +406,7 @@ Scenes (1): Demo_Scene
 Keywords (52): zombies, cartoon, zombie, level, hicken, medic, drinker, gunner, fat, monster, soldier, rat, tank, walk, attack, boy, run, characters, controller, dead, idle, get, hit, building, metalic, jump, aniamtions, stand, box, fence, shout, barrel, sign, flower, woods, fast, ground, block, wires, move, tree, cone, tire, hydrant, thak, donut, garbage, pillar, grass, tower, boom, emissive
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d25807082b453795.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=123#123
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/cartoon-zombies-pack-154932
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Zombies%20Pack
 
 ## #124 Elf rider animated character
@@ -411,6 +424,7 @@ Scenes (1): Elf_rider
 Keywords (9): animated, elf, rider, fantasy, characters, character, www, unityassetcollection, com
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/98e46c9dacda6fa1.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=124#124
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/elf-rider-animated-character-169316
 Asset Store search: https://assetstore.unity.com/search?q=Elf%20rider%20animated%20character
 
 NEXT PAGE (6 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-6.txt

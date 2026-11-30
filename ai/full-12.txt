@@ -17,6 +17,7 @@ Audio clips (8): tick, rewarded, button, failed, wrong, jump 2, fcoin, sound-sco
 Keywords (60): jump, sky, game, characters, propeties, human, cube, pet, character, box, anim, manager, premium, features, services, plane, bunny, ray, scott, tygis, juwee, masty, freed, sly, fass, zuu, candy, chuck, ren, john, piggy, elf, controller, loo, doop, wass, dave, green, princess, kurt, score, ban, zack, penguin, hyper, god, ron, kii, player, reward, properties, coin, planes, button, vertical, gradient, uicontroller, fonts, app, share
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/82e729495fec0a6f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=275#275
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/sky-jump-66321
 Asset Store search: https://assetstore.unity.com/search?q=Sky%20jump
 
 ## #276 Slot-Machine-Casino-Game
@@ -68,6 +69,7 @@ Audio clips (30): Radar_Alarm, Weapon_Begin, Explosion_Small, SuccessBig, Footst
 Keywords (60): combat, space, vehicle, system, systems, weapons, input, utilities, text, dependencies, ship, vehicles, controls, radar, uvcframework, controller, hud, camera, extras, general, loadout, energy, projectile, missile, menu, beam, gun, xbox, fighter, interior, explosions, weapon, enemy, health, manager, hudradar, characters, target, capital, explosion, mobile, asteroid, game, character, turret, station, fonts, item, trigger, engines, module, planet, sdf, menus, sck, resource, state, debris, exhaust, environment
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6a2ed4ea6e09addd.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=278#278
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/space-combat-kit-108097
 Asset Store search: https://assetstore.unity.com/search?q=Space%20Combat%20Kit
 
 ## #279 Squid Game
@@ -293,6 +295,7 @@ Scenes (1): GardenDecorations Scene
 Keywords (60): garden, decorations, pool, update, gnomes, gnome, flower, column, hedges, hedge, shed, grill, beds, benches, tile, bed, smoothness, umbrella, abcd, statues, swim, ring, paving, shape, rock, arbor, bench, wood, beach, ball, edge, gravel, board, corner, marble, ladder, lounge, chair, leaves, light, grass, inner, red, big, interior, variations, rocks, statue, outter, exterior, diving, brick, concrete, beige, lattice, green, orange, blue, dinving, ground
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6129368da122d22c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=292#292
+Asset Store page: https://assetstore.unity.com/packages/3d/props/garden-decorations-45094
 Asset Store search: https://assetstore.unity.com/search?q=Garden%20Decorations
 
 ## #293 Highway Construction Set
@@ -309,6 +312,7 @@ Prefabs (58): style1_2lanes_exits, style2_3lanes_curve_15degrees, style2_2lanes_
 Keywords (44): highway, contruction, modules, style, lanes, dobjects, signs, sign, curve, degrees, metal, fade, bridges, signbridge, schilder, boden, exits, front, parkingspace, fahrbahn, double, lightsign, exit, details, leitplanke, single, anes, colmesh, middlepart, asphalt, parking, bordsteinkante, wiese, limitation, post, illum, fahrbahnmarkierung, markierung, betonbloecke, beton, betonplatten, mitte, concrete, warning
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d7d72c23f5e27c82.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=293#293
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/highway-construction-set-4246
 Asset Store search: https://assetstore.unity.com/search?q=Highway%20Construction%20Set
 
 ## #294 Mobile Buildings Pack (17 in 1)
@@ -341,6 +345,7 @@ Package files: Office Buildings Set v1.0.unitypackage (39.6 MB, 2023-09-19)
 Keywords (5): building, diifuse, night, bump, glass
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d31a28726d6f0ecc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=295#295
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/office-buildings-set-4893
 Asset Store search: https://assetstore.unity.com/search?q=Office%20Buildings%20Set
 
 ## #296 Office Toilets
@@ -359,6 +364,7 @@ Audio clips (3): Footstep04, Land, Jump
 Keywords (60): toilets, office, characters, person, character, input, platform, cross, third, flares, light, toon, ball, roller, bloom, first, blur, projectors, depth, tessellation, field, shading, button, glass, humanoid, correction, noise, antialiasing, wood, paper, physics, contrast, refraction, motion, mobile, projector, cookies, camera, grain, control, stretch, flare, lit, turn, floor, guidelines, tilt, ethan, ceiling, controller, sun, cookie, mirror, mop, screen, door, wall, white, switch, curves
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a041f077d8a1a16b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=296#296
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/office-toilets-43582
 Asset Store search: https://assetstore.unity.com/search?q=Office%20Toilets
 
 ## #297 Old Railroads Tracks
@@ -375,6 +381,7 @@ Prefabs (22): track_right45_wood, cart2, power_pole1, track_viaduct3_wood, power
 Keywords (18): track, old, railroads, wood, platform, power, pole, straigh, right, left, cart, viaduct, fork, lantern, ground, rails, end, bench
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3e17964aa8af4771.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=297#297
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/roadways/old-railroads-tracks-35445
 Asset Store search: https://assetstore.unity.com/search?q=Old%20Railroads%20Tracks
 
 ## #298 Skatepark Builder
@@ -392,6 +399,7 @@ Scenes (2): Demo Prefabs, Demo Skatepark
 Keywords (34): skatepark, builder, colliders, wood, mini, quaterpipe, concrete, corner, grind, collider, groups, outer, box, rail, angled, pyramid, spine, ground, funbox, boxes, plane, ramps, steps, inner, none, gloss, quater, half, metalness, halfpipe, center, ramp, pipe, bowl
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/65a55699cc6c42c3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=298#298
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/skatepark-builder-85469
 Asset Store search: https://assetstore.unity.com/search?q=Skatepark%20Builder
 
 ## #299 Skyscrapers 1

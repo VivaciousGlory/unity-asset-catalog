@@ -86,6 +86,7 @@ Package files: Advanced Dissolve v2025.1.zip (136.5 MB, 2025-07-02)
 Keywords (8): amazing, advanced, dissolve, installer, high, definition, read, built
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cb3193b942a4c9a0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=954#954
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/advanced-dissolve-111598
 Asset Store search: https://assetstore.unity.com/search?q=Advanced%20Dissolve
 
 ## #955 Advanced Terrain Grass
@@ -103,6 +104,7 @@ Scenes (5): 04 Floating Origin Demo BIRP, 01 Quickstart Demo BIRP, 03 Wind Demo 
 Keywords (60): grass, terrain, advanced, sources, atg, botd, birp, support, fern, dry, meadow, rocks, deprecated, wind, plant, instanced, indirect, broadleaf, shrub, fishbone, nettle, nobiax, spec, includes, sand, zbuffer, smoothness, pineappleweed, vertex, quickstart, rock, foliage, clover, cliff, floating, origin, opacity, darray, compute, trans, layers, array, classes, get, more, lit, daisies, layer, original, internal, depth, dev, freedom, viz, inputs, brown, tips, switch, grid, rect
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9b7f533cd48ca254.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=955#955
+Asset Store page: https://assetstore.unity.com/packages/tools/terrain/advanced-terrain-grass-100014
 Asset Store search: https://assetstore.unity.com/search?q=Advanced%20Terrain%20Grass
 
 ## #956 ALT Electronic Dance Music Pack
@@ -118,6 +120,7 @@ Audio clips (29): AED_My_Utopia_FULL_Loop, AED_Neon_Paradise_Short_Loop, AED_My_
 Keywords (26): alt, aed, music, loop, short, sfxs, hyper, drift, utopia, end, neon, paradise, dance, flow, digital, love, stinger, beats, positive, jingle, negative, intro, vocals, win, per, lose
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7ec44913d680c3b2.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=956#956
+Asset Store page: https://assetstore.unity.com/packages/audio/music/electronic/alt-electronic-dance-music-pack-158280
 Asset Store search: https://assetstore.unity.com/search?q=ALT%20Electronic%20Dance%20Music%20Pack
 
 ## #957 Better Mesh - Mesh Preview Full insight at a glance
@@ -132,6 +135,7 @@ Package files: Better_Mesh___Mesh_Preview_Full_insight_at_a_glance_v2_1_0a.rar (
 Scenes (1): Sample Scene
 Keywords (44): better, tiny, giant, studio, inspector, filter, style, sheets, foldout, templates, button, manager, foldouts, skinned, renderer, preview, actions, scales, debug, artworks, size, custom, group, finder, informations, fields, gizmo, extension, sheet, domain, reload, cleanup, containers, top, box, footer, labels, cursor, scale, provider, list, tgs, edit, bounds
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=957#957
+Asset Store page: https://assetstore.unity.com/packages/tools/utilities/better-mesh-mesh-preview-full-insight-at-a-glance-321364
 Asset Store search: https://assetstore.unity.com/search?q=Better%20Mesh%20-%20Mesh%20Preview%20Full%20insight%20at%20a%20glance
 
 ## #958 Blood Effects Pack
@@ -149,6 +153,7 @@ Scenes (2): Demo_01, BloodUI_Demo_01
 Keywords (54): blood, decal, built, splash, gut, projector, sub, sheet, static, continuous, uieffect, trail, preset, screen, system, projected, spawner, red, pbr, green, blue, controller, vfx, dark, lighting, yellow, environment, modifier, kill, uisprite, toggle, repeat, circular, movement, spherical, spread, cam, anim, shadow, directional, camera, pivot, activate, reflection, probe, grid, pattern, double, sided, quad, ground, please, read, document
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a8961d1b6539b5f3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=958#958
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/blood-effects-pack-295450
 Asset Store search: https://assetstore.unity.com/search?q=Blood%20Effects%20Pack
 
 ## #959 BoZo Stylized Modular Characters Base Pack
@@ -166,6 +171,7 @@ Scenes (1): DEMO_CharacterCreator
 Keywords (60): outfit, characters, modular, stylized, hair, outfits, bsmc, back, top, bottom, front, face, feet, lower, short, pants, hat, long, shoes, tail, dreads, gloves, overall, wild, head, open, sweapt, shorts, boots, skirt, jacket, baggy, dress, beard, chin, goatee, pony, mustashe, bmsc, shoulder, ginger, brunette, blond, glasses, cargo, jeans, alt, big, work, shirt, hime, bob, hanging, punk, messy, sweeps, side, flicks, streight, flare
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0bfbf7b8342e6ec4.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=959#959
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/humanoids/humans/bozo-stylized-modular-characters-base-pack-281577
 Asset Store search: https://assetstore.unity.com/search?q=BoZo%20Stylized%20Modular%20Characters%20Base%20Pack
 
 ## #960 Cartoon Explosions
@@ -199,6 +205,7 @@ Scenes (2): LowPolyCity_Demo, LowPolyCity_Overview
 Keywords (46): city, cartoon, road, buildings, props, house, cars, car, nature, part, grass, fence, plane, sign, cloud, factory, bench, tree, rock, table, gas, station, football, light, trash, flower, fountain, pizza, luke, bank, stairs, supermarket, auto, service, police, hospital, hydrant, tile, donuts, burgers, office, basketball, hotel, cafe, overview, wheel
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8930d5c70ad7216a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=961#961
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/cartoon-city-low-poly-assets-138159
 Asset Store search: https://assetstore.unity.com/search?q=Cartoon%20Low%20Poly%20City%20Pack
 
 ## #962 Casual Mobile Music and Sounds Pack
@@ -214,6 +221,7 @@ Audio clips (30): Coin 3-1, Negative 07-2, Negative Retro 02, Negative 08, Hint 
 Keywords (22): music, casual, mobile, jingles, loops, loop, sfx, positive, negative, variation, interface, click, retro, coin, hint, cash, register, bells, key, lock, special, chest
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f2bb94f512a1669e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=962#962
+Asset Store page: https://assetstore.unity.com/packages/audio/music/casual-mobile-music-and-sounds-pack-292853
 Asset Store search: https://assetstore.unity.com/search?q=Casual%20Mobile%20Music%20and%20Sounds%20Pack
 
 ## #963 City 3 - Low Poly 3D Models Pack
@@ -258,6 +266,7 @@ Scenes (1): BLOCKS Demo
 Keywords (45): cozy, com, distantlands, day, blocks, volcano, shadow, night, block, uxml, profile, dawn, module, sunset, evening, starry, modules, purple, morning, blue, distant, lands, dusk, dull, dark, green, eclipse, winter, twilight, clouds, orange, license, simple, bright, extension, early, big, sky, imminent, glow, override, blendable, red, autumn, summer
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ee5079515cf83559.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=965#965
+Asset Store page: https://assetstore.unity.com/packages/tools/utilities/cozy-blocks-preset-based-atmosphere-module-238051
 Asset Store search: https://assetstore.unity.com/search?q=COZY%20Blocks%20-%20Preset-Based%20Atmosphere%20Module
 
 ## #966 Cute Background FX
@@ -274,6 +283,7 @@ Scenes (1): SampleScene
 Keywords (37): cute, background, built, shapes, triangle, light, shallow, circle, colorful, star, dust, round, diagonal, lines, green, blue, gold, pink, line, profile, camera, square, alpha, blend, thin, rombus, stripes, half, filled, squares, zigzag, additive, opaque, circled, shadow, global, dark
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/862b8ea7fdf9ff4c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=966#966
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/cute-background-fx-202741
 Asset Store search: https://assetstore.unity.com/search?q=Cute%20Background%20FX
 
 ## #967 Cute Bird
@@ -291,6 +301,7 @@ Scenes (2): CuteBird Prefab, CuteBird
 Keywords (33): cute, bird, suriyun, face, dino, cutebird, move, fly, idle, die, camera, floor, pink, leaf, attack, manifest, snowflake, happy, mouse, orbit, improved, sick, arrow, eat, controller, hello, jump, yes, swapper, anim, button, check, damage
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1453210bfc9df327.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=967#967
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/birds/cute-bird-139617
 Asset Store search: https://assetstore.unity.com/search?q=Cute%20Bird
 
 ## #968 Daily Rewards
@@ -324,6 +335,7 @@ Scenes (6): DNP_3D, DNP_3D_URP, DNP_3D_HDRP, DNP_2D, DNP_UI, DNP_C#
 Keywords (60): damage, numbers, dnp, neon, style, fade, pixel, basic, saw, blood, behaviour, out, text, smear, internal, fire, glow, outline, target, cool, spread, red, number, shadow, poison, fonts, gold, bloody, mana, cube, comic, post, processing, thin, thick, clear, gui, decimals, ground, bloom, dot, separation, bleed, flames, percentage, heal, crosshair, bounce, experience, stack, shake, background, twist, cyan, scale, highlight, magenta, push, yellow, fusion
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7c45b732b6019858.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=969#969
+Asset Store page: https://assetstore.unity.com/packages/2d/gui/damage-numbers-pro-186447
 Asset Store search: https://assetstore.unity.com/search?q=Damage%20Numbers%20Pro
 
 ## #970 Epic Toon FX
@@ -342,6 +354,7 @@ Audio clips (30): etfx_shoot_storm, etfx_shoot_laser, etfx_shoot_nuke, etfx_expl
 Keywords (60): toon, epic, combat, explosion, interactive, soft, fire, missile, environment, explosions, magic, green, muzzle, blue, power, powerbox, sword, powerups, emojis, nova, missiles, box, etfx, lightning, sharp, yellow, bullet, sparkle, blood, muzzleflash, water, pink, obj, text, fireball, fruit, red, portal, energy, hit, orb, star, metal, small, add, colored, pickup, slash, liquid, zone, item, laser, glow, nuke, purple, txt, portals, spiky, emoji, sym
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8df2d6b9ed52ee77.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=970#970
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/epic-toon-fx-57772
 Asset Store search: https://assetstore.unity.com/search?q=Epic%20Toon%20FX
 
 ## #971 Exporter for Unreal to for Unity
@@ -373,6 +386,7 @@ Scenes (1): Fantasy Low Poly Pack Scene
 Keywords (60): fantasy, eldamar, studio, rock, tree, terrain, pine, bush, var, lighting, shop, house, volumes, room, crate, lightmap, parameters, bed, trunk, pile, dead, body, flowers, grass, straw, meat, floor, forge, spear, apple, candle, wall, flower, plant, aspen, barrel, table, ivy, fish, pumpkin, diffusion, profiles, arrow, lamp, tile, blue, quality, vege, structure, dark, mill, camera, controller, green, gun, spice, spires, root, sunflower, workbench
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a40247fe50b9ee8a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=972#972
+Asset Store page: https://assetstore.unity.com/packages/3d/props/fantasy-lowpoly-pack-278763
 Asset Store search: https://assetstore.unity.com/search?q=Fantasy%20Low%20Poly%20Pack
 
 ## #973 Feudal Japan Warroom Environment
@@ -385,6 +399,7 @@ On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Feudal Japan Wa
 Package files: Feudal Japan Warroom Environment v2.0.zip (611.5 MB, 2025-06-29)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/47f3f26a94d2f944.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=973#973
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/feudal-japan-warroom-environment-229035
 Asset Store search: https://assetstore.unity.com/search?q=Feudal%20Japan%20Warroom%20Environment
 
 NEXT PAGE (40 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-40.txt

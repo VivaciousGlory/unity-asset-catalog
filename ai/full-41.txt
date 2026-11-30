@@ -16,6 +16,7 @@ Scenes (1): DemoScene
 Keywords (60): master, stylized, explosion, slash, explosions, lightning, hit, bullet, smoke, ground, exp, blue, sword, beam, slashes, hits, circle, magic, green, gun, machine, yellow, sphere, fire, ring, star, toon, small, vertical, air, buffs, energy, simple, lightnings, spike, purple, dash, realistic, sparkle, large, shield, cone, wood, blasts, muzzle, trail, projectiles, tornado, center, cannon, light, ups, space, blur, middle, pick, blast, dexplosion, toy, confetti
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/67ff8d32c12272e8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=999#999
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/master-stylized-fx-272584
 Asset Store search: https://assetstore.unity.com/search?q=Master%20Stylized%20FX
 
 ## #1000 Mini Puzzle Game Full Template
@@ -50,6 +51,7 @@ Scenes (1): PedestrianExample
 Keywords (60): gley, urban, pedestrian, system, environment, internal, unused, setup, pedestrians, light, windows, traffic, roads, window, buildings, about, drawer, post, player, car, building, behaviours, small, sedan, waypoints, waypoint, road, public, path, mono, grid, only, managers, ground, utilities, paint, connection, manager, creator, idle, show, lights, turn, intersection, assembly, green, draw, red, finding, lane, run, component, crossing, line, loader, all, overpass, off, cell, curve
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fbcc7a250770ef2b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1001#1001
+Asset Store page: https://assetstore.unity.com/packages/tools/behavior-ai/mobile-pedestrian-system-203706
 Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Pedestrian%20System
 
 ## #1002 Mobile Traffic System
@@ -100,6 +102,7 @@ Audio clips (30): Success3, OpenOrEnable1, ClickyButton5a, Popup2, ClickyButton4
 Keywords (35): cyberleaf, modern, sfx, alerts, notifications, buttons, button, slides, transitions, generic, clicky, notification, success, swoosh, little, slide, open, enable, popup, close, disable, error, snappy, minimize, extra, maximize, sci, handle, drag, tick, camera, snapshot, license, click, noise
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/42213b04d24afde5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1004#1004
+Asset Store page: https://assetstore.unity.com/packages/audio/sound-fx/modern-ui-sfx-sound-pack-198858
 Asset Store search: https://assetstore.unity.com/search?q=Modern%20UI%20SFX%20-%20sound%20pack
 
 ## #1005 Modular Stylized Character
@@ -117,6 +120,7 @@ Scenes (2): Preview, Customization
 Keywords (60): character, rukha, modular, anime, hair, customization, toon, preview, top, variations, body, rgbmap, bot, shared, shoes, alt, hat, outfit, tied, hairstyle, original, tops, accessories, short, head, styles, bangs, afro, shirt, glasses, eyebrows, face, eye, medium, shorts, curly, baseballcap, outfits, beanie, boots, buzzcut, light, long, ponytail, bun, graph, jacket, pants, racerhelmet, acc, scarf, extra, openshirt, item, hoodie, overalls, blazer, round, skinnyjeans, square
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5e3ca90d8682b52d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1005#1005
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/stylized-modular-character-pack-297369
 Asset Store search: https://assetstore.unity.com/search?q=Modular%20Stylized%20Character
 
 ## #1006 Modular Roads Avenues
@@ -134,6 +138,7 @@ Scenes (3): Demo Scene, Night Light Demo, Day Light Demo
 Keywords (60): roads, modular, avenues, rust, shooting, road, light, oneway, twoway, straight, curved, lightmap, comp, marking, day, night, ramp, intersection, parking, sidewalks, decal, markings, suburban, intersections, line, island, decals, reflection, probe, bend, elevated, crosswalk, metal, sidewalk, patch, tank, arrow, cargo, container, terrain, transition, skybox, barrel, wood, lot, cracks, planter, thick, regular, dashed, barrier, crate, props, oil, machine, big, lots, planters, double, turns
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cf804784ed1c73fa.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1006#1006
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/roadways/modular-roads-avenues-257301
 Asset Store search: https://assetstore.unity.com/search?q=Modular%20Roads%20Avenues
 
 ## #1007 Modular Space Fighter PBR v1 0
@@ -184,6 +189,7 @@ Scenes (1): Nodachi_Animset
 Keywords (32): nodachi, animset, inplace, humanoid, generic, combo, attack, contrl, run, front, walk, back, setmotion, dead, hit, head, left, right, roll, idle, down, rise, jump, uncombat, equip, preview, unequip, dome, www, unityassetcollection, com, pose
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/83f8048281ef2e35.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1009#1009
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/nodachi-animset-212073
 Asset Store search: https://assetstore.unity.com/search?q=Nodachi%20AnimSet
 
 ## #1010 Obi Softbody
@@ -201,6 +207,7 @@ Scenes (9): DeformationGradient, ObstacleCourse, PlasticSheet, SoftbodyRaycast, 
 Keywords (60): obi, constraints, backends, compute, burst, blueprints, softbody, structures, batch, native, list, collisions, collision, collider, rendering, shape, blueprint, distance, interface, solver, impl, trackers, bend, button, brush, modes, batches, mode, properties, job, field, skin, friction, queries, brushes, tether, density, query, chain, renderer, pin, matching, actor, shear, twist, instanced, pinhole, stretch, system, groups, constraint, tracker, property, fluid, humanoid, attributes, character, foam, stitch, rigidbody
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/45f2d0e00769984d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1010#1010
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/obi-softbody-130029
 Asset Store search: https://assetstore.unity.com/search?q=Obi%20Softbody
 
 ## #1011 Old Kitchen
@@ -234,6 +241,7 @@ Scenes (1): Old_Lady_Anims
 Keywords (60): old, lady, anims, controllers, walk, jump, forward, back, sit, stagger, fast, idle, talk, right, left, place, loop, expressive, teacup, land, trip, give, item, pre, attack, start, casual, turn, end, static, attach, greeting, gesture, feeding, birds, get, accessories, drink, glasses, head, bone, fallen, holding, hand, jog, yes, hair, ache, fall, stop, boogie, simple, camera, controller, walls, saucer, pose, tea, floor, skybox
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/02d4ce5fdeaceb78.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1012#1012
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/old-lady-anims-227369
 Asset Store search: https://assetstore.unity.com/search?q=Old%20Lady%20Anims
 
 ## #1013 Painless Props - Convenience Store
@@ -251,6 +259,7 @@ Scenes (1): convenience_store
 Keywords (49): convenience, store, painless, props, dvd, rack, movie, showcase, soda, machine, ice, cream, freezer, refrigerator, grocery, hot, dog, magazine, slushie, fountain, cup, dispenser, grass, glass, probe, reflection, ceiling, carpet, thumbs, skybox, hotdogstand, freezertextures, sodarefrigeratorglass, cupdispensertexture, floor, slurpeemachineoutlines, icecreamfreezerglass, generic, gray, groceryracktexture, lightmap, snapshot, sodarefrigeratortextures, stocked, sodafountain, wallpaper, magazinerack, dvdrack, lighting
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1cd0893919eff06e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1013#1013
+Asset Store page: https://assetstore.unity.com/packages/3d/props/painless-props-convenience-store-53592
 Asset Store search: https://assetstore.unity.com/search?q=Painless%20Props%20-%20Convenience%20Store
 
 ## #1014 Parkour Animation Set
@@ -268,6 +277,7 @@ Scenes (7): DemoLedge, DemoDropAndLanding, DemoQuickRun, DemoBase, DemoMantles, 
 Keywords (60): parkour, threepeat, vault, sprint, wall, ledge, high, run, mantle, plant, idle, grab, braced, landing, drop, fallfwd, front, twohand, config, midair, climbup, hoodieguy, over, right, leap, lowvel, remesh, combined, remeshed, pbr, jump, leftarm, controllers, konglong, forward, controller, hard, wallplant, shoulderroll, lying, back, headup, onto, reallyhigh, upjump, ledgegrab, reversegainer, kong, leaningback, fallingdown, frontroll, kipup, kongshort, left, outward, mirror, stop, trip, reverse, fast
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/46197ce2c32c4125.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1014#1014
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/parkour-animation-set-241266
 Asset Store search: https://assetstore.unity.com/search?q=Parkour%20Animation%20Set
 
 ## #1015 Poison Magic VFX Bundle
@@ -302,6 +312,7 @@ Scenes (2): SampleDemo, DemoScene
 Keywords (33): polygon, medieval, camp, tent, box, profiles, bottle, night, day, barrel, floor, bonfire, fire, chest, cart, torus, flooring, sky, helmet, stone, pouch, shield, big, prototype, black, dff, broken, cap, sword, plate, pillar, ground, smooth
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f49513c14e34fa84.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1016#1016
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/historic/poly-medieval-camp-187278
 Asset Store search: https://assetstore.unity.com/search?q=POLY%20-%20Medieval%20Camp
 
 ## #1017 POLY - Mega Survival Vehicle Kit
@@ -349,6 +360,7 @@ Package files: Polygon Material Painter - Sub-Mesh Editor v1.5.2 (08 Sep 2025).z
 Keywords (38): painter, polygon, kamgam, triangle, exporter, state, persistent, reference, blend, shape, frame, execute, cache, obj, view, drawer, modifier, hash, window, config, undo, stack, active, logger, original, list, manual, extensions, exclude, component, from, build, processor, ray, cast, result, selected, select
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5ac1337f88d6afb8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1019#1019
+Asset Store page: https://assetstore.unity.com/packages/tools/modeling/polygon-material-painter-sub-mesh-editor-246853
 Asset Store search: https://assetstore.unity.com/search?q=Polygon%20Material%20Painter%20-%20Sub-Mesh%20Editor
 
 ## #1020 POLYGON - Casino - Low Poly 3D Art by Synty v1 05
@@ -416,6 +428,7 @@ Scenes (3): Scene Empty, Demo, Generator
 Keywords (60): boxophobic, styled, polyverse, skies, drawer, inspector, clouds, generator, stars, moons, gui, light, mono, draw, sky, banner, day, notebox, moon, category, presets, vector, post, preview, text, patterns, pattern, button, message, enum, options, camera, space, interactive, layers, functions, gizmos, indent, cloud, rendering, skybox, range, remap, slider, display, keyword, cubemap, behaviour, constant, compute, rotation, corners, window, noise, header, square, toggle, single, line, suns
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f22932d7bde354d8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1023#1023
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/polyverse-skies-low-poly-skybox-shaders-104017
 Asset Store search: https://assetstore.unity.com/search?q=Polyverse%20Skies%20Low%20Poly%20Skybox%20Shaders
 
 NEXT PAGE (42 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-42.txt

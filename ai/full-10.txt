@@ -146,6 +146,7 @@ Audio clips (11): tick, button, fcoin, hit, rotate, failed, game_over, rewarded,
 Keywords (60): branches, game, characters, propeties, character, man, anim, premium, features, coin, psy, services, vampire, manager, share, mario, minion, doctor, farmer, dave, magician, bat, princess, penguin, old, iron, super, skeleton, katy, shipper, bunny, navy, robot, david, chef, criminal, master, police, god, zombie, goku, james, boss, kurt, controller, cube, score, player, reward, button, fonts, app, trunk, edit, undo, uicontroller, gold, rotate, sunburst, daily
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dc75bcad690c608f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=233#233
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/branches-64026
 Asset Store search: https://assetstore.unity.com/search?q=Branches
 
 ## #234 Bubble Pop - Game Template
@@ -163,6 +164,7 @@ Audio clips (2): pop, select
 Keywords (60): bubble, pop, ilumisoft, bubbles, manager, operations, game, overlay, canvas, playables, animators, button, revenue, highscore, utilities, preview, upgrade, options, yield, instructions, sfx, fonts, input, score, select, menu, movement, fade, bundle, management, loader, interfaces, info, background, deselect, return, grid, message, border, box, wait, project, vertical, text, process, mode, nav, areas, spawn, hyper, casual, games, manifest, list, extensions, comfortaa, light, selection, physics, dsettings
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/160e80bfcf739384.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=234#234
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/bubble-pop-game-template-175008
 Asset Store search: https://assetstore.unity.com/search?q=Bubble%20Pop%20-%20Game%20Template
 
 ## #235 Bubble Shooter Easter Bunny
@@ -230,6 +232,7 @@ Scenes (20): 25 - Sunny Days Example, 18 - ScrollRect & Masking & Layout, 08 - I
 Keywords (60): text, extras, fonts, sdf, tmp, liberation, sans, gradient, surface, bold, bangers, drop, benchmark, vertex, anton, mobile, line, style, vertical, presets, tmpro, emoji, one, ofl, shadow, overlay, crate, roboto, wipe, pattern, bitmap, masking, outline, oswald, sunny, days, green, overflow, linked, small, soft, breaking, characters, sheets, logo, floor, dark, light, selector, ground, controller, tag, cap, numbers, floating, event, multi, frame, rate, counter
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6b854bc908e5a172.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=238#238
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/cheesy-run-cartoon-runner-game-55956
 Asset Store search: https://assetstore.unity.com/search?q=Cheesy%20Run%20-%20Cartoon%20Runner%20Game
 
 ## #239 Drawing Coloring Extra Edition v1.1.2
@@ -247,6 +250,7 @@ Audio clips (3): camera_shutter, stamp, popping-bubble
 Keywords (60): drawing, coloring, extra, paint, painting, roller, characters, water, game, parts, pink, brown, stamp, pencils, pencil, paints, crayons, crayon, stamps, brushes, cans, green, can, sparkle, brush, tree, hot, purple, manager, gray, cyan, red, orange, yellow, light, apple, navy, blue, black, sparkes, sparkles, stuff, area, logo, zoom, confirm, landscape, white, portrait, shapes, scale, camera, shape, arrow, pointer, line, cursor, xiphias, bear, jelly
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5925ccb615c0281b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=239#239
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/drawing-coloring-extra-edition-43865
 Asset Store search: https://assetstore.unity.com/search?q=Drawing%20Coloring%20Extra%20Edition
 
 ## #240 Ducky Duckie – Color Ballz Duck Reskin

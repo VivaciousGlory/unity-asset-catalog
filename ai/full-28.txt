@@ -62,6 +62,7 @@ Scenes (1): Scene
 Keywords (16): circle, glow, light, teleport, background, tex, slash, smoke, cylinder, scrpt, funnel, camera, holder, citcle, guang, tif
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f300ae2671194eda.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=678#678
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/teleport-effect-318794
 Asset Store search: https://assetstore.unity.com/search?q=Teleport%20Effect
 
 ## #679 The Beautiful Portal Level up Teleport Warp VFX
@@ -112,6 +113,7 @@ Scenes (1): Tornado_FX
 Keywords (10): tornado, whirlwind, whirl, smoke, lightning, ground, sparks, noise, lightnings, lights
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/51c99735939e7316.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=681#681
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/tornado-whirlwind-effects-219771
 Asset Store search: https://assetstore.unity.com/search?q=Tornado%20Whirlwind%20Effects
 
 ## #682 Unique AoE Magic Abilities Volume 1
@@ -247,6 +249,7 @@ Scenes (1): SampleScene
 Keywords (47): animated, trees, leaves, static, bark, pine, dry, acacia, acacias, pines, fir, birch, sycamore, firs, beech, juniper, maple, tree, spruce, birches, oak, spruces, beeches, maples, oaks, junipers, cursor, brake, background, leavse, buttons, hide, surface, show, grab, controller, camera, position, zone, controls, cursors, click, collider, colliders, hand, double, sided
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/159f16de891ad5e9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=689#689
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/trees/animated-trees-package-169445
 Asset Store search: https://assetstore.unity.com/search?q=Animated%20Trees%20Package
 
 ## #690 Decorative Plants 2 v1.0
@@ -265,6 +268,7 @@ Audio clips (3): Footstep04, Land, Jump
 Keywords (60): decorative, plants, characters, person, character, input, platform, cross, third, flares, plant, light, toon, leaf, ball, roller, bloom, first, blur, projectors, depth, tessellation, field, shading, button, glass, humanoid, correction, noise, antialiasing, contrast, refraction, motion, flower, mobile, projector, cookies, camera, land, grain, control, stretch, flare, lit, turn, guidelines, tilt, ethan, controller, sun, cookie, screen, pot, curves, shadow, outline, specific, footstep, basic, vignette
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ec1b8a388e844b81.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=690#690
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/plants/decorative-plants-2-39674
 Asset Store search: https://assetstore.unity.com/search?q=Decorative%20Plants%202
 
 ## #691 Desert Plants
@@ -282,6 +286,7 @@ Scenes (2): AssetsScene, Scene
 Keywords (60): desert, plants, seamless, rock, ground, cubemaps, grounds, rocks, ase, standart, com, bush, soil, tree, grass, diff, beach, dark, cliff, rough, cacti, wet, layer, terrain, august, bump, sandy, gloss, stone, dry, send, cobblestone, sky, round, sand, copy, mud, clay, brick, cladding, coastal, simple, swampy, gravel, lava, vertex, moss, details, sunshafts, curl, bed, sandstone, swamp, needles, noise, sided, walls, long, inner, glow
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e984a26b81999ff2.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=691#691
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/desert-plants-202812
 Asset Store search: https://assetstore.unity.com/search?q=Desert%20Plants
 
 ## #692 Desert Vegetation Pack
@@ -298,6 +303,7 @@ Scenes (1): scene
 Keywords (11): dessert, vegetation, rock, cactus, bmp, dif, yucca, floor, bush, standardmaterial, name
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b1f999de9f930294.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=692#692
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/desert-vegetation-pack-201275
 Asset Store search: https://assetstore.unity.com/search?q=Desert%20Vegetation%20Pack
 
 ## #693 Fantasy plants 1
@@ -315,6 +321,7 @@ Scenes (1): Scene
 Keywords (22): plants, fantasy, plant, flower, diff, cubemaps, gloss, ase, standart, transparent, www, unityassetcollection, com, sky, metalness, illum, floor, sunset, sided, all, nmap, additive
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/026fe118f8ee9d5c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=693#693
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/fantasy-plants-1-117165
 Asset Store search: https://assetstore.unity.com/search?q=Fantasy%20plants%201
 
 ## #694 Fantasy Plants 2
@@ -332,6 +339,7 @@ Scenes (1): Scene
 Keywords (23): plants, fantasy, plant, fruit, globular, cubemaps, diff, ase, standart, gloss, transparent, illum, cube, light, www, unityassetcollection, com, cubemap, sky, floor, sunset, sided, additive
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/77ee8e45382a9654.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=694#694
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/fantasy-plants-2-117224
 Asset Store search: https://assetstore.unity.com/search?q=Fantasy%20Plants%202
 
 ## #695 Grass Pack
@@ -349,6 +357,7 @@ Scenes (1): Sample
 Keywords (13): grass, clover, terrain, profile, flora, ground, diffusion, sky, fog, gray, layer, dground, cca
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d8daed311e3a46b5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=695#695
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/grass-pack-46798
 Asset Store search: https://assetstore.unity.com/search?q=Grass%20Pack
 
 ## #696 GreenLeaf - Tree Pack 2
@@ -381,6 +390,7 @@ Scenes (1): Demo_004
 Keywords (8): grass, zlow, stone, profiles, tree, profile, util, ground
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/9bab78c9f2cd2887.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=697#697
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/trees/trees-flowers-low-poly-279164
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Trees%20Pack%20-%20Flowers
 
 ## #698 Low Poly Trees Pack - Flowers2

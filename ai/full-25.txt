@@ -33,6 +33,7 @@ Scenes (1): Overview
 Keywords (18): health, case, bottles, map, medical, support, medicine, box, equipment, vial, bandage, equiment, vials, syringe, pill, tablet, overview, floor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6cc8d1dc4d92a0ca.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=601#601
+Asset Store page: https://assetstore.unity.com/packages/3d/props/medkit-props-107259
 Asset Store search: https://assetstore.unity.com/search?q=Medkit%20Props
 
 ## #602 Military Cases Pack
@@ -50,6 +51,7 @@ Scenes (2): Demonstration, Overview
 Keywords (12): military, cases, case, smoothness, transparency, ammo, can, pallet, cans, demonstration, solid, overview
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a55608894e42c815.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=602#602
+Asset Store page: https://assetstore.unity.com/packages/3d/props/military-cases-pack-143199
 Asset Store search: https://assetstore.unity.com/search?q=Military%20Cases%20Pack
 
 ## #603 Military Props Pack
@@ -67,6 +69,7 @@ Scenes (1): Sample
 Keywords (24): military, props, fence, sandbag, ammo, box, barrier, tin, sheet, concrete, srm, brick, debris, net, barbwire, door, sand, antitank, obstacles, sky, fog, profile, gray, alpha
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ebb15a7373e257ef.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=603#603
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/military-props-pack-56104
 Asset Store search: https://assetstore.unity.com/search?q=Military%20Props%20Pack
 
 ## #604 Modern Doors Pack
@@ -84,6 +87,7 @@ Audio clips (5): Close, Door Locking, Door Locked, Open, Open Slow
 Keywords (47): door, doors, modern, apartment, metal, glass, rollup, trap, diff, peephole, without, garage, open, close, automatic, wooden, green, wood, red, blue, yellow, shop, left, norm, double, trapdoor, apt, spec, floor, frame, single, triggered, hinges, auto, white, locked, sliding, setup, video, link, transp, keyring, locking, basic, read, slow, key
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/393fac6ecb5aaaf2.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=604#604
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/modern-doors-pack-125286
 Asset Store search: https://assetstore.unity.com/search?q=Modern%20Doors%20Pack
 
 ## #605 Musical Intruments and Accessories
@@ -118,6 +122,7 @@ Scenes (1): OldDustyFurniture
 Keywords (40): old, dusty, furniture, all, clock, smoothness, tables, cabinets, transparency, seats, chandelier, lights, piano, fire, place, books, wall, shelves, seperate, desk, lamps, floor, mounts, lamp, table, light, cabinet, reflection, probe, plane, round, glass, couch, lighting, chair, bench, standing, shelf, unit, wood
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b6a146a7a55fc2fa.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=606#606
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/old-dusty-furniture-116554
 Asset Store search: https://assetstore.unity.com/search?q=Old%20Dusty%20Furniture
 
 ## #607 Old Stove
@@ -131,6 +136,7 @@ Package files: old-stove.zip (28.3 MB, 2024-10-04)
 Keywords (3): stove, game, nrm
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b89ffdc9d3a0d692.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=607#607
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/old-stove-189216
 Asset Store search: https://assetstore.unity.com/search?q=Old%20Stove
 
 ## #608 PBR Game-Ready Desks Pack
@@ -215,6 +221,7 @@ Scenes (1): Demonstration
 Keywords (60): polygon, house, appliances, airconditioner, laundrydryer, kitchen, dryingcabinetlarge, dryingcabinets, dryingcabinetsmall, microwavewitchverticalhandle, freezersmall, fridge, kitchenstove, foodprocessor, tabletopgasstove, juicermodern, kettle, microwavemodern, juicer, tabletopgasstovelarge, ricecooker, oldrefrigerator, hoodsmodern, washingmachine, washingmachinemodern, dishwasher, freezerhight, kettlemodern, refrigeratorwithverticalhandle, modernrefrigerator, toaster, coffemaker, deepfryer, waterheaterlarge, coffeemaker, electricmixers, waterheater, tabledishwasher, hood, capacity, toasteroawl, microwave, wafflemakers, blendermodern, coffeegrinders, electricstove, meatgrinder, profiles, night, demonstration, day, manualmeatgrinder, sky, ventilation, reflection, probe, camping, lighting, ground, smooth
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7113247fc9a60ac0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=612#612
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/poly-house-appliances-192951
 Asset Store search: https://assetstore.unity.com/search?q=POLY%20-%20House%20Appliances
 
 ## #613 Polygon-MedievalCamp
@@ -245,6 +252,7 @@ Scenes (2): Demo_1A, Demo_1A (Colorful)
 Keywords (53): books, library, supply, map, furniture, primary, table, structure, bookshelf, modules, carpets, module, paintings, candle, secondary, wood, book, groups, group, candles, carpet, blank, page, colorful, painting, tall, railing, lit, pages, shelf, floor, block, wooden, wall, stool, basic, chair, lighting, light, ladder, coffee, flame, stand, bench, steps, medium, large, post, terrain, grass, short, shelving, bookshelves
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/73e27eda7181a4fc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=614#614
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/props-library-edition-63372
 Asset Store search: https://assetstore.unity.com/search?q=Props%20Library%20Edition
 
 ## #615 Pumpkin scarecrow
@@ -261,6 +269,7 @@ Prefabs (1): Scarecrow_Prefab
 Keywords (2): sacrecrow, scarecrow
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/02b2bced56ad4a46.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=615#615
+Asset Store page: https://assetstore.unity.com/packages/3d/props/exterior/pumpkin-scarecrow-5498
 Asset Store search: https://assetstore.unity.com/search?q=Pumpkin%20scarecrow
 
 ## #616 Radio Tower Modular
@@ -278,6 +287,7 @@ Scenes (1): Radio_Tower
 Keywords (20): tower, radio, environment, antenna, parts, box, electric, tall, piece, platform, holder, cable, cables, inside, small, part, fence, antenn, joint, floor
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0569423422b75599.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=616#616
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/industrial/radio-tower-modular-153555
 Asset Store search: https://assetstore.unity.com/search?q=Radio%20Tower%20Modular
 
 ## #617 Retro Eighties VOL 2 - Gadgets and Memorabilia Props
@@ -295,6 +305,7 @@ Scenes (1): RetroEighties_Vol02
 Keywords (60): retro, eighties, alb, nrm, dekoman, amp, tape, recorder, slide, projector, skateboard, camcorder, shoes, flashlight, electric, guitar, cassette, boombox, kogon, camera, book, glass, alarm, clock, typingcomputer, hat, keyboard, robot, teacher, phone, grid, sketcher, body, cassettes, yearbook, game, glove, headphones, year, wheel, hdri, strap, door, right, left, lightmap, comp, emm, reflection, probe, cap, post, process, gameglove, www, unityassetcollection, com, light, deko, profil
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3644a1bb2d88effb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=617#617
+Asset Store page: https://assetstore.unity.com/packages/3d/props/retro-eighties-vol-2-gadgets-and-memorabilia-props-113446
 Asset Store search: https://assetstore.unity.com/search?q=Retro%20Eighties%20VOL%202%20-%20Gadgets%20and%20Memorabilia%20Props
 
 ## #618 Rope Bridge Set
@@ -311,6 +322,7 @@ Prefabs (12): rope_bridge_ruin_l_01, rope_bridge_module04, rope_bridge_ruin_r_sm
 Keywords (11): rope, bridge, module, ruin, small, broken, start, holding, bar, bridges, all
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0bf9ca774289d64f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=618#618
+Asset Store page: https://assetstore.unity.com/packages/3d/props/exterior/rope-bridge-set-47022
 Asset Store search: https://assetstore.unity.com/search?q=Rope%20Bridge%20Set
 
 ## #619 Run down doors
@@ -329,6 +341,7 @@ Audio clips (2): door close 5, door open
 Keywords (60): run, down, doors, post, processing, bluenoise, door, ldr, lll, motion, components, component, custom, utilities, monitors, lut, spectral, luts, debug, attributes, metal, eye, close, depth, field, screen, space, reflection, open, adaptation, grading, blur, monitor, ambient, attribute, bloom, fog, grain, trackball, property, drawers, histogram, views, vectors, user, taa, fxaa, drawer, factory, compute, wood, waveform, vectorscope, vignette, curve, chromatic, aberration, dithering, wheel, purple
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/865ccb02f6be1fcb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=619#619
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/run-down-doors-100272
 Asset Store search: https://assetstore.unity.com/search?q=Run%20down%20doors
 
 ## #620 Sake Glassware Prop Pack and Modular Build Kit
@@ -363,6 +376,7 @@ Scenes (1): Sci_Fi_Scene
 Keywords (12): loot, sci, chest, chests, blue, gold, green, red, www, unityassetcollection, com, ground
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/369781c768b32c55.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=621#621
+Asset Store page: https://assetstore.unity.com/packages/3d/props/sci-fi-loot-chests-113568
 Asset Store search: https://assetstore.unity.com/search?q=Sci-fi%20Loot%20Chests
 
 ## #622 Sci-Fi Medical Tube
@@ -380,6 +394,7 @@ Scenes (1): Demo
 Keywords (14): rune, heads, sci, medical, tube, med, caps, glass, support, www, unityassetcollection, com, manual, build
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/963c6a939054f9c9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=622#622
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-medical-tube-198168
 Asset Store search: https://assetstore.unity.com/search?q=Sci-Fi%20Medical%20Tube
 
 ## #623 Shop Props Pack
@@ -397,6 +412,7 @@ Scenes (2): Demo, ExampleScene
 Keywords (60): shop, props, post, processing, bluenoise, ldr, lll, motion, shelving, components, component, custom, utilities, box, monitors, fruit, lut, spectral, wood, luts, vending, machine, debug, attributes, eye, freezer, depth, field, screen, space, reflection, adaptation, grading, pallet, blur, monitor, ambient, attribute, bloom, fog, grain, trackball, property, drawers, histogram, views, paperboard, vectors, alarm, user, turnstile, taa, fxaa, drawer, factory, compute, waveform, vectorscope, vignette, curve
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c1dbd2376da3421f.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=623#623
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/shop-props-pack-65896
 Asset Store search: https://assetstore.unity.com/search?q=Shop%20Props%20Pack
 
 ## #624 SimpliCity Extra Props
@@ -414,6 +430,7 @@ Scenes (1): demo_scene
 Keywords (60): props, simpli, city, extra, scp, only, sources, skyboxes, sunny, road, overcast, character, box, traffic, sign, light, controllers, blur, bloom, post, round, flares, moon, shine, starry, night, dawn, dusk, depth, eerie, field, barrier, street, skybox, fence, fuse, noise, right, back, antialiasing, cubemap, correction, left, contrast, down, front, table, trash, energy, billboard, newspaper, chair, bottle, cardboard, cone, motion, prototype, poster, fire, hydrant
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b8c7702e07b5e3b6.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=624#624
+Asset Store page: https://assetstore.unity.com/packages/3d/props/exterior/simplicity-extra-props-42075
 Asset Store search: https://assetstore.unity.com/search?q=SimpliCity%20Extra%20Props
 
 NEXT PAGE (26 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-26.txt

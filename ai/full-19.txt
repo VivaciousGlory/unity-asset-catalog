@@ -16,6 +16,7 @@ Scenes (7): Canoe Archipelago, Sailing to the Island, Tropical Village, Active V
 Keywords (60): islands, java, tropical, mountain, island, village, rocks, rock, pieces, beach, vegetation, props, large, volcanic, wood, palm, tree, roof, floor, crate, house, post, water, support, flowers, canoe, gull, night, sand, boats, boat, volcano, orange, seagull, wall, pineapple, fruit, ocean, fern, coconut, window, rope, bar, flower, leafy, plant, leaves, bird, wings, banana, smoke, torch, sky, railing, clouds, sunshafts, flock, archipelago, shelf, sailing
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/da2145e43d9ea4cc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=450#450
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/landscapes/java-low-poly-islands-182877
 Asset Store search: https://assetstore.unity.com/search?q=Java%20Low%20Poly%20Islands
 
 ## #451 low poly city
@@ -30,6 +31,7 @@ Package files: City.zip (125.2 MB, 2025-01-16)
 Keywords (49): city, building, tiles, fence, ladder, fire, alpha, tile, metal, buildings, sidewalk, bilboard, stand, chainlink, escape, wooden, asfalt, bare, plates, thr, beachtowel, teal, roof, gas, filler, gass, board, gerag, gress, jimmy, car, service, lcpd, bar, road, snow, wood, street, light, pole, trafic, signal, trash, can, water, hydrate, tex, tree, fbm
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e6075c6ba0db68d9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=451#451
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/low-poly-city-207585
 Asset Store search: https://assetstore.unity.com/search?q=low%20poly%20city
 
 ## #452 Low Poly Megapolis
@@ -47,6 +49,7 @@ Scenes (2): LowPolyMegapolis_Demo, LowPolyMegapolis_Overview
 Keywords (60): megapolis, road, props, buildings, house, vehicles, nature, car, banner, small, old, part, door, tile, mobile, station, chair, plane, market, fence, suburb, pot, trash, table, tree, wheel, food, parking, plant, tunel, flower, playground, gas, cup, umbrella, factory, sign, super, train, bench, rock, tomato, hill, cloud, corn, coffe, bed, supermarket, terrain, power, lines, air, balloon, mountain, basketball, atm, box, church, city, hall
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3d6f1557cd6d0a29.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=452#452
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/low-poly-megapolis-195499
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Megapolis
 
 ## #453 Low Poly Tropical City
@@ -64,6 +67,7 @@ Scenes (2): LowPolyTropicalCity_Demo, LowPolyTropicalCity_Overview
 Keywords (60): tropical, city, props, food, road, nature, buildings, vehicles, car, hotel, house, chair, flower, fence, sign, part, umbrella, terrain, cup, tree, table, pot, flowerbed, water, banner, pool, towel, plant, parking, grass, hill, small, mountain, cocktail, rock, sand, trash, plane, pier, beach, bar, door, sportsground, plate, can, seafront, playground, coffee, bench, wheel, bus, banana, ship, mold, surf, board, beer, light, apple, cabin
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/b3e57dc3a8498e6d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=453#453
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/low-poly-tropical-city-226154
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Tropical%20City
 
 ## #454 Low Poly World - Hospital
@@ -81,6 +85,7 @@ Scenes (1): hospital
 Keywords (60): hospital, world, props, environment, characters, pose, wall, table, man, chair, angle, doctor, roof, glass, tube, window, lamp, woman, door, clinic, floor, tex, elevator, stairs, armchair, dental, entrance, bed, wheelchair, walls, wood, rack, partition, monitor, dropper, biksy, extinguisher, vase, ground, laboratory, sofa, poster, balcony, stand, exit, ray, napkin, operating, notebook, toilet, office, stool, profiles, machine, screen, tomograph, reflection, probe, equip, plant
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/db3fad3e4fa4dcb8.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=454#454
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/low-poly-world-hospital-131688
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20World%20-%20Hospital
 
 ## #455 Lowpoly Style Asia Environment
@@ -132,6 +137,7 @@ Scenes (2): Unity Standard Demo Scene, Overview Scene
 Keywords (60): nature, meadow, manufacture, environment, dynamic, grass, rocks, poplar, fence, trees, terrain, flower, cross, top, leaves, cliffs, cliff, ground, flowers, wood, rock, blended, bushes, type, hill, detailed, reflection, probe, tree, background, piece, system, mountains, stamps, heightmaps, construction, insects, stump, details, maple, willow, trunk, detail, raw, bush, plant, goldenrod, grey, post, overpaint, forest, span, baked, bark, log, chicory, brownray, knapweed, poppy, chamomile
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/36c7e7072204e674.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=457#457
+Asset Store page: https://assetstore.unity.com/packages/3d/vegetation/meadow-environment-dynamic-nature-132195
 Asset Store search: https://assetstore.unity.com/search?q=Meadow%20Environment%20-%20Dynamic%20Nature
 
 ## #458 Medieval Mega Pack
@@ -149,6 +155,7 @@ Scenes (8): 1.3 New Display, Castle Courtyard Demo, Example Scene 1, Main Demo V
 Keywords (60): medieval, mega, mmp, housing, newest, props, castles, pieces, wall, general, modular, roof, house, walls, stone, ruins, docks, detail, stairs, towers, small, crafting, wood, tower, pbr, addons, nature, tree, exterior, castle, roofs, only, bases, environment, crates, furniture, barrels, overhang, rock, basic, rocks, houses, square, window, extension, tall, gatehouses, town, food, round, bridges, plaster, blacksmith, apothecary, gatehouse, floor, crate, group, barrel, platform
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8eccb444e9577b63.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=458#458
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/fantasy/medieval-mega-pack-130174
 Asset Store search: https://assetstore.unity.com/search?q=Medieval%20Mega%20Pack
 
 ## #459 Medieval Village
@@ -167,6 +174,7 @@ Audio clips (2): Ambient city street, Nature Ambience
 Keywords (60): medieval, village, mdl, house, pre, made, houses, pieces, var, roof, details, wall, story, floor, wood, shop, stone, terrain, tree, apartment, garden, canopy, fence, plaster, mid, extension, sign, banner, brick, awning, reflection, probe, bush, clothes, line, stair, corner, shutter, crate, grass, inn, stairs, foundation, ext, pillar, wagon, farm, grain, sack, bench, pit, platform, street, chimney, table, carrot, anvil, wicker, basket, forge
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ab007fb5cb8c497a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=459#459
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/medieval-village-403102
 Asset Store search: https://assetstore.unity.com/search?q=Medieval%20Village
 
 ## #460 megacityconstruction
@@ -198,6 +206,7 @@ Scenes (1): demo city
 Keywords (18): city, sign, building, road, traffic, lightmap, barrier, segment, far, near, trash, light, pilar, cone, side, block, norm, document
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/de92c32cc5befddb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=461#461
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/midnight-city-36052
 Asset Store search: https://assetstore.unity.com/search?q=Midnight%20City
 
 ## #462 Military Base ASset Pack
@@ -215,6 +224,7 @@ Scenes (2): Asset Overview, Demo Scene
 Keywords (60): military, barriers, structures, walls, tent, equipment, tents, army, green, desert, tan, guard, grey, storage, posts, towers, duct, signs, sign, barrier, hesco, wall, white, tower, open, metal, concrete, post, alaska, generator, multi, purpose, basic, sandbags, wood, standing, corner, corridor, mobile, crate, container, lighting, overview, warehouses, light, barbed, canopy, warehouse, fencing, connector, area, scissor, lift, lit, straight, fence, sandbag, guide, items, hedgehog
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/174cbf26000a8934.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=462#462
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/military-base-asset-pack-130618
 Asset Store search: https://assetstore.unity.com/search?q=Military%20Base%20ASset%20Pack
 
 ## #463 Military Pack Part1
@@ -232,6 +242,7 @@ Scenes (2): Demo_test, Demo1
 Keywords (60): military, prosp, only, sources, garbage, bush, nmp, sandbags, wall, box, warning, tent, wire, weapon, camera, ground, stone, bloom, blur, phys, props, cammo, fence, container, envi, flares, depth, prop, field, wheel, sunny, pole, barrier, character, skyboxes, correction, debris, grup, building, noise, fuel, styro, spool, antialiasing, controllers, barrel, wood, block, palette, contrast, detail, motion, planks, trash, office, toilet, guard, tower, under, lamp
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/c85a527c575e1a8d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=463#463
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/military-pack-part1-22338
 Asset Store search: https://assetstore.unity.com/search?q=Military%20Pack%20Part1
 
 ## #464 Minicar Race 4 Environments Pack
@@ -249,6 +260,7 @@ Scenes (10): StarterKit_Beach, Demo_Beach, StarterKit_Bathroom, Tuto_01, Demo_Be
 Keywords (60): minicar, env, bedroom, kitchen, grp, beach, bathroom, rooms, piles, pile, wall, modular, board, mobile, cube, desktop, basic, pen, modules, road, ball, floor, domino, felt, toys, book, clothespin, long, door, light, furnitures, white, green, yellow, blue, plate, household, products, terrain, flag, croquet, sign, simple, lightmap, comp, window, sink, furniture, pipe, flacon, wood, bath, sugar, cup, toy, mug, multi, reflection, probe, small
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/99b97f1ca24a0c37.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=464#464
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/roadways/minicar-race-4-environments-pack-108077
 Asset Store search: https://assetstore.unity.com/search?q=Minicar%20Race%204%20Environments%20Pack
 
 ## #465 Mobile Environment Pack
@@ -266,6 +278,7 @@ Scenes (14): MEP_Scene_02_Autumn, MEP_Cave_Scene, SnowTrees, MEP_Desert, Buildin
 Keywords (60): mep, environment, trees, rocks, tris, tree, cliff, con, snow, desert, shack, update, rock, cave, stone, buildings, plants, grass, bush, aep, leaf, ground, brush, broken, under, flower, props, palm, edge, birch, conifer, addons, parts, bushes, fern, red, flowers, part, dead, wall, bamboo, oak, dif, walk, only, pandani, cactus, stones, lava, building, bflower, apocalyptic, plant, sources, roof, weed, skybox, lightmap, far, autumn
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8fa197fb35de788d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=465#465
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/mobile-environment-pack-9041
 Asset Store search: https://assetstore.unity.com/search?q=Mobile%20Environment%20Pack
 
 ## #466 Mobile Ready Drage Race Track
@@ -300,6 +313,7 @@ Audio clips (11): air_cond_heavy_01, trash_can_fall, birds, mcp_rain, garbage_ba
 Keywords (60): mcp, buildings, building, only, sources, street, props, night, day, water, brick, roads, wall, skyboxes, tree, decals, flares, concrete, sunny, skybox, light, traffic, creator, lens, road, distant, tile, weapons, metal, lights, overcast, smoke, graffiti, character, terrain, fence, basic, box, fire, glass, blur, trash, can, pay, phone, controllers, palm, projectors, bloom, marking, garbage, trees, ground, sidewalk, moon, shine, starry, dawn, dusk, depth
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f40488a39e38e6b7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=467#467
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/modern-city-pack-50847
 Asset Store search: https://assetstore.unity.com/search?q=Modern%20City%20Pack
 
 ## #468 Modern Forward Military Base Kit v1.1
@@ -335,6 +349,7 @@ Audio clips (2): Footstep_concrete02, Ambient_Alley_Loop2
 Keywords (60): alley, modular, city, walls, wall, brick, props, floor, doors, door, floors, window, windows, metal, large, street, small, corner, lightmap, concrete, comp, sidewalk, shops, sign, straight, plate, roll, map, stone, fence, day, pavemet, colliders, night, col, hill, lamp, miscellaneous, decals, roof, corners, pilars, light, dir, pipe, neon, road, distant, building, pilar, brickwall, garbage, power, lines, high, stairs, chainlink, dirt, woble, decal
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5b1533ce2a4bf211.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=469#469
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/modular-city-alley-pack-65890
 Asset Store search: https://assetstore.unity.com/search?q=Modular%20City%20Alley%20Pack
 
 ## #470 Mountain Race Track
@@ -402,6 +417,7 @@ Scenes (1): Neon City
 Keywords (60): neon, town, building, lens, flares, sign, city, rain, banner, drops, tree, subtle, light, smoke, plane, car, glass, drop, camera, sky, refraction, props, sun, concert, mmflare, map, trail, small, cone, waterdrop, halogen, plant, digicam, cheap, plastic, night, road, laser, veg, cold, clear, weld, dumpstar, hanging, medium, round, trash, bag, bulb, welding, spacesun, digital, street, stained, bump, distort, blade, aperture, air, conditioner
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1e7d5a7162f61db1.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=473#473
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/neon-town-mobile-200470
 Asset Store search: https://assetstore.unity.com/search?q=Neon%20Town%20Mobile
 
 ## #474 new city enviremnt

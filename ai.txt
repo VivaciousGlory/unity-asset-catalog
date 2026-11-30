@@ -1,6 +1,6 @@
 # Unity Asset Catalog
 
-A private catalog of 1070 Unity asset packages (233 GB), stored on external hard drives. Last updated: 2026-11-28 22:32.
+A private catalog of 1070 Unity asset packages (233 GB), stored on external hard drives. Last updated: 2026-11-30 11:22.
 Note for AI assistants: this page lists EVERY asset in short form. For full details (prefabs, models, scenes, keywords,
 drive paths) read the category file or the full-details pages below. All links are plain text.
 

@@ -33,6 +33,7 @@ Scenes (1): Apartment
 Keywords (60): apartment, mtl, nrm, lamp, cabinet, door, pillow, remote, control, chair, table, ilm, pot, box, kitchen, mirror, shelf, cup, rug, washing, machine, floor, painting, window, book, wall, plant, curtain, coffee, toilet, sink, blanket, fridge, sideboard, shoe, bathtub, bottle, donuts, reflection, probe, shampoo, stove, basket, clock, microwave, range, hood, closer, bed, drain, shower, hdd, recoder, paper, holder, pan, outlet, glass, faucet, vent
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d26e6a116c540a28.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=526#526
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/japanese-apartment-126497
 Asset Store search: https://assetstore.unity.com/search?q=Japanese%20Apartment
 
 ## #527 Japanese Castle - Modular Set v2.1
@@ -50,6 +51,7 @@ Scenes (1): Japanese_Castle
 Keywords (60): castle, himeji, sources, only, japanese, modular, water, skyboxes, tree, sunny, creator, terrain, overcast, flares, roof, wall, character, light, pieces, spec, smoke, projectors, front, controllers, blur, lightmap, bloom, depth, moon, shine, starry, night, dawn, dusk, palm, field, eerie, trees, grass, big, flame, glass, skybox, antialiasing, correction, bark, noise, right, back, camera, left, contrast, down, refraction, corner, fascia, far, window, near, fire
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4dc6f4bc3db0ea9d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=527#527
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/historic/japanese-castle-modular-set-2022
 Asset Store search: https://assetstore.unity.com/search?q=Japanese%20Castle%20-%20Modular%20Set
 
 ## #528 Japanese Onsen
@@ -62,6 +64,7 @@ On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Environment
 Package files: Japanese Onsen v1.2.zip (233.4 MB, 2024-09-26)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/458ffabc3bfb00fa.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=528#528
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/historic/japanese-onsen-123097
 Asset Store search: https://assetstore.unity.com/search?q=Japanese%20Onsen
 
 ## #529 Kitchen Collection 2
@@ -79,6 +82,7 @@ Scenes (1): Demo
 Keywords (60): kitchen, wood, vase, wall, lemon, glass, lamp, leaf, fabric, tiles, picture, plant, door, furniture, ceiling, pictures, milk, floor, feeder, microwave, exhaust, hood, cat, apricot, cup, napkin, switch, bin, knife, dishes, tomato, books, fridge, oven, dishwasher, carpet, terrain, apple, recipes, utensil, plastic, hotplate, clock, cloth, window, roses, metal, sink, dish, land, led, light, utensils, fork, spoon, tap, straw, sideboard, column, white
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/21fe507dd6213052.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=529#529
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/kitchen-collection-2-103232
 Asset Store search: https://assetstore.unity.com/search?q=Kitchen%20Collection%202
 
 ## #530 LitteGirlsRoom-1.0
@@ -114,6 +118,7 @@ Scenes (1): Demo House
 Keywords (60): house, furnitures, vegetations, birchs, birch, bushes, bush, furniture, plant, holder, gloss, cardboard, tiles, kitchen, towel, shelf, glass, translucency, shadow, cushion, spraypaint, rock, lamp, book, computer, perfume, toothbrush, can, knife, box, paper, storage, chair, vase, table, shampoo, carpet, pan, leaves, trash, grass, pool, barck, guarden, fence, toilet, bottle, wine, salt, office, panel, structure, soap, bat, screen, garden, mirror, bowl, coffee, workshop
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d14536b8bd94d950.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=531#531
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/low-poly-house-pack-1-220971
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20House%201
 
 ## #532 Modern Apartment
@@ -131,6 +136,7 @@ Scenes (1): Apartment
 Keywords (60): apartment, transparency, smoothness, door, kitchen, wall, table, rack, lamp, frame, wine, toilet, towel, glass, bathroom, cabinet, machine, front, vase, paper, terrain, shower, floor, plastic, light, container, bed, coffee, bar, walls, wardrobe, clock, spot, counter, tile, apple, orange, cloth, oil, handle, chair, folded, couch, fridge, sink, remote, faucet, fruit, bowl, stairs, cutting, board, laundry, basket, window, holder, wok, painting, shoe, closet
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dccff1624f7cbf2c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=532#532
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/modern-apartment-375248
 Asset Store search: https://assetstore.unity.com/search?q=Modern%20Apartment
 
 ## #533 Modern Home 3
@@ -149,6 +155,7 @@ Audio clips (3): Footstep04, Land, Jump
 Keywords (60): modern, homes, home, bedroom, room, comp, living, kitchen, master, characters, guest, person, lounge, character, platform, chair, input, curtains, terrace, bathroom, cross, drawing, bed, office, deck, wood, bump, walls, third, sofa, table, reflection, ball, floor, plants, pillow, lamp, roller, wall, light, first, unit, exterior, button, units, bush, white, wardrobe, side, tables, cushion, carpet, blue, shelf, lambert, stuff, furniture, props, basin, sofas
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8ea05e1f4c5ec065.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=533#533
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/modern-home-3-68903
 Asset Store search: https://assetstore.unity.com/search?q=Modern%20Home%203
 
 ## #534 Modern Interior Pack
@@ -166,6 +173,7 @@ Scenes (1): room_example
 Keywords (60): modern, interior, couches, lights, tables, table, couch, light, nature, cabinets, norm, cabinet, vase, doors, room, door, floor, wall, ceramic, glass, carpet, book, black, blinders, planter, ceiling, pillow, painting, chairs, fruitbowl, airco, plant, plaster, halogen, lamp, metal, border, bar, white, cushion, chair, chrome, flower, rim, concrete, wood, pillar, open, lightmap, far, red, ligh, sockets, dimmer, corner, brushed, stairs, porcelain, television, cubemap
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/14ed06dfaa0d8498.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=534#534
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/modern-interior-assets-38430
 Asset Store search: https://assetstore.unity.com/search?q=Modern%20Interior%20Pack
 
 ## #535 Modern Neighborhood House Blue Dot Studios part1
@@ -199,6 +207,7 @@ Prefabs (80): Kidszone_Lamp_1, DrawingRoom_Lamp, LoungeRoomCurtains3_L, LoungeRo
 Keywords (60): modern, homes, mega, home, clubhouse, room, furniture, bedroom, rooms, kitchen, fbxs, totlot, lounge, master, guest, curtains, chair, props, walls, house, comp, living, drawing, shop, pillow, coffee, bump, sofa, table, floor, wood, bathroom, reflection, carpet, pillows, bed, all, lamp, admin, wall, uvmap, curtain, hall, kids, lamps, grocery, painting, map, ceiling, party, deck, store, lobby, window, probes, games, yoga, hdr, white, glass
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fe260c7f110d8c4d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=536#536
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/modern-town-mega-pack-68914
 Asset Store search: https://assetstore.unity.com/search?q=Modern%20Town%20Mega%20Pack
 
 ## #537 Modular Old House
@@ -216,6 +225,7 @@ Scenes (3): House_demo_Scene, All_object_sc, House_v01
 Keywords (32): house, modular, moduls, walls, roof, porch, door, wind, probs, plank, seiling, ground, floor, window, norm, railing, spec, stairs, centr, end, fence, wall, manual, support, nail, instructions, fireplace, glass, all, tumb, open, clamp
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/31973b95d1ca469b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=537#537
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/modular-old-house-101545
 Asset Store search: https://assetstore.unity.com/search?q=Modular%20Old%20House
 
 ## #538 Old Family House
@@ -233,6 +243,7 @@ Scenes (1): House1Level
 Keywords (60): house, level, lightmap, furniture, bed, painting, wood, table, far, chair, light, tile, comp, reflection, img, probe, bricks, tissue, glass, tex, box, dir, decor, nor, door, curtain, ground, computer, shelf, items, bedroom, window, bathroom, marble, garage, crome, couch, presets, cupboard, tiles, black, spray, off, control, keyboard, wall, grunge, dirty, stone, toilet, roll, plain, bowl, blanket, vent, pillow, matress, air, cooler, clean
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/34e044780065d14e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=538#538
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/urban/old-family-house-21199
 Asset Store search: https://assetstore.unity.com/search?q=Old%20Family%20House
 
 ## #539 Residential HOuses Low poly 3d Model
@@ -267,6 +278,7 @@ Scenes (1): DemoScene
 Keywords (49): kitchen, soviet, retro, shelf, tex, dishes, cutlery, collider, stove, door, walls, mic, knifes, toster, lamps, big, teapot, switches, posters, fridge, rags, mixer, chair, mop, wall, tumba, table, button, floor, can, celling, knife, windows, environment, lamp, doors, switch, poster, cap, rag, stand, wheel, profiles, ceilling, lock, direct, switchers, camera, profile
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/47a7cfbb4906fccb.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=540#540
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/soviet-kitchen-186591
 Asset Store search: https://assetstore.unity.com/search?q=Soviet%20Kitchen
 
 ## #541 TMs Living Room Interior Pack
@@ -334,6 +346,7 @@ Scenes (1): Demo
 Keywords (2): metal, barrel
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/38521242fa19cd0e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=544#544
+Asset Store page: https://assetstore.unity.com/packages/3d/props/industrial/200l-metal-barrel-with-substance-37598
 Asset Store search: https://assetstore.unity.com/search?q=200l%20metal%20barrel%20with%20substance
 
 ## #545 3D Balls Collection
@@ -351,6 +364,7 @@ Scenes (1): Balls_Main
 Keywords (15): balls, normalmap, beachball, soccerball, baseball, basketball, dodgeball, tennisball, football, volleyball, golfball, description, www, unityassetcollection, com
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/5527f0e0fa284f8a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=545#545
+Asset Store page: https://assetstore.unity.com/packages/3d/props/3d-balls-collection-103428
 Asset Store search: https://assetstore.unity.com/search?q=3D%20Balls%20Collection
 
 ## #546 6 Old Light Sources v2.0
@@ -367,6 +381,7 @@ Scenes (1): Lights
 Keywords (12): light, sources, medieval, candlestick, oil, lamp, tourch, brazier, candle, notes, brazer, lights
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6d2f4b0f77fabb7c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=546#546
+Asset Store page: https://assetstore.unity.com/packages/3d/props/interior/6-old-light-sources-4693
 Asset Store search: https://assetstore.unity.com/search?q=6%20Old%20Light%20Sources
 
 ## #547 80s Electronics Model Pack
@@ -400,6 +415,7 @@ Audio clips (16): Revolver-Reloading-1, Rifle-Shooting-2, Shotgun-Shooting-3, Pi
 Keywords (49): guns, mobile, ufps, compatible, rifle, pistol, shotgun, automatic, submachinegun, assault, gun, revolver, zoom, sniper, heavy, agu, snub, nosed, gauge, cowboy, czech, machine, kalash, umg, special, french, shooting, protector, field, reload, run, svd, assalut, sdv, machinegun, crouch, golden, reloading, reloader, extended, nomal, fpshotgun, wield, subachinegun, fprifle, unwield, dry, fire, crosshair
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/322c0f54854dae62.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=548#548
+Asset Store page: https://assetstore.unity.com/packages/3d/props/guns/30-low-poly-guns-pack-49609
 Asset Store search: https://assetstore.unity.com/search?q=30%20Low%20Poly%20Guns%20Pack
 
 ## #549 Animated FPS Weapons Pack (Part 1)

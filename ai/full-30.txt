@@ -30,6 +30,7 @@ Scenes (13): CarPaintings, U5_Outside_1, U5_Indoor_Mettalic, U5_Indoor_2_Normal,
 Keywords (60): car, paint, sequence, sequencer, pbrassets, body, elements, flares, mats, glossy, light, blur, bloom, red, interior, advanced, black, glass, indoor, depth, field, simple, flare, blue, lens, matte, noise, correction, carbon, antialiasing, map, shaft, ultra, contrast, camera, motion, chrome, green, plastic, orange, lights, reflection, outside, glow, purple, grain, stretch, cube, paints, mirror, dot, screen, intro, studio, curves, yellow, bokeh, part, front, vignette
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a87df96beecc7993.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=726#726
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/directx-11/car-paint-lite-20422
 Asset Store search: https://assetstore.unity.com/search?q=Car%20Paint%20-%20Lite
 
 ## #727 Car Water Spray Trails
@@ -64,6 +65,7 @@ Scenes (16): Planets, Planets2D, CGF Diagram, Hand, Menu, FPS, Vortex, Vortex2D,
 Keywords (60): circular, gravity, force, cgf, obj, imports, scrips, car, sphere, simple, gun, player, physic, rocket, physics, platform, detail, floor, hovercraft, input, first, person, environment, gizmos, characters, character, cross, ramp, obstacle, cube, controls, course, hover, button, logo, end, glass, column, plank, spawn, fps, inner, wheel, frame, skybox, trap, items, bullet, mods, menu, triggers, prototypes, pit, pin, launcher, outer, stock, trigger, lights, slider
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0cc7f1a3bae905f7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=728#728
+Asset Store page: https://assetstore.unity.com/packages/tools/particles-effects/circular-gravity-force-8181
 Asset Store search: https://assetstore.unity.com/search?q=Circular%20Gravity%20Force
 
 ## #729 Climbing System
@@ -82,6 +84,7 @@ Audio clips (4): footstep_general, male_hurt, male_jump, male_death
 Keywords (60): system, dias, games, third, person, climbing, mono, behaviour, character, climb, armature, state, abilities, mobile, components, controller, grid, wall, tps, machine, run, ledge, rigidbody, input, ability, trigger, interfaces, gameplay, legs, body, arms, disk, vault, variant, ledges, crawl, ladder, built, tutorial, drag, draggable, idle, vaults, camera, combat, inspector, points, canvas, stand, jump, locomotion, only, rgb, health, male, ground, puzzle, smoothness, transparency, one
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/d4831e223c3973c3.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=729#729
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/climbing-system-151612
 Asset Store search: https://assetstore.unity.com/search?q=Climbing%20System
 
 ## #730 Collider View
@@ -117,6 +120,7 @@ Audio clips (8): 328212__creativesoundeffects__woosh-3, out_of_ammo, m4_shoot, t
 Keywords (60): control, freak, touch, inspectors, gui, button, shared, internal, inspector, input, binding, controls, rigs, gamepad, rig, profile, stick, chara, player, gamepads, swipe, slasher, dual, shooter, debug, header, level, joystick, arcade, banks, bank, add, elements, state, animators, bindings, built, ons, wizard, jrpg, helpers, config, wizards, arrow, wheel, gesture, cfr, manager, panel, fighting, mouse, axis, track, pad, extra, converter, zone, crate, notifier, bullet
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/3af1a5ffa2022b73.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=731#731
+Asset Store page: https://assetstore.unity.com/packages/tools/input-management/control-freak-2-touch-input-made-easy-11562
 Asset Store search: https://assetstore.unity.com/search?q=Control%20Freak%202%20-%20Touch%20Input%20Made%20Easy
 
 ## #732 Cover Shooting System - Third Person Shooter
@@ -135,6 +139,7 @@ Audio clips (11): pistol, ak, dropWeapon, horn_start, step4, horn_end, slam, rif
 Keywords (60): cover, shoot, lightmap, comp, time, trial, tutorial, light, shadowmask, dir, level, locomotion, rifle, player, pistol, target, idle, weapons, signs, env, behaviour, step, hud, char, shadow, weapon, fence, shot, fwd, aim, reload, jumping, jump, masks, flash, arrow, crosshair, sneak, bullet, boss, jog, crouch, animators, toon, character, strafe, turn, hole, fonts, lighting, horn, start, switch, dark, tile, smoke, interactive, back, health, manager
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8a3a4b4ef22a3a8c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=732#732
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/cover-shooting-system-third-person-shooter-100238
 Asset Store search: https://assetstore.unity.com/search?q=Cover%20Shooting%20System%20-%20Third%20Person%20Shooter
 
 ## #733 Curvy Splines
@@ -202,6 +207,7 @@ Audio clips (4): you found me, then what are you, this light, not God
 Keywords (50): dialogue, speaker, text, tmp, sdf, fonts, liberation, sans, audios, mobile, emoji, one, bitmap, tmpro, surface, style, custom, you, line, breaking, characters, sheets, overlay, found, artwork, masking, leading, dialogues, then, what, are, following, end, method, this, light, ofl, outline, user, guide, properties, not, god, inspector, fallback, start, attribution, drop, shadow, sheet
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4349125e7ad3757e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=736#736
+Asset Store page: https://assetstore.unity.com/packages/tools/audio/dialogue-speaker-178799
 Asset Store search: https://assetstore.unity.com/search?q=Dialogue%20Speaker
 
 ## #737 Dialouge System for unity
@@ -236,6 +242,7 @@ Scenes (1): Demo Scene
 Keywords (6): azerilo, double, sided, trashcan, tileable, metal
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6421a1c47e5e1926.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=738#738
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/double-sided-standard-material-mobile-ready-141185
 Asset Store search: https://assetstore.unity.com/search?q=Double%20Sided%20Standard%20Material%20(Mobile%20Ready)
 
 ## #739 Driver (Traffic System)
@@ -271,6 +278,7 @@ Scenes (2): Example, DestructionShowcase
 Keywords (23): wall, easy, destructible, general, brick, physics, chunk, level, specific, destruction, pillar, ramp, gun, manager, interface, sleep, mouse, orbit, fracture, chunks, only, ball, showcase
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e161e862d10ae118.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=740#740
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/easy-destructible-wall-331
 Asset Store search: https://assetstore.unity.com/search?q=Easy%20Destructible%20Wall
 
 ## #741 Easy Flying System
@@ -372,6 +380,7 @@ Audio clips (18): tire impact low, scrape loop 4, wind_ext, gearwhine, metal scr
 Keywords (60): evp, city, pixelactive, world, vehicles, tex, lambert, vehicle, tire, visual, marks, sport, coupe, road, terrain, generic, bus, truck, physic, basic, downtown, sportcoupe, ground, extra, texure, loop, ramp, rampa, highway, grass, brakes, impact, testwheels, ter, concrete, controller, manager, engine, body, input, green, glass, offroad, coupepaint, vebus, blue, car, sand, inspector, rigidbody, tarmac, asphalt, yellow, grease, scrape, camera, red, dust, smoke, metal
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/0065aecf6847e8fd.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=746#746
+Asset Store page: https://assetstore.unity.com/packages/tools/physics/edy-s-vehicle-physics-403
 Asset Store search: https://assetstore.unity.com/search?q=Edys%20Vehicle%20Physics
 
 ## #747 Emerald AI 2.0 v2.4.2.0
@@ -408,6 +417,7 @@ Audio clips (4): BookOpen, PagesFlipping, PageTurn, BookClose
 Keywords (55): book, endless, page, manual, turn, background, front, standin, open, back, cover, views, view, filler, middle, embedded, map, table, note, input, controllers, extras, rotate, right, fonts, controller, medium, closed, button, candle, left, high, completed, clouds, camera, treamd, quick, start, mimic, child, banner, changelog, chess, pages, flipping, inspector, touch, pad, close, templates, animated, user, blank, unpack, wave
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/7441875157b984f7.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=748#748
+Asset Store page: https://assetstore.unity.com/packages/3d/props/endlessbook-134213
 Asset Store search: https://assetstore.unity.com/search?q=EndlessBook
 
 ## #749 Enemy Vision Patrol and Line of Sight

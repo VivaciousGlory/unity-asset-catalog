@@ -17,6 +17,7 @@ Audio clips (17): navigation_enter, GoalKeeperHoldTheBall1, PlayerShoot2, Refere
 Keywords (60): football, simulator, arts, code, match, player, engine, field, players, ball, training, event, team, game, themes, positions, events, clips, behaviours, input, goal, net, statistics, hair, text, panel, grass, behaviour, hairs, hit, utilities, renderers, logo, addressable, database, schemas, camera, singletons, referee, logos, manager, panels, actions, beards, mobile, positioning, equipments, buckets, whistle, locomotion, time, options, presentation, skill, shadow, navigation, dirt, variant, day, shoot
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1c63414eeba272aa.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=974#974
+Asset Store page: https://assetstore.unity.com/packages/templates/packs/football-soccer-simulator-252671
 Asset Store search: https://assetstore.unity.com/search?q=Football%20Soccer%20Simulator
 
 ## #975 FPS Starter Pack
@@ -34,6 +35,7 @@ Scenes (1): FPS_Starter_Pack_Demo
 Keywords (60): fps, starter, hands, knife, weapons, things, separate, syringe, lantern, controllers, empty, two, axe, food, shield, attack, stun, gun, gas, spray, lighter, chocolate, candle, binoculars, flashlight, idle, jar, soda, shaker, club, pot, juce, eat, weapon, lemonade, bottle, fork, foods, open, flask, block, torch, dukes, run, walk, get, down, hide, bita, sardines, meatball, porridge, star, jump, ice, sprats, spoon, drink, close, hit
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/18284a89ba25ed44.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=975#975
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/fps-starter-pack-203037
 Asset Store search: https://assetstore.unity.com/search?q=FPS%20Starter%20Pack
 
 ## #976 FS - Melee Combat System
@@ -85,6 +87,7 @@ Scenes (1): DemoScene
 Keywords (28): downgrader, axe, street, light, lamber, wall, tree, map, ground, rendering, initial, shading, group, lamina, portuguese, floor, bark, caobo, lambert, curvature, norm, upgrade, hdrpto, urpmaterials, metalness, nmap, renderer, rough
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/74e66e56b399de8d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=978#978
+Asset Store page: https://assetstore.unity.com/packages/tools/utilities/hdrp-to-urp-downgrader-238237
 Asset Store search: https://assetstore.unity.com/search?q=HDRP%20to%20URP%20Downgrader
 
 ## #979 Heat - Complete Modern UI
@@ -136,6 +139,7 @@ Scenes (2): HP_Prefabs, HP_Prison_Demo
 Keywords (60): prison, horror, decals, props, environment, building, surgical, pipe, pipes, wall, ventilation, body, furniture, severed, angle, table, ceiling, dirty, red, lamp, instruments, blood, bed, camera, brick, big, metal, puddles, floor, door, fire, poster, number, negatoscope, electric, chair, posters, painted, box, tiles, bag, hospital, concrete, narrow, jar, sureillance, formalin, locker, extinguisher, blanket, medical, book, toilet, operating, vfx, microscope, faucet, brain, oxygen, tank
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fb687e54830e4d44.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=981#981
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/horror-prison-278180
 Asset Store search: https://assetstore.unity.com/search?q=Horror%20Prison
 
 ## #982 Hyper Casual Tennis
@@ -147,6 +151,7 @@ On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Hyper_Casual_Te
 Package files: Hyper_Casual_Tennis_v1_0.zip (2.8 MB, 2025-09-16)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/845918f60f2b7a42.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=982#982
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/hyper-casual-tennis-201156
 Asset Store search: https://assetstore.unity.com/search?q=Hyper%20Casual%20Tennis
 
 ## #983 Ians Fire Pack
@@ -165,6 +170,7 @@ Audio clips (3): Hiss, Big Fire, Small Fire
 Keywords (60): fire, ian, specific, building, fires, flame, camp, floor, decals, decal, smoke, large, candle, small, torch, ember, brazier, loop, plume, pine, pile, wall, soft, stick, burning, wood, tile, rock, char, scots, shimmer, big, trunk, cloud, bonfire, oil, glow, medium, embers, burned, jet, shared, spark, sharp, edge, add, stream, needles, column, puff, looped, flames, huge, tree, pinebranches, walls, overlay, ambient, sparks, coals
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ce08eebcbea1c35d.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=983#983
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/fire-explosions/ian-s-fire-pack-69661
 Asset Store search: https://assetstore.unity.com/search?q=Ians%20Fire%20Pack
 
 ## #984 IFly2 - Aircraft and Helicopter AI Kit
@@ -200,6 +206,7 @@ Scenes (1): Demo Scene
 Keywords (60): inab, studio, vfx, graph, dissolve, subgraphs, starter, interactive, person, controller, lit, third, blocks, flipbooks, character, noise, utilities, sdfs, environment, smoke, helper, armature, statue, fire, gamekit, gravity, stylized, sdf, simple, sparks, first, scale, ashes, rotated, multiplier, wisps, anim, scaled, shapes, body, grid, skybox, cloud, box, pattern, spam, world, alchemy, player, camera, attract, locomotion, projectile, concrete, random, legs, arms, center, light, ball
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/018fea89c92c89dd.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=985#985
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/interactive-dissolve-effects-275708
 Asset Store search: https://assetstore.unity.com/search?q=Interactive%20Dissolve%20Effects
 
 ## #986 J Zoo Bubble Shooter
@@ -218,6 +225,7 @@ Audio clips (23): Potion, wahoo, ItemDrop, Popup, Piece_slide, ClearItemAudio, W
 Keywords (60): jun, bubble, zoo, shooter, game, level, group, levels, item, home, cracked, building, gui, puzzle, animals, block, tween, items, drawers, uguitools, setting, manager, enums, stone, bomb, component, property, type, plants, ticket, booster, ground, pop, player, bird, theater, line, obstacle, blue, bezier, office, lattice, props, parking, lot, tree, goods, bonus, rock, curve, layout, affairs, special, wheel, button, goal, boosters, magic, cloud, cat
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/95ca69fbe0901e5a.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=986#986
+Asset Store page: https://assetstore.unity.com/packages/templates/systems/j-zoo-bubble-shooter-223100
 Asset Store search: https://assetstore.unity.com/search?q=J%20Zoo%20Bubble%20Shooter
 
 ## #987 KWS2 Dynamic Water System
@@ -236,6 +244,7 @@ Audio clips (7): water_river_str, Shot3, Waterfall, Birds, water_ocean_waves2, w
 Keywords (60): water, system, kripto, caustic, stbn, kws, pass, platform, specific, vec, rock, cave, pool, command, shooter, api, waves, galleon, sketchfab, dynamic, graph, require, motorboat, decal, harry, river, sandstone, lighting, terrains, splash, underwater, ocean, beach, foam, zone, shark, dam, medium, sopmod, get, boat, rbxv, decals, ykdwk, ravenloop, reflection, helpers, bubbles, eun, masks, zones, rkctj, baked, volcanic, simulation, depth, wet, sword, shovel, halberd
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f8a2f7dd6e441535.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=987#987
+Asset Store page: https://assetstore.unity.com/packages/tools/particles-effects/kws2-dynamic-water-system-323662
 Asset Store search: https://assetstore.unity.com/search?q=KWS2%20Dynamic%20Water%20System
 
 ## #988 Liquid Volume Pro 2
@@ -250,6 +259,7 @@ Package files: Liquid Volume Pro 2 v4.3.1.unitypackage (185.8 MB, 2026-11-28)
 Keywords (10): liquid, bundle, get, more, dev, freedom, club, developers, community, tutorials
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f6b9d5dbd9cb2cbc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=988#988
+Asset Store page: https://assetstore.unity.com/packages/vfx/shaders/liquid-volume-pro-2-129967
 Asset Store search: https://assetstore.unity.com/search?q=Liquid%20Volume%20Pro%202
 
 ## #989 Little Dragons Sea
@@ -268,6 +278,7 @@ Audio clips (19): Flesh Hit, Wing Flap Big1, Hit Grave, Stump, Grass Step 02, Fi
 Keywords (60): malbers, dragons, eyes, sea, dragon, drago, little, realistic, eye, toon, eggs, egg, fire, green, simple, cat, blue, big, ldsea, animators, magic, pink, blink, open, yellow, white, red, round, sans, track, dilated, colors, steps, wide, environment, hits, hit, breath, ground, wings, fonts, scales, thin, wing, flap, brain, grass, exotic, purple, rocks, drg, ball, transparency, step, lemon, bright, blend, shapes, orange, direction
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f266843e8b390451.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=989#989
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/creatures/little-dragons-sea-69048
 Asset Store search: https://assetstore.unity.com/search?q=Little%20Dragons%20Sea
 
 ## #990 Location 3 Winter - Low Poly 3D Models Pack
@@ -336,6 +347,7 @@ Scenes (3): Demo, FantasyForest_Overview, FantasyForest_Demo
 Keywords (60): rooms, mnostva, cartoon, profession, interiors, forest, fantasy, vegetation, wall, ruins, plant, book, props, books, room, table, flask, shelf, pot, landscape, jar, window, floor, picture, chair, carpet, pizza, bottle, barrel, cake, flower, mushoom, tree, rock, slice, potion, lamp, stand, scroll, poster, honey, circus, box, board, mountains, pond, brick, glass, terrain, mushroom, flowers, fence, door, painting, cabinet, magic, tile, bridge, lantern, arch
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/01284fc3b6ef3010.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=993#993
+Asset Store page: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-fantasy-forest-221028
 Asset Store search: https://assetstore.unity.com/search?q=Low%20Poly%20Fantasy%20Forest
 
 ## #994 Low Poly Plant Collections
@@ -419,6 +431,7 @@ Scenes (1): Demo scene MTM
 Keywords (31): hovl, studio, hsfiles, map, track, markers, vfx, marker, circle, loop, concrete, slab, arrow, bcg, center, glow, noise, gradient, cylinder, orbs, floor, mtm, add, point, from, ground, smoothness, blend, half, raycast, instance
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/46a0ee55368fea02.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=998#998
+Asset Store page: https://assetstore.unity.com/packages/vfx/particles/map-track-markers-vfx-131762
 Asset Store search: https://assetstore.unity.com/search?q=Map%20Track%20Markers%20VFX
 
 NEXT PAGE (41 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-41.txt

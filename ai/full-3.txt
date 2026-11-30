@@ -49,6 +49,7 @@ Prefabs (1): Campfire
 Keywords (38): campfire, protofactor, ultimate, animset, humanoid, idle, prop, protof, actor, character, kneel, sit, skewer, average, human, stand, eye, smoothness, light, sleep, lay, down, rest, grill, toss, log, www, unityassetcollection, com, lighter, flames, list, emissive, flintstones, flame, eat, matches, stick
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2f71212f3b5c7735.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=52#52
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/animset-campfire-228161
 Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20CAMPFIRE
 
 ## #53 ANIMSET CLIMBING
@@ -64,6 +65,7 @@ Package files: ANIMSET CLIMBING v1.5.unitypackage (136.5 MB, 2023-10-06)
 Keywords (46): protofactor, ultimate, climbing, animset, motions, humanoid, wall, climb, jump, unarmed, protof, actor, left, right, character, ladder, idle, down, opposite, enter, exit, bottom, top, obstacle, prepare, meter, average, human, eye, half, landing, breathe, falling, smoothness, meters, heavy, www, unityassetcollection, com, look, around, medium, apex, light, drop, from
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6575133ac4faf9f9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=53#53
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/animset-climbing-195401
 Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20CLIMBING
 
 ## #54 ANIMSET FENCING
@@ -79,6 +81,7 @@ Package files: ANIMSET FENCING v1.5.unitypackage (159.1 MB, 2023-10-09)
 Keywords (49): fencing, protofactor, ultimate, animset, humanoid, forward, attack, left, right, backwards, crouch, walk, protof, actor, run, hit, character, get, prop, sword, leap, heavy, average, human, idle, back, eye, death, combo, parry, front, smoothness, bleap, eleap, cleap, aleap, aforward, dleap, www, unityassetcollection, com, high, combat, list, draw, look, around, breathe, put
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/fd7fa5aaae5f8ffe.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=54#54
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/animset-fencing-201359
 Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20FENCING
 
 ## #55 ANIMSET MINIGUN
@@ -94,6 +97,7 @@ Package files: ANIMSET MINIGUN v1.5.unitypackage (182.8 MB, 2023-10-09)
 Keywords (60): minigun, protofactor, ultimate, animset, motions, humanoid, left, right, cover, aiming, take, forward, crouch, crouching, standing, backwards, idle, walk, back, run, get, protof, actor, character, prop, hit, obstacle, peek, grenade, meter, heavy, throw, melee, attack, strafe, climb, out, dodge, front, light, average, human, eye, half, combo, aim, dead, pass, death, landing, smoothness, shoot, look, around, hold, bminigun, cminigun, sprint, meters, medium
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/a0c3d72f4cac9537.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=55#55
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/animset-minigun-195399
 Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20MINIGUN
 
 ## #56 ANIMSET PUSH PULL CUBE
@@ -109,6 +113,7 @@ Package files: ANIMSET PUSH PULL CUBE v1.0.unitypackage (139.8 MB, 2023-10-30)
 Keywords (27): cube, push, protofactor, ultimate, pull, animset, motions, humanoid, protof, actor, prop, character, right, left, average, human, forward, eye, backwards, smoothness, idle, www, unityassetcollection, com, list, wooden, box
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8d5352d16f31c9e2.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=56#56
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/animset-push-pull-cube-218482
 Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20PUSH%20PULL%20CUBE
 
 ## #57 ANIMSET SHOTGUN
@@ -124,6 +129,7 @@ Package files: ANIMSET SHOTGUN v1.5.unitypackage (181.6 MB, 2023-10-09)
 Keywords (60): shotgun, protofactor, ultimate, animset, motions, humanoid, right, cover, left, aiming, take, forward, crouch, crouching, standing, backwards, idle, walk, back, run, protof, actor, get, prop, character, hit, peek, obstacle, grenade, meter, throw, heavy, strafe, out, dodge, climb, front, average, human, eye, light, melee, attack, dead, death, aim, pass, half, landing, smoothness, sprint, shoot, ashotgun, combo, look, around, hold, meters, medium, under
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/f0a2fd3bd21c690e.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=57#57
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/animset-shotgun-195400
 Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20SHOTGUN
 
 ## #58 ANIMSET TWO HANDED GUN
@@ -139,6 +145,7 @@ Package files: ANIMSET TWO HANDED GUN v1.5.unitypackage (172.7 MB, 2023-10-09)
 Keywords (60): gun, handed, protofactor, ultimate, animset, motions, humanoid, right, left, cover, aiming, take, crouching, crouch, forward, standing, idle, backwards, back, prop, walk, run, get, protof, actor, character, hit, obstacle, peek, grenade, meter, heavy, throw, dodge, out, strafe, climb, front, unarmed, average, human, light, shoot, eye, death, pass, dead, aim, half, melee, attack, smoothness, landing, secondary, primary, sprint, meters, look, around, hold
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/dc8fc0d88c23b17c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=58#58
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/animset-two-handed-gun-195396
 Asset Store search: https://assetstore.unity.com/search?q=ANIMSET%20TWO%20HANDED%20GUN
 
 ## #59 Asylum NPC Animations
@@ -239,6 +246,7 @@ Scenes (1): Creepy_Animatronic_Anims
 Keywords (60): animatronic, creepy, anims, controllers, forward, attack, run, back, idle, jump, stagger, walk, left, swing, paired, right, place, stab, crawl, down, state, victim, turn, loop, whole, sequence, power, attacker, start, end, inspect, stomach, pre, land, headbutt, dump, looking, around, android, spin, below, stop, buggin, out, death, sprint, wave, hello, get, behind, prop, mace, walls, static, head, top, hat, floor, skybox, pose
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/be241666ce00cfbc.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=64#64
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/creepy-animatronic-anims-257531
 Asset Store search: https://assetstore.unity.com/search?q=Creepy%20Animatronic%20Anims
 
 ## #65 Dance Mocap
@@ -287,6 +295,7 @@ Scenes (1): scene
 Keywords (60): motion, move, everyday, root, male, female, strafing, walk, run, back, left, front, right, act, jogging, mecanim, idle, emotion, chair, interaction, prop, stair, chatacter, stand, dead, happy, nod, sit, typing, meditate, say, end, down, floor, dance, talk, sneak, cry, loop, ready, pickup, start, crawl, attacked, sprint, sad, laugh, handshake, frustration, getup, stepdown, knock, standup, stop, yes, swim, jump, greet, lie, face
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/58692c6f4bd477af.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=67#67
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/everyday-motion-pack-116611
 Asset Store search: https://assetstore.unity.com/search?q=Everyday%20Motion%20Pack
 
 ## #68 Fighting Animset Pro
@@ -303,6 +312,7 @@ Prefabs (1): Maskman_LODed2
 Keywords (23): fighting, animset, maskman, body, goodhands, head, eye, loded, blue, cialo, specials, jumping, punches, glowa, kos, movement, lay, hits, logo, stretch, blocks, crouched, kicks
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/83ff538a4e280148.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=68#68
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/fighting-animset-pro-64666
 Asset Store search: https://assetstore.unity.com/search?q=Fighting%20Animset%20Pro
 
 ## #69 Frank Damages
@@ -319,6 +329,7 @@ Scenes (1): Frank_Damages
 Keywords (54): damages, frank, damage, critical, root, motion, place, stun, strong, hit, body, warrior, down, sword, katana, assassin, high, bound, mid, spear, dual, handed, great, end, start, knock, loop, wall, sting, getup, air, parrying, blade, parts, chest, head, shock, foot, screw, spin, floor, part, pants, manifest, list, lower, shoe, sowrd, glove, border, upper, shield, face, skin
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cf407a54258788c5.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=69#69
+Asset Store page: https://assetstore.unity.com/packages/3d/animations/frank-damages-191920
 Asset Store search: https://assetstore.unity.com/search?q=Frank%20Damages
 
 ## #70 Hands VR - The Ultimate Interaction Tool
@@ -402,6 +413,7 @@ Audio clips (30): Whistle Quick, Flesh Hit, Wing Flap Big1, Whistle, pistol Fire
 Keywords (60): malbers, horse, anim, animal, controller, human, clips, rider, anims, weapons, wolf, brain, left, right, ids, strafe, states, events, utilities, fly, zone, locomotion, wings, walk, actions, scriptables, camera, jump, swim, mane, mount, climb, stats, mobile, idle, fall, variables, weapon, zones, input, stat, turn, var, tasks, interactables, back, realistic, dismount, hit, environment, point, decisions, fire, run, attack, forward, target, riding, empty, hand
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/ab56929d227dbeb9.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=74#74
+Asset Store page: https://assetstore.unity.com/packages/3d/characters/animals/horse-animset-pro-riding-system-79902
 Asset Store search: https://assetstore.unity.com/search?q=Horse%20Animset%20Pro%20(Riding%20System)
 
 NEXT PAGE (4 of 43): https://vivaciousglory.github.io/unity-asset-catalog/ai/full-4.txt
