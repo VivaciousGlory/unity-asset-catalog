@@ -138,7 +138,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
       <kbd>/</kbd>
     </div>
     <div class="meta" id="meta"></div>
-    <button class="btn" id="drivebtn" title="Where the hard drive's Unity Packages folder is on this computer">Drive location</button>
+    <button class="btn" id="drivebtn" hidden title="Where the hard drive's Unity Packages folder is on this computer">Drive location</button>
     <button class="btn" id="picksbtn" title="Your picks">⭐<span class="pl"> Picks</span> <b id="pickcount"></b></button>
     <button class="btn" id="theme" title="Toggle theme">◐</button>
   </div>
@@ -406,7 +406,7 @@ function pickSection(kind, ids, title, note, actions) {
     (items.length ? names.map(g => {
       const list = groups.get(g).sort((a, b) => a.name.localeCompare(b.name));
       return `<div class="pickgroup"><div class="grouphead"><h3>📁 ${esc(g)} <span>${list.length}</span></h3>` +
-        `<button class="btn" data-copypaths="${kind}|${esc(g)}" title="Copy the package file paths of everything in this folder">Copy paths</button></div>` +
+        `</div>` +
         `<div class="grid">${list.map(e => card(e, "", [], { remove: kind })).join("")}</div></div>`;
     }).join("") : `<div class="empty">No picks yet. Tap ☆ on any asset to add it here.</div>`) + `</section>`;
 }
@@ -538,11 +538,10 @@ function open(id) {
         <div>Pipeline</div><div>${(e.pipes||[]).map(p => `<span class="pipe ${esc(p)}">${esc(p)}</span>`).join(" ") || "—"}</div>
         <div>Installs to</div><div class="path">${(e.top||[]).map(t => "Assets/" + esc(t)).join("<br>") || "—"}</div>
         <div>Hard drive</div><div><b>💽 ${esc(e.drive)}</b></div>
-        <div>On the drive</div><div class="path">${esc(drivePath(e.drive, e.folder))} <button class="btn copy" data-copy="${esc(drivePath(e.drive, e.folder))}">Copy</button></div>
         <div>Asset Store</div><div class="store">${/^https:\/\/assetstore\.unity\.com\/packages\//.test(e.store||"") ? `<a class="btn storebtn" href="${esc(e.store)}" target="_blank" rel="noopener">Open on Asset Store ↗</a> ` : ""}<a href="https://assetstore.unity.com/search?q=${encodeURIComponent(e.name.replace(/\bv?\d+(\.\d+)+.*/,""))}" target="_blank" rel="noopener">Search for it ↗</a></div>
       </div>
       <h3>Package files</h3>
-      <ul class="files">${e.files.map(f => `<li><span class="path">${esc(f.n)}</span> · ${(f.s/1048576).toFixed(1)} MB · ${esc(f.d)} <button class="btn copy" data-copy="${esc(drivePath(e.drive, f.p))}" title="${esc(drivePath(e.drive, f.p))}">Copy path</button></li>`).join("") || "<li>Unity project folder</li>"}</ul>
+      <ul class="files">${e.files.map(f => `<li><span class="path">${esc(f.n)}</span> · ${(f.s/1048576).toFixed(1)} MB · ${esc(f.d)}</li>`).join("") || "<li>Unity project folder</li>"}</ul>
       ${nameBlock("Prefabs inside", e.prefabs)}${nameBlock("3D models inside", e.models)}${nameBlock("Scenes", e.scenes)}${nameBlock("Audio clips", e.audioN)}
       ${e.kw && e.kw.length ? `<h3>Keywords</h3><div class="names">${e.kw.slice(0,40).map(n => `<button data-q="${esc(n)}">${esc(n)}</button>`).join("")}</div>` : ""}
       ${rel.length ? `<h3>Related assets</h3><div class="rel">${rel.map(o => card(o)).join("")}</div>` : ""}
