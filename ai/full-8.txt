@@ -8,7 +8,7 @@ Version: 1.1 | Size: 7.8 MB | Date: 2019-08-22 | Render pipelines: Not marked
 Summary: 4 prefabs, 4 3D models, 1 scenes, 5 textures, 5 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Mobile Family Pack
 Contains: 4 prefabs, 4 3D models, 1 scenes, 5 textures, 5 materials, 2 shaders
 Installs to: Assets/Mobile Family Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Mobile Family Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Mobile Family Pack
 Package files: Mobile Family Pack v1.1 (Exported).unitypackage (7.8 MB, 2019-08-22)
 Prefabs (4): Female_Parabole_A, Male_Parabole_A, Boy_Parabole_A, Girl_Parabole_A
 3D models (4): Girl_Parabole_A, Female_Parabole_A, Male_Parabole_A, Boy_Parabole_A
@@ -26,7 +26,7 @@ Version: 1.0 | Size: 669.6 MB | Date: 2023-01-05 | Render pipelines: Not marked
 Summary: 5 prefabs, 5 3D models, 1 scenes, 85 textures, 17 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Modern character 3
 Contains: 5 prefabs, 5 3D models, 1 scenes, 85 textures, 17 materials, 1 shaders
 Installs to: Assets/Modern character 3
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Modern character 3 v1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Modern character 3 v1.0
 Package files: Modern character 3 v1.0.unitypackage (669.6 MB, 2023-01-05)
 Prefabs (1): Skin_3
 3D models (1): Skin 1
@@ -43,7 +43,7 @@ Version: - | Size: 108.1 MB | Date: 2020-11-05 | Render pipelines: Not marked
 Summary: 30 prefabs, 20 3D models, 1 scenes, 45 animations, 30 textures, 20 materials. Pipeline: Not marked. Installs to: Assets/Modern People Pack
 Contains: 30 prefabs, 20 3D models, 1 scenes, 45 animations, 30 textures, 20 materials
 Installs to: Assets/Modern People Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Modern People Pack 
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Modern People Pack 
 Package files: Modern People pack.unitypackage (108.1 MB, 2020-11-05)
 Prefabs (30): Female_1_Dirty, Female_2_HighPoly, Female_1_HighPoly, Female_3_HighPoly, Men_2_LowPoly, Men_4_HighPoly, Men_5_LowPoly, Men_3_LowPoly, Men_3_Dirty, Men_2_HighPoly, Female_2_Dirty, Men_2_Dirty, Female_2_LowPoly, Men_4_LowPoly, Female_4_LowPoly, Female_4_Dirty, Female_1_LowPoly, Female_3_Dirty, Men_1_LowPoly, Men_1_HighPoly, Female_4_HighPoly, Men_5_Dirty, Men_3_HighPoly, Men_5_HighPoly, Female_5_LowPoly, Female_5_Dirty, Men_1_Dirty, Men_4_Dirty, Female_3_LowPoly, Female_5_HighPoly
 3D models (20): Men_1_LowPoly, Female_3_HighPoly, Female_1_HighPoly, Men_3_LowPoly, Men_2_LowPoly, Female_4_LowPoly, Men_1_HighPoly, Female_5_HighPoly, Men_5_HighPoly, Female_4_HighPoly, Men_3_HighPoly, Female_3_LowPoly, Men_2_HighPoly, Female_5_LowPoly, Men_5_LowPoly, Female_2_LowPoly, Men_4_HighPoly, Female_1_LowPoly, Female_2_HighPoly, Men_4_LowPoly
@@ -60,7 +60,7 @@ Version: 1.2 | Size: 343.6 MB | Date: 2023-10-23 | Render pipelines: HDRP, URP
 Summary: 73 prefabs, 43 3D models, 1 scenes, 1 animations, 129 textures, 151 materials. Pipeline: HDRP / URP. Installs to: Assets/Military
 Contains: 73 prefabs, 43 3D models, 1 scenes, 1 animations, 129 textures, 151 materials
 Installs to: Assets/Military
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Modular military character
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Modular military character
 Package files: Modular military character v1.2.unitypackage (343.6 MB, 2023-10-23)
 Prefabs (44): SM_Military_Cap2, SM_Military3_HDRP, SM_Military6_HDRP, SM_Military_Shirt2, SM_Military7_HDRP, SM_Military_Hands1_Arms_Gloves, SM_Military_Vest7, SM_Military_Rifle1, SM_Military_Rifle2_URP, Directional Light, SM_Military_Rifle2_HDRP, SM_Military_Backpack1, SM_Military_Rifle1_URP, SM_Military7, Post Process Volume, SM_Military9_HDRP, SM_Military9_URP, SM_Military_Hands1, SM_Military8_HDRP, SM_Military5_HDRP, SM_Military_Pants1, SM_Military4_HDRP, SM_Military1_HDRP, SM_Military_Rifle3_HDRP, SM_Military_All, SM_Military5_URP, SM_Military8_URP, SM_Military3_URP, SM_Military_Boots2, SM_Military2_URP, SM_Military_Hands1_Gloves, SM_Military4_URP, SM_Military_Head2, SM_Military_Hands1_Arms, SM_Military_Cap1_gas, SM_Military_Cap2_gas, Sky and Fog Volume, SM_Military_Rifle1_HDRP, SM_Military1_URP, SM_Military_Backpack1_Vest, SM_Military_Cap3_gas, SM_Military_Rifle3_URP, SM_Military2_HDRP, SM_Military7_URP
 3D models (25): SM_Military_Rifle1, SM_Military_Cap1_gas, SM_Military_Cap2_gas, SM_Military_Vest3, SM_Military_Hands1_Arms, SM_Military_Backpack1, SM_Military_Backpack1_Vest, SM_Military_Boots1, Idle, SM_Military_Shirt2, Death, SM_Military_Hands1_Arms_Gloves, SM_Military_Pants2, Jump, SM_Military_Head1, SM_Military_Cap2, Run, Crouch, SM_Military_Cap3_gas, Roll, SM_Military_Hands1_Gloves, SM_Military_All, SM_Military_Hands1, Floor, Walk
@@ -77,7 +77,7 @@ Version: - | Size: 257.9 MB | Date: 2019-01-29 | Render pipelines: Not marked
 Summary: 9 prefabs, 4 3D models, 1 scenes, 29 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/PBR_Customized_Soldier
 Contains: 9 prefabs, 4 3D models, 1 scenes, 29 textures, 13 materials
 Installs to: Assets/PBR_Customized_Soldier
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/PBR Customized Soldier
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/PBR Customized Soldier
 Package files: PBR Customized Soldier.unitypackage (257.9 MB, 2019-01-29)
 Prefabs (2): Soldier02, Weapon
 3D models (3): Weapon, Stand, Soldier
@@ -95,7 +95,7 @@ Version: - | Size: 807.2 MB | Date: 2023-02-10 | Render pipelines: Not marked
 Summary: 15 prefabs, 16 3D models, 1 scenes, 81 textures, 18 materials. Pipeline: Not marked. Installs to: Assets/Fighters_(Pack)
 Contains: 15 prefabs, 16 3D models, 1 scenes, 81 textures, 18 materials
 Installs to: Assets/Fighters_(Pack)
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/PBR Fighters Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/PBR Fighters Pack
 Package files: PBR Fighters Pack_v1.0.unitypackage (807.2 MB, 2023-02-10)
 Prefabs (1): Fighter_04
 3D models (16): Fighter_10_Mesh, Fighter_02_Mesh, Fighter_11_Mesh, Fighter_04_Mesh, Fighter_07_Mesh, Stand, Fighter_05_Mesh, Fighter_09_Mesh, FIghter_14_Mesh, Fighter_03_Mesh, Fighter_12_Mesh, Fighter_13_Mesh, Fighter_06_Mesh, Fighter_15_Mesh, Fighter_01_Mesh, Fighter_08_Mesh
@@ -112,7 +112,7 @@ Version: 1.0 | Size: 266.3 MB | Date: 2019-01-29 | Render pipelines: Not marked
 Summary: 10 prefabs, 6 3D models, 1 scenes, 30 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Soldier_Woman
 Contains: 10 prefabs, 6 3D models, 1 scenes, 30 textures, 10 materials
 Installs to: Assets/Soldier_Woman
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/PBR Women Soldier
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/PBR Women Soldier
 Package files: PBR Woman Soldier v1.0.unitypackage (266.3 MB, 2019-01-29)
 Prefabs (7): Automatic_Rifle_Yellow, Automatic_Rifle_Black, Body02, Gun, All_Character, Gun_Sleve, Rifle_Sleve_Mesh
 3D models (6): Automatic_Rifle_Mesh, Gun_Sleve_Mesh, Stand, Rifle_Sleve_Mesh, Gun_Mesh, Soldier_Women_Mesh
@@ -129,7 +129,7 @@ Version: 1.0 | Size: 365.3 MB | Date: 2022-03-03 | Render pipelines: Not marked
 Summary: 13 prefabs, 292 3D models, 1 scenes, 12 animations, 48 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Prisoners Pack
 Contains: 13 prefabs, 292 3D models, 1 scenes, 12 animations, 48 textures, 13 materials
 Installs to: Assets/Prisoners Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Prisoners Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Prisoners Pack
 Package files: Prisoners Pack v1.0.unitypackage (365.3 MB, 2022-03-03)
 Prefabs (2): Prisoner-04, Demo_Background
 3D models (60): Prisoner-02@Idle1, Prisoner@Attack2, Prisoner-03@Death, Prisoner@Idle, Prisoner@Sneak Back, Prisoner-02@Damage2, Prisoner-03@Damage2, Prisoner-04@Idle1, Prisoner01@Sneak Back, Prisoner@Run Back, Prisoner@Run Right, Prisoner-02@Walk Right, Mesh, Prisoner-04@Sneak Back, Prisoner-02@Attack3, Prisoner@Sneak, Prisoner-03@Sneak Idle, Prisoner@Walk, Prisoner@Aggro, Prisoner@Walk Back, Prisoner@Walk Right, Prisoner-04@Sneak Idle, Prisoner@Run, Prisoner@Walk Left, Prisoner@Sneak Left, Prisoner-04@Sneak, Prisoner-02@Sneak Right, Prisoner@Run Left, Prisoner-03@Run Back, Prisoner@Sneak Right, Prisoner-04@Jump, Prisoner@Damage1, Prisoner01@Sneak Idle, Prisoner01@Attack2, Prisoner-02@Walk, Prisoner-02@Walk Left, Prisoner01@Damage1, Prisoner-02@Run Left, Prisoner01@Walk Back, Prisoner-03@Sneak Back, Prisoner-03@Run Left, Prisoner@Jump, Prisoner-03@Idle2, Prisoner01@Run Back, Prisoner-02@Sneak Left, Prisoner-03@Walk Back, Prisoner-02@Sneak Back, Prisoner01@Walk, Prisoner@Death, Prisoner@Sneak Idle, Prisoner-04@Run Back, Prisoner-03@Sneak Right, Prisoner01@Jump, Prisoner01@Sneak Right, Prisoner-04@Sneak Right, Prisoner-03@Attack2, Prisoner-03@Walk Left, Prisoner01@Run, Prisoner01@Run Left, Prisoner01@Aggro
@@ -146,7 +146,7 @@ Version: - | Size: 589.8 MB | Date: 2023-01-03 | Render pipelines: Not marked
 Summary: 25 prefabs, 38 3D models, 1 scenes, 81 textures, 52 materials. Pipeline: Not marked. Installs to: Assets/Rebel_01
 Contains: 25 prefabs, 38 3D models, 1 scenes, 81 textures, 52 materials
 Installs to: Assets/Rebel_01
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Rebel Full Pakage
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Rebel Full Pakage
 Package files: Rebels.unitypackage (589.8 MB, 2023-01-03)
 Prefabs (7): Rebel_e4, Rebel_d4, Rebel_f1, Rebel_b2, Rebel_с4, Rebel_a3, Rebel_all
 3D models (19): Balaclava, Rebel_с2, Shemagh, Rebel_d4, Rebel_f3, Pockets, Rebel_e1, Pants, Rebel_all, Rebel_b1, Rebel_a2, Shirt, Head, Glasses, Jacket, Mask, Gun, Panama, Chest_rig
@@ -163,7 +163,7 @@ Version: - | Size: 398.1 MB | Date: 2023-09-15 | Render pipelines: Not marked
 Summary: 7 3D models, 1 scenes, 29 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/Soldier_ru
 Contains: 7 3D models, 1 scenes, 29 textures, 16 materials
 Installs to: Assets/Soldier_ru
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Russian Soldier Camo Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Russian Soldier Camo Pack
 Package files: Russian Soldier Camo Pack.unitypackage (398.1 MB, 2023-09-15)
 3D models (5): Soldier_ru_03, Soldier_ru_bags, Soldier_ru_customazible, Soldier_ru_vest, Soldier_ru_helmet
 Scenes (1): Soldier_russian
@@ -180,7 +180,7 @@ Version: 1.0 | Size: 20.6 MB | Date: 2023-06-21 | Render pipelines: Not marked
 Summary: 3 prefabs, 1 3D models, 1 scenes, 6 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/StudioNewPunch
 Contains: 3 prefabs, 1 3D models, 1 scenes, 6 textures, 2 materials
 Installs to: Assets/StudioNewPunch
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Skinny Guy
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Skinny Guy
 Package files: Skinny Guy v1.0.unitypackage (20.6 MB, 2023-06-21)
 Prefabs (2): SkinnyGuyLOD0, SkinnyGuyLODs
 3D models (1): SkinnyGuy
@@ -197,7 +197,7 @@ Version: - | Size: 1.6 GB | Date: 2023-06-27 | Render pipelines: Not marked
 Summary: 3 prefabs, 1 3D models, 1 scenes, 25 textures, 6 materials, 11 shaders. Pipeline: Not marked. Installs to: Assets/Elena
 Contains: 3 prefabs, 1 3D models, 1 scenes, 25 textures, 6 materials, 11 shaders, 1 docs
 Installs to: Assets/Elena
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Soldier Model 01 Customizable Character
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Soldier Model 01 Customizable Character
 Package files: Soldier Model 01 Customizable Character Pack ELENA.unitypackage (1620.8 MB, 2023-06-27)
 Prefabs (3): Elena_Ragdoll, Elena, Elena_RIG
 3D models (1): Elena_RIG
@@ -214,7 +214,7 @@ Version: - | Size: 380.3 MB | Date: 2022-03-03 | Render pipelines: Not marked
 Summary: 1 3D models, 1 scenes, 21 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/genSuit
 Contains: 1 3D models, 1 scenes, 21 textures, 1 materials
 Installs to: Assets/genSuit
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Suit Character Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Suit Character Pack
 Package files: Suit Character Pack - Generic.unitypackage (380.3 MB, 2022-03-03)
 3D models (1): genSuit
 Scenes (1): genSuit
@@ -230,7 +230,7 @@ Version: 1.0.1 | Size: 300.8 MB | Date: 2022-07-27 | Render pipelines: Not marke
 Summary: 6 prefabs, 4 3D models, 1 scenes, 34 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Survival Character
 Contains: 6 prefabs, 4 3D models, 1 scenes, 34 textures, 12 materials, 1 docs
 Installs to: Assets/Survival Character
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/survival character
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/survival character
 Package files: survival character v1.0.1.unitypackage (300.8 MB, 2022-07-27)
 Prefabs (6): SurvivalCharacter_high, SurvivalCharacter (game quality 3LOD), SurvivalCharacter (cinamatic quality 4LOD), SurvivalCharacter_very_low, SurvivalCharacter_medium, SurvivalCharacter_low
 3D models (4): character_low, character_hi, character_medium, character_very_low
@@ -246,7 +246,7 @@ Category: Characters > Realistic | Folder group: Themed
 Version: - | Size: 107.9 MB | Date: 2022-02-03 | Render pipelines: Not marked
 Summary: 9 3D models, 2 scripts, 5 textures. Pipeline: Not marked
 Contains: 9 3D models, 2 scripts, 5 textures, 1 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Thief ( Model With Animations)
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Thief ( Model With Animations)
 Package files: Thief.zip (107.9 MB, 2022-02-03)
 3D models (8): thief_low_unity, Thief_LOWPOLY-animated-max7_bone, Thief_LOWPOLY-animated-max9, thief_unity, Thief-High-animated-max7_bone, Thief-High-animated-max9, thief, thief_low
 Keywords (31): thief, crouch, run, walk, death, stab, put, away, draw, hit, idle, jump, throw, bow, take, out, all, assassination, defend, douse, arrow, knife, quick, shot, slashing, motions, light, torch, back, withdraw, anim
@@ -261,7 +261,7 @@ Version: 1.1 | Size: 36.9 MB | Date: 2021-05-11 | Render pipelines: Not marked
 Summary: 3 prefabs, 3 3D models, 1 scenes, 12 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Tyra
 Contains: 3 prefabs, 3 3D models, 1 scenes, 12 textures, 12 materials, 1 docs
 Installs to: Assets/Tyra
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Tyra
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Tyra
 Package files: Tyra v1.1.unitypackage (36.9 MB, 2021-05-11)
 Prefabs (3): Tyra Mecanim prefab, Tyra legacy Prefab, Tyra update prefab
 3D models (3): TyraMecanim, Tyralegacy, Tyraupdatepro
@@ -277,7 +277,7 @@ Category: Characters > Realistic | Folder group: Themed
 Version: - | Size: 64.7 MB | Date: 2023-07-05 | Render pipelines: Not marked
 Summary: 4 3D models, 5 textures. Pipeline: Not marked
 Contains: 4 3D models, 5 textures
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/US marines
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/US marines
 Package files: US Marines.zip (64.7 MB, 2023-07-05)
 3D models (4): usmarine_anim, usmarine_anim_low, usmarine_anim_low_Unity3D, usmarine_anim_Unity3D
 Keywords (2): usmarine, anim
@@ -292,7 +292,7 @@ Category: Characters > Realistic | Folder group: Themed
 Version: - | Size: 666.9 MB | Date: 2023-11-13 | Render pipelines: Not marked
 Summary: 120 3D models, 182 textures. Pipeline: Not marked
 Contains: 120 3D models, 182 textures, 1 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/WesternGirl FBX
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/WesternGirl FBX
 Package files: WesternGirl FBX.rar (666.9 MB, 2023-11-13)
 3D models (60): Anim_DPRoll_Bwd, Anim_DPRoll_Fwd, Anim_DPRoll_Lt, Anim_DPRoll_Rt, Anim_DPRun_Fwd, Anim_DPStrafe_Bwd, Anim_DPStrafe_Fwd, Anim_DPStrafe_Lt, Anim_DPStrafe_Rt, Anim_DPWalk_Bwd, Anim_DPWalk_Fwd, Anim_DP_Attack1, Anim_DP_Block, Anim_DP_BlockAim, Anim_DP_Dame1, Anim_DP_Death, Anim_DP_Equip, Anim_DP_Idle, Anim_DP_UnEquip, Anim_Expression_Angry, Anim_Expression_Blink, Anim_Expression_BrowCenter_Dn, Anim_Expression_BrowCenter_Up, Anim_Expression_BrowOutter_Dn, Anim_Expression_BrowOutter_Up, Anim_Expression_SayLarge, Anim_Expression_SayMedium, Anim_Expression_SaySmall, Anim_Expression_Smile, Anim_Expression_Surprise, HumanoidCrouch, HumanoidIdle, HumanoidIdleJumpUp, HumanoidJumpAndFall, HumanoidMidAir, HumanoidRun, HumanoidRunTurn, HumanoidRunTurnSharp, HumanoidStandTurn, HumanoidWalk, HumanoidWalkTurn, HumanoidWalkTurnSharp, Anim_LipSync_A, Anim_LipSync_CDGK, Anim_LipSync_E, Anim_LipSync_FV, Anim_LipSync_L, Anim_LipSync_MBP, Anim_LipSync_O, Anim_LipSync_U, Anim_LipSync_W, Anim_LipSync_Zero, Anim_ClimbRunning_1m, Anim_ClimDn_05m, Anim_Clim_05m, Anim_Clim_1m, Anim_Clim_2m, Anim_Crouch2Idle, Anim_CrouchWalk_Bwd, Anim_CrouchWalk_Fwd
 Keywords (60): clothings, anim, characters, female, locomotions, bodies, avatar, skins, dual, pistol, humanoid, pant, crouch, dirt, hairs, walk, expressions, hair, eyes, shirt, expression, lipsync, weapons, teeth, fwd, lip, sync, colt, turn, hat, floors, dpstrafe, python, underwear, idle, run, floor, fabody, faunder, wear, body, head, bikini, boots, cloth, coat, cowboy, glasses, gloves, high, heels, cover, poncho, vest, death, fahead, human, eyelash, bwd, attack
@@ -307,7 +307,7 @@ Version: - | Size: 32.8 MB | Date: 2021-05-17 | Render pipelines: Not marked
 Summary: 4 prefabs, 1 3D models, 3 scenes, 1 scripts, 1 animations, 7 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Textures
 Contains: 4 prefabs, 1 3D models, 3 scenes, 1 scripts, 1 animations, 7 textures, 4 materials, 1 docs
 Installs to: Assets/Textures, Assets/Prefab, Assets/Material
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Young Woman
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Young Woman
 Package files: Woman.unitypackage (32.8 MB, 2021-05-17)
 Prefabs (4): Young Woman, Young Woman - mobile unlit, Young Woman - mobile lit, Young Woman - mobile vertex_lit
 3D models (1): Young Woman
@@ -324,7 +324,7 @@ Version: - | Size: 665.5 MB | Date: 2022-12-03 | Render pipelines: Built-in, HDR
 Summary: 24 prefabs, 16 3D models, 3 scenes, 101 textures, 108 materials, 1 shaders. Pipeline: Built-in / HDRP / URP. Installs to: Assets/KPOP_Mina
 Contains: 24 prefabs, 16 3D models, 3 scenes, 101 textures, 108 materials, 1 shaders, 1 docs
 Installs to: Assets/KPOP_Mina
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/_K-POP_SERIES_Mina_Full -2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/_K-POP_SERIES_Mina_Full -2
 Package files: K-POP_SERIES_Mina_Full_2.unitypackage (665.5 MB, 2022-12-03)
 Prefabs (14): SK_MINA_NUDE_Censored Variant, SK_MINA_PERFORMANCE_01_no_bones_in_skirt Variant, SK_MINA_LINGERIE Variant, SK_MINA_PERFORMANCE_02_with_bones_in_skirt Variant, SK_MINA_CASUAL_01_with_bones_in_skirt Variant, SK_MINA_PERFORMANCE_01_with_bones_in_skirt Variant, SK_MINA_CASUAL_01_no_bones_in_skirt Variant, DefaultSceneRoot, SK_MINA_CASUAL_02_with_bones_in_skirt Variant, SK_MINA_PERFORMANCE_02_no_bones_in_skirt Variant, SM_MINA_PURSE Variant, SK_MINA_CASUAL_02_no_bones_in_skirt Variant, SK_MINA_AllPartsTogether Variant, SK_MINA_SHIRT_AND_PANTIES Variant
 3D models (14): SK_MINA_CASUAL_01_with_bones_in_skirt, SK_MINA_NUDE_Censored, SK_MINA_CASUAL_02_no_bones_in_skirt, SK_MINA_PERFORMANCE_02_no_bones_in_skirt, SK_MINA_PERFORMANCE_01_no_bones_in_skirt, Stand, SK_MINA_LINGERIE, SK_MINA_CASUAL_01_no_bones_in_skirt, SK_MINA_SHIRT_AND_PANTIES, SK_MINA_CASUAL_02_with_bones_in_skirt, SM_MINA_PURSE, SK_MINA_AllPartsTogether, SK_MINA_PERFORMANCE_02_with_bones_in_skirt, SK_MINA_PERFORMANCE_01_with_bones_in_skirt
@@ -341,7 +341,7 @@ Version: 2.8.14 | Size: 104.8 MB | Date: 2025-02-25 | Render pipelines: Not mark
 Summary: 4 prefabs, 47 3D models, 2 scenes, 16 scripts, 2 animations, 184 textures, 9 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/AdvancedPeopleSystem2
 Contains: 4 prefabs, 47 3D models, 2 scenes, 16 scripts, 2 animations, 184 textures, 9 materials, 2 shaders, 1 docs
 Installs to: Assets/AdvancedPeopleSystem2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Advanced People Pack 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Advanced People Pack 2
 Package files: Advanced People Pack 2 v2.8.14.rar (104.8 MB, 2025-02-25)
 Prefabs (4): MaleUI, CustomizableCharacter, SaveElement, FemaleUI
 3D models (19): FemaleOutfit_7, female@idle, MaleOutfit_6, HairPack, SpecialOutfits_3, FemaleHairPack, female, male_faceless, male@walk, male@idle, PeasantRoman, female_faceless, BackpackMale_1, male, AccessoryPack, BackpackPack, female@walk, MaleBeardPack, Stend
@@ -359,7 +359,7 @@ Version: 1.1 | Size: 29.4 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 13 prefabs, 37 3D models, 2 scenes, 48 scripts, 9 animations, 34 textures, 16 materials, 79 shaders. Pipeline: Not marked. Installs to: Assets/Akane_project
 Contains: 13 prefabs, 37 3D models, 2 scenes, 48 scripts, 9 animations, 34 textures, 16 materials, 79 shaders, 2 docs
 Installs to: Assets/Akane_project
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Akane v1.1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Akane v1.1
 Package files: Akane v1.1.unitypackage (29.4 MB, 2021-05-05)
 Prefabs (11): JumpPos, Akane_phoenix 2, CamPos, FrontPos, Sword_Kendo, Akane_Student 2, Akane_Bikini, Akane_phoenix_mecanim, Particle System 1, LookAtPos, Sword
 3D models (34): Akane@Idle_C, Akane@Idle_Atk, Akane@Walk_skirt_L, sword, Akane@Run_R, Akane@Damaged, Akane@Walk_skirt, Akane@Cry, Akane@Atk2, Akane@Walk1, Akane_phoenix, Akane@Walk_back_skirt, Akane@Cry_loop, Akane@die, Akane@Walk_L, Akane@Fear, Akane@Idle_B, Akane@Cry_nUp, Akane_Bikini, Akane@SS_L, Akane@bye, Akane@Walk_skirt_R, Akane@Jump, Akane@SS_C, Akane@Idle_A, Akane@Run_L, Sword_Kendo, Akane_Student1, Akane@Walk_R, Akane@Walk_back, Akane@Cute1, Akane@Run, Akane@ANG2, Akane@SS_R
@@ -377,7 +377,7 @@ Version: 1.0 | Size: 445.2 MB | Date: 2024-05-15 | Render pipelines: Not marked
 Summary: 75 prefabs, 124 3D models, 17 scenes, 5 scripts, 13 animations, 211 textures, 226 materials. Pipeline: Not marked. Installs to: Assets/Suriyun
 Contains: 75 prefabs, 124 3D models, 17 scenes, 5 scripts, 13 animations, 211 textures, 226 materials, 2 docs
 Installs to: Assets/Suriyun
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Anime Girls Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Anime Girls Pack
 Package files: Anime Girls Pack v1.0.unitypackage (445.2 MB, 2024-05-15)
 Prefabs (72): Water_Spirit, Aki_Bikini, Tsuyu_Nobra, Particle System 1, ButterflyA, Ai_bikini_nobra, Eri_pajama, Kazuko_bikini, Kaoru, Emika, Zombie_girlA, Ai_bikini, Fumiko_bikini, Rin_bikini, Masa_schooluniform, Masa_bikini, Sensei_Bikini, Masa_nobra, Aki, Tsuyu, Rin_hat, Kaoru_nobra, Kazuko_nobra, Kazuko, Sakura, Tsuyu_Bikini, Kaoru_Pajama, Masa_pajama, Eri_schooluniform, Aki_V2, Rin_schooluniform, Ai, Eri_sweather, Sensei_v2, Naoko, Sensei, Rin, Fumiko_nobra, SakuraB, Hoshi_Nobra, Naoko_Nobra, Hoshi_Bikini, Aki_nobra, Riko_optimized, Masa, Eri_nobra, Tsuyu_withhat, Ai_pajama, Emika_pajama, Naoko_Bikini, Riko_Bikini, SakuraD, Fumiko, Kazuko_V2, Emika_nobra, SakuraC, Fumiko_schooluniform, Riko_Nobra, Fumiko_Pajama, Emika_bikini, ... (+12 more)
 3D models (60): Fox_ears_separate, Kazuko, Rin, Anim@PoseA_wing, Elf_ears, Anim@Angpose_wing, Anim@Fly_narmalB_wing, Emika, Hoshi_Bikini, Eri_schooluniform, Fumiko_schooluniform, Anim@CastspellB_wing, Emika_pajama, Fumiko, Riko_optimized, Sensei, Anim@Atk4_wing, Kazuko_bikini, Anim@Run_L_wing, Masa_sword, Aki_Bikini, Anim@RunA_wing, Anim@Walk_R_wing, katana, Aki, Masa, Emo@Face_SadB, Naoko, Anim@Walk_L_wing, Anim@Atk1_wing, Kaoru_Pajama, Eri_hairband, Anim@Fly_narmalA_wing, Anim@Fly_idle_wing, Ai_bikini, Anim@RunA_L_wing, Eri_sweather, fashionglasses, Drakelf_ears, Anim@Idle_A_wing, HairclipA, Masa_pajama, Anim@Cutepose_wing, Anim@Run_wing, Horn_sheep, Tsuyu_Bikini, Anim@Atk_A2_wing, Rin_pajama, Anim@IdleE_wing, Hoshi, Kunai, Ai_pajama, Anim@Atk_A1_wing, Glasses_Red01, Anim@Thinking_wing, Emo@Face_SmileA, ButterflyA, Kazuko_V2, Emo@Face_EyeClose, Soldier_Cam
@@ -395,7 +395,7 @@ Version: 1.0 | Size: 49.9 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 18 3D models, 1 scenes, 2 scripts, 1 animations, 8 textures, 20 materials. Pipeline: Not marked. Installs to: Assets/KH_Girl
 Contains: 18 3D models, 1 scenes, 2 scripts, 1 animations, 8 textures, 20 materials
 Installs to: Assets/KH_Girl
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Anime High School Girl v1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Anime High School Girl v1.0
 Package files: Anime High School Girl v1.0.unitypackage (49.9 MB, 2021-05-05)
 3D models (16): KH_Girl_Skill, KH_Girl_B_Attack_1, KH_Girl_B_Dead, KH_Girl_B_Neutral_v2, KH_Girl_Attack_v2, KH_Girl_B_Dow, KH_Girl_Setup_1, KH_Girl_Kute, KH_Girl_Run, KH_Girl_B_Neutral, KH_Girl_Idle, KH_Girl_B_Skill, KH_Girl_Walk, KH_Girl_B_Attack_v2, KH_Girl_Skill_v2, KH_Girl_Attack
 Scenes (1): KH_Girl
@@ -412,7 +412,7 @@ Version: 1.11 | Size: 368.0 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 514 3D models, 1 scenes, 2 scripts, 180 textures, 247 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Aoi Character Pack Ver1.11
 Contains: 514 3D models, 1 scenes, 2 scripts, 180 textures, 247 materials, 2 shaders, 5 docs
 Installs to: Assets/Aoi Character Pack Ver1.11
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Aoi Character Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Aoi Character Pack
 Package files: Aoi Character Pack v1.11.unitypackage (368.0 MB, 2021-05-05)
 3D models (60): f02@f02_salute_01, f02_blazer_320_l, f02_schoolwear_310_h, f02@f02_thrown_20, f02@f02_greet_01, f02_blazer_310_h, f02_uniform_00_h, f02_bathtowel_02_l, f02_bathtowel_00_m, f02@f02_nod_00, f02@f02_pose_02, f02_blazer_000_l, f02@f02_liedown_01, f02@f02_jump_10_c, f02_blazer_210_m, f02_pajamas_00_l, f02@f02_refuse_00, f02@f02_down_22, f02@f02_special_20_p, f02@f02_run_00, f02_swimwear_30_h, f02@f02_crouch_20, f02_swimwear_20_l, f02@f02_crouch_20_a, f02@f02_kick_25, f02@f02_guard_21, f02_blazer_100_h, f02_schoolwear_000_m, f02_bathtowel_01_m, f02_blazer_110_h, f02@f02_crouch_20_a_p, f02@f02_kick_25_p, f02@f02_idle_00, f02@f02_jump_20_c, f02@f02_guard_20_a, f02@f02_jump_12_b, f02, f02_bathtowel_00_l, f02@f02_back_20, f02@f02_kick_23_p, f02_schoolwear_220_m, f02_blazer_310_m, f02_pajamas_00_m, f02@f02_damage_22, f02_leotard_01_l, f02_leotard_01_m, f02_blazer_200_m, f02@f02_punch_23_a_p, f02_casualwear_00_h, f02_swimwear_00_l, f02@f02_jump_13_c, f02_blazer_100_l, f02_apron_00_m, f02_schoolwear_020_m, f02_blazer_220_h, f02@f02_guard_21_a, f02_swimwear_30_l, f02_schoolwear_120_h, f02@f02_damage_21_p, f02_schoolwear_110_l
 Scenes (1): aoi_viewer

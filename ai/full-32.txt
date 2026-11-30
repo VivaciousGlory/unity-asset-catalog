@@ -8,7 +8,7 @@ Version: 1.1.8b | Size: 158.3 MB | Date: 2024-05-28 | Render pipelines: Not mark
 Summary: 85 prefabs, 40 3D models, 8 scenes, 298 scripts, 27 animations, 44 audio clips, 245 textures, 184 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Invector-3rdPersonController
 Contains: 85 prefabs, 40 3D models, 8 scenes, 298 scripts, 27 animations, 44 audio clips, 245 textures, 184 materials, 2 shaders, 5 docs
 Installs to: Assets/Invector-3rdPersonController, Assets/Invector-AIController
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Invector FSM AI Template
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Invector FSM AI Template
 Package files: Invector FSM AI Template v1.1.8b.unitypackage (158.3 MB, 2024-05-28)
 Prefabs (80): Pendulum_prefab, AI_vKanata_Long, AI_Bow, ArenaLight, SpawnerExemple, healthBarSprite, cube_red, vDecal_DirtD, vDecal_Barrel, AI Test Debug, vFPSController, Hole, vGrenadeSmoke_AI, PunchingBag, vGrenadeRifleEnemys, AI - Arena_Red_Shooter, vDefaultBullet, vDecal_DirtC, vGrenadeRifle3, VirtualShield (1), SwordV_long, AI - Shooter, AI - Arena_Red_Melee, ArrowProjectile_AI, vDecal_ConcreteA, Fire, impactMetal, vDecal_Flaming, AI - ShooterCompanion, AI - ShooterSniper, VBOT2.0_Custom, octagon, vDecal_DirtA, AI - Arena_Blue_Shooter, aiHealth-Item, impactConcrete, spike, AI - CivilianAgressive, vGreatShield, Cover, TutorialCanvas, vDecal_GlassA, recoilMetal, AI - BasicMelee_Armed, vDecal_DirtB, vGrenade_AI, AI_vAssaultRifle, AI_SwordV_long, AI_MiniGun, AI - Blind, AI_vGreatShield, vBarrelsCover, vDecal_DirtE, vMiniGuntBullet, impactDirt, vHandgun, AI - Melee, AI - ShooterCover, AI - CivilianPassive, vDecal_WoodA, ... (+20 more)
 3D models (40): vBow, Shooter_UpperBodyPoses, SwordV_short, bullet, health, Shooter_Archery, Ladder_Action_Animation_R, Ladder_Action_Animation_L, octagon, invector-icon, SwordV_long, VBOT_LOD, vBoss, Shooter_StrafeMoveset, EntityPreview, Basic_Actions, sphere-health, Basic_StrafeMoveset, Basic_FreeMovement, Vases, MiniGun, vWeapon2.0, Shooter_Shot&Reload, Melee_CombatSet, orange_mainFloor, Melee_Strafe2HandMoveset, V-bot@Bow, vTurnOnSpotAnimations, vShield, AnimatedArrow, LocationPreview, vBarrel, bone, vBot@lowpoly, vBotArms, VbotLadderSlide, Melee_StrafeMoveset, V-bot@Highpoly, cube, vKatana_Long
@@ -27,7 +27,7 @@ Version: 2.6.2 | Size: 305.8 MB | Date: 2023-09-20 | Render pipelines: Not marke
 Summary: 276 prefabs, 72 3D models, 5 scenes, 359 scripts, 37 animations, 99 audio clips, 373 textures, 269 materials, 6 shaders. Pipeline: Not marked. Installs to: Assets/Invector-3rdPersonController
 Contains: 276 prefabs, 72 3D models, 5 scenes, 359 scripts, 37 animations, 99 audio clips, 373 textures, 269 materials, 6 shaders, 7 docs
 Installs to: Assets/Invector-3rdPersonController
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Invector Third Person Controller - Shooter Template
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Invector Third Person Controller - Shooter Template
 Package files: Invector Third Person Controller - Shooter Template v2.6.2.unitypackage (305.8 MB, 2023-09-20)
 Prefabs (80): FloorLong, vShooterOnly_Inventory, vCollectableRPG, vAmmoAssaultRifle_NoInventory, H6 Variant, Pendulum_prefab, impactConcreteWall Variant, vShooterMelee_NoInventory, ItemSlot, ScoreGameCanvas, GameStyleSelector_Shooter, Collectable_PotionStaminaUp, ArrowProjectile_NoInventory, vMeleeDisplayWeapon_Standalone, ShooterStatue, ShortSword_NOInventory, base_floor_b, lockOnSprite, vAmmoRPG_Inventory, vAssaultRifle_Inventory_v2, ShooterTraining_Table_Shield, ShortKatana_NOInventory, MeleeCombat_Hive, Collectable_Short Sword, cardboardBox, ThrowManager, vWeapon2.0, vCollectable_vRifle, vDecal_DirtD, vDecal_Barrel, dustSplash, AutoCrouchTrigger_prefab, ShooterAttachments, Collectable_Great Katana, ShooterEquipSlot 1, AssaultRifleModel, vShotgun-detach, spikes, Collectable_Short Katana, MovingPlatform_prefab, spike_base, SpikeFloor_prefab, Axe_NOInventory, floor_detail_b, CharacterPreview_UI, EnemyAI_C, H3 Variant, TableWithGate, DiplayData (1), DisplayHitValue, vGrenadeSmoke_AI, ramp45, SmallShield_Inventory, ClimbUp_prefab, HUD, FloorTiny, vHandgun_NO_Inventory Variant, base_floor_e, PunchingBag, VBOT2.0_BLACKEDITION, ... (+20 more)
 3D models (60): vBow, Shooter_UpperBodyPoses, SwordV_short, bullet, health, Shooter_Archery, Ladder_Action_Animation_R, Ladder_Action_Animation_L, octagon, invector-icon, Step, SwordV_long, LongOverhangWall, StatueBase, ShooterTraining_Table, StairsMesh, VBOT_LOD, BigRoom, SideWall, Shooter_StrafeMoveset, EntityPreview, ShooterTrainning_WallRail, Basic_Actions, Door, FloorMiddle, vKatana, sphere-health, Basic_StrafeMoveset, EndWall, ShooterTrainning_TargetSign, FloorShort, Basic_FreeMovement, CornerWall, Vases, AreaLine, AssaultRifleWithClip, brokenWall, vWeapon2.0, Shooter_Shot&Reload, Melee_CombatSet, wire_low_c, ShooterStatue, Melee_Strafe2HandMoveset, basicStatue, V-bot@Bow, vTurnOnSpotAnimations, Stairs, FloorTiny, Ladder, vShield, AssaultRifleWithClip_v2, sign, vAxe, Railing, AnimatedArrow, LocationPreview, vBarrel, Invector-Chest, bone, v_potion
@@ -46,7 +46,7 @@ Version: - | Size: 207.1 MB | Date: 2018-10-06 | Render pipelines: Not marked
 Summary: 107 prefabs, 86 3D models, 9 scenes, 87 scripts, 9 animations, 21 audio clips, 421 textures, 296 materials, 42 shaders. Pipeline: Not marked. Installs to: Assets/iRDS
 Contains: 107 prefabs, 86 3D models, 9 scenes, 87 scripts, 9 animations, 21 audio clips, 421 textures, 296 materials, 42 shaders, 6 docs
 Installs to: Assets/iRDS
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/IRDS  Intelligent Race Driver System
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/IRDS  Intelligent Race Driver System
 Package files: iRDS-IntelligentRaceDriverSystemv3.1.unitypackage (207.1 MB, 2018-10-06)
 Prefabs (80): New Normal V3.1, Birds, OilDrums_Combined, Racing, gt42, Mission Control Fence_FBX, 013014SSCR, MobileTerrain, Wall Tunnel02a, Mustang, GT4_Col, Honda NSX, Celica GT4, LFT, LevelLoad, Road Signs, 090114OFFRD_v2, Pine_Prefab_Red, Road_Coll, 255 30, Terrain, Lightbridge, WaterFall_Combined_Upper, Road _Assembly_FBX, WaterAll, Sea Rock_FBX, Spotlight, Replay buttons, Main_Camera, BMW M3, BackGround Music, Wall Tunnel, BMW M3 Drift, RGT, Street, CoastRoad, Tire_Combined, Skidmarks, Parkinglot_FBX, Ferrari_360, EmptyCar, WaterFall_Combined_Lower, MissionControl_FBX, Coastline, Tunnel_Gallery, Disable_Coastline, Nighttime Water, BirdEmitter, Focus, Bridge, LightBridge_WireLights, Road, Canvas, Mountain Lake, IRDSLabelObject, LightPole_Combined, Sea_Rock_FBX02, IRDSMarker, FuelTank, Sport, ... (+20 more)
 3D models (60): Mission_Control_LightPoleCutDown_FBX, Road_Assembly_FBX, Tunnel Sun Screen, MobileTerrain2, Bush6LowPoly, Honda NSX, 010614MSCL_Wheels_LOD0, 090114OFFRD_body, 090114OFFRD_winch, 090114OFFRD_towhooks, 090114OFFRD_Wheels_LOD0, Bush5LowPoly, TerrainBK1, electricalTower_set, TrackMesh, 090114OFFRD_towhitch, Tree_Generic, LightPole_FBX, Mission_Control_Fence_FBX, Sea_Rock_FBX02, 090114OFFRD_roofrack, 090114OFFRD_brushguard, 013014SSCR, 090114OFFRD_HD, Pine_Main, ScotsPineTypeB, TrackCollider, 090114OFFRD_rooflights, 090114OFFRD_skidplate, CoastRoad_FBX, Alder, gt42, 010614MSCL, roadsign, 013014SSCR_Collider, 090114OFFRD_interior, Nissan_R34_Col, Road_Coll, 013014SSCR_Wheels_LOD2, 013014SSCR_Driver, 010614MSCL_HD_Wheels, MissionControl_FBX_v2, IRDSMarkerSource, oildrum_set, Bamboo, Parkinglot_FBX, Ferrari_360, 090114OFFRD_colliders, Sycamore, NSX Col, tire_set, 010614MSCL_HD, 090114OFFRD_driver, Water_FBX, BridgeSupport_FBX, Wall Tunnel, 090114OFFRD_stepbars, 010614MSCL_Collider, Wall Tunnel02a, Gallery_FBX
@@ -65,7 +65,7 @@ Version: 1.4 | Size: 46.4 MB | Date: 2021-05-08 | Render pipelines: Not marked
 Summary: 17 prefabs, 21 3D models, 8 scenes, 10 scripts, 2 audio clips, 25 textures, 49 materials. Pipeline: Not marked. Installs to: Assets/ISMART
 Contains: 17 prefabs, 21 3D models, 8 scenes, 10 scripts, 2 audio clips, 25 textures, 49 materials, 1 docs
 Installs to: Assets/ISMART
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/ISmart - A Smart Car AI v1.4
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/ISmart - A Smart Car AI v1.4
 Package files: ISmart - A Smart Car AI v1.4.unitypackage (46.4 MB, 2021-05-08)
 Prefabs (15): Trailer Truck, SportsCar, FamilyCar, Truck, Armed, Police, CamRig, TruckTyre, FamilyCarTyre, SpeedBumps, SportsCarTyre, Ramp, ArmedTyre, RocksScatter, Rock
 3D models (21): Ramp, SportsCarTyre, FamilyCarTyre, Armed, Rock, TrackBarriers, Sport2CarChassis, ArmedTyre, TruckTyre, Track, SpeedBumps, RocksScatter, Trailer, SportsCarCollision, TruckCollision, TruckChassis, RumbleStrips, FamilyCarCollision, TrackBarriersCollision, SportsCarChassis, FamilyCarChassis
@@ -83,7 +83,7 @@ Version: 1.3.5 | Size: 350.1 MB | Date: 2023-10-09 | Render pipelines: Not marke
 Summary: 7 scripts. Pipeline: Not marked. Installs to: Assets/_HoaxGames
 Contains: 7 scripts, 1 docs
 Installs to: Assets/_HoaxGames
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/iStep
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/iStep
 Package files: iStep v1.3.5.unitypackage (350.1 MB, 2023-10-09)
 Keywords (19): step, hoax, games, grounded, result, global, iktarget, corrector, ikresult, foot, build, terrain, detector, addon, adapt, surface, slope, player, manual
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/65f3e31c49438e56.jpg
@@ -98,7 +98,7 @@ Version: - | Size: 55.8 MB | Date: 2022-10-26 | Render pipelines: Not marked
 Summary: 3 prefabs, 14 3D models, 1 scenes, 6 scripts, 10 audio clips, 53 textures, 39 materials. Pipeline: Not marked. Installs to: Assets/KeereeCarConstructor
 Contains: 3 prefabs, 14 3D models, 1 scenes, 6 scripts, 10 audio clips, 53 textures, 39 materials, 1 docs
 Installs to: Assets/KeereeCarConstructor
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Keeree Car Constructor
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Keeree Car Constructor
 Package files: Keeree Car Constructor.unitypackage (55.8 MB, 2022-10-26)
 Prefabs (3): lamp, railingMetal, garage
 3D models (14): 2606SuspensionRear, 2609Body, 2609Engine, 2606Engine, racetrack, 2606Body, garage, 2609SuspensionFL, 2606SuspensionFR, 2609SuspensionFR, lamp, 2606SuspensionFL, 2609SuspensionRear, railingMetal
@@ -116,7 +116,7 @@ Version: - | Size: 785 KB | Date: 2017-11-04 | Render pipelines: Not marked
 Summary: 1 prefabs, 2 scenes, 3 scripts, 1 audio clips, 4 textures. Pipeline: Not marked. Installs to: Assets/Loading Component
 Contains: 1 prefabs, 2 scenes, 3 scripts, 1 audio clips, 4 textures, 1 docs
 Installs to: Assets/Loading Component
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Loading Component
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Loading Component
 Package files: Loading Component.unitypackage (0.8 MB, 2017-11-04)
 Prefabs (1): LoadingObject
 Audio clips (1): loadingSfx
@@ -133,7 +133,7 @@ Version: 1.5.5 | Size: 672 KB | Date: 2023-01-11 | Render pipelines: Not marked
 Summary: 1 prefabs, 32 scripts, 66 textures. Pipeline: Not marked. Installs to: Assets/LunarConsole
 Contains: 1 prefabs, 32 scripts, 66 textures, 4 docs
 Installs to: Assets/LunarConsole
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Lunar Mobile Console
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Lunar Mobile Console
 Package files: Lunar Mobile Console - PRO 1.5.5.unitypackage (0.7 MB, 2023-01-11)
 Prefabs (1): LunarConsole
 Keywords (60): console, lunar, controllers, log, button, luconsole, controller, actions, view, plugin, variables, table, cell, lucvar, luaction, resize, warning, entry, action, overlay, popup, handle, large, background, list, entries, registry, more, help, automation, luentry, menu, clear, email, vertical, details, selected, variable, reset, lock, input, edit, unlock, horizontal, string, empty, close, clipboard, error, luexception, collapse, android, boolean, filter, lunotification, center, luview, luobject, lookup, luslider
@@ -149,7 +149,7 @@ Version: 1.5.5 | Size: 672 KB | Date: 2023-01-11 | Render pipelines: Not marked
 Summary: 1 prefabs, 32 scripts, 66 textures. Pipeline: Not marked. Installs to: Assets/LunarConsole
 Contains: 1 prefabs, 32 scripts, 66 textures, 4 docs
 Installs to: Assets/LunarConsole
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Lunar Mobile Console Pro
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Lunar Mobile Console Pro
 Package files: Lunar Mobile Console - PRO 1.5.5.unitypackage (0.7 MB, 2023-01-11)
 Prefabs (1): LunarConsole
 Keywords (60): console, lunar, controllers, log, button, luconsole, controller, actions, view, plugin, variables, table, cell, lucvar, luaction, resize, warning, entry, action, overlay, popup, handle, large, background, list, entries, registry, more, help, automation, luentry, menu, clear, email, vertical, details, selected, variable, reset, lock, input, edit, unlock, horizontal, string, empty, close, clipboard, error, luexception, collapse, android, boolean, filter, lunotification, center, luview, luobject, lookup, luslider
@@ -165,7 +165,7 @@ Version: 1.8 | Size: 3.0 MB | Date: 2019-05-07 | Render pipelines: Not marked
 Summary: 15 prefabs, 1 3D models, 1 scenes, 30 scripts, 12 animations, 6 audio clips, 20 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/UGUIMiniMap
 Contains: 15 prefabs, 1 3D models, 1 scenes, 30 scripts, 12 animations, 6 audio clips, 20 textures, 7 materials, 2 docs
 Installs to: Assets/UGUIMiniMap, Assets/Map
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Map
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Map
 Package files: Map.unitypackage (0.5 MB, 2018-04-02); UGUI MiniMap 1.8.unitypackage (2.5 MB, 2019-05-07)
 Prefabs (13): MapPoint, MapCamera, MapMidPoint, MiniMapCircle, ImageLine, RuntimeItem, MiniMap2DStatic, SnapshotCamera, MiniMapPlane, ItemPrefab, FPSController, MiniMap2D, MiniMap3D
 3D models (1): radar_occluder
@@ -183,7 +183,7 @@ Version: - | Size: 26.3 MB | Date: 2018-09-20 | Render pipelines: Not marked
 Summary: 21 prefabs, 3 scenes, 56 scripts, 376 textures, 6 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/kolmich
 Contains: 21 prefabs, 3 scenes, 56 scripts, 376 textures, 6 materials, 4 shaders, 2 docs
 Installs to: Assets/kolmich, Assets/Standard Assets
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Map/KGF Map System
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Map/KGF Map System
 Package files: KGFMapSystemv2.3.unitypackage (26.3 MB, 2018-09-20)
 Prefabs (20): KGFScreen, KGFMapIcon_east, KGFMapIcon_info, documentation (click to open), KGFMapIcon_surface_unknown, KGFMapSystem, KGFGUIRenderer, KGFMapIcon_dot_border, KGFMapIcon_air_hostile, KGFMapIcon_player, KGFMapIcon_west, KGFMapIcon_south, KGFMapIcon_player_sidescroller, KGFMapIcon_communication, KGFMapIcon_air_friend, KGFMapIcon_north, KGFMapIcon_triangle_border, KGFMapIcon_triangle, KGFMapIcon_air_unknown, KGFMapIcon_surface_big_hostile
 Scenes (3): quickstart_try_yourself, quickstart_demo, quickstart_demo_sidescroller
@@ -199,7 +199,7 @@ Version: 1.0 | Size: 5.1 MB | Date: 2019-04-06 | Render pipelines: Not marked
 Summary: 4 prefabs, 5 scripts, 20 textures. Pipeline: Not marked. Installs to: Assets/MiniMap
 Contains: 4 prefabs, 5 scripts, 20 textures, 1 docs
 Installs to: Assets/MiniMap
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Map/Mini Map
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Map/Mini Map
 Package files: MiniMap Radar System v1.0.unitypackage (5.1 MB, 2019-04-06)
 Prefabs (1): MiniMap
 Keywords (16): map, mini, arrow, markers, border, sources, marker, back, nav, rabbit, group, inner, fox, deer, canvas, controller
@@ -214,7 +214,7 @@ Version: - | Size: 18.7 MB | Date: 2022-06-20 | Render pipelines: Not marked
 Summary: 1 3D models, 30 scenes, 45 scripts, 3 animations, 79 textures, 14 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/MD_FullPackage
 Contains: 1 3D models, 30 scenes, 45 scripts, 3 animations, 79 textures, 14 materials, 5 shaders, 1 docs
 Installs to: Assets/MD_FullPackage
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Mesh Deformation Full Collection
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Mesh Deformation Full Collection
 Package files: Mesh Deformation Full Collection.unitypackage (18.7 MB, 2022-06-20)
 3D models (1): MD_Examples_Slime
 Scenes (20): MDExample_MobileMeshPainting, MDExample_FFD, MDExample_MeltController, MDExample_SculptingComplex, MDExample_SculptingTerrain, MDExample_MobileMeshEditor, MDExample_MeshFit, MDExample_MobileSculptingSimple, MDExample_SurfaceTracking, MDExample_MobileSculptingComplex, MDExample_Shaders, MDExample_SimpleModifiers, MDExample_SculptingSimple, MDExample_VertexAnimation, DEMO_VR, MDExample_TunnelCreator, MDExample_MeshPainting_2D, MDExample_MeshPainting_3D, MDExample_MeshSlime, MDExample_HexagonGrid
@@ -231,7 +231,7 @@ Version: 1.9 | Size: 6.2 MB | Date: 2019-11-16 | Render pipelines: Not marked
 Summary: 3 scripts, 29 textures, 2 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/MeshEditor
 Contains: 3 scripts, 29 textures, 2 materials, 1 shaders, 5 docs
 Installs to: Assets/MeshEditor
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Mesh Editor
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Mesh Editor
 Package files: Mesh Editor v1.9.unitypackage (6.2 MB, 2019-11-16)
 Keywords (60): gui, triangle, flat, pipe, pyramid, exported, flip, cone, square, point, star, rectangle, skins, geometry, box, spire, ramp, hollow, obelisk, circle, basket, cubemaps, concrete, selection, pentagon, lock, double, sided, computational, deep, rotate, round, background, delete, plank, select, all, bent, degree, twist, facet, right, trapizoid, octagon, reverse, tube, lamp, shade, save, sphere, ducting, thick, clear, faces, hotkeys, edges, torus, scale, off, oval
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/89bfa8ad86114aaf.jpg
@@ -245,7 +245,7 @@ Version: 1.3 | Size: 105 KB | Date: 2019-10-30 | Render pipelines: Not marked
 Summary: 1 3D models, 3 scenes, 8 scripts, 5 materials. Pipeline: Not marked. Installs to: Assets/Mesh Explosion
 Contains: 1 3D models, 3 scenes, 8 scripts, 5 materials, 1 docs
 Installs to: Assets/Mesh Explosion
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Mesh Explosion
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Mesh Explosion
 Package files: Mesh Explosion v1.3.unitypackage (0.1 MB, 2019-10-30)
 3D models (1): Icosphere
 Scenes (3): Gravity, Demo, Physics
@@ -262,7 +262,7 @@ Version: - | Size: 3.0 MB | Date: 2018-01-27 | Render pipelines: Not marked
 Summary: 5 prefabs, 1 3D models, 2 scenes, 5 scripts, 7 textures, 7 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Meshinator
 Contains: 5 prefabs, 1 3D models, 2 scenes, 5 scripts, 7 textures, 7 materials, 1 shaders, 1 docs
 Installs to: Assets/Meshinator
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Meshinator
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Meshinator
 Package files: Meshinator.unitypackage (3.0 MB, 2018-01-27)
 Prefabs (5): gray diamond, turquoise diamond, Sphere, purple diamond, lavendar diamond
 3D models (1): sourceMeshes
@@ -279,7 +279,7 @@ Version: 1.4.1 | Size: 11.8 MB | Date: 2023-08-13 | Render pipelines: Not marked
 Summary: 11 prefabs, 1 scenes, 8 scripts, 34 animations, 3 audio clips, 9 textures, 8 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/MIS-Packages
 Contains: 11 prefabs, 1 scenes, 8 scripts, 34 animations, 3 audio clips, 9 textures, 8 materials, 1 shaders, 2 docs
 Installs to: Assets/MIS-Packages
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/MIS-FreeFlying
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/MIS-FreeFlying
 Package files: MIS-FreeFlying v1.4.1.unitypackage (11.8 MB, 2023-08-13)
 Prefabs (11): FX_JetStream, MIS-FreeFlying_Basic, FX_Shockwave, WindForceVFX, FX_HardLandingCrater, MIS-FreeFlying_Melee_UpperBody, MIS-FreeFlying_Melee, MIS-FreeFlying_Shooter, Smoke, Shockwave, FX_AirTrails
 Scenes (1): MIS-FreeFlying
@@ -296,7 +296,7 @@ Version: 1.4.2 | Size: 2.7 MB | Date: 2024-07-30 | Render pipelines: Not marked
 Summary: 7 prefabs, 1 scenes, 12 scripts, 12 animations, 2 audio clips, 4 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/MIS-Packages
 Contains: 7 prefabs, 1 scenes, 12 scripts, 12 animations, 2 audio clips, 4 textures, 1 materials, 2 docs
 Installs to: Assets/MIS-Packages
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/MIS-GrapplingRope
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/MIS-GrapplingRope
 Package files: MIS-GrapplingRope v1.4.2.zip (2.7 MB, 2024-07-30)
 Prefabs (7): MIS-GrapplingRope_ShooterMelee, SpringRope, ScreenCrosshair, MIS-GrapplingRope_Melee, MIS-GrapplingRope_Basic, GrapplingRopeCollectable, MIS-GrapplingRope_Melee_UpperBody
 Scenes (1): MIS-GrapplingRope
@@ -314,7 +314,7 @@ Version: 4.7.3B | Size: 33.6 MB | Date: 2024-10-28 | Render pipelines: Built-in
 Summary: 23 scripts, 16 textures, 40 shaders. Pipeline: Built-in. Installs to: Assets/_MK
 Contains: 23 scripts, 16 textures, 40 shaders, 1 docs
 Installs to: Assets/_MK
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/MK Glow - Bloom & Lens & Glare 
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/MK Glow - Bloom & Lens & Glare 
 Package files: MK Glow - Bloom & Lens & Glare v4.7.3B.rar (33.6 MB, 2024-10-28)
 Keywords (60): mkglow, selective, variants, lens, surface, dirt, inc, flare, ramp, illumin, diffraction, transparent, cutout, newer, components, bumped, bump, spec, glossy, component, helper, configuration, add, multiply, context, composite, glow, target, gui, card, presets, mobile, read, alpha, blend, compatibility, extensions, mip, buffer, font, unlit, downsample, properties, install, wizard, copy, postprocessing, stack, presample, min, max, range, idimension, isettings, uicontent, compute, icamera, upsample, sky, styles
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/764c5470b41628f9.jpg
@@ -328,7 +328,7 @@ Version: 1.0.6 | Size: 18.9 MB | Date: 2019-08-02 | Render pipelines: Not marked
 Summary: 16 prefabs, 19 3D models, 3 scenes, 9 scripts, 1 animations, 19 textures, 8 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/taecgLibrary
 Contains: 16 prefabs, 19 3D models, 3 scenes, 9 scripts, 1 animations, 19 textures, 8 materials, 2 shaders, 1 docs
 Installs to: Assets/taecgLibrary
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Mobile Fast Shadow
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Mobile Fast Shadow
 Package files: Mobile Fast Shadow v1.0.6.unitypackage (18.9 MB, 2019-08-02)
 Prefabs (6): m_zhiwu_01, m_shitou_012, m_wujian_044, DefaultMale, NPC, MobileFastShadow
 3D models (9): m_wujian_044, m_floor, m_shitou_03, m_zhiwu_012, Idle, m_terrain, Walk, Jog, DefaultMale
@@ -345,7 +345,7 @@ Version: 2.1 | Size: 55.1 MB | Date: 2018-11-23 | Render pipelines: Not marked
 Summary: 13 prefabs, 16 3D models, 2 scenes, 9 scripts, 2 animations, 27 audio clips, 74 textures, 48 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/MSK 2.2
 Contains: 13 prefabs, 16 3D models, 2 scenes, 9 scripts, 2 animations, 27 audio clips, 74 textures, 48 materials, 5 shaders, 2 docs
 Installs to: Assets/MSK 2.2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Motorbike Starter Kit
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Motorbike Starter Kit
 Package files: Motorbike Starter Kit v2.1.unitypackage (55.1 MB, 2018-11-23)
 Prefabs (9): Main Camera, Blob Shadow Projector, Alder, Motorbike3, Motorbike3 Mobaile, Skidmarks, WheelParticle(Brake), Grid Projector, Blob Light Projector
 3D models (10): Right, Jump, motorbike2, Player, Street, Stand, Back, Palm, Alder, Ride
@@ -363,7 +363,7 @@ Version: 1.3 | Size: 145.8 MB | Date: 2023-11-02 | Render pipelines: Not marked
 Summary: 7 prefabs, 2 3D models, 2 scenes, 14 scripts, 5 audio clips, 50 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/Assets_Elevator
 Contains: 7 prefabs, 2 3D models, 2 scenes, 14 scripts, 5 audio clips, 50 textures, 10 materials
 Installs to: Assets/Assets_Elevator
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Moving Elevator System (Fully functional)
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Moving Elevator System (Fully functional)
 Package files: Moving Elevator System (Fully functional) v1.3 (1).unitypackage (145.8 MB, 2023-11-02)
 Prefabs (7): elevator_box_5floors.prefab, player, mid_section.prefab, elevator_box_10floors.prefab, frame_BOTTOM.prefab, elevator_box_20floors.prefab, top_frame.prefab
 3D models (2): frame, elevator_box_rigged
@@ -382,7 +382,7 @@ Version: 2.0 | Size: 84.2 MB | Date: 2019-10-30 | Render pipelines: Not marked
 Summary: 9 prefabs, 7 3D models, 5 scenes, 43 scripts, 3 audio clips, 102 textures, 54 materials. Pipeline: Not marked. Installs to: Assets/Models
 Contains: 9 prefabs, 7 3D models, 5 scenes, 43 scripts, 3 audio clips, 102 textures, 54 materials, 4 docs
 Installs to: Assets/Models, Assets/Standard Assets, Assets/Photon Unity Networking
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Multiplayer Car
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Multiplayer Car
 Package files: Multiplayer Car v2.0.unitypackage (84.2 MB, 2019-10-30)
 Prefabs (9): ExampleAICar, SkidSound, SuperCarR8, CollisionSound, CarCameraTF, Sparks, AICar2, CarTF, ExampleCar
 3D models (5): wF, carR8, Palm, road1, catamount
@@ -400,7 +400,7 @@ Version: 1.1 | Size: 2.1 MB | Date: 2021-05-08 | Render pipelines: Not marked
 Summary: 26 prefabs, 8 scenes, 35 scripts, 33 animations, 21 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/NEEDSIM
 Contains: 26 prefabs, 8 scenes, 35 scripts, 33 animations, 21 textures, 12 materials, 4 docs
 Installs to: Assets/NEEDSIM
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/NEEDSIM Life Simulation 1.1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/NEEDSIM Life Simulation 1.1
 Package files: NEEDSIM Life Simulation 1.1.unitypackage (2.1 MB, 2021-05-08)
 Prefabs (21): Parent, TreeSprite01, FernType01, Deer, TV, SimpleVillager, Simple Time UI, NEEDSIM Manager, InputFieldRuntimeEditing, Toys, Fox, Kid, SceneSwitcher, Bed, RabbitHole, Pond, Bunny, Homework, Lake, Dinner Table, Worker
 Scenes (8): 08 Ownership, 05 Spawn Beds, 03 Fuchsalarm, 07 Evaluation Callback, 01 Naturleben, 06 Simple Time, 02 Hasenjagd, 04 Simple Room
@@ -417,7 +417,7 @@ Version: 1.0 | Size: 10.7 MB | Date: 2022-01-06 | Render pipelines: Not marked
 Summary: 2 prefabs, 1 3D models, 1 scenes, 4 scripts, 1 animations, 2 textures, 9 materials. Pipeline: Not marked. Installs to: Assets/NPCPopulator
 Contains: 2 prefabs, 1 3D models, 1 scenes, 4 scripts, 1 animations, 2 textures, 9 materials, 2 docs
 Installs to: Assets/NPCPopulator
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/NPC Populator
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/NPC Populator
 Package files: NPC Populator v1.0 (1).unitypackage (10.7 MB, 2022-01-06)
 Prefabs (2): NPC Factory, Waypoint
 3D models (1): Robot Kyle

@@ -8,7 +8,7 @@ Version: 3.63 | Size: 57.2 MB | Date: 2021-06-24 | Render pipelines: Not marked
 Summary: 27 scripts, 22 textures. Pipeline: Not marked. Installs to: Assets/CameraPath3
 Contains: 27 scripts, 22 textures, 4 docs
 Installs to: Assets/CameraPath3
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Camera Path Animator - Animate Cutscenes with Splines
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Camera Path Animator - Animate Cutscenes with Splines
 Package files: Camera Path Animator - Animate Cutscenes with Splines 3.63.unitypackage (57.2 MB, 2021-06-24)
 Keywords (35): camera, path, list, util, orientation, tilt, speed, delay, fov, point, event, enum, controlpoints, gui, options, pathpoints, logo, dual, events, easecurves, history, colours, inspector, fovlist, store, catalog, wrapper, cpmath, control, preview, support, menu, xmlvariable, converter, upgrade
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/73f8305c3d268809.jpg
@@ -22,7 +22,7 @@ Version: 2.1 | Size: 83.7 MB | Date: 2019-04-06 | Render pipelines: Not marked
 Summary: 28 prefabs, 5 3D models, 14 scenes, 59 scripts, 8 animations, 39 textures, 118 materials, 73 shaders. Pipeline: Not marked. Installs to: Assets/CarPaintShadersAsset
 Contains: 28 prefabs, 5 3D models, 14 scenes, 59 scripts, 8 animations, 39 textures, 118 materials, 73 shaders, 1 docs
 Installs to: Assets/CarPaintShadersAsset, Assets/Standard Assets, Assets/Editor
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Car Paint - Lite
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Car Paint - Lite
 Package files: Car Paint Shaders Asset v2.1.unitypackage (83.7 MB, 2019-04-06)
 Prefabs (16): LightShaft, Sequence12, SmokeParticles, IntroAnimation, Lights, OrbitCamera, BokehParticles, Car, GlowRed, RTGroundReflection, ShaftBlue, Car_PBR_U5, CameraTarget, ShaftRed, GlowBlue, MirrorReflection
 3D models (5): SphereHighPoly, CarCollider, MaterialModel, Car, CarShadow
@@ -40,7 +40,7 @@ Version: 1.0 | Size: 182.8 MB | Date: 2019-10-29 | Render pipelines: Not marked
 Summary: 6 prefabs, 6 3D models, 1 scenes, 2 animations, 74 textures, 41 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/Car_Water_Spray_Trails
 Contains: 6 prefabs, 6 3D models, 1 scenes, 2 animations, 74 textures, 41 materials, 3 shaders
 Installs to: Assets/Car_Water_Spray_Trails
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Car Water Spray Trails
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Car Water Spray Trails
 Package files: Car Water Spray Trails 1.0.unitypackage (182.8 MB, 2019-10-29)
 Prefabs (6): Rain_Mist_Particles, Small_Splashes_Particles, Stormy_Night_Sky, Big_Splashes_Particles, Car, Car_WithAnim
 3D models (6): Stormy_Night_Sky, Car_WithAnim, Car, Pavement_Tile, Wet_Road, AnimNode
@@ -57,7 +57,7 @@ Version: 3.07 | Size: 4.8 MB | Date: 2017-11-01 | Render pipelines: Not marked
 Summary: 56 prefabs, 27 3D models, 16 scenes, 41 scripts, 5 animations, 33 textures, 28 materials. Pipeline: Not marked. Installs to: Assets/CircularGravityForce Package
 Contains: 56 prefabs, 27 3D models, 16 scenes, 41 scripts, 5 animations, 33 textures, 28 materials, 2 docs
 Installs to: Assets/CircularGravityForce Package
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Circular Gravity Force
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Circular Gravity Force
 Package files: Circular Gravity Force v3.07.unitypackage (4.8 MB, 2017-11-01)
 Prefabs (55): Car, Sphere x2, 2D Car, Wall of Cubes, Wall of Cubes 2D, Pin - CGF, Hovercraft - CGF, Gun Lazer, Bullet - Sphere +CGF Torque, SceneSettings, Car - CGF, 2D Ramp Launcher - CGF, FloorPit, Rocket, Floor, Hovercraft, Floor x2, Rocket - CGF, Bullet - Sphere -CGF Torque, CarTrap 2D - CGF, Ramp, Ramp x2, Cube, 2D Cube, Logo, Gun, UI - Slider, Ramp Launcher - CGF, RigidBodyFPSController, 2D Car - CGF, Column, FPSController, Button - Menu - Small, Button - Menu, ObstacleCourse2, Sphere, Button - View CGF, UI - Slider - World Space, HoverPlatform - CGF, Plank, FramerateCounter, 2D Rocket - CGF, Bullet - Sphere -CGF Force Point, 2D Ramp, Column Structure, Finger, 2D Wall, Thumb - CGF, CarTrap - CGF, 2D Rocket, Hover Sphere - CGF, Car Ramp CGF, CGF_Logo, Bullet - Sphere +CGF Force Point, 2D Sphere
 3D models (26): ObstacleCourse2, Sphere_Inner, Hovercraft_Glass, GunEnd, Rocket_Top, Column, HoverPlatform, Hovercraft_Frame, Cube, Rocket_End, Wheel, Ramp, Floor, CarTrap, FloorPit, Rocket_Legs, Plank, Glass, Pin, Lights, FloorX2, CGF_Logo, Rocket_Mid, Frame, Sphere_Outer, GunStock
@@ -75,7 +75,7 @@ Version: 4.0 | Size: 134.8 MB | Date: 2024-07-30 | Render pipelines: Built-in
 Summary: 32 prefabs, 8 3D models, 6 scenes, 62 scripts, 15 animations, 4 audio clips, 19 textures, 13 materials. Pipeline: Built-in. Installs to: Assets/Dias Games
 Contains: 32 prefabs, 8 3D models, 6 scenes, 62 scripts, 15 animations, 4 audio clips, 19 textures, 13 materials, 1 docs
 Installs to: Assets/Dias Games
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Climbing System
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Climbing System
 Package files: Climbing System v4.0.zip (134.8 MB, 2024-07-30)
 Prefabs (32): Vault - 0.5m, CS Camera Driven, Gameplay - Climbing System (Character Controller), TPS Camera Driven, CS Character - Mobile Variant, Ledge - 5 points, TPS Character Controller, Mobile Input Canvas, Vault - 1m, CS Canvas, Draggable Object - For Rigidbody Character Variant, Gameplay - Rigidbody, Gameplay - Character Controller, Gameplay - Climbing System (Mobile), CS Character Controller, Draggable Object, One Point Ledge, Defaul Model, Ladder - 4m (climb up) Variant, CS Rigidbody Character, Gameplay - Climbing System (Rigidbody), Ledge - 5 points - All directions Variant, Gameplay - Mobile, TPS Character - Mobile, TPS Canvas, Tutorial Trigger, Wall Run - Model, 4 unique Points Ledge Variant, Ladder - 4m (no climb up), Grab Trigger, Wall Run Trigger, TPS Character - Rigidbody
 3D models (8): Armature, Other Climbing Animations, Hang Animations, Strafe Animations, Braced Climb Animations, Locomotion--Walk_N.anim, Locomotion--Run_N.anim, Stand--Idle.anim
@@ -94,7 +94,7 @@ Version: 1.17 | Size: 1.5 MB | Date: 2019-02-07 | Render pipelines: Not marked
 Summary: 1 prefabs, 5 3D models, 1 scenes, 16 scripts, 2 textures, 2 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/ColliderView
 Contains: 1 prefabs, 5 3D models, 1 scenes, 16 scripts, 2 textures, 2 materials, 2 shaders, 1 docs
 Installs to: Assets/ColliderView
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Collider View
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Collider View
 Package files: Collider View 1.17.unitypackage (1.5 MB, 2019-02-07)
 Prefabs (1): Goober
 3D models (5): goober, goober@walk, goober@jump, goober@idle, area
@@ -111,7 +111,7 @@ Version: 2.8.9 | Size: 11.4 MB | Date: 2023-10-10 | Render pipelines: Built-in
 Summary: 35 prefabs, 6 3D models, 4 scenes, 160 scripts, 2 animations, 8 audio clips, 132 textures, 9 materials. Pipeline: Built-in. Installs to: Assets/Plugins
 Contains: 35 prefabs, 6 3D models, 4 scenes, 160 scripts, 2 animations, 8 audio clips, 132 textures, 9 materials, 5 docs
 Installs to: Assets/Plugins
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Control Freak 2 - Touch Input Made Easy
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Control Freak 2 - Touch Input Made Easy
 Package files: Control Freak 2 - Touch Input Made Easy v2.8.9.unitypackage (11.4 MB, 2023-10-10)
 Prefabs (35): Bullet, CF2-DuakStick-Rig, Scuba-Dude, CF2-Fighting-PKG-Triangle-Rig, Arcade-8-way-Joystick, CF2-JRPG, CF2-Complete-Physics-Platformer-Kit-Rig, CF2-Realistic-FPS-Prefab-Rig, CF2-Swipe-Slasher-Rig, Test-Chara, CF2-Fighting-2P2K-Rig, Help-Box-Canvas, CF2-Corgi-Engine-Jetpack-Rig, CF2-FPP-Rig, CF2-Realistic-FPS-Prefab-v1.23-Rig, Digital-Left-Right-Joystick, CF2-Webplayer-Touch-Marker-GUI, GROUND, crate_A, CF2-Watermark-Canvas, CF2-Aircraft-Rig, CF2-Gamepad-Mapping-Tester, CF2-Simple-Mouse-Rig, CF2-Corgi-Engine-v5-Rig, CF2-Base-Helicopter-Controller-Rig, CF2-Mouse-With-RMB-Rig, CF2-Axis-Debugger, CF2-Fighting-PKG-Arch-Rig, CF2-RollerBall-Rig, CF2-Edys-Vehicle-Physics, Yoke-with-Region, CF2-Gamepad-Notifier, CF2-Edys-Vehicle-Physics-Wheel, CF2-Gamepad-Mapping-Tester-Rig, CF2-Car-Simple-Digital-Rig
 3D models (4): 02_05, MuzzleFlash, Crate_A, Player
@@ -130,7 +130,7 @@ Version: 1.0.7 | Size: 10.3 MB | Date: 2023-09-20 | Render pipelines: Not marked
 Summary: 4 prefabs, 10 3D models, 2 scenes, 16 scripts, 29 animations, 14 audio clips, 65 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Cover+Shoot
 Contains: 4 prefabs, 10 3D models, 2 scenes, 16 scripts, 29 animations, 14 audio clips, 65 textures, 15 materials, 2 docs
 Installs to: Assets/Cover+Shoot
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Cover Shooting System - Third Person Shooter
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Cover Shooting System - Third Person Shooter
 Package files: Cover Shooting System - Third Person Shooter v1.0.7.zip (10.3 MB, 2023-09-20)
 Prefabs (4): Signs, ShotEffects, ScreenHUD, PickupHUD
 3D models (10): ak, rifle, fence, knee_cover, flash, car_cover, pistol, stand, char_shadow, target
@@ -149,7 +149,7 @@ Version: 2.1.1 | Size: 69.5 MB | Date: 2019-04-06 | Render pipelines: Not marked
 Summary: 14 prefabs, 23 3D models, 23 scenes, 198 scripts, 44 textures, 48 materials, 28 shaders. Pipeline: Not marked. Installs to: Assets/Packages
 Contains: 14 prefabs, 23 3D models, 23 scenes, 198 scripts, 44 textures, 48 materials, 28 shaders, 4 docs
 Installs to: Assets/Packages
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Curvy Splines
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Curvy Splines
 Package files: Curvy v2.1.1.unitypackage (69.5 MB, 2019-04-06)
 Prefabs (14): vehicle_offroad, RailtrackGeneratorSimple, Checkpoint, Spot GameObjects, rail_sleeper, Spot Meshes, Shape Extrusion, other_ring, TrainCar, Ship, rail_grass_01, SceneSwitcher, rail_car_tiny, rail_car_body
 3D models (22): rail_sleeper_d, rail_wire_attachment_a, rail_wire_attachment_b, other_ring_uv2, vehicle_offroad, other_ring_fx, vehicle_offroad_fx_01, rail_grass_01, rail_post, rail_support, rail_car_body_half, rail_bridge_support, rail_bridge_cap, rail_sleeper_a, ship_final, rail_sleeper_b, rail_car_tiny, rail_sleeper, rail_sleeper_c, rail_car_wheel, rail_car_coupling, ship_fx_01
@@ -166,7 +166,7 @@ Version: 1.10 | Size: 223.0 MB | Date: 2019-10-29 | Render pipelines: Not marked
 Summary: 103 prefabs, 42 3D models, 5 scenes, 105 scripts, 5 animations, 217 textures, 202 materials, 14 shaders. Pipeline: Not marked. Installs to: Assets/DestroyIt
 Contains: 103 prefabs, 42 3D models, 5 scenes, 105 scripts, 5 animations, 217 textures, 202 materials, 14 shaders, 6 docs
 Installs to: Assets/DestroyIt
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Destroy It Destruction Systen
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Destroy It Destruction Systen
 Package files: DestroyIt - Destruction System 1.10.unitypackage (223.0 MB, 2019-10-29)
 Prefabs (80): Column Middle DEST, Chest Top DEST, SUV_hood_DEST, Longsword DEST, SUV_Door_Back_Right_DEST, GlassShatterBig, ShockTriggerWall, SUV_Door_Front_Left_DEST, LeafParticleEffect, DirtBulletHit, SUV_Door_Back_Left_DEST, SUV_Door_Front_Right_DEST, Solid Wall, Column Marble DEST, First Person Controller, Broadleaf_Desktop_PRIST, Chest Bottom DEST, BurstFlame, Rock DEST, ActivateDestructiblesArea, HUD, SUV_Quarter Panel Front Right_DEST, Rock Large DEST, SUV_wheel_DEST, Nuke, Column Marble+Wood+Int DestDebris DEST, DefaultSmallParticle, Rocket, Sparks, Wood Post DEST, Column, rocket launcher, SmokeBlack, Muzzle Flash, GlassBulletHit, ClothDebris, WoodChipsLarge, Gas Barrel, SUV_Bumper_Front_DEST, Bullet, MetalBulletHit, Wood Post, Chipboard Wall DEST, TirePop, Embers, SUV_Quarter Panel Front Left_DEST, Cog Box DEST, Flag, ParticlesLight, BigExplosionEffect, Wood Post Long DEST, Wood Post Clean Long, Column Bottom DEST, Firemans Axe, Column Top DEST, Glass Pane +Cling Points DEST, LeafBulletHit, GlassShatterMed, Palm, Track Blinds, ... (+20 more)
 3D models (42): nuke meshes, nuke controller, gas barrel, rock, pipe wrench, cog box, Cloud Sphere, cog box (DEST), VEHICLE_SUV, generic particles, rocket launcher, gun M4, cannon, solid wall, track blinds, Construction_Worker, shockwave, wall_sconce, pole, rocket, glass pane DEST, wall_destroyed_drywall, column decorative, glass shard, simple_chest, Military SUV Engine, palm_destructible, longsword_new, rock - destroyed, blind pieces, debris chunk, wooden post, bullet streak, glass pane_DEST Colliders, headlight cone volumetric, chipboard wall, Firemans Axe, ground_target, concrete reinforced pillar, wood splinter, flag, glass pane
@@ -183,7 +183,7 @@ Version: - | Size: 144.4 MB | Date: 2018-11-29 | Render pipelines: Not marked
 Summary: 76 prefabs, 36 3D models, 5 scenes, 125 scripts, 3 animations, 177 textures, 125 materials, 94 shaders. Pipeline: Not marked. Installs to: Assets/DestroyIt - Core
 Contains: 76 prefabs, 36 3D models, 5 scenes, 125 scripts, 3 animations, 177 textures, 125 materials, 94 shaders, 4 docs
 Installs to: Assets/DestroyIt - Core
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Destroy It Destruction Systen/DestroyIt - Destruction System
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Destroy It Destruction Systen/DestroyIt - Destruction System
 Package files: destroy it.unitypackage (144.4 MB, 2018-11-29)
 Prefabs (75): Column Middle DEST, Nuke, Chest Top DEST, Longsword DEST, GlassShatterBig, Wall Drywall DEST, ShockTriggerWall, DirtBulletHit, Column Marble DEST, Chest Bottom DEST, BurstFlame, DestructionManager, BlobShadowProjector, Tree, Rock Large DEST, Column Marble+Wood+Int DestDebris DEST, DefaultSmallParticle, First Person Controller, GridProjector, Sparks, Wood Post DEST, BlobLightProjector, SmokeBlack, Muzzle Flash, Rocket, GlassBulletHit, WoodChipsLarge, Bullet, MetalBulletHit, Wood Post, Chipboard Wall DEST, TirePop, Embers, Cog Box DEST, construction_worker, Wood Post Long DEST, Wood Post Clean Long, Column Bottom DEST, Firemans Axe, Column Top DEST, Glass Pane +Cling Points DEST, GlassShatterMed, Palm, Column Marble+Int DEST, RubberBulletHit, WoodBulletHit, StuffingBulletHit, Longsword, PalmBranchesFalling, Chipboard Wall, Concrete Reinforced Pillar DEST, Cloud Sphere, DustGroundChurn, DestructibleColumnParticle, Rocket Smoke Trail, Explosion, 3rd Person Controller, Glass, Column Marble+Wood+Int DEST, BulbFlash, ... (+15 more)
 3D models (36): nuke meshes, nuke controller, cog box, Cloud Sphere, LowPolySphere, cog box (DEST), pole, generic particles, gun M4, solid wall, rocket, cogs, shockwave, longsword, glass pane DEST, wall_destroyed_drywall, Constructor, cannon, column decorative, glass shard, palm_destructible, simple_chest, wall_sconce, rocket launcher, mossy rock, debris chunk, wooden post, rock, glass pane_DEST Colliders, headlight cone volumetric, chipboard wall, Firemans Axe, ground_target, concrete reinforced pillar, wood splinter, glass pane
@@ -200,7 +200,7 @@ Version: 1.0 | Size: 3.9 MB | Date: 2021-05-08 | Render pipelines: Not marked
 Summary: 1 scenes, 5 scripts, 4 audio clips, 3 textures, 2 materials, 14 shaders. Pipeline: Not marked. Installs to: Assets/Dialogue Speaker
 Contains: 1 scenes, 5 scripts, 4 audio clips, 3 textures, 2 materials, 14 shaders, 6 docs
 Installs to: Assets/Dialogue Speaker
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Dialogue Speaker v1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Dialogue Speaker v1.0
 Package files: Dialogue Speaker v1.0.unitypackage (3.9 MB, 2021-05-08)
 Scenes (1): Demo
 Audio clips (4): you found me, then what are you, this light, not God
@@ -217,7 +217,7 @@ Version: - | Size: 42.2 MB | Date: 2019-01-21 | Render pipelines: Not marked
 Summary: 76 prefabs, 14 3D models, 26 scenes, 90 scripts, 19 animations, 8 audio clips, 213 textures, 19 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Dialogue System
 Contains: 76 prefabs, 14 3D models, 26 scenes, 90 scripts, 19 animations, 8 audio clips, 213 textures, 19 materials, 1 shaders, 49 docs
 Installs to: Assets/Dialogue System, Assets/Gizmos
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Dialouge System for unity
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Dialouge System for unity
 Package files: DialogueSystemforUnity.unitypackage (42.2 MB, 2019-01-21)
 Prefabs (74): Runic Unity UI Quest Log Window, Default Unity GUI Quest Log Window, Generic Unity UI Quest Tracker HUD Styled, Speech Bubble Dialogue UI, Mobile Unity UI Dialogue UI, Generic Unity UI Quest Log Window, Sci-fi Dialogue UI with Text Input, Default Camera Angles, Terminal inactive, Letterbox Dialogue UI, SF Unity UI Quest Tracker HUD, Generic Unity UI Quest Log Window Styled, Wheel2 Unity GUI Quest Log Window, Necromancer Unity GUI Quest Log Window, Enemy, Generic Unity UI Bark UI with Continue Button, Speech Bubble Canvas With Menu, Generic Unity UI Usable, Sci-fi Dialogue UI, SF Unity UI Selector Panel, JRPG Unity GUI Quest Log Window, Nuke Dialogue UI, SF Unity UI Quest Log Window, Wheel2 Unity UI Dialogue UI, Mobile Unity UI Quest Log Window, Generic Unity UI Quest Tracker HUD, Mobile Bundled UI, Default Dialogue UI, Runic Bundled UI, Wheel Dialogue UI, Circle Dialogue UI, SF Usable Unity UI Canvas, Computer Dialogue UI, Streamlined Dialogue UI, JRPG Dialogue UI with Continue Button, SF Unity UI Dialogue UI Response Template, Runic Unity UI Dialogue UI, Terminal active, Necromancer Dialogue UI, Computer Unity UI Dialogue UI, Sci-fi Unity GUI Quest Log Window, Blue Block, SF Unity UI Dialogue UI, Speech Bubble Canvas, Wheel1a Dialogue UI, Mobile Unity UI Quest Tracker HUD, Generic Unity UI Dialogue UI, Sergeant Graves, Generic Bundled UI, SF Unity UI Dialogue UI with Portraits, Wheel2 Dialogue UI, Dead Enemy, Celtic Dialogue UI, Generic Unity UI Bark UI, JRPG Unity UI Dialogue UI, Runic Unity UI Selector Panel, Room, JRPG2 Dialogue UI, Player, Mobile Unity UI Selector Panel, ... (+14 more)
 3D models (14): WallTypeA, WallLamp, LightBeam, FloorPanel, LargeDoorsA, Tanker, WallDividerA, CeilingA, Terminal, Pipe, mReconTroop, LightEndBox, ElectricBox, WallDividerA_atLargeDoor
@@ -235,7 +235,7 @@ Version: 1.0 | Size: 1.4 MB | Date: 2023-12-21 | Render pipelines: Not marked
 Summary: 1 3D models, 1 scenes, 2 textures, 2 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Azerilo
 Contains: 1 3D models, 1 scenes, 2 textures, 2 materials, 1 shaders, 1 docs
 Installs to: Assets/Azerilo
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Double Sided Standard Material (Mobile Ready)
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Double Sided Standard Material (Mobile Ready)
 Package files: Double Sided Standard Material (Mobile Ready) v1.0.zip (1.4 MB, 2023-12-21)
 3D models (1): Trashcan
 Scenes (1): Demo Scene
@@ -252,7 +252,7 @@ Version: 1.1 | Size: 108.7 MB | Date: 2020-12-31 | Render pipelines: Not marked
 Summary: 29 prefabs, 36 3D models, 6 scenes, 53 scripts, 5 animations, 37 audio clips, 240 textures, 259 materials, 7 shaders. Pipeline: Not marked. Installs to: Assets/Driver (TrafficSystem)
 Contains: 29 prefabs, 36 3D models, 6 scenes, 53 scripts, 5 animations, 37 audio clips, 240 textures, 259 materials, 7 shaders, 4 docs
 Installs to: Assets/Driver (TrafficSystem), Assets/Standard Assets, Assets/Gizmos
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Driver (Traffic System)
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Driver (Traffic System)
 Package files: Driver Traffic System v1.1.unitypackage (108.7 MB, 2020-12-31)
 Prefabs (29): Bus, AIContoller, ThirdPersonController, PoliceCar, Touchpad, Blob Shadow Projector, Alder, 2 Ways DPad Horizontal, Skidmarks, AIThirdPersonController, WheelParticle(Brake), 4 Ways DPad, SensitiveJoystick, PlayerIcon, MultipurposeCameraRig, ThirdPersonController(Player), Alien, MotorcycleBlack, Button, Grid Projector, 2 Ways DPad Vertical, SimpleCar, Blob Light Projector, MiniCar, MotorcycleYellow, MotorcycleRed, TrafficLight (0), TaxiCar, Joystick
 3D models (35): Light, HumanoidRunTurnSharp, Ethan, TaxiCar, HumanoidJumpAndFall, GetOutCar, StreetLights2, RideBike, HumanoidIdleJumpUp, Walls, HumanoidIdle, HumanoidMidAir, RollDoorCar, SimpleCar, GettingOffBike, HumanoidRun, HumanoidWalkTurn, HumanoidRunTurn, Palm, TrafficLight, HumanoidStandTurn, SimpleMotorcycle, MiniCar, GetInCar, CloseDoorCar, Alder, GettingOnBike, SmallCity, HumanoidWalkTurnSharp, SitInCar, OpenDoorCar, HumanoidWalk, PoliceCar, HumanoidCrouch, Bus
@@ -270,7 +270,7 @@ Version: 1.21 | Size: 940 KB | Date: 2019-04-06 | Render pipelines: Not marked
 Summary: 5 prefabs, 4 3D models, 2 scenes, 5 scripts, 2 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Easy Destructible Wall
 Contains: 5 prefabs, 4 3D models, 2 scenes, 5 scripts, 2 textures, 4 materials, 1 docs
 Installs to: Assets/Easy Destructible Wall
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Easy Destructible Wall
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Easy Destructible Wall
 Package files: Easy Destructible Wall v1.21.unitypackage (0.9 MB, 2019-04-06)
 Prefabs (5): ChunkWall_NoFracture, ChunksOnly, ChunkWall, StandardWall, Brick
 3D models (4): Ramp, Brick, ChunkWall, StandardWall
@@ -288,7 +288,7 @@ Version: 2.0.2 | Size: 2.8 MB | Date: 2025-01-08 | Render pipelines: Not marked
 Summary: 23 prefabs, 9 3D models, 13 scenes, 21 scripts, 5 textures, 12 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/RageRun Games
 Contains: 23 prefabs, 9 3D models, 13 scenes, 21 scripts, 5 textures, 12 materials, 4 shaders, 2 docs
 Installs to: Assets/RageRun Games, Assets/TextMesh Pro
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Easy Flying System 
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Easy Flying System 
 Package files: Easy Flying System v2.0.2 (14 Dec 2024).zip (2.8 MB, 2025-01-08)
 Prefabs (18): Drone Controller 3D (Mouse - Keyboard Hybrid 3), Spaceship Controller, Drone Controller 3D (Keyboard), Drone Controller 3D (GamePad), Helicopter 1, Environment, Drone 1, Flame_FX, MouseCursor, Drone Controller 3D (Mobile), Drone Controller 3D (Fully Mouse Controllable), SpaceShip 1, Drone Controller 2D (Keyboard), Drone 4 (UFO), Smoke_FX, Helicopter (Keyboard), Canvas, Rocket Controller
 3D models (5): Drone 4 (UFO), Drone 3, Spaceship 1, Rocket 1, Helicopter 1
@@ -305,7 +305,7 @@ Version: 2.1.2 | Size: 21.1 MB | Date: 2019-02-07 | Render pipelines: Built-in
 Summary: 10 prefabs, 11 scenes, 227 scripts, 2 animations, 2 audio clips, 69 textures, 1 materials. Pipeline: Built-in. Installs to: Assets/EasyMobile
 Contains: 10 prefabs, 11 scenes, 227 scripts, 2 animations, 2 audio clips, 69 textures, 1 materials, 9 docs
 Installs to: Assets/EasyMobile
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Easy Mobile Pro
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Easy Mobile Pro
 Package files: Easy Mobile Pro v2.1.2.unitypackage (21.1 MB, 2019-02-07)
 Prefabs (10): ConsentDialogButton, ToggleSwitch, DemoUtils, ConsentDialogCanvas, ConsentDialogUI, ConsentDialogToggle, ScrollableList, SoundManager, ConsentDialogClickableText, ScrollableListItem
 Scenes (11): DemoHome, PrivacyDemo, GameServicesDemo, UtilitiesDemo, InAppPurchasingDemo, NativeUIDemo, NotificationsDemo, GifDemo, AdvertisingDemo, SharingDemo, GameServicesDemo_SavedGames
@@ -322,7 +322,7 @@ Version: 3.2.1 | Size: 26.1 MB | Date: 2021-05-08 | Render pipelines: Not marked
 Summary: 14 prefabs, 13 3D models, 6 scenes, 33 scripts, 14 animations, 4 audio clips, 184 textures, 6 materials, 19 shaders. Pipeline: Not marked. Installs to: Assets/Plugins
 Contains: 14 prefabs, 13 3D models, 6 scenes, 33 scripts, 14 animations, 4 audio clips, 184 textures, 6 materials, 19 shaders, 5 docs
 Installs to: Assets/Plugins
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Easy Performant Outline 2d 3d (URP HDRP and Built in
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Easy Performant Outline 2d 3d (URP HDRP and Built in
 Package files: Easy Performant Outline 2D 3D URP HDRP and Built-in Renderer v3.2.1.unitypackage (26.1 MB, 2021-05-08)
 Prefabs (12): House_01, Road_02, Gas_station, Player, Garage, Trash_01, BG, Station, Car_03, Speech bubble, cop, Light_01
 3D models (11): cop, Light_01, Road_02, Trash_01, Car_03, House_16, Wheel_01, Station, Garage, BG, Gas_station
@@ -340,7 +340,7 @@ Version: 3 | Size: 12.5 MB | Date: 2024-05-01 | Render pipelines: HDRP
 Summary: 9 prefabs, 3 scenes, 5 scripts, 122 textures, 8 materials, 8 shaders. Pipeline: HDRP. Installs to: Assets/EasyRoads3D
 Contains: 9 prefabs, 3 scenes, 5 scripts, 122 textures, 8 materials, 8 shaders, 34 docs
 Installs to: Assets/EasyRoads3D, Assets/EasyRoads3D scenes
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Easy Roads3d Pro
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Easy Roads3d Pro
 Package files: EasyRoads3D Pro v3 v3.2.4f1.unitypackage (12.5 MB, 2024-05-01)
 Prefabs (9): Default X Crossing, X crossing, roundabout, ERRoadNetwork, Road Types, Default T Crossing, Roundabout 4 connections, ERProRoad, ERProjectLog
 Scenes (3): scene main, scene runtime - new road network, scene runtime - existing road network
@@ -356,7 +356,7 @@ Version: 1.1.4 | Size: 2.4 MB | Date: 2019-08-02 | Render pipelines: Not marked
 Summary: 6 scenes, 16 scripts, 5 textures. Pipeline: Not marked. Installs to: Assets/EasyUIMotion
 Contains: 6 scenes, 16 scripts, 5 textures, 2 docs
 Installs to: Assets/EasyUIMotion
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Easy UI Motion
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Easy UI Motion
 Package files: Easy UI Motion v1.1.4.unitypackage (2.4 MB, 2019-08-02)
 Scenes (6): Effect, Motion, Easing, Event, MainMenu, API
 Keywords (36): easy, uimotion, motion, medias, close, gizmos, emeasing, emsimple, emmotion, emopen, inspector, easing, properties, emope, emtransform, event, simple, emsingleton, apiopen, manager, load, embase, callback, component, extensions, elements, back, ground, parameter, skater, girls, rock, menu, hedgehog, emgui, api
@@ -371,7 +371,7 @@ Version: - | Size: 37.3 MB | Date: 2019-02-07 | Render pipelines: Not marked
 Summary: 10 prefabs, 8 3D models, 3 scenes, 24 scripts, 19 audio clips, 52 textures, 58 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/EVP5
 Contains: 10 prefabs, 8 3D models, 3 scenes, 24 scripts, 19 audio clips, 52 textures, 58 materials, 5 shaders, 1 docs
 Installs to: Assets/EVP5
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Edys Vehicle Physics
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Edys Vehicle Physics
 Package files: Edys Vehicle Physics.unitypackage (37.3 MB, 2019-02-07)
 Prefabs (10): Sport Coupe, L200-Green-AI, Bus, Ground Material Manager, L200-Blue, Sport Coupe II, The City, L200-Red, Sport Coupe Drift, Camera Controller
 3D models (8): Rampa, L200, colider, L200-Collider, Pixelactive_City_FBX, veBus_SP, vebus_SP_collider, sportCoupe
@@ -390,7 +390,7 @@ Version: 2.4.2.0 | Size: 248.1 MB | Date: 2021-05-08 | Render pipelines: Not mar
 Summary: 73 prefabs, 92 3D models, 21 scenes, 83 scripts, 64 animations, 95 audio clips, 141 textures, 78 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/Emerald AI
 Contains: 73 prefabs, 92 3D models, 21 scenes, 83 scripts, 64 animations, 95 audio clips, 141 textures, 78 materials, 5 shaders, 9 docs
 Installs to: Assets/Emerald AI
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Emerald AI 2.0 v2.4.2.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Emerald AI 2.0 v2.4.2.0
 Package files: Emerald AI 2.0 v2.4.2.0.rar (248.1 MB, 2021-05-08)
 Prefabs (65): Blood Hit 1, Combat Text Canvas, AI Health Bar Canvas, Camera Shake System, Slash Effect 1 (New), Healing Spell, VelluaMagician_A_SKEL, Fallen Guardian (Companion), Guardian (Summon), Hit Effect 2, Slash Effect 2 (New), Combat Text, VelluaMagician_SKEL, Bush, Emerald 3rd Person Combat Player, fallen_guardian, VelluaMagician_C_SKEL, Dust Impact, Fallen Guardian, AI Combat Text, skeleton_swordsman_allinone, Target Indicator, bush_01a, Healing Effect, Rock Projectile, Spawn Effect, AI Hit Effect 1, Fire Projectile Flame, kobold_elite_mask, HUD Canvas, Forest Golem (Companion), Fallen Guardian (Summoned Companion), Rock Projectile Hit, VelluaMagician_B_SKEL, Mystic Forest, Combat Text System, skeleton_swordsman, AI Blood Hit, tree_1, Bush Snow, Emerald Collision Sound, Destination Effect, boss_golem, Fire Projectile Hit, Damage Over Time Component, Player UI, Heart Effect, Breedable Animal Example, Super Rare Baby, Super Rare Adult, Common Baby, Common Adult, Emerald Breeding Demo Player, Player Inventory UI, Fleeing AI Example, Dust Light, Player Inventory, Hostile AI Example, Emerald Combat Demo Player, Defensive AI Example, ... (+5 more)
 3D models (60): boss_golem_skill08, fallen_guardian_walk01_02, boss_golem_death01, skeleton_swordsman_allinone, ElfMage_Down_Stand, fallen_guardian_boss_skill_attack03_1, kobold_elite_mask@skill03, kobold_elite_mask@idle01, fallen_guardian, fallen_guardian_born01, sword01, tree_1_collision, kobold_elite_mask@knockback01, ElfMage_Spawn2, ElfMage_Attack3, fallen_guardian_knockback01_03, kobold_elite_mask@detect01, ElfMage_Matinee_Pose, boss_golem, VelluaMagician_B_SKEL, kobold_elite_mask_born01, VelluaMagician_SKEL, ElfMage_Airborne_Down, boss_golem_born01, bush_01a, skeleton_swordsman, tree_1, MadMikeMoose_Faint, MadMikeMoose_Hit, kobold_elite_mask@skill_attack01, fallen_guardian_death01_06, Rake_Legendary, boss_golem_idle02, ElfMage_Stand, ElfMage_Down, fallen_guardian_run01, ElfMage_Matinee_Spawn2, ElfMage_Walk, kobold_elite_mask@walk01, VelluaMagician_C_SKEL, ElfMage_Stun, ElfMage_Attach, ElfMage_Death, kobold_elite_mask@knockback_death01, MadMikeMoose_Run, kobold_elite_mask@death01, ElfMage_Airborne_Damage, boss_golem_stun01, fallen_guardian_boss_skill_attack05, MadMikeMoose_Attack, kobold_elite_mask@loiter01, fallen_guardian_knockback_death01, fallen_guardian_stun01_03, kobold_elite_mask@stun01, ElfMage_Damage, MikeMoose, MadMikeMoose_Idle, boss_golem_walk01, fallen_guardian_knockback_death01_04, fallen_guardian_idle01_04
@@ -408,7 +408,7 @@ Version: 1.13.2 | Size: 100.4 MB | Date: 2024-09-16 | Render pipelines: Not mark
 Summary: 6 prefabs, 14 3D models, 3 scenes, 21 scripts, 2 animations, 4 audio clips, 65 textures, 76 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/EndlessBook
 Contains: 6 prefabs, 14 3D models, 3 scenes, 21 scripts, 2 animations, 4 audio clips, 65 textures, 76 materials, 1 shaders, 5 docs
 Installs to: Assets/EndlessBook
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/EndlessBook
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/EndlessBook
 Package files: EndlessBook v1.13.2.unitypackage (100.4 MB, 2024-09-16)
 Prefabs (6): Book, BookStandinOpenMiddle_High, Candle, Page, BookStandinOpenMiddle_Medium, BookStandinOpenMiddle_Low
 3D models (14): BookStandinOpenMiddle_Medium, BookStandinClosedFront, Page, CoverFrontExtras, PageBackground.L, BookStandinOpenMiddle_High, CoverBackExtras, BookStandinOpenFront, BookStandinClosedBack, Chess Scene, PageBackground.R, BookStandinOpenMiddle_Low, BookAnimated, BookStandinOpenBack
@@ -427,7 +427,7 @@ Version: 2.02 | Size: 4.4 MB | Date: 2022-02-02 | Render pipelines: Not marked
 Summary: 19 prefabs, 10 3D models, 2 scenes, 29 scripts, 26 animations, 184 textures, 13 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/IndieMarc
 Contains: 19 prefabs, 10 3D models, 2 scenes, 29 scripts, 26 animations, 184 textures, 13 materials, 1 shaders, 1 docs
 Installs to: Assets/IndieMarc
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Enemy Vision Patrol and Line of Sight
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Enemy Vision Patrol and Line of Sight
 Package files: Enemy Vision Patrol and Line of Sight v2.02.unitypackage (4.4 MB, 2022-02-02)
 Prefabs (19): NoiseZone, CharacterCapsule, NoiseFX2D, EnemyCapsule2D, Ramp45, Exclamation2D, VisionCone, PlatformerPalette, NoiseZone2D, CharacterAgent, EnemyCapsule, CharacterCapsule2D, CharacterAgent2D, Exclamation, VisionCone2D, EnemyPolice, PatrolPoint, EnemyPolice2D, NoiseFX
 3D models (9): character@run, glasses, character@death, character@idle, character@walk, Police, Agent, character@surprised, Ramp90

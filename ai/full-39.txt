@@ -7,7 +7,7 @@ Category: Vehicles (guessed from name) | Folder group: Custom Made
 Version: - | Size: 31.4 MB | Date: 2026-11-28 | Render pipelines: Not marked
 Summary: 3 3D models, 9 textures. Pipeline: Not marked
 Contains: 3 3D models, 9 textures
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/_Custom Made/Vehicles - Mercedes-Benz
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/_Custom Made/Vehicles - Mercedes-Benz
 Package files: Mercedes-Benz.zip (31.4 MB, 2026-11-28)
 3D models (3): Mercedes-Benz_E63, Mercedes Benz S500, 2020 Mercedes-Benz GLE
 Keywords (4): mercedes, benz, gle, wheel
@@ -21,7 +21,7 @@ Version: - | Size: 167.1 MB | Date: 2026-11-28 | Render pipelines: Built-in
 Summary: 13 prefabs, 91 scripts, 267 textures, 16 materials, 76 shaders. Pipeline: Built-in. Installs to: Assets/KriptoFX
 Contains: 13 prefabs, 91 scripts, 267 textures, 16 materials, 76 shaders, 2 docs
 Installs to: Assets/KriptoFX, Assets/WaterKit
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/_Custom Made/WaterKit
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/_Custom Made/WaterKit
 Package files: WaterKit kws.unitypackage (167.1 MB, 2026-11-28)
 Prefabs (12): WaterSplashes2, WaterKit_Water, FoamTrail, Decal_Duckweed, UnderwaterBulletTracer, WaterSplashes_big, BakedSplashParticleSystem, Decal_Blood, UnderwaterBubbles, WaterfallSplashes, InfiniteUnderwaterBubbles, Waterfall
 Keywords (60): water, system, kripto, caustic, stbn, kws, pass, vec, platform, specific, command, api, waves, graph, require, dynamic, decal, foam, underwater, not, build, splash, ocean, decals, helpers, lighting, bubbles, zone, quality, get, zones, volumetric, pre, reflection, features, unlit, copy, splashes, depth, instanced, duckweed, lit, stencil, blood, wet, shore, surface, quad, drops, alpha, shared, includes, video, simulation, handler, partial, buoyancy, rthandle, blur, debug
@@ -35,7 +35,7 @@ Version: 25.0 | Size: 83.2 MB | Date: 2026-11-28 | Render pipelines: Not marked
 Summary: 26 prefabs, 2 scenes, 373 scripts, 3 animations, 36 textures. Pipeline: Not marked. Installs to: Assets/Ads Package
 Contains: 26 prefabs, 2 scenes, 373 scripts, 3 animations, 36 textures, 8 docs
 Installs to: Assets/Ads Package, Assets/GoogleMobileAds, Assets/YandexMobileAds
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/_Custom Made/ZT Ads
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/_Custom Made/ZT Ads
 Package files: ZT_Ads v25.0.unitypackage (83.2 MB, 2026-11-28)
 Prefabs (21): Cube, Ads (EveryScene), 1024x768, Crashlytics, 768x1024, LARGE_BANNER, Ads ( StartupLoading), ConsentForm, CENTER, SMART_BANNER, AgeScreen, MEDIUM_RECTANGLE, ServerAdsHandler, LEADERBOARD, AdmobInit, ADAPTIVE, GameEventsAuthenctication, FULL_BANNER, FlurryEventsHandler, BANNER, SingletonCrossPromoAd
 Scenes (2): AgeVerification, DemoScene
@@ -50,7 +50,7 @@ Version: - | Size: 38 KB | Date: 2026-11-28 | Render pipelines: Not marked
 Summary: 1 scenes, 7 scripts, 1 textures. Pipeline: Not marked. Installs to: Assets/AssetBundle
 Contains: 1 scenes, 7 scripts, 1 textures
 Installs to: Assets/AssetBundle
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/_Custom Made/ZT Asset Bundle
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/_Custom Made/ZT Asset Bundle
 Package files: ZT Asset Bundlev1.1.unitypackage (0.0 MB, 2026-11-28)
 Scenes (1): AssetBundleDownloader
 Keywords (16): bundle, handler, loader, unloader, instantiator, generic, download, health, fill, bar, copy, downloader, creator, sha, manifest, generator
@@ -64,7 +64,7 @@ Version: 1.1 | Size: 30.8 MB | Date: 2026-11-28 | Render pipelines: Built-in
 Summary: 42 prefabs, 6 3D models, 13 scenes, 261 scripts, 3 animations, 14 audio clips, 165 textures, 14 materials, 4 shaders. Pipeline: Built-in. Installs to: Assets/Plugins
 Contains: 42 prefabs, 6 3D models, 13 scenes, 261 scripts, 3 animations, 14 audio clips, 165 textures, 14 materials, 4 shaders, 4 docs
 Installs to: Assets/Plugins, Assets/Ads Package, Assets/_MyAssets
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/_Custom Made/ZT Package
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/_Custom Made/ZT Package
 Package files: ZT Package v1.1.unitypackage (30.8 MB, 2026-11-28)
 Prefabs (42): Canvas, Bullet, CF2-DuakStick-Rig, Scuba-Dude, CF2-Fighting-PKG-Triangle-Rig, Arcade-8-way-Joystick, CF2-JRPG, CF2-Complete-Physics-Platformer-Kit-Rig, CF2-Realistic-FPS-Prefab-Rig, CF2-Swipe-Slasher-Rig, Test-Chara, CF2-Fighting-2P2K-Rig, Help-Box-Canvas, CF2-Corgi-Engine-Jetpack-Rig, CF2-FPP-Rig, CF2-Realistic-FPS-Prefab-v1.23-Rig, Digital-Left-Right-Joystick, ConsoleLogCanvas, CF2-Webplayer-Touch-Marker-GUI, GROUND, crate_A, RateUsDialog, CF2-Watermark-Canvas, CF2-Aircraft-Rig, CF2-Gamepad-Mapping-Tester, CF2-Corgi-Engine-v5-Rig, ExitDialog, CF2-Base-Helicopter-Controller-Rig, FreeLookCameraRig, SceneHandler, CF2-Axis-Debugger, Store Canvas, CF2-Fighting-PKG-Arch-Rig, CF2-RollerBall-Rig, CF2-Edys-Vehicle-Physics, Picker 2.0, Yoke-with-Region, CF2-Gamepad-Notifier, CF2-Edys-Vehicle-Physics-Wheel, CF2-Gamepad-Mapping-Tester-Rig, CF2-Car-Simple-Digital-Rig, InternetCheck
 3D models (4): 02_05, MuzzleFlash, Crate_A, Player
@@ -81,7 +81,7 @@ Version: 2025.1 | Size: 136.5 MB | Date: 2025-07-02 | Render pipelines: Built-in
 Summary: No Unity assets listed. Pipeline: Built-in / HDRP / URP. Installs to: Assets/Amazing Assets
 Contains: 1 docs
 Installs to: Assets/Amazing Assets
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Advanced Dissolve
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Advanced Dissolve
 Package files: Advanced Dissolve v2025.1.zip (136.5 MB, 2025-07-02)
 Keywords (8): amazing, advanced, dissolve, installer, high, definition, read, built
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/cb3193b942a4c9a0.jpg
@@ -96,7 +96,7 @@ Version: 1.4 | Size: 126.4 MB | Date: 2026-11-28 | Render pipelines: Built-in
 Summary: 12 prefabs, 13 3D models, 5 scenes, 17 scripts, 1 animations, 40 textures, 22 materials, 28 shaders. Pipeline: Built-in. Installs to: Assets/AdvancedTerrainGrass
 Contains: 12 prefabs, 13 3D models, 5 scenes, 17 scripts, 1 animations, 40 textures, 22 materials, 28 shaders, 23 docs
 Installs to: Assets/AdvancedTerrainGrass, Assets/!GET_MORE_ASSETS_FOR_FREE
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Advanced Terrain Grass
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Advanced Terrain Grass
 Package files: Advanced Terrain Grass v1.4.unitypackage (126.4 MB, 2026-11-28)
 Prefabs (12): DryGrass_Prefab, Fern_Prefab, ATG Wind Viz Prefab, rock Prefab, Nettle Prefab, ATG Wind Prefab, DryPlant_Prefab, Pineappleweed Prefab, Generic Grass Prefab, MeadowGrass_Prefab, Broadleaf Shrub [Foliage] Prefab, Fern Fishbone Prefab
 3D models (13): MeadowGrass, Atg_BaseQuad, Broadleaf Shrub Model, Atg_BaseRectHorizontal, Grass, Pineappleweed, Fern Fishbone, rock, DryGrassAndPlant, Fern, Broadleaf Shrub Model simple, Nettle, Atg_BaseRectVertical
@@ -114,7 +114,7 @@ Version: - | Size: 347.9 MB | Date: 2025-09-18 | Render pipelines: Not marked
 Summary: 29 audio clips. Pipeline: Not marked. Installs to: Assets/ALT. Electronic Dance Music Pack
 Contains: 29 audio clips, 1 docs
 Installs to: Assets/ALT. Electronic Dance Music Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/ALT_Electronic_Dance_Music_Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/ALT_Electronic_Dance_Music_Pack
 Package files: ALT_Electronic_Dance_Music_Pack_v1.0.unitypackage (347.9 MB, 2025-09-18)
 Audio clips (29): AED_My_Utopia_FULL_Loop, AED_Neon_Paradise_Short_Loop, AED_My_Utopia_FULL_END, AED_My_Utopia_noBeats_Short_End, AED_My_Utopia_Short_Loop, AED_Positive_Jingle_Loop, AED_Hyper_Drift_FULL_END, AED_Hyper_Drift_noIntro_Loop, AED_Neon_Paradise_FULL_End, AED_Dance_Flow_Version_2_Loop, AED_Dance_Flow_FULL_Loop, AED_Digital_Love_FULL_Loop, AED_My_Utopia_noBeats_Loop, AED_Hyper_Drift_FULL_Loop, AED_Dance_Flow_Short_Loop, AED_Hyper_Drift_noVocals_Loop, AED_Digital_Love_FULL_End, AED_Digital_Love_Short_Loop, AED_Digital_Love_Lite_Loop, AED_Win_Stinger, AED_Positive_Stinger, AED_Hyper_Drift_Short_Lite_2_Loop, AED_Dance_Flow_noPer_Loop, AED_Negative_Jingle_Loop, AED_Hyper_Drift_Short_Lite_1_Loop, AED_Negative_Stinger, AED_Neon_Paradise_FULL_Loop, AED_Neon_Paradise_Lite_Loop, AED_Lose_Stinger
 Keywords (26): alt, aed, music, loop, short, sfxs, hyper, drift, utopia, end, neon, paradise, dance, flow, digital, love, stinger, beats, positive, jingle, negative, intro, vocals, win, per, lose
@@ -130,7 +130,7 @@ Version: - | Size: 105 KB | Date: 2025-09-22 | Render pipelines: Not marked
 Summary: 1 scenes, 16 scripts, 1 textures. Pipeline: Not marked. Installs to: Assets/Plugins
 Contains: 1 scenes, 16 scripts, 1 textures, 1 docs
 Installs to: Assets/Plugins, Assets/Tiny Giant Studio
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Better_Mesh___Mesh_Preview_Full_insight_at_a_glance
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Better_Mesh___Mesh_Preview_Full_insight_at_a_glance
 Package files: Better_Mesh___Mesh_Preview_Full_insight_at_a_glance_v2_1_0a.rar (0.1 MB, 2025-09-22)
 Scenes (1): Sample Scene
 Keywords (44): better, tiny, giant, studio, inspector, filter, style, sheets, foldout, templates, button, manager, foldouts, skinned, renderer, preview, actions, scales, debug, artworks, size, custom, group, finder, informations, fields, gizmo, extension, sheet, domain, reload, cleanup, containers, top, box, footer, labels, cursor, scale, provider, list, tgs, edit, bounds
@@ -145,7 +145,7 @@ Version: - | Size: 120.7 MB | Date: 2025-10-07 | Render pipelines: Built-in
 Summary: 53 prefabs, 6 3D models, 2 scenes, 15 scripts, 4 animations, 41 textures, 59 materials, 5 shaders. Pipeline: Built-in. Installs to: Assets/BloodEffectsPack
 Contains: 53 prefabs, 6 3D models, 2 scenes, 15 scripts, 4 animations, 41 textures, 59 materials, 5 shaders, 3 docs
 Installs to: Assets/BloodEffectsPack
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Blood_Effects_Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Blood_Effects_Pack
 Package files: Blood_Effects_Pack_v5_2_1.zip (120.7 MB, 2025-10-07)
 Prefabs (42): Blood_Splash_05, Gut_04, BloodDecal_04_SpriteSheet, BloodDecal_03_Static, BloodDecal_01_Projector_Trail, SubSystem_BloodDecal_01_Trail_Projector_Spawner, BloodDecal_01_SpriteSheet, BloodDecal_02_Continuous_Projected, BloodDecal_01_SpriteSheet_Projected, BloodDecal_02_SpriteSheet, BloodScreen_04, Effect_Gut_SphericalSpread, BloodDecal_02_Continuous, BloodDecal_02_Static, BloodDecal_03_SpriteSheet_Projected, Blood_Splash_02_Continuous, BloodDecal_04_Static_Projected, BloodDecal_02_Static_Projected, BloodDecal_02_Trail, BloodDecal_01_Continuous, Effect_Gut_Directional, BloodDecal_02_Projector_Trail, BloodDecal_01_Static_Projected, Blood_Splash_01_Continuous, BloodDecal_02_SpriteSheet_Projected, BloodDecal_04_Static, Blood_Splash_01_WithGut, SubSystem_BloodDecal_01_Trail_Projector, SubSystem_BloodDecal_02_Trail_Projector, SubSystem_BloodDecal_02_SpriteSheet_Projector, BloodDecal_01_Static, SubSystem_BloodDecal_01_Continuous_Projector, BloodDecal_04_SpriteSheet_Projected, SubSystem_BloodDecal_03_SpriteSheet_Projector, SubSystem_BloodDecal_01_SpriteSheet_Projector, BloodDecal_01_Trail, BloodDecal_03_Static_Projected, SubSystem_BloodDecal_02_Trail_Projector_Spawner, BloodDecal_01_Continuous_Projected, BloodDecal_03_SpriteSheet, SubSystem_BloodDecal_04_SpriteSheet_Projector, SubSystem_BloodDecal_02_Continuous_Projector
 3D models (2): Gut_05, DoubleSided_Quad
@@ -163,7 +163,7 @@ Version: 1.4 | Size: 96.4 MB | Date: 2025-07-09 | Render pipelines: Not marked
 Summary: 107 prefabs, 119 3D models, 1 scenes, 9 scripts, 18 animations, 169 textures, 190 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/BoZo_StylizedModularCharacters
 Contains: 107 prefabs, 119 3D models, 1 scenes, 9 scripts, 18 animations, 169 textures, 190 materials, 4 shaders, 1 docs
 Installs to: Assets/BoZo_StylizedModularCharacters
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/BoZo Stylized Modular Characters Base Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/BoZo Stylized Modular Characters Base Pack
 Package files: BoZo Stylized Modular Characters Base Pack v1.4 (31 Jan 2025).unitypackage (96.4 MB, 2025-07-09)
 Prefabs (80): BSMC_Head_Empty, BSMC_HairFront_Fohawk, Outfit_Top_OpenShoulder_Crop, Outfit_Top_ButtonUp, Outfit_Top_OpenShoulder, BSMC_Overall_Empty, BSMC_Top_Sweater, BSMC_Feet_Sandals, Outfit_Top_Henley, BSMC_Top_CasualJacket, BSMC_Overall_Overall, BSMC_Top_DressShirt, BSMC_HairFront_WolfCut, BMSC_Feet_SportsShoes, BSMC_Feet_OfficeShoes, BSMC_LowerFace_Mustashe, BSMC_Bottom_LooseJeans, BSMC_HairFront_Messy, BSMC_HairFront_SweaptBack, BSMC_HairBack_PonyTailShort, BSMC_Bottom_Skirt, BSMC_Feet_WorkBoots, Outfit_Top_ButtonUpShort, BSMC_Top_Suspenders, BSMC_Top_Seifuku, BSMC_Bottom_BaggyPantsAnkles, BSMC_HairBack_WildTail, BSMC_Bottom_Jeans, BSMC_Bottom_PleatedSkirt, BSMC_Bottom_CargoPantsShort, BSMC_Hat_Fedora, BSMC_Hat_Beanie, BSMC_HairBack_TwinTailShort, BSMC_HairBack_DreadBack, BSMC_Feet_ShowerSandal, BSMC_HairFront_LongSweeps, BSMC_Top_Naked, BSMC_Feet_SchoolShoes, BSMC_LowerFace_MustasheChin, BSMC_HairBack_Wild, BSMC_Head_AlienAttena, BSMC_LowerFace_Goatee, BSMC_HairFront_SweaptDreads, BSMC_Bottom_BaggyPantsShort, BSMC_Feet_StreetShoes, BSMC_Bottom_CargoPants, BSMC_Bottom_DressPants, BSMC_HairFront_BangSideFlicks, BSMC_Bottom_JeanSkirt, BSMC_Bottom_BigShorts, BSMC_Gloves_Fingerless, BSMC_Feet_SlipOns, BSMC_Top_TurtleNeck, BSMC_Feet_BigBoots, BSMC_Overall_SmartDress, BSMC_HairBack_Empty, BSMC_HairBack_Flare, BMSC_Bottom_StripedPants, BSMC_Face_RoundShaded, BSMC_HairBack_ShortBob, ... (+20 more)
 3D models (60): BSMC_Outfit_Shoes_CoolShoes, BSMC_Outfit_HairBack_DreadBack, Outfit_Feet_Naked, BSMC_Outfit_Feet_Sandals, Outfit_Face_ShadedGlasses, BSMC_Outfit_Top_Henley, BSMC_Outfit_HairBack_Punk, BSMC_Outfit_HairFront_Fohawk, BSMC_Outfit_HairBack_DreadBack_Alt01, BSMC_Outfit_Top_OpenJacket, BSMC_Outfit_FrontHair_BangSideFlicks, BSMC_Outfit_Bottom_BigShorts, BSMC_Outfit_Bottom_Skirt, BSMC_Outfit_LowerFace_BushyBeard, BSMC_Outfit_HairBack_TwinTailLong_Alt01, Outfit_HairBack_LongDreads, BSMC_Outfit_HairBack_Buzzed, BMSC_Outfit_Feet_WorkBoots, BSMC_Outfit_Bottom_LooseJeans, BSMC_Outfit_Gloves_Fingerless, BSMC_Outfit_Head_Horns, BSMC_Outfit_HairBack_Scrappy_Alt01, BSMC_Outfit_HairFront_Messy, BSMC_Outfit_LowerFace_ChinGoatee, BMSC_Outfit_Bottom_StripedPants, BSMC_Outfit_HairBack_TwinTailShort, BSMC_Outfit_HairBack_PonyTailShort_Alt01, BSMC_Outfit_Top_OpenShoulder_Straps, BSMC_Outfit_HairBack_Wild, Outfit_Top_Shirt, BSMC_Outfit_Hairfront_HangingDreads_Alt01, Outfit_Bottom_BaggyPantsShort, Outfit_HairBack_LongDreads_Alt01, BSMC_Outfit_HairBack_PonyTailLong, BSMC_Outfit_Bottom_BaggyPantsAnkles, BMSC_Outfit_Bottom_YogaPants, BSMC_Outfit_HairBack_Flare, BSMC_Outfit_HairFront_Hime, BSMC_Outfit_Top_TurtleNeck, BSMC_Outfit_HairBack_Wild_Alt01, BSMC_Outfit_Hairfront_HangingDreads, BSMC_Outfit_HairBack_ShortBob, BSMC_Head, BSMC_Outfit_Feet_ShowerSandal, BSMC_Outfit_Bottom_JeanSkirt, BSMC_Outfit_FrontHair_BangSideFlicks_Alt01, BSMC_Outfit_HairFront_QuicklyHair, Outfit_Top_Naked, BMSC_Outfit_Feet_StreetShoes, BSMC_Outfit_HairBack_WildTail_Alt01, BSMC_Outfit_HairBack_Punk_Alt01, BSMC_Outfit_HairBack_ShortBob_Alt01, BSMC_Outfit_Bottom_DressPants, BSMC_Outfit_HairBack_Flare_Alt01, BSMC_Outfit_HairFront_Hime_Alt01, BSMC_Outfit_HairBack_TwinTailShort_Alt01, BSMC_Outfit_HairBack_PonyTailShort, BSMC_Outfit_HairBack_LongStreight_Alt01, BSMC_Outfit_Top_ButtonUpShort, BSMC_Outfit_HairFront_SweaptDreads
@@ -181,7 +181,7 @@ Version: - | Size: 594 KB | Date: 2025-09-15 | Render pipelines: Not marked
 Summary: 3 prefabs, 1 scenes, 15 scripts, 26 textures, 8 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Raving Bots
 Contains: 3 prefabs, 1 scenes, 15 scripts, 26 textures, 8 materials, 4 shaders, 1 docs
 Installs to: Assets/Raving Bots
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Cartoon_Explosions
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Cartoon_Explosions
 Package files: Cartoon_Explosions_FX_v1.5.unitypackage (0.6 MB, 2025-09-15)
 Prefabs (3): Crash, Splash, Boom
 Scenes (1): Example Cartoon Explosions
@@ -197,7 +197,7 @@ Version: - | Size: 24.5 MB | Date: 2025-10-07 | Render pipelines: Not marked
 Summary: 126 prefabs, 127 3D models, 2 scenes, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/CartoonLowPolyCity
 Contains: 126 prefabs, 127 3D models, 2 scenes, 1 textures, 1 materials
 Installs to: Assets/CartoonLowPolyCity
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Cartoon_Low_Poly_City_Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Cartoon_Low_Poly_City_Pack
 Package files: Cartoon_Low_Poly_City_Pack_v1.3.unitypackage (24.5 MB, 2025-10-07)
 Prefabs (39): House_14, Fence_01, TableSet_02, Road_09, Car_13, Gas_Station_02, HousePart_02, Pizza, Cloud_03, Luke_01, BG, Stairs_01, GrassPlane_04, Supermarket, Bench_02, Hydrant, Burgers, Tree_03, Hospital, Light_01, Office, Trash_01, AutoService, Rock_01, Grass_01, Basketball, Donuts, Factory_03, GrassPart_01, Flower_02, RoadSign_02, Tile_01, Hotel, Cafe, Bank, Fountain_01, Football, Police, FootballFence_01
 3D models (40): Road_01, Rock_02, Grass_01, HousePart_05, House_02, Fountain_01, RoadSign_02, Factory_02, TableSet_01, Bank, Cloud_04, Car_14, FootballFence_01, AutoService, Police, Hospital, Light_02, Football, Trash_02, Tile_01, Donuts, Tree_01, Flower_02, Hydrant, GrassPlane_02, Supermarket, Bench_03, BG, Fence_02, GrassPart_01, Office, Stairs_01, Hotel, Cafe, Burgers, Wheel_01, Gas_Station_01, Pizza, Luke_01, Basketball
@@ -215,7 +215,7 @@ Version: - | Size: 343.4 MB | Date: 2025-09-22 | Render pipelines: Not marked
 Summary: 99 audio clips. Pipeline: Not marked. Installs to: Assets/Casual & Mobile Music and Sounds Pack - Vol 1
 Contains: 99 audio clips
 Installs to: Assets/Casual & Mobile Music and Sounds Pack - Vol 1
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Casual_Mobile_Music_and_Sounds_Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Casual_Mobile_Music_and_Sounds_Pack
 Package files: Casual_Mobile_Music_and_Sounds_Pack_v1_0.rar (343.4 MB, 2025-09-22)
 Audio clips (30): Coin 3-1, Negative 07-2, Negative Retro 02, Negative 08, Hint 1-1, Casual Music Loop 14 - Variation 1, Interface Click 1-1, Positive Retro 01, Positive 08-2, Cash Register 1-1, Bells 1-1, Positive 15, Negative 10-2, Interface Click 13-1, Negative 11-2, Positive 11-1, Negative 5-1, Interface Click 2-1, Key & Lock 2-1, Casual Music Loop 08 - Variation 1, Casual Music Loop 03 - Variation 1, Casual Music Loop 02 - Variation 1, Casual Music Loop 20, Coin 9-1, Interface Click 17-1, Interface Click 10-1, Interface Click 15-6, Negative 14-2, Positive Retro 01-2, Special 1-1
 Keywords (22): music, casual, mobile, jingles, loops, loop, sfx, positive, negative, variation, interface, click, retro, coin, hint, cash, register, bells, key, lock, special, chest
@@ -231,7 +231,7 @@ Version: - | Size: 12.4 MB | Date: 2025-09-22 | Render pipelines: Built-in
 Summary: 432 prefabs, 432 3D models, 2 scenes, 1 textures, 1 materials. Pipeline: Built-in. Installs to: Assets/ithappy
 Contains: 432 prefabs, 432 3D models, 2 scenes, 1 textures, 1 materials, 1 docs
 Installs to: Assets/ithappy
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/City_3___Low_Poly_3D_Models_Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/City_3___Low_Poly_3D_Models_Pack
 Package files: City_3___Low_Poly_3D_Models_Pack_v1_1.rar (12.4 MB, 2025-09-22)
 Prefabs (52): bank_001, transport_jeep_002, landscape_entertainment_003, services_store_003, business_center_002, road_tile_river_1x1_002, transport_sport_007, pillar_006, transport_truck_006, temple_001, supermarket_008, tile_for_home_2x2_003, vegetation_007, rail_002, stadium_008, transport_old_006, tile_for_home_1x1_004, cottage_006, transport_air_002, skyscraper_005, phone_box_001, transport_purpose_007, house_small_2_006, transport_water_004, park_002, port_tile_1x1_001, hotel_004, house_art_007, transport_cool_007, road_tile_bridge_2x2_003, road_tile_1x1_005, bridge_road_004, road_tile_river_2x2_003, bench_003, beach_tile_1x1_009, transport_bus_010, house_middle_006, house_purpose_010, house_small_1_003, trash_004, bridge tower_001, road_tile_2x2_006, house_high_007, cafe_008, road_tile_bridge_1x1_004, fire_hydrant_001, bridge_tower_002, parking_tile_2x2_001, table_001, sunbed_001, port_tile_2x2_003, bridge_shroud_001
 3D models (52): tile_for_home_1x1_014, transport_jeep_008, transport_cool_007, landscape_entertainment_001, bridge_road_003, temple_008, transport_water_008, road_tile_river_2x2_005, house_middle_001, road_tile_1x1_004, beach_tile_1x1_005, house_small_2_007, transport_truck_015, road_tile_2x2_001, house_art_006, house_small_1_005, business_center_001, cafe_007, transport_old_009, transport_purpose_010, skyscraper_007, transport_air_010, bridge_shroud_001, road_tile_river_1x1_005, parking_tile_2x2_001, transport_bus_003, services_store_002, vegetation_011, trash_002, transport_sport_007, hotel_005, bench_003, house_high_007, bank_005, tile_for_home_2x2_008, stadium_010, park_010, cottage_005, pillar_003, road_tile_bridge_2x2_009, house_purpose_005, supermarket_006, fire_hydrant_001, road_tile_bridge_1x1_005, port_tile_2x2_003, rail_002, port_tile_1x1_004, bridge tower_001, table_001, phone_box_002, bridge_tower_002, sunbed_001
@@ -247,7 +247,7 @@ Category: Characters (guessed from name) | Folder group: New For Backup
 Version: - | Size: 500 KB | Date: 2025-09-17 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked
 Contains: 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/City_Man_Pixel_Character_Sprite_Pack_2
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/City_Man_Pixel_Character_Sprite_Pack_2
 Package files: City_Man_Pixel_Character_Sprite_Pack_2.zip (0.5 MB, 2025-09-17)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/8e919b789939bf5b.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=964#964
@@ -259,7 +259,7 @@ Category: Skyboxes (guessed from name) | Folder group: New For Backup
 Version: 1.7.0 | Size: 1.8 MB | Date: 2025-07-10 | Render pipelines: Not marked
 Summary: 1 3D models, 1 scenes, 9 scripts, 1 textures. Pipeline: Not marked
 Contains: 1 3D models, 1 scenes, 9 scripts, 1 textures, 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/COZY Blocks - Preset-Based Atmosphere Module
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/COZY Blocks - Preset-Based Atmosphere Module
 Package files: COZY Blocks - Preset-Based Atmosphere Module v1.7.0 (21 Jan 2025).zip (1.8 MB, 2025-07-10)
 3D models (1): BLOCKS Models
 Scenes (1): BLOCKS Demo
@@ -276,7 +276,7 @@ Version: 1.1 | Size: 1.2 MB | Date: 2025-09-19 | Render pipelines: Built-in, URP
 Summary: 40 prefabs, 1 scenes, 15 textures, 30 materials, 4 shaders. Pipeline: Built-in / URP. Installs to: Assets/Cute Background FX
 Contains: 40 prefabs, 1 scenes, 15 textures, 30 materials, 4 shaders, 1 docs
 Installs to: Assets/Cute Background FX
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Cute Background FX
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Cute Background FX
 Package files: Cute Background FX v1.1.unitypackage (1.2 MB, 2025-09-19)
 Prefabs (34): Colorful_shapes_2, Star_dust_1(URP), Star_dust_3(URP), Light_shapes_green, Light_shapes_blue(URP), Light_shapes_green(URP), Light_shapes_gold, Light_shapes_blue, Colorful_shapes_4(URP), Round_shapes_green(URP), Round_shapes_gold, Round_shapes_blue(URP), Colorful_shapes_1(URP), Star_dust_4, Diagonal_lines_gold, Round_shapes_gold(URP), Light_shapes_pink, Round_shapes_pink, Diagonal_lines_blue(URP), Light_shapes_gold(URP), Colorful_shapes_3(URP), Round_shapes_green, Diagonal_lines_pink(URP), Colorful_shapes_2(URP), Diagonal_lines_blue, Star_dust_4(URP), Light_shapes_pink(URP), Star_dust_2(URP), Diagonal_lines_pink, Diagonal_lines_gold(URP), Round_shapes_blue, Diagonal_lines_green(URP), Diagonal_lines_green, Round_shapes_pink(URP)
 Scenes (1): SampleScene
@@ -293,7 +293,7 @@ Version: 2.0 | Size: 18.9 MB | Date: 2025-10-07 | Render pipelines: Not marked
 Summary: 18 prefabs, 20 3D models, 2 scenes, 3 scripts, 1 animations, 48 textures, 44 materials. Pipeline: Not marked. Installs to: Assets/Suriyun
 Contains: 18 prefabs, 20 3D models, 2 scenes, 3 scripts, 1 animations, 48 textures, 44 materials, 1 docs
 Installs to: Assets/Suriyun
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Cute Bird
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Cute Bird
 Package files: Cute Bird v2.0.zip (18.9 MB, 2025-10-07)
 Prefabs (1): Cute_Bird_11
 3D models (20): Cutebird_Attack, Cutebird_No, Cutebird_IdleB, Cutebird_DieB, Cutebird_Happy, Cutebird_Move_L, Cutebird_Fly_L, Cutebird_Fly_R, Cutebird_Move_R, Cutebird_Sick, Cutebird_Eat, Cutebird_DieA, Cutebird_Hello, Cutebird_Jump, Cutebird_Yes, Cutebird_Fly, Cutebird_IdleA, Cute_Bird, Cutebird_Move, Cutebird_Damage
@@ -311,7 +311,7 @@ Version: - | Size: 131 KB | Date: 2026-11-28 | Render pipelines: Not marked
 Summary: 2 prefabs, 1 scenes, 11 scripts, 4 textures. Pipeline: Not marked. Installs to: Assets/DailyRewards
 Contains: 2 prefabs, 1 scenes, 11 scripts, 4 textures
 Installs to: Assets/DailyRewards
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Daily Rewards
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Daily Rewards
 Package files: Daily Reward System.unitypackage (0.1 MB, 2026-11-28)
 Prefabs (2): Landscape Reward UI, Daily Rewards Landscape
 Scenes (1): SampleScene
@@ -327,7 +327,7 @@ Version: 4.51 | Size: 7.0 MB | Date: 2025-09-15 | Render pipelines: HDRP, URP
 Summary: 62 prefabs, 1 3D models, 6 scenes, 41 scripts, 8 textures, 25 materials, 2 shaders. Pipeline: HDRP / URP. Installs to: Assets/DamageNumbersPro
 Contains: 62 prefabs, 1 3D models, 6 scenes, 41 scripts, 8 textures, 25 materials, 2 shaders, 1 docs
 Installs to: Assets/DamageNumbersPro
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Damage Numbers Pro
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Damage Numbers Pro
 Package files: Damage Numbers Pro v4.51 (06 Sep 2025).zip (7.0 MB, 2025-09-15)
 Prefabs (22): Decimals, Blood Text, Red Shadow, Comic, Poison, Neon Text, Dot Separation, Blood Spread, Bleed, Spread Up, Red Glow, Gold, Saw Neon, Flames, Percentage, Pixel Heal, Clear, Mana, Pixel Text, Experience, Demo_GUI_Popup, Demo_Popup
 3D models (1): Target
@@ -345,7 +345,7 @@ Version: 1.82 | Size: 76.8 MB | Date: 2025-09-19 | Render pipelines: URP
 Summary: 1455 prefabs, 21 3D models, 39 scenes, 16 scripts, 4 animations, 78 audio clips, 369 textures, 358 materials, 2 shaders. Pipeline: URP. Installs to: Assets/Epic Toon FX
 Contains: 1455 prefabs, 21 3D models, 39 scenes, 16 scripts, 4 animations, 78 audio clips, 369 textures, 358 materials, 2 shaders, 6 docs
 Installs to: Assets/Epic Toon FX
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Epic Toon FX
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Epic Toon FX
 Package files: Epic Toon FX v1.82.unitypackage (76.8 MB, 2025-09-19)
 Prefabs (80): SwordHitGreen, CandleLight2Smoke, SwordWhirlwindWhite, LightningOrbSoftPink, BloodSplatCritical, SoulGreenOBJ, StarlineExplosionBlue, NovaLightningBlue, NovaMissileGreen, WaterDripSoft, SwordWaveRed, SpikyFireAdditiveGreen, Critical, PowerboxPickupShield, MegaExplosionRed, PearFountain, ShadowExplosion2, PearBlast, Zap, EmojiXD, LightningOrbSoftYellow, ConstructBuilding01, RoundHitYellow, BasicZoneWallWhite, SoftPortalBlue, GlowOrbYellow, PowerboxColBullet, SwordSlashThinWhite, RainMedium, MagicBuffBlue, SwordHitRedCriticalLegacy, FlashExplosionYellow, FogHeavyGrey, YellowBloodPoolGrowing, RoundFirePurple, MagicAuraYellow, ItemSparkleSoftGreen, Whirlwind3, PowerboxMetalShield, GreenBloodSplatWide2, PowerOrbFrostElemental, ExplosionFireballPink, MagicNovaGreen, LeafExplosion, SmokeBurstDarkSoft, MagicSoftMuzzleGreen, AcidBoiling, TargetHitExplosion, SwordSlashMiniRed, PowerOrbShadowElemental, ExplosionFireballBlue, MysticMuzzleDark, NovaSmallPinkOBJ, StrawberryExplosion, FeatherShower, SoulFireDeath, BasicZoneRed, AuraSoftYellow, GreenBloodPoolGrowing, LightningSoftExplosionBlue, ... (+20 more)
 3D models (19): ETFX_PlaneWeighted, ETFX_AuraVertical, aura_flat, ETFX_PowerBox, ETFX_PowerBoxSmooth, ETFX_BulletSharp, ETFX_AuraVerticalCentered, ETFX_Rocket, ETFX_CirclePlane2, aura_straight, ETFX_Sword, ETFX_Shield, ETFX_BulletHP, ETFX_MagicWall, ETFX_CirclePlaneHalf, aura_inward, ETFX_Bullet, ETFX_BulletFatHP, ETFX_CurvedPlane
@@ -364,7 +364,7 @@ Version: 1.50 | Size: 48.8 MB | Date: 2025-07-02 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked. Installs to: Assets/UnrealToUnity
 Contains: 4 docs
 Installs to: Assets/UnrealToUnity
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Exporter for Unreal to for Unity
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Exporter for Unreal to for Unity
 Package files: Exporter for Unreal to for Unity 2025 v1.50.zip (48.8 MB, 2025-07-02)
 Keywords (6): unreal, tutorial, skeletal, get, edition, binaries
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/e8623c17820b8eff.jpg
@@ -378,7 +378,7 @@ Version: - | Size: 40.2 MB | Date: 2025-09-15 | Render pipelines: Not marked
 Summary: 498 prefabs, 456 3D models, 3 scenes, 9 scripts, 75 materials. Pipeline: Not marked. Installs to: Assets/EldamarStudio
 Contains: 498 prefabs, 456 3D models, 3 scenes, 9 scripts, 75 materials, 3 docs
 Installs to: Assets/EldamarStudio
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Fantasy_Low_Poly_Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Fantasy_Low_Poly_Pack
 Package files: Fantasy_Low_Poly_Pack.zip (40.2 MB, 2025-09-15)
 Prefabs (80): spear, green_apple, floor, gun, meat_shop_var_01, crate_01, house_03, root, candle_01, Rock_14, house_03_var_01, flower_02, dead body, Pine_Tree_03, workbench, Aspen_Tree_01, lantern, barrel_closed, flowers_bed_02, apple, ivy_02, chair, table 1, forge_01, target, garbage, Terrain_02, PlayerControllerFPS, Trunk_01, bed, staircase, fish_shop_var_02, dead_body_var_01, grass_02, rug, archway, bow, flag, Tree_04, pumpkin_02, roof, house_01_var_01, bush_05, sign, gallows, quiver, straw_pile_03, lotus_leafs, cannon, arrow, roots, shield, barrel_opened, gas_lamp, meat_shop, skull, dagger, spires, vege_shop_var_01, ladder, ... (+20 more)
 3D models (60): Terrain_01, forge_02, meat_shop, green_apple, Pine_Tree_06, meat, bush_06, spice, spires, Rock_12, crate_01, sunflower, dead body, Plant_02, flower_01, table, dagger, Tree_02, Aspen_Tree_02, banner, flour_bag, fortification, gun, wheatfield, staff, morgenstern, Trunk_03, rug, lettuce, Chandelier, house_03, pumpkin_02, vege_shop, book, chimney, sword, root, lantern, barrel_closed, bow, banana, wall, beam, fish_shop, spear_02, quiver, straw_pile_01, castle, ladder, archway, candle_01, target, sign, axe, wooden_pointer, roots, bed, lamp, barrel_opened, grass_01
@@ -395,7 +395,7 @@ Category: Environment (guessed from name) | Folder group: New For Backup
 Version: 2.0 | Size: 611.5 MB | Date: 2025-06-29 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked
 Contains: 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Feudal Japan Warroom Environment
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Feudal Japan Warroom Environment
 Package files: Feudal Japan Warroom Environment v2.0.zip (611.5 MB, 2025-06-29)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/47f3f26a94d2f944.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=973#973

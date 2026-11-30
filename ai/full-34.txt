@@ -8,7 +8,7 @@ Version: 2.0.7 | Size: 409.7 MB | Date: 2020-09-29 | Render pipelines: Not marke
 Summary: 114 prefabs, 804 3D models, 2 scenes, 349 scripts, 23 animations, 186 audio clips, 295 textures, 107 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Opsive
 Contains: 114 prefabs, 804 3D models, 2 scenes, 349 scripts, 23 animations, 186 audio clips, 295 textures, 107 materials, 4 shaders, 2 docs
 Installs to: Assets/Opsive
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Controller
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Third Person Controller
 Package files: Third Person Controller v2.0.7.rar (409.7 MB, 2020-09-29)
 Prefabs (80): Smoke, PistolClip, BloodDecal, FootstepWaterSplash, Spark, HallWindow, MuzzleFlash, BulletDecalGeneric4, MeleeDirtDust, Explosion, RoomWall1, Monitors, TimeOrb, HallT, CeilingLightRectangle, Shell, CrateExplosion, RoomCeiling, ThirdPersonControllerBow, Hall, Arrow, ArcheryTarget, ShieldPickup, BigCrateExplosion, Stairway, PlatformSmall, UltimateCharacterControllerBowPickup, ShotgunPickup, BulletDecalWood2, KnifePickup, UFPMKatanaPickup, CeilingLightSquare, WhiteCrate, PistolPickup, Platform, HallEnd, Rocket, MeleeWaterSplash, ExplodingCrate, Trail, ThirdPersonControllerBowPickup, ThirdPersonControllerKatana, MovingTargetHorizontal, HallDoubleRoom, MeleeSpark, SniperRiflePickup, GrassParticle, Gate, StairwayStairFloor, RoomFloorQuad, GrenadeTarget, Blood, RoomCeilingQuad, WeaponPad, CrateDestructible, UltimateCharacterControllerBow, RoomFloor, FragGrenade, Splinter, BulletSandDust, ... (+20 more)
 3D models (60): JumpWalkFwd, ShotgunItemFire, WalkFwdTurnRight, BoxingJoe, WalkBwd, BowRideAttack, BodyKickHighFromAim, KatanaAttack1FromAim, KnifeCrouchAttack1HeavyFromIdle, StopRightWalkBwd, RocketLauncherCrouchReloadLow, BowAimFallWalkStrafeRight, SniperRifleCrouchMeleeAttackFromIdle, ShieldUnequipFromAim, FragGrenadeSecondaryThrowLeft, AssaultRifleItemIdle, StopRightRunFwdTurnLeft, SniperRifleCrouchDryFire, PlatformSmall, FragGrenadeDropItem, KnifeCrouchDropItem, SniperRifleIdle, CrouchFallStrafeLeft, SniperRifleCrouchAim, BodyAim, FallWalkFwd, AimFallWalkStrafeRight, RideWalk, PistolFire, AssaultRifleCrouchUnequipFromIdle, KatanaCrouchAttack2FromIdle, AimCrouchFallFwd, MeleeAimCrouchFall, AimCrouchFall, SniperRifleCrouchReloadMid, FragGrenadeCrouchPrimaryThrowLight, BowAimWalkFwd, RocketLauncherCrouchMeleeAttackFromIdle, ShotgunCrouchMeleeAttackFromIdle, RocketLauncherCrouchIdle, RocketLauncherFire, PistolCrouchFire, JumpRunFwd, RideRun, BowAimJumpStrafeRight, MeleeAimCrouchBwd, ShotgunCrouchMeleeAttackFromAim, AssaultRifleCrouchReloadHigh, RocketLauncherCrouchDryFire, BowAimJumpBwd, AssaultRifleEquipFromIdle, AssaultRifleEquipFromAim, KatanaCrouchAttack2RecoilToIdle, AimCrouchStrafeRight, BowCrouchAttack, PistolItemIdle, MuzzleFlash, MeleeAimCrouchStrafeRight, SwordAttack1RecoilToIdle, BowCrouchDropItem
@@ -27,7 +27,7 @@ Version: 2.5.5 | Size: 225.5 MB | Date: 2021-04-28 | Render pipelines: Not marke
 Summary: 219 prefabs, 46 3D models, 8 scenes, 316 scripts, 20 animations, 67 audio clips, 333 textures, 227 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/Invector-3rdPersonController
 Contains: 219 prefabs, 46 3D models, 8 scenes, 316 scripts, 20 animations, 67 audio clips, 333 textures, 227 materials, 4 shaders, 6 docs
 Installs to: Assets/Invector-3rdPersonController
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Controller - Shooter Template
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Third Person Controller - Shooter Template
 Package files: Third Person Controller - Shooter Template v2.5.5.unitypackage (225.5 MB, 2021-04-28)
 Prefabs (80): vShooterController_Inventory, vCollectableRPG, vAmmoAssaultRifle_NoInventory, Pendulum_prefab, vShooterController_NoInventory, ItemSlot, vManaPotion, ArrowProjectile_NoInventory, vMeleeDisplayWeapon_Standalone, base_floor_b, lockOnSprite, vAmmoRPG_Inventory, vAssaultRifle_NoInventory, cardboardBox, ThrowManager, vWeapon2.0, vCollectable_vRifle, vDecal_DirtD, vDecal_Barrel, dustSplash, AutoCrouchTrigger_prefab, ShooterAttachments, ShooterEquipSlot 1, AssaultRifleModel, vShotgun-detach, spikes, MovingPlatform_prefab, spike_base, SpikeFloor_prefab, vAxe_Collectable, floor_detail_b, CharacterPreview_UI, EnemyAI_C, vGrenadeSmoke_AI, ramp45, vShield, ClimbUp_prefab, HUD, base_floor_e, PunchingBag, VBOT2.0_BLACKEDITION, vGrenadeRifleEnemys, AimCanvas 2.5d, platform, vCollectableHandgun, vShotgun_NoInventory, Ladder_Inclined_prefab, vBarrels, RifleClip, platforms, tunel, vDefaultBullet, vDecal_DirtC, Inventory_ShooterMelee, vGrenadeRifle3, VirtualShield (1), SwordV_long, vMeleeController_NoInventory, vAmmoHandgun_Inventory, enemyHealthUI, ... (+20 more)
 3D models (46): vBow, Shooter_UpperBodyPoses, SwordV_short, bullet, health, Shooter_Archery, Ladder_Action_Animation_R, Ladder_Action_Animation_L, octagon, invector-icon, SwordV_long, StairsMesh, VBOT_LOD, BigRoom, Shooter_StrafeMoveset, Basic_Actions, Door, vKatana, sphere-health, Basic_StrafeMoveset, Basic_FreeMovement, Vases, AssaultRifleWithClip, vWeapon2.0, Shooter_Shot&Reload, Melee_CombatSet, wire_low_c, Melee_Strafe2HandMoveset, V-bot@Bow, Ladder, vShield, sign, vAxe, AnimatedArrow, vBarrel, Invector-Chest, bone, v_potion, vBot@lowpoly, collectable, VbotLadderSlide, Melee_StrafeMoveset, brickWall, V-bot@Highpoly, cube, vKatana_Long
@@ -45,7 +45,7 @@ Version: 1.6.2 | Size: 329.1 MB | Date: 2019-10-29 | Render pipelines: Built-in
 Summary: 61 prefabs, 453 3D models, 5 scenes, 256 scripts, 14 animations, 44 audio clips, 192 textures, 126 materials, 7 shaders. Pipeline: Built-in. Installs to: Assets/ThirdPersonCoverShooter
 Contains: 61 prefabs, 453 3D models, 5 scenes, 256 scripts, 14 animations, 44 audio clips, 192 textures, 126 materials, 7 shaders, 1 docs
 Installs to: Assets/ThirdPersonCoverShooter
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Cover Shooter Template
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Third Person Cover Shooter Template
 Package files: Third Person Cover Shooter Template 1.6.2.unitypackage (329.1 MB, 2019-10-29)
 Prefabs (57): Sparks, shell, Auto flare, Hurt, Footsteps Test, TankGirl, Rifle, Practice Target, Footsteps, Terrain, ThrowExplosionPreview, GranadeBigExplosion, SmokeGrenadeFX, TankGirlTopDown, Healing, Blood, SniperGirlTopDown, Jump, DpsManTopDown, Damage, TankMan, TankManTopDOWN, Death zombie, Blood Zombie, ExplosionPreview, Cop Chief, GrenadePath, gun, ZombieGuy2 (mirror), Hurt zombie, AIEnemy, Explosion, Bullet, Land, ZombieGuy1, Scope, Hit_anyting, Cop, HitAnythingParticles, MacheteGuy, ZombieGuy1 (Mirror), HitAnythingParticles sand, SniperGirl 1, ToxicGrenadeFX, Soldier, Desert, PistolShootParticles, BloodParticles, Death, Pistol, Defence, RifleShootParticles, Bullet (small), Phone, Main Camera, Bullet (sniper), cowboy (riged)
 3D models (60): shield, Crouch_Wall_Left_Idle, Rifle_Crouch_Turn_Right_90_002, PlatformPrototype08x01x08, shell, Rifle_Crouch_ForwardLeft_002, Pistol_Kick, JoinInnerPrototype01x06x01, Climb_Wall_Medium, Pistol_Crouch_Wall_Left, Machete_Walk_Backward, Death, Pistol_Crouch_Wall_Left_Idle_001, PistolShield_Walk_Backwad, PillarPrototype02x08x02, cowboy (riged), InjuiredWalkBackwardLeft, Pistol_Walk_BackwardLeft_001, Rifle_TallWalMidl_Idle_Left_001, Pistol_Idle_gun_down, idle_TallWall_Right, Rifle_step_Right, Pistol_Run_Left, Pistol_Crouch_BackwardRight, Rifle_TallWall_Shoot_Corner_Left_Idle_shoot02, Pistol_Crouch_Idle_Shoot_001, Rifle_Idle, Run_Jump_Left_Fall, Tpose, Run_Right, Pistol_Crouch_Idle_001, Crouch_Idle_pistol, Rifle_UnEquip, Machete_Crouch_Walll_Left, Jump_Up, ZombieWalkForward, Machete_Walk_hit, Machete_Walk_Forward, 2xPistol_Run_Forward_Left_002, Machete_Walk_ForwardRight, Pistol_Run_Backwards_Left_HDown, Rifle_TallWalMidl_Idle_Right_001, Pistol_Walk_ForwardRight_001, Throw_granade_RightHand, cow_cover_throw_granade_lefthand_low_left, Rifle_Shoot_Corner_Right_Idle, FistsGetHitBack, Pistol_TallWall_Walk_Right_001, JoinOuterPrototype02x06x02, Pistol_Run_Left_HDown, FistsWalkLeft, MacheteRunRight, grenade2, cover_throw_granade_lefthand_middle, PistolShieldl_Walk_Backwards_Right, Pistol_dive_forward, boy_Simple_attack, Fist_Hit, Pistol_Idle_1, Rifle_Crouch_Right_002
@@ -63,7 +63,7 @@ Version: - | Size: 27.6 MB | Date: 2018-03-05 | Render pipelines: Not marked
 Summary: 2 prefabs, 63 3D models, 8 scenes, 249 scripts, 3 animations, 88 textures, 20 materials, 6 shaders. Pipeline: Not marked. Installs to: Assets/ootii
 Contains: 2 prefabs, 63 3D models, 8 scenes, 249 scripts, 3 animations, 88 textures, 20 materials, 6 shaders, 4 docs
 Installs to: Assets/ootii
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Motion Controller
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Third Person Motion Controller
 Package files: Third Person Motion Controller.unitypackage (27.6 MB, 2018-03-05)
 Prefabs (2): Ladder, PlayerBot
 3D models (60): Y_Bot, RunStrafe, Proto, unity_Idle_JumpUpMedium_2Hands_Idle, RunForward, ootii_Jump, Cone, RunBackward, unity_PlantNTurn180_Run_R_2, Sleeping, unity_Idle_JumpUpHigh_StepBack_Idle, unity_RunJump_ToLeft_4, Pyramid, unity_IdleRotate, Unity_IdleGrab_FrontHigh, unity_IdleToRunTurn, unity_HalfSteps2Idle_PasingLongStepTOIdle, Unity_Sneak, ootii_Slide, Cover, unity_SWalk_v2, unity_WalkFWD_v2, unity_WalkFWD, unity_Crouch, Utilities_01, ootii_ScaleWall, RunPivot180, unity_Run_JumpUpHigh_Run, ootii_ClimbMid, unity_Walk, ootii_ClimbCrouch, unity_PushedBack, Cylinder, IdleToReady, unity_Idle2walk_AllAngles, unity_BWalk, InvBox, unity_Idle2Strafe_AllAngles, ootii_Punch, ootii_Idle, unity_InStrideUp, unity_SWalk, unity_WalkForward_NtrlFaceFwd, unity_WalkJump_ToLeft_R_2, unity_IdleGrab_Neutral, unity_Idle2walk_v2, unity_Idle2Run_v2, ootii_RunningJump, cmu_Balance_89_06, ootii_StandingJump, Pipe, unity_JogForward_NtrlFaceFwd, ootii_Ladder, RunForward_v2, ootii_ClimbCrouchShimmy, unity_Idle_IdleToIdlesR, unity_Idle2Run_AllAngles, InvCube, unity_IdleGrab_LowFront, Plane
@@ -80,7 +80,7 @@ Version: 1.4 | Size: 11.2 MB | Date: 2021-06-02 | Render pipelines: Not marked
 Summary: 7 prefabs, 3 3D models, 1 scenes, 2 scripts, 1 animations, 4 audio clips, 9 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Invector-3rdPersonController
 Contains: 7 prefabs, 3 3D models, 1 scenes, 2 scripts, 1 animations, 4 audio clips, 9 textures, 5 materials
 Installs to: Assets/Invector-3rdPersonController
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Third Person Swimming Add-on
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Third Person Swimming Add-on
 Package files: Third Person Swimming Add-on v1.4.unitypackage (11.2 MB, 2021-06-02)
 Prefabs (7): vThirdPersonSwimming, impactWaterRing, waterDropRotFix, Pool, impactWaterFX, bubbles, Swimming_ Particles & Sounds
 3D models (3): VbotSwimmingNew, swimming_idle, SwimmingPack
@@ -98,7 +98,7 @@ Version: - | Size: 29.0 MB | Date: 2023-09-20 | Render pipelines: Not marked
 Summary: 1 scenes, 5 scripts, 24 textures, 22 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/OrangedKeys
 Contains: 1 scenes, 5 scripts, 24 textures, 22 materials, 2 shaders, 1 docs
 Installs to: Assets/OrangedKeys
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Title FX Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Title FX Pack
 Package files: Title FX Pack.unitypackage (29.0 MB, 2023-09-20)
 Scenes (1): TITLEFX_SampleScene
 Keywords (22): title, oranged, keys, noise, tfx, random, text, titlefx, gui, profiles, lens, post, process, outline, show, case, welcome, dirt, import, profile, dir, read
@@ -114,7 +114,7 @@ Version: 1.0 | Size: 580.6 MB | Date: 2023-11-02 | Render pipelines: Not marked
 Summary: 83 prefabs, 82 3D models, 1 scenes, 6 scripts, 444 textures, 64 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/STF
 Contains: 83 prefabs, 82 3D models, 1 scenes, 6 scripts, 444 textures, 64 materials, 1 shaders
 Installs to: Assets/STF
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Tropical South-East Asia Rainforest Jungle Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Tropical South-East Asia Rainforest Jungle Pack
 Package files: Tropical South-East Asia Rainforest Jungle Pack v1.0.unitypackage (580.6 MB, 2023-11-02)
 Prefabs (36): SM_tree04a, SM_washpalm02, SM_boulder02, SM_bouldergroup05, SM_fern03, SM_groundplant03, SM_bush01, SM_groundplant08c, SM_bananatree04, SM_tree02b, SM_tree11, SM_LianaProp_02tall, SM_bamboo01, SM_LianaProp_04, SM_palm06, SM_groundplant05b, SM_groundfiller02, SM_trunk02, SM_bamboo03b, SM_tree01a, SM_bamboo01a, SM_bamboo03a, SM_groundplant08b, SM_tree01d, SM_tree07a, SM_tree01f, SM_palm09a, SM_tree01c, SM_tree01e, SM_palm01b, SM_tree01b, SM_groundplant08d, SM_groundplant08a, SM_palm09c, SM_tree02a, SM_palm09b
 3D models (35): SM_tree04, SM_groundplant08b, SM_bananatree02, SM_groundplant08c, SM_bouldergroup05, SM_LianaProp_03, SM_palm01, SM_tree02b, SM_fern03, SM_groundplant01, SM_boulder03, SM_groundplant08d, SM_tree01f, SM_bamboo02, SM_LianaProp_02tall, SM_washpalm02, SM_tree01c, SM_palm01new, SM_palm09a, SM_trunk01, SM_bush03, SM_tree01e, SM_tree01b, SM_tree01a, SM_tree01d, SM_groundfiller02, SM_bamboo03b, SM_groundplant05b, SM_palm09b, SM_bamboo03a, SM_tree07a, SM_palm09c, SM_tree02a, SM_tree04a, SM_groundplant08a
@@ -131,7 +131,7 @@ Version: 1.5 | Size: 58.7 MB | Date: 2021-05-17 | Render pipelines: Not marked
 Summary: 1 prefabs, 8 scenes, 34 scripts, 15 textures, 6 materials, 15 shaders. Pipeline: Not marked. Installs to: Assets/uSky
 Contains: 1 prefabs, 8 scenes, 34 scripts, 15 textures, 6 materials, 15 shaders, 4 docs
 Installs to: Assets/uSky
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/U sky Beta
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/U sky Beta
 Package files: uSky 20 Beta uSkyPro v1.5.unitypackage (58.7 MB, 2021-05-17)
 Prefabs (1): uSkyPro
 Scenes (8): uSkyPro Basic Scene - (Mobile Skybox), Lighting, uSkyPro and FogGradient, Lighting and FogGradient, uSkyPro Basic Scene, uSkyPro (Single Component Only), Timeline, uSkyPro Atmospheric Scattering
@@ -147,7 +147,7 @@ Version: - | Size: 72.2 MB | Date: 2018-09-27 | Render pipelines: Not marked
 Summary: 308 prefabs, 98 scenes, 20 animations, 931 textures. Pipeline: Not marked. Installs to: Assets/UI - BUILDER
 Contains: 308 prefabs, 98 scenes, 20 animations, 931 textures, 2 docs
 Installs to: Assets/UI - BUILDER
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UI Builder
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/UI Builder
 Package files: UI-Builderv1.2.unitypackage (72.2 MB, 2018-09-27)
 Prefabs (62): Button_13, GameExample_5, ColorPalette_17, Tag_5, Panel_16, __MobileAllExamples, FillingObject_10, ButtonIcons_1, GameTablet_5, TaskManager_6, ScrollbarHorizontal_3, SliderVertival_3, Open Sans - Light Italic, WatchWeatherApp_2, DayClock, WeatherApp, InputField_9, KeyPad_3, SliderHorizontal_1, Calculator, ScrollView_1, PanelButtons_4, Bubble_3, WatchTimerApp_1, Switch_3, Open Sans - Italic , Charts, CameraApp_1, DataSyncPanel, Toggle_4, ScrollbarVertical_2, Camera, ButtonOutline_3, CalendarApp_3, Open Sans - Semibold Italic , Open Sans - Extrabold Italic, NightClock, Calendar_1, InputFieldLogIn, SocialApp_1, MusicApp, CircleButton_5, Open Sans - Bold , TopBar, __IconographyPreview, ChartsApp_1, Notification, Open Sans - Bold Italic , __SlicedPanels-Circles-Knots-Tags-Preview, Open Sans - Regular , Social, Open Sans - Extrabold , StartCanvas, __TabletAllExamples, Open Sans - Semibold , __TypographyPreview, __Ready-Made Component Elements, InputFieldContactForm, __ColorsPalettePreview, __DesktopAllExamples, ... (+2 more)
 Scenes (20): GameExample_21, Chart, KeyPad_2, CalendarApp_1, GameTablet_5, TaskManager_5, Charts, WeatherApp_1, MusicApp_1, SocialApp_1, ChartsApp_1, Calendar_1, Music, Calculator, CameraApp_1, Clock, Social, EmptyStartScene, WatchTimerApp_1, Weather
@@ -163,7 +163,7 @@ Version: 1.14 | Size: 16.0 MB | Date: 2019-10-29 | Render pipelines: Not marked
 Summary: 10 prefabs, 3 3D models, 1 scenes, 19 scripts, 18 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/UI
 Contains: 10 prefabs, 3 3D models, 1 scenes, 19 scripts, 18 textures, 8 materials, 9 docs
 Installs to: Assets/UI
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UI Object 3d Renderer
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/UI Object 3d Renderer
 Package files: UIObject3D Render 3D Models on any Unity UI Canvas 1.14.unitypackage (16.0 MB, 2019-10-29)
 Prefabs (10): UIObject3D_Cylinder, weapon_box_white, Barrel, UIObject3D, weapon_box_sand, Chest, weapon_box_green, UIObject3D_Cube, UIObject3D_Sphere, weapon_box_jungle
 3D models (3): weapon_box, Chest, big_wood_barrel
@@ -180,7 +180,7 @@ Version: 1.21 | Size: 2.7 MB | Date: 2019-02-08 | Render pipelines: Not marked
 Summary: 3 prefabs, 3 3D models, 4 scenes, 10 scripts, 5 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Ultimate Game Tools
 Contains: 3 prefabs, 3 3D models, 4 scenes, 10 scripts, 5 textures, 15 materials, 1 docs
 Installs to: Assets/Ultimate Game Tools
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Ultimate Rope Editor
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Ultimate Rope Editor
 Package files: Ultimate Rope Editor v1.21.unitypackage (2.7 MB, 2019-02-08)
 Prefabs (3): ring, Sphere Prefab, Coil
 3D models (3): ring, lamp, crate
@@ -198,7 +198,7 @@ Version: 2.5a | Size: 16.1 MB | Date: 2020-01-22 | Render pipelines: Not marked
 Summary: 47 prefabs, 11 3D models, 25 scenes, 105 scripts, 15 animations, 87 textures, 25 materials. Pipeline: Not marked. Installs to: Assets/Malbers Animations
 Contains: 47 prefabs, 11 3D models, 25 scenes, 105 scripts, 15 animations, 87 textures, 25 materials, 1 docs
 Installs to: Assets/Malbers Animations
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Ultimate Selector
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Ultimate Selector
 Package files: Ultimate Selector v2.5a.unitypackage (16.1 MB, 2020-01-22)
 Prefabs (37): Selector Active Mesh Example, Card Magic Deer, Cube Blue, Canvas Double Selector (4 Radial), Card Cougar, Card Fire Wolf, Card Flip World, Linear Vertical, Card Bengala Tiger, Card Fennec Fox, Card Tiger, Items, SelectorCharacter Grid, Canvas Selector 4 Radial, Card Simple Moose, Selector Empty 3D, SelectorCharacter Front, Card Flip, SelectorCharacter Right Radial, Canvas Selector 8 Radial, Card Flip Custom, Rigid FPC wrist Selector, Fake Linear Loop, Card Hell Boar, Cube Green, Selector, Boxes Frame Camera, Chest Circular Inertia, Chest Circular, Cube Red, PolyArtHuman, FreeLookCameraRig, Empty Selector, Canvas Selector Grid , Canvas Selector 8 Radial Corner Selector, Front Radial Icons Animals, Selector Card Flip Runtime Add_Remove
 3D models (11): Chest, PolyArtHuman Arm, Bow, Geo, Axe, Hat, Christmas Hat, PolyArtHuman, Sword, Pistol, boxi
@@ -216,7 +216,7 @@ Version: 1.20p03 | Size: 30.7 MB | Date: 2019-11-05 | Render pipelines: Not mark
 Summary: 1 3D models, 1 scenes, 11 scripts, 8 animations, 141 textures, 13 materials, 7 shaders. Pipeline: Not marked. Installs to: Assets/UMotionEditor
 Contains: 1 3D models, 1 scenes, 11 scripts, 8 animations, 141 textures, 13 materials, 7 shaders, 79 docs
 Installs to: Assets/UMotionEditor, Assets/UMotionExamples
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UMotion Pro - Animation Editor
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/UMotion Pro - Animation Editor
 Package files: UMotion Pro - Animation Editor v1.20p03.unitypackage (30.7 MB, 2019-11-05)
 3D models (1): Robot Kyle
 Scenes (1): UMotionExampleScene
@@ -233,7 +233,7 @@ Version: 1.8.1 | Size: 70.8 MB | Date: 2021-05-19 | Render pipelines: Not marked
 Summary: 46 prefabs, 7 3D models, 1 scenes, 47 scripts, 56 animations, 51 audio clips, 124 textures, 50 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/UFE
 Contains: 46 prefabs, 7 3D models, 1 scenes, 47 scripts, 56 animations, 51 audio clips, 124 textures, 50 materials, 2 shaders, 3 docs
 Installs to: Assets/UFE, Assets/StreamingAssets
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Universal Fighting Engine (Basic) v1.8.1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Universal Fighting Engine (Basic) v1.8.1
 Package files: Universal Fighting Engine (Basic) v1.8.1.unitypackage (70.8 MB, 2021-05-19)
 Prefabs (44): TextureIntroScreen, Font3_Prefab, StoryModeCongratulationsScreen, BluetoothGameScreen, Helmet, PauseScreen, TextureConversationBeforeBattleScreen, OptionsScreen, HitEffect2, StoryModeContinueScreen, MainMenuScreenBluetooth, TextureStoryModeEndingScreen, StageSelectionScreen, GroundBounce, LoadingBattleScreen, Main Camera, AlternativeCharacterSelectionScreen, Block, TextureConversationAfterBattleScreen, VersusModeScreen, Font6_Prefab, HostGameScreen, TrainingRoom, FireBallHit, CF-UFE-4Buttons, CF-UFE-2Buttons, CharacterSelectionScreen, VideoIntroScreen, Font4_Prefab, Fireball, StoryModeGameOverScreen, Font2_Prefab, VersusModeAfterBattleScreen, Font1_Prefab, JoinGameScreen, CF-UFE-6Buttons, NetworkGameScreen, BattleGUI, Mike, CreditsScreen, ConnectionLostScreen, FireballBig, TextureStoryModeOpeningScreen, MainMenuScreen
 3D models (6): Plane, GuardSphere1, Demo_Character, TrainingRoom, Helmet, GroundCylinder
@@ -250,7 +250,7 @@ Category: Scripts | Folder group: Themed
 Version: - | Size: 285.3 MB | Date: 2021-05-19 | Render pipelines: Built-in
 Summary: 92 prefabs, 55 3D models, 1 scenes, 257 scripts, 136 animations, 53 audio clips, 391 textures, 99 materials, 7 shaders. Pipeline: Built-in
 Contains: 92 prefabs, 55 3D models, 1 scenes, 257 scripts, 136 animations, 53 audio clips, 391 textures, 99 materials, 7 shaders, 11 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Universal Fighting Engine (PRO)
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Universal Fighting Engine (PRO)
 Package files: Universal Fighting Engine (PRO).zip (285.3 MB, 2021-05-19)
 Prefabs (80): CF2-Axis-Debugger, CF2-Watermark-Canvas, CF2-Webplayer-Touch-Marker-GUI, CF2-Gamepad-Notifier, CF2-Aircraft-Rig, CF2-Base-Helicopter-Controller-Rig, CF2-Car-Simple-Digital-Rig, CF2-Edys-Vehicle-Physics-Wheel, CF2-Edys-Vehicle-Physics, CF2-FPP-Rig, CF2-Realistic-FPS-Prefab-Rig, CF2-Realistic-FPS-Prefab-v1.23-Rig, CF2-Fighting-2P2K-Rig, CF2-Fighting-PKG-Arch-Rig, CF2-Fighting-PKG-Triangle-Rig, CF2-DuakStick-Rig, CF2-JRPG, CF2-Swipe-Slasher-Rig, CF2-Complete-Physics-Platformer-Kit-Rig, CF2-Corgi-Engine-Jetpack-Rig, CF2-RollerBall-Rig, Arcade-8-way-Joystick, Digital-Left-Right-Joystick, Yoke-with-Region, Trolles, Izzy, Mike, MikeAlt, Darcksid-Hu, MasonModle, Joan, Mecanim_Bot, Ninja1, Robot Kyle, Helmet, Font1_Prefab, Font2_Prefab, Font3_Prefab, Font4_Prefab, Font6_Prefab, AlternativeCharacterSelectionScreen, BattleGUI, BluetoothGameScreen, CharacterSelectionScreen, ConnectionLostScreen, CreditsScreen, HostGameScreen, JoinGameScreen, LoadingBattleScreen, MainMenuScreen, MainMenuScreenBluetooth, NetworkGameScreen, OptionsScreen, PauseScreen, StageSelectionScreen, StoryModeCongratulationsScreen, StoryModeContinueScreen, StoryModeGameOverScreen, TextureConversationAfterBattleScreen, TextureConversationBeforeBattleScreen, ... (+20 more)
 3D models (54): Troll, Girl, Demo_Character, Mesh, block_crouching, block_standing, knocked_back, forward_dash, heavy_kick_crouching, heavy_kick_jumping, heavy_kick_standing, heavy_punch_crouching, heavy_punch_jumping, heavy_punch_standing, houyoku_sen, light_kick_crouching, light_kick_jumping, light_kick_standing, light_punch_crouching, light_punch_jumping, light_punch_standing, medium_kick_crouching, medium_kick_jumping, medium_kick_standing, medium_punch_crouching, medium_punch_jumping, medium_punch_standing, crouching, idle, jump_down, jump_up, landing, move_backward, move_forward, falling, get_up_from_back, ground_on_back, ground_on_neck, hit_high_crouching, hit_high_standing, hit_low_crouching, hit_low_standing, knocked_up, ko_back, ko_belly, Joan, femalerobot, Ninja, Robot Kyle, Helmet, GroundCylinder, GuardSphere1, Plane, TrainingRoom
@@ -268,7 +268,7 @@ Version: 1.5.31 | Size: 260.9 MB | Date: 2023-12-21 | Render pipelines: URP
 Summary: 176 prefabs, 20 3D models, 15 scenes, 95 scripts, 5 animations, 41 audio clips, 207 textures, 81 materials. Pipeline: URP. Installs to: Assets/UniversalVehicleController
 Contains: 176 prefabs, 20 3D models, 15 scenes, 95 scripts, 5 animations, 41 audio clips, 207 textures, 81 materials, 8 docs
 Installs to: Assets/UniversalVehicleController
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Universal Vehicle Controller
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Universal Vehicle Controller
 Package files: Universal Vehicle Controller v1.5.31.unitypackage (260.9 MB, 2023-12-21)
 Prefabs (80): Truck_Wheel_Front, Road_Line_40_WithupBorders, CarSFX, Trailer_Red, E_Line, E_ZoneLineR, Road_Turn_90_WithTwist_90_L, Road_Line_40, EditrorPrefab_Wing_Left, PG86_Drift, LightObject, Road_Twist_45_L, Road_Uphill, BigCylinder, SimpleCharacterController, Directional Light, E_Rock_01, RoadCone, PlasticBlock, E_ZoneAngleTL, Wheel_03, E_ZoneAngleTR, Box_8x2x8, Red_Shards, Road_Ring_Big, E_ZoneAngleDR, E_BarrelOil_Red, E_ZoneAngleDL, E_TrashBag, E_ZoneLineD, PressStatic, EditrorPrefab_Wing_Right, ConcreteBlock, GroundDetection, MuscleCarSFX, Box_32x2x32, Wall, E_HandrailVertical, GMS_4x4, TrashBox, Dashboard_NewCar, MotorbikeSFX, Truck_Wheel_Rear, E_WoodBox, PlayerController_ForMobile, Border_01_Left, Trailer_Green, BarrelWater, Road_Turn_5, E_RoadCone, E_LineCap, PlayerController, E_ZoneLineT, E_CardboardBox, CarVFX, E_ZoneLineL, E_Border_Collider, RotateBigCylinder, MobileUI, DieselTruckSFX, ... (+20 more)
 3D models (17): F_Dashboards, F_Wheel_01, F_PrototypeProps, Brakes, F_Motorbike, F_GMS_4x4, RoadProps_01, S34, F_Truck, F_RoadLines, Trees, Border_01, F_PG86, F_Road_Props_03, F_Brakes, F_Rocks, RaceProps
@@ -286,7 +286,7 @@ Version: - | Size: 783.6 MB | Date: 2019-04-06 | Render pipelines: Not marked
 Summary: 157 prefabs, 130 3D models, 12 scenes, 52 scripts, 4 animations, 7 audio clips, 351 textures, 190 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/UTS_PRO
 Contains: 157 prefabs, 130 3D models, 12 scenes, 52 scripts, 4 animations, 7 audio clips, 351 textures, 190 materials, 1 shaders, 7 docs
 Installs to: Assets/UTS_PRO, Assets/Standard Assets
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Urban Traffic System 2018
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Urban Traffic System 2018
 Package files: Urban Traffic System 20182.unitypackage (783.6 MB, 2019-04-06)
 Prefabs (46): Jeep, Police_1, Big_Road_75, Gyroscooter_2_Man_44, Bicycle_Man_55, Gyroscooter_2_Girl_11, Gyroscooter_Man_111, Car_8, Big_Road_UP_10, Big_Road_Crossroads Loop, City_bus, Gyroscooter_Girl_66, Girl_77, Man_77, Truck_1, Man_Player, Truck_1 1, TCrossroad, MiniBus_Ambulance, SchoolBus, Point prefab, Population System, Big_Road_Crossroads, Taxi, SkidTrail, MiniBus_Commercial, SportBike, Road_2_line, Gas_Trailer, Trailer, MiniBus, StandardCrossroad-2, Scooter, Big_Road_Short, Big_Road_down_5, Right and left motion_without people, Road_2_line_Crossroad, Big_Bus, Traffic Light_1, Road_2_lines_90, Road_2_line_3_road, Big_Road_Ring, Fire_Truck, Big_Road_UP_10_2, Traffic Light_3 (1), Road_2_lines_small_90
 3D models (60): Taxi_1, man_claphands, Man_99, B_anim, Scooter, Big_Road_85, Big_Road_Short, Road_2_lines_90, HumanoidRunTurnSharp, Car_5, Traffic Light_3, man_talk1, Police_2, Man_Player, Girl_66, HumanoidJumpAndFall, Gyroscooter_2_Man_33, girl_idle1, Jeep_2, City_bus, HumanoidIdleJumpUp, Gas_Trailer 1, Road_2_lines_small_90, girl_claphands, HumanoidIdle, Truck_1, Gyroscooter_Girl_11, HumanoidMidAir, Road_2018, girl_listen, SportBike, Gyroscooter_Man_33, Big_Road_Ring, Big_Road_up_5, Big_Road_Crossroads, Biker, HumanoidRun, Bicycle_Man_33, Road_2_line_Crossroad, biker_girl, HumanoidWalkTurn, HumanoidRunTurn, Big_Bus, MiniBus_Ambulance, Gyroscooter_2_Girl_11, Big_Road_UP_10_2, girl_talk1, Trailer, HumanoidStandTurn, girl_walk, man_idle2, MiniBus, Big_Road_down_10, girl_run, Circle prefab, man_walk, HumanoidWalkTurnSharp, girl_cheer, hands_up, Fire_Truck
@@ -304,7 +304,7 @@ Version: 1.84e | Size: 84.0 MB | Date: 2019-01-31 | Render pipelines: Not marked
 Summary: 1 prefabs, 2 3D models, 1 scenes, 9 scripts, 1 animations, 1 audio clips, 32 textures, 15 materials, 8 shaders. Pipeline: Not marked. Installs to: Assets/iRobi
 Contains: 1 prefabs, 2 3D models, 1 scenes, 9 scripts, 1 animations, 1 audio clips, 32 textures, 15 materials, 8 shaders, 2 docs
 Installs to: Assets/iRobi
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/UV Paint
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/UV Paint
 Package files: UVPaint v1.84e.unitypackage (84.0 MB, 2019-01-31)
 Prefabs (1): ShadeCont
 3D models (2): Idles, TeddyBear
@@ -322,7 +322,7 @@ Version: 1.01 | Size: 35.5 MB | Date: 2021-04-26 | Render pipelines: Not marked
 Summary: 13 3D models, 3 scenes, 6 scripts, 2 animations, 16 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Zip n Swing
 Contains: 13 3D models, 3 scenes, 6 scripts, 2 animations, 16 textures, 3 materials, 1 docs
 Installs to: Assets/Zip n Swing
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Scripts/Zip n Swing
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Scripts/Zip n Swing
 Package files: Zip n Swing v1.01.unitypackage (35.5 MB, 2021-04-26)
 3D models (13): TurnLeft, roll, DefaultAvatar, SmallJumpForward, sideStep, jump, Animation, Walk, Constructor, SmallJump, land, TurnRight, Run
 Scenes (1): SampleScene_1
@@ -338,7 +338,7 @@ Version: - | Size: 129.4 MB | Date: 2023-06-14 | Render pipelines: URP
 Summary: 6 prefabs, 120 3D models, 10 scenes, 70 scripts, 4 animations, 131 textures, 235 materials, 24 shaders. Pipeline: URP. Installs to: Assets/Quibli
 Contains: 6 prefabs, 120 3D models, 10 scenes, 70 scripts, 4 animations, 131 textures, 235 materials, 24 shaders, 1 docs
 Installs to: Assets/Quibli
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Shaders/Quibli Anime Shaders and Tools
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Shaders/Quibli Anime Shaders and Tools
 Package files: Quibli Anime Shaders and Tools.unitypackage (129.4 MB, 2023-06-14)
 Prefabs (6): Grass Patch Long 1, SampleScene - Grass Patch, Nature - Grass Patch Long, Foliage Generator, Grass Mesh Generator, Nature - Grass Patch Short
 3D models (60): BuildingBlock_3_2, Kitchenware_Vase05_TeapotLid, NatureScene_FenceStick, BuildingBlock_2_2, hammer_low, Pillar_deco_2, NatureScene_Ground, NatureScene_Rock_Simple, MeshCarrier_07_MballCapsules, Pillar_part_9, Bicycle, Building_Roof_deco_2, Stud, small_plane, MeshCarrier_06_MballSquare, MeshCarrier_12_Capsule, SampleScene_Tree_Trunk, Scooter, Road_Sign_4, Building_Decoration_2, BuildingBlock_1_1, magneticlevel_low, CityScene_TreeTrunk, NatureScene_ElectricityPylon, MeshCarrier_04_HalfEllipsis, BuildingBlock_4_2, BuildingBlock_2_1_p1, MeshCarrier_02_NoiseSphere, Tram, MeshCarrier_08_Drops_1, Gutter_part_5, MeshCarrier_03_Dome, TrafficLights_Train, Kitchenware_Vase07, Sticker_2, Building_Decoration_Cords_1, Ladder_1, Workbench_Low, BuildingBlock_3_3_roof, MeshParticle_Octagon, Road_part1, Kitchenware_Spoon, MeshCarrier_Cloud_03, Pillar_part_5_lantern, Workbench, Car_1, Pillar_part_4_lantern, safetygoggles_low, MeshCarrier_10_SeparateSpheres, brush_low, Trash_Bin, Blinds_1, BuildingBlock_2_roof, MeshParticle_CrossPlanes, Pillar_part_7_wire_anchor, Pillar_part_8_wire_anchor, safetyhat_low, Wire_Roll, BuildingBlock_2_ladder, NatureScene_Car
@@ -355,7 +355,7 @@ Category: Shaders | Folder group: Themed
 Version: 1.8.6 | Size: 122.0 MB | Date: 2025-01-03 | Render pipelines: Built-in, HDRP, URP
 Summary: 2 prefabs, 15 3D models, 20 scenes, 126 scripts, 1 animations, 77 textures, 70 materials, 25 shaders. Pipeline: Built-in / HDRP / URP
 Contains: 2 prefabs, 15 3D models, 20 scenes, 126 scripts, 1 animations, 77 textures, 70 materials, 25 shaders, 4 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Shaders/See-through Shader 
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Shaders/See-through Shader 
 Package files: See-through Shader v1.8.6 (31 Oct 2024).zip (122.0 MB, 2025-01-03)
 Prefabs (2): ThirdPersonController, Vegetation
 3D models (15): HumanoidRunTurnSharp, medievalHouse, Ethan, pine02, HumanoidJumpAndFall, HumanoidIdleJumpUp, HumanoidIdle, HumanoidMidAir, HumanoidRun, HumanoidWalkTurn, HumanoidRunTurn, HumanoidStandTurn, HumanoidWalkTurnSharp, HumanoidWalk, HumanoidCrouch
@@ -373,7 +373,7 @@ Version: 1.0 | Size: 22.8 MB | Date: 2024-12-10 | Render pipelines: Not marked
 Summary: 1 prefabs, 5 scenes, 2 animations, 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/LucirgoSoft
 Contains: 1 prefabs, 5 scenes, 2 animations, 30 textures, 5 materials
 Installs to: Assets/LucirgoSoft
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/5 Night Skyboxes
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Skyboxes/5 Night Skyboxes
 Package files: 5 Night Skyboxes v1.0.unitypackage (22.8 MB, 2024-12-10)
 Prefabs (1): Main Camera
 Scenes (1): LS SkyBox Nigth 04
@@ -390,7 +390,7 @@ Version: 7.1.2 | Size: 364.6 MB | Date: 2023-01-09 | Render pipelines: Not marke
 Summary: 4 prefabs, 5 scenes, 23 scripts, 12 audio clips, 28 textures, 14 materials, 10 shaders. Pipeline: Not marked. Installs to: Assets/Azure[Sky] Dynamic Skybox
 Contains: 4 prefabs, 5 scenes, 23 scripts, 12 audio clips, 28 textures, 14 materials, 10 shaders, 4 docs
 Installs to: Assets/Azure[Sky] Dynamic Skybox
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/AzureSky Dynamic Skybox
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Skyboxes/AzureSky Dynamic Skybox
 Package files: AzureSky Dynamic Skybox v7.1.2.unitypackage (364.6 MB, 2023-01-09)
 Prefabs (3): Azure[Sky] Dynamic Skybox, Thunder 2, Thunder 1 (Sound Only)
 Scenes (5): Default, GI, Weather Zones, Scene, Mars
@@ -408,7 +408,7 @@ Version: - | Size: 24.2 MB | Date: 2013-09-28 | Render pipelines: Not marked
 Summary: 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Day Skyboxes Pack 2
 Contains: 30 textures, 5 materials
 Installs to: Assets/Day Skyboxes Pack 2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/Day Skyboxes Pack 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Skyboxes/Day Skyboxes Pack 2
 Package files: Day Skyboxes Pack 2.unitypackage (24.2 MB, 2013-09-28)
 Keywords (7): day, skyboxes, left, front, right, back, down
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/4e9f8977d36f00c3.jpg
@@ -423,7 +423,7 @@ Version: - | Size: 13.5 MB | Date: 2020-09-11 | Render pipelines: Not marked
 Summary: 30 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/Night Skyboxes Pack 2
 Contains: 30 textures, 5 materials
 Installs to: Assets/Night Skyboxes Pack 2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Skyboxes/Night Skyboxes pack 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Skyboxes/Night Skyboxes pack 2
 Package files: Night Skyboxes Pack 2.unitypackage (13.5 MB, 2020-09-11)
 Keywords (7): night, skyboxes, left, front, right, back, down
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/2602d1f1b232174c.jpg

@@ -8,7 +8,7 @@ Version: 1.2 | Size: 49.3 MB | Date: 2019-11-05 | Render pipelines: Not marked
 Summary: 7 prefabs, 2 3D models, 3 scenes, 3 scripts, 4 audio clips, 16 textures, 15 materials. Pipeline: Not marked. Installs to: Assets/Character_Death_FX
 Contains: 7 prefabs, 2 3D models, 3 scenes, 3 scripts, 4 audio clips, 16 textures, 15 materials, 1 docs
 Installs to: Assets/Character_Death_FX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Character Death FX
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Character Death FX
 Package files: Character Death FX 1.2.unitypackage (49.3 MB, 2019-11-05)
 Prefabs (7): Demo_Man_Blood, Demo_Man_Ice, Demo_Man_Fire, BloodFX, FireFX, IceShatterFX, IceFreezeFX
 3D models (2): Ice_Shetter_Piece, Demo_Man
@@ -26,7 +26,7 @@ Version: 1.3 | Size: 31.3 MB | Date: 2021-05-18 | Render pipelines: Not marked
 Summary: 62 prefabs, 5 3D models, 1 scenes, 3 scripts, 38 textures, 47 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/Combat Magic VFX Vol.1
 Contains: 62 prefabs, 5 3D models, 1 scenes, 3 scripts, 38 textures, 47 materials, 3 shaders
 Installs to: Assets/Combat Magic VFX Vol.1
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Combat Magic VFX Vol1 v1.3
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Combat Magic VFX Vol1 v1.3
 Package files: Combat Magic VFX Vol1 v1.3.unitypackage (31.3 MB, 2021-05-18)
 Prefabs (62): fire-fireball-impact, hex-shield, blood-massacre, fire-whirling-zone-nosparks, hex-aura-cyan, blood-shield, blood-projectile, black-arc-ray, black-arc-tornado, fire-whirling-zone, dark-projectile-impact, blood-spike, lightning-arc-black-ring, frost-projectile, black-arc-lightning-explosion, black-arc-whirling-explosion, blood-circle, black-arc-cloud, volcanic-tornado, frost-frozen-tomb, frost-wave, black-arc-impact, lightning-sphere, lightning-explode-nosmoke, hex-aura-orange, hex-explode, lightning-ray, frost-crystal, black-arc-lightning, hex-aura, lightning-projectile-impact, lightning-impact, lightning-projectile, fire-eradication-beam, lightning-tornado, frost-ring, frost-projectile-impact, lightning-arc-flash, black-arc-whirling-shield, frost-spike, lightning-explode, blood-ring, blood-arc-black-ring, black-arc-chaotic-explosion, fire-circle, fire-fireball, lightning-whirling-arc-zone, lightning-arc-ring, frost-shock, black-arc-circle, fire-whirling-shield, fire-whirling-explode, fire-flaming-explosion, blood-shock, dark-projectile, blood-projectile-impact, fire-impact-small, blood-cloud, fire-cloud, fire-tornado, ... (+2 more)
 3D models (1): Spike_05
@@ -43,7 +43,7 @@ Version: - | Size: 871 KB | Date: 2021-05-18 | Render pipelines: Not marked
 Summary: 42 prefabs, 2 3D models, 5 scenes, 3 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Confetti FX
 Contains: 42 prefabs, 2 3D models, 5 scenes, 3 textures, 13 materials, 1 docs
 Installs to: Assets/Confetti FX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Confetti FX
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Confetti FX
 Package files: Confetti FX.unitypackage (0.9 MB, 2021-05-18)
 Prefabs (36): ConfettiFountainPurple, ConfettiDirectionalGreen, ConfettiExplosionWhite, ConfettiExplosionBlack, ConfettiExplosionOrange, ConfettiDirectionalPurple, ConfettiDirectionalYellow, ConfettiExplosionRomantic, ConfettiDirectionalRainbow, ConfettiDirectionalBlue, ConfettiExplosionGreen, ConfettiExplosionPurple, ConfettiFountainBlue, ConfettiFountainWhite, ConfettiFountainBlack, ConfettiDirectionalMagic, ConfettiFountainGreen, ConfettiExplosionMagic, ConfettiFountainRainbow, ConfettiDirectionalMix, ConfettiFountainMix, ConfettiFountainRomantic, ConfettiDirectionalBlack, ConfettiExplosionYellow, ConfettiExplosionBlue, ConfettiDirectionalRomantic, ConfettiExplosionRainbow, ConfettiFountainHalloween, ConfettiFountainOrange, ConfettiExplosionMix, ConfettiFountainYellow, ConfettiDirectionalOrange, ConfettiExplosionHalloween, ConfettiDirectionalWhite, ConfettiDirectionalHalloween, ConfettiFountainMagic
 3D models (2): Confetti, confetti_doublesided
@@ -61,7 +61,7 @@ Version: 1.1 | Size: 7.5 MB | Date: 2021-05-18 | Render pipelines: Not marked
 Summary: 6 prefabs, 1 scenes, 6 textures, 6 materials. Pipeline: Not marked. Installs to: Assets/Confetti Particles 2
 Contains: 6 prefabs, 1 scenes, 6 textures, 6 materials, 1 docs
 Installs to: Assets/Confetti Particles 2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Confetti Particle 2 v1.1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Confetti Particle 2 v1.1
 Package files: Confetti Particle 2 v1.1.unitypackage (7.5 MB, 2021-05-18)
 Prefabs (6): Confetti - Heart PS, Confetti - Half Circle PS, Confetti - Heart PS - Blurred, Confetti - Paper PS - Blurred, Confetti - Paper PS, Confetti - Half Circle PS - Blurred
 Scenes (1): Confetti 2 Scene
@@ -77,7 +77,7 @@ Version: - | Size: 29.4 MB | Date: 2018-07-21 | Render pipelines: Not marked
 Summary: 96 prefabs, 1 scenes, 2 scripts, 92 textures, 94 materials. Pipeline: Not marked. Installs to: Assets/Elementals
 Contains: 96 prefabs, 1 scenes, 2 scripts, 92 textures, 94 materials, 1 docs
 Installs to: Assets/Elementals
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Elementals
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Elementals
 Package files: Elementals.unitypackage (29.4 MB, 2018-07-21)
 Prefabs (46): Lightning Strike, Mud, Ice Floor, Lightning Field, Life Stream, Holy Blast, Fire Burst, Stream, Fire_02, Magma Burst, Burning Ground, Meteor Storm, Lightning, Snowstorm, Fire Stream, Fire Fog, Dark Fog, Lava, Eternal Flame, Eternal Light, Rain Storm, Dark Mist, Heavy Snowfall, Fire Cloud, Fog Flow, Spray, Holy Shine, Fire Mist, Rain, Mudslide, Flame Enchant, Fire Splinters, Landmine, Spurt, Explosion, Fire Wave, Lightning Spark, Cyclone, Boom, Fireball, Firewall, Water, Snowfall, Fire Spray, Thunder, Big Bang
 Scenes (1): Volcanic Rock
@@ -94,7 +94,7 @@ Version: - | Size: 4.0 MB | Date: 2018-07-21 | Render pipelines: Not marked
 Summary: 11 prefabs, 2 3D models, 1 scenes, 2 scripts, 20 textures, 20 materials. Pipeline: Not marked. Installs to: Assets/EnergyEffects
 Contains: 11 prefabs, 2 3D models, 1 scenes, 2 scripts, 20 textures, 20 materials
 Installs to: Assets/EnergyEffects
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Energy Effect
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Energy Effect
 Package files: Energy Effects.unitypackage (4.0 MB, 2018-07-21)
 Prefabs (9): Ground Vortex, Plasma Phase 2, Warp Blast, Blue Rune, Red Rune, Energy Ring, Power Burst, Orb Explosion, Proton Bolt
 3D models (1): Circle_VFX1
@@ -112,7 +112,7 @@ Version: 1.0 | Size: 4.0 MB | Date: 2018-02-07 | Render pipelines: Not marked
 Summary: 81 prefabs, 3 3D models, 2 scenes, 2 scripts, 35 textures, 35 materials. Pipeline: Not marked. Installs to: Assets/EpicVictoryEffects
 Contains: 81 prefabs, 3 3D models, 2 scenes, 2 scripts, 35 textures, 35 materials, 1 docs
 Installs to: Assets/EpicVictoryEffects
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Epic Victory Effects
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Epic Victory Effects
 Package files: Epic Victory Effects 1.0.unitypackage (4.0 MB, 2018-02-07)
 Prefabs (14): Star_04_Anim_06, Star_05_Anim_08, Sun_Shines_03, God_ray_03, Star_03_Anim_05, Star_01_Anim_03, Star_02_Anim_02, Firework_02, Confetti_02, CashCoin_01, None, Coin_01, Fire_Embers_01, Cash_01
 3D models (2): Mesh_Cash_01, Mesh_Coin_01
@@ -130,7 +130,7 @@ Version: 1.0 | Size: 4.3 MB | Date: 2023-11-16 | Render pipelines: Not marked
 Summary: 35 prefabs, 1 scenes, 44 scripts, 4 animations, 7 audio clips, 43 textures, 48 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/Y17
 Contains: 35 prefabs, 1 scenes, 44 scripts, 4 animations, 7 audio clips, 43 textures, 48 materials, 3 shaders, 3 docs
 Installs to: Assets/Y17
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Fantastic Fires
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Fantastic Fires
 Package files: Fantastic Fires v1.0.unitypackage (4.3 MB, 2023-11-16)
 Prefabs (35): Fire Narrow, Fire Green, White Fire, Green Fireball, Campfire, Pink Fire Narrow Single, MobileTiltControlRig, Blue Fireball, Fire Pink, Pink Fireball, MobileAircraftControls, Dark Fireball, DualTouchControls, FastFire, Fire Blue Single, Fire, Fire Dark Green, White Fire Narrow Single, Orange Fire Narrow Single, RigidBodyFPSController, Fire Red Yellow, FPSController, FireOnOff, MobileSingleStickControl, Fireball, Green Fire Narrow Single, FireWall, Gas Burner, FramerateCounter, White Fireball, Fire Narrow Single, Fire Blue, Orange Fireball, Blue Fire Narrow Single, CarTiltControls
 Scenes (1): SampleScene
@@ -147,7 +147,7 @@ Version: 1.0 | Size: 223.7 MB | Date: 2024-09-27 | Render pipelines: Not marked
 Summary: 57 prefabs, 10 3D models, 1 scenes, 11 animations, 135 textures, 154 materials, 16 shaders. Pipeline: Not marked. Installs to: Assets/SrRubfish_VFX_03
 Contains: 57 prefabs, 10 3D models, 1 scenes, 11 animations, 135 textures, 154 materials, 16 shaders
 Installs to: Assets/SrRubfish_VFX_03
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Fire - Assets for VFX 03
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Fire - Assets for VFX 03
 Package files: Fire - Assets for VFX 03 v1.0.zip (223.7 MB, 2024-09-27)
 Prefabs (48): FX_PF_Fire_Burst_01_Gum, FX_PF_Fire_Firewall, FX_PF_Fire_Burst_02, Ground, FX_PF_Fire_PreExplosion, FX_PF_Fire_ImpactSimple_01, FX_PF_Fire_ImpactSimple_01_Cosmic, FX_PF_Fire_Slash_01, FX_PF_Fire_ImpactBurst_01_Cosmic, FX_PF_Fire_GroundFire_01, FX_PF_Fire_FlamethrowerBurst, FX_PF_Fire_CampFire, FX_PF_Fire_Firewall_Little, FX_PF_GroundFire_01_Green, FX_PF_Fire_OrbLoop_Cosmic, FX_PF_FireProjectile_Small_Gum, FX_PF_Fire_Torch_04, FX_PF_Fire_ImpactBurst_01, FX_PF_Fire_BurnAura, FX_PF_Fire_OrbLoop_Necro, FX_PF_FireProjectile_Gum, FX_PF_FireProjectile_Cosmic, FX_PF_FireProjectile_Small_Cosmic, FX_PF_Fire_Projectile, FX_PF_Fire_Projectile_Green, FX_PF_Fire_Explosion, FX_PF_Fire_PowerArea, FX_PF_FireProjectile_Small_Necro, FX_PF_Fire_OrbLoop_Gum, FX_PF_Fire_FlamethrowerLoop, FX_PF_PointLight, FX_PF_Fire_ImpactDirectional_02, FX_PF_Fire_OrbLoop, FX_PF_Fire_Projectile_Small, FX_PF_Fire_Burst_01_Necro, FX_PF_Fire_ImpactSimple_01_Gum, FX_PF_GroundFire_01_Gum, FX_PF_Fire_ImpactBurst_01_Green, FX_PF_Fire_Burst_02_Cosmic, FX_PF_Fire_GroundBursts_01, FX_PF_Fire_FrontLoop_02, FX_PF_GroundFire_01_Cosmic, FX_PF_Fire_ImpactSimple_01_Necro, FX_PF_Fire_Burst_01_Cosmic, FX_PF_Fire_ImpactBurst_01_Gum, FX_PF_Fire_SideLoop_01, FX_PF_Fire_Burst_02_Green, FX_PF_Fire_Burst_02_Gum
 3D models (7): FX_MS_FireShapes_01, FX_MS_BasicShapes_Extra, FX_MS_ExamplesMeshes_01, FX_MS_Soulcaster, Char_MS_Dummy, FX_MS_ExtraShapes_02, FX_MS_BasicShapes_01
@@ -165,7 +165,7 @@ Version: 1.4.7 | Size: 5.9 MB | Date: 2023-06-09 | Render pipelines: Not marked
 Summary: 134 prefabs, 2 scenes, 5 scripts, 17 audio clips, 6 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Fireworks
 Contains: 134 prefabs, 2 scenes, 5 scripts, 17 audio clips, 6 textures, 7 materials, 2 docs
 Installs to: Assets/Fireworks
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Fireworks Collection 
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Fireworks Collection 
 Package files: Fireworks Collection 1.4.7.unitypackage (5.9 MB, 2023-06-09)
 Prefabs (80): _U1 Fireworks - Rocket - Explosive 5 - Mobile, Fireworks - Rocket - Blue Rain 4, Fireworks - Rocket - Simple 2, _U1 Fireworks - Rocket - Explosive 1 - Mobile, _U1 Fireworks - Rocket - Pink SnapCrackle 3 - Optimized, _U1 Fireworks - Rocket - Simple 4 - Mobile, _U1 Fireworks - Rocket - Lingering Flashes 2 - Mobile, Fireworks - Rocket - Blue Rain 2 - Mobile, _U1 Fireworks - Rocket - Simple 3, _U1 Fireworks - Rocket - Pink SnapCrackle 3 - Mobile, Fireworks - Rocket - Rainbow Sparkle 2 - Mobile, Fireworks - Rocket - Simple 1 - Optimized, Fireworks - Rocket - Rainbow Sparkle 2, Fireworks - Rocket - Blue Rain 2 -Optimized, _U1 Fireworks - Rocket - Simple 3 - Mobile, _U1 Fireworks - Rocket - Explosive 1, _U1 Fireworks - Rocket - Explosive 6 - Optimized, Fireworks - Rocket - Simple 2 - Mobile, Fireworks - Rocket - Burning Twinkle 6 - Mobile, Fireworks - Rocket - Blue Rain 1 - Optimized, _U1 Fireworks - Rocket - Pink SnapCrackle 2, Fireworks - Rocket - Burning Twinkle 2 - Optimized, Fireworks - Rocket - Pink SnapCrackle - Mobile, _Gui, Fireworks - Rocket - Burning Twinkle 4 - Optimized, _U1 Fireworks - Rocket - Lingering Flashes 3 - Optimized, Fireworks - Rocket - Burning Twinkle 1 - Mobile, _U1 Fireworks - Rocket - Lingering Flashes  - Optimized, Fireworks - Rocket - Burning Twinkle 7 - Optimized, _U1 Fireworks - Rocket - Lingering Flashes  - Mobile, Fireworks - Rocket - Blue Rain 4 - Optimized, _U1 Fireworks - Rocket - Explosive 3 - Mobile, Fireworks - Rocket - Burning Twinkle 6 - Optimized, Fireworks - Rocket - Rainbow Sparkle - Optimized, Fireworks - Rocket - Burning Twinkle 2, _U1 Fireworks - Rocket - Explosive 2 - Optimized, _U1 Fireworks - Rocket - Lingering Flashes 4 - Mobile, Fireworks - Rocket - Burning Twinkle 5 - Optimized, _U1 Fireworks - Rocket - Lingering Flashes 6 - Mobile, _U1 Fireworks - Rocket - Pink SnapCrackle 2 - Mobile, _U1 Fireworks - Rocket - Simple 5 - Optimized, _U1 Fireworks - Rocket - Lingering Flashes 8 - Mobile, Fireworks - Rocket - Pink SnapCrackle 1, _U1 Fireworks - Rocket - Lingering Flashes 7 - Optimized, Fireworks - Rocket - Rainbow Sparkle - Mobile, _U1 Fireworks - Rocket - Lingering Flashes 4 - Optimized, Fireworks - Rocket - Burning Twinkle 3 - Optimized, Fireworks - Rocket, Fireworks - Rocket - Burning Twinkle 1 - Optimized, _U1 Fireworks - Rocket - Explosive 6 - Mobile, Fireworks - Rocket - Blue Rain 1 - Mobile, Fireworks - Rocket - Burning Twinkle 2 - Mobile, _U1 Fireworks - Rocket - Lingering Flashes 5, Fireworks - Rocket - Rainbow Sparkle 3 - Optimized, _U1 Fireworks - Rocket - Lingering Flashes 5 - Mobile, Fireworks - Rocket - Rainbow Sparkle 1 - Optimized, Fireworks - Rocket - Blue Rain - Optimized, _U1 Fireworks - Rocket - Explosive 3 - Optimized, Fireworks - Rocket - Burning Twinkle 3 - Mobile, _U1 Fireworks - Rocket - Lingering Flashes 5 - Optimized, ... (+20 more)
 Scenes (2): Fireworks Demo Scene, Fireworks Sound Demo Scene
@@ -183,7 +183,7 @@ Version: - | Size: 2.9 MB | Date: 2022-11-04 | Render pipelines: Not marked
 Summary: 21 prefabs, 1 3D models, 9 scenes, 18 textures, 18 materials, 9 shaders. Pipeline: Not marked. Installs to: Assets/Jiggly Bubble
 Contains: 21 prefabs, 1 3D models, 9 scenes, 18 textures, 18 materials, 9 shaders, 1 docs
 Installs to: Assets/Jiggly Bubble
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Jiggly Bubble
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Jiggly Bubble
 Package files: jiggy bubble.unitypackage (2.9 MB, 2022-11-04)
 Prefabs (21): Particle jiggly bubble fizzy mobile, Particle jiggly bubble underwater exhaling periodically mobile, Particle jiggly bubble underwater exhaling zone mobile, Particle jiggly bubble soapy zone with burst, Particle jiggly bubble soapy blown, Particle jiggly bubble soapy zone without burst, Particle jiggly bubble underwater bullet, Particle jiggly bubble fizzy, Test character, Particle jiggly bubble underwater exhaling continuously, Particle jiggly bubble underwater exhaling zone, Particle jiggly bubble drop mobile, Particle jiggly bubble underwater exhaling periodically, Particle jiggly bubble underwater exhaling continuously mobile, Particle jiggly bubble drop, Particle jiggly bubble soapy blown mobile, Particle jiggly bubble soapy zone without burst mobile, Particle jiggly bubble boiling mobile, Particle jiggly bubble boiling, Particle jiggly bubble underwater bullet mobile, Particle jiggly bubble soapy zone with burst mobile
 3D models (1): test_character
@@ -200,7 +200,7 @@ Version: - | Size: 78.3 MB | Date: 2021-05-18 | Render pipelines: Not marked
 Summary: 14 prefabs, 5 3D models, 1 scenes, 1 scripts, 1 animations, 3 audio clips, 11 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Kitchen_Cooking_FX
 Contains: 14 prefabs, 5 3D models, 1 scenes, 1 scripts, 1 animations, 3 audio clips, 11 textures, 12 materials, 1 docs
 Installs to: Assets/Kitchen_Cooking_FX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Kitchen Cooking FX
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Kitchen Cooking FX
 Package files: Kitchen Cooking FX.unitypackage (78.3 MB, 2021-05-18)
 Prefabs (14): Saucepan, Saucepan_Steam, Sink_Water_Animated, Induction_Hob_Glow, Liquid_Bubbles, Gas_Hob_Flames, Running_Water_Audio, Kettle_Steam, Coffee_Steam, Sink_Water, Running_Tap_Water, Gas_Hob_Audio, Saucepan_Bubbling_Liquid, Bubbling_Liquid_Audio
 3D models (5): Saucepan, Sink_Water_Animated, Tap_Water_Particle_Mesh, Gas_Hob_Flames_Mesh, Sink_Water
@@ -218,7 +218,7 @@ Version: 2.0.0 | Size: 5.4 MB | Date: 2023-06-09 | Render pipelines: Not marked
 Summary: 56 prefabs, 5 scenes, 1 scripts, 11 audio clips, 3 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/KTK_FireWorks_Effects_Volume1
 Contains: 56 prefabs, 5 scenes, 1 scripts, 11 audio clips, 3 textures, 3 materials, 2 docs
 Installs to: Assets/KTK_FireWorks_Effects_Volume1
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/KTK Fireworks Effects Volume1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/KTK Fireworks Effects Volume1
 Package files: KTK Fireworks Effects Volume1 v2.0.0.unitypackage (5.4 MB, 2023-06-09)
 Prefabs (56): Eff_FireWorks_12_loop, Eff_FireWorks_04_loop, Eff_FireWorks_14_loop, Eff_FireWorks_03_oneShot, Eff_FireWorks_15_loop, Eff_FireWorks_09_oneShot, Eff_FireWorks_00_loop, Eff_FireWorks_13_oneShot, Eff_FireWorks_13_loop, Eff_FireWorks_09_loop, Eff_FireWorks_05_oneShot, Eff_FireWorks_12_oneShot, Eff_FireWorks_25_oneShot, Eff_FireWorks_06_oneShot, Eff_FireWorks_08_loop, Eff_FireWorks_03_loop, Eff_FireWorks_19_loop, Eff_FireWorks_24_oneShot, Eff_FireWorks_27_oneShot, Eff_FireWorks_24_loop, Eff_FireWorks_07_oneShot, Eff_FireWorks_21_oneShot, Eff_FireWorks_00_oneShot, Eff_FireWorks_08_oneShot, Eff_FireWorks_14_oneShot, Eff_FireWorks_02_oneShot, Eff_FireWorks_20_loop, Eff_FireWorks_27_loop, Eff_FireWorks_18_loop, Eff_FireWorks_11_oneShot, Eff_FireWorks_19_oneShot, Eff_FireWorks_16_loop, Eff_FireWorks_23_oneShot, Eff_FireWorks_21_loop, Eff_FireWorks_25_loop, Eff_FireWorks_22_oneShot, Eff_FireWorks_23_loop, Eff_FireWorks_26_loop, Eff_FireWorks_26_oneShot, Eff_FireWorks_10_loop, Eff_FireWorks_06_loop, Eff_FireWorks_20_oneShot, Eff_FireWorks_22_loop, Eff_FireWorks_07_loop, Eff_FireWorks_05_loop, Eff_FireWorks_17_oneShot, Eff_FireWorks_10_oneShot, Eff_FireWorks_01_loop, Eff_FireWorks_15_oneShot, Eff_FireWorks_17_loop, Eff_FireWorks_01_oneShot, Eff_FireWorks_02_loop, Eff_FireWorks_11_loop, Eff_FireWorks_04_oneShot, Eff_FireWorks_18_oneShot, Eff_FireWorks_16_oneShot
 Scenes (2): FireWorks_Effects_Sample2_2, FireWorks_Effects_Sample1
@@ -235,7 +235,7 @@ Version: 2.5.3 | Size: 14.1 MB | Date: 2021-04-30 | Render pipelines: Not marked
 Summary: 22 prefabs, 23 scenes, 38 scripts, 39 audio clips, 60 textures, 21 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/ProceduralLightning
 Contains: 22 prefabs, 23 scenes, 38 scripts, 39 audio clips, 60 textures, 21 materials, 4 shaders, 2 docs
 Installs to: Assets/ProceduralLightning
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Lightning - Procedural Lightning
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Lightning - Procedural Lightning
 Package files: Lightning - Procedural Lightning v2.5.3.unitypackage (14.1 MB, 2021-04-30)
 Prefabs (22): LightningWhipSpell, LightningBoltBasePrefab, DarkCloudHeavyParticleSystem, ChargedBoltSpell, LightningBoltPrefab, ThunderAndLightningPrefab, ForceLightningSpell, LightningWhipPrefab, LightningBox, LightningFieldPrefab, LightningBoltShapeConePrefab, LightningRaySpell, Box, LightningBallSpell, LightningBoltSplinePrefab, LightningMeshSurfacePrefab, MetalCrateObject, LightningLightsabrePrefab, LightningBoltPathPrefab, DemoUI, LightningBoltPrefabHDR, LightningBoltShapeSpherePrefab
 Scenes (20): DemoSceneCustomTransform, DemoSceneHDR, DemoScenePrefabTutorial, DemoSceneOutdoorsNight, DemoSceneSpells, LightningSpriteSheetCreator, DemoSceneLightningField, DemoSceneMesh, DemoScene2DXZ, DemoSceneWhip, DemoScene2D, DemoSceneManualAutomatic, DemoSceneStrike, DemoSceneConfigurePrefab, DemoSceneCanvas, DemoSceneLightsabre, DemoSceneOutdoorsDay, DemoSceneSpline, DemoSceneTriggerPath, DemoSceneLight
@@ -252,7 +252,7 @@ Version: 1.0 | Size: 80.8 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 20 prefabs, 18 3D models, 1 scenes, 12 scripts, 12 animations, 119 textures, 103 materials, 7 shaders. Pipeline: Not marked. Installs to: Assets/OrdosFX
 Contains: 20 prefabs, 18 3D models, 1 scenes, 12 scripts, 12 animations, 119 textures, 103 materials, 7 shaders, 1 docs
 Installs to: Assets/OrdosFX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Magic Circles FX
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Magic Circles FX
 Package files: Magic Circles FX v1.0.unitypackage (80.8 MB, 2024-09-23)
 Prefabs (11): Cir10_demo, Cir1_demo, Cir6_demo, Cir8_demo, Cir3_demo, Cir2_demo, Cir9_demo, Circle10, Cir5_demo, Cir4_demo, Cir7_demo
 3D models (12): CBorder2, SwordMeshEff, MobileGround, Skull3MeshEff, Dragonblade, RingMeshEff1, ShieldMeshEff, Ring2MeshEff, FlowerMeshEff, paladin_j_nordstrom(1), prop_pillar_03, prop_plank_03
@@ -270,7 +270,7 @@ Version: 1.3.01 | Size: 155.0 MB | Date: 2024-09-25 | Render pipelines: HDRP, UR
 Summary: 101 prefabs, 37 3D models, 2 scenes, 48 scripts, 26 animations, 72 audio clips, 199 textures, 303 materials, 12 shaders. Pipeline: HDRP / URP. Installs to: Assets/KriptoFX
 Contains: 101 prefabs, 37 3D models, 2 scenes, 48 scripts, 26 animations, 72 audio clips, 199 textures, 303 materials, 12 shaders, 1 docs
 Installs to: Assets/KriptoFX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Magic Effects Pack 1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Magic Effects Pack 1
 Package files: Magic Effects Pack 1 v1.3.01.zip (155.0 MB, 2024-09-25)
 Prefabs (36): Character_Effect7, Effect10_Collision, AudioLightningInstance, Effect15, Character, Effect18_Collision, Effect12_Collision, Effect22_Collision, Effect31_Collision, Effect20_Collision, Effect9_Collision, Effect25_Collision, Effect6_Collision, Effect27_Collision, Effect3_Collision, Effect2_Collision, Effect30_Collision, Effect11_Collision, Effect16_Collision, Effect1_Collision, ShieldProjectile2Mobile, ShieldProjectile, Effect21_Collision, Effect26_Collision, Effect24_Collision, Effect17_Collision, Effect5_Collision, Effect19_Collision, Robot Kyle, Effect4_Collision, ShieldProjectileMobile, Effect8_Collision, Effect29_Collision, Effect13_Collision, Effect23_Collision, Effect7_Collision
 3D models (32): HemiSphere2_Optimized, Robot Kyle, Splash3D, Sphere, Terrain, WaterSplashMobile, Meteor, SphereUVScale, SphereHalfQuad, Spikes, Pentagram, Sheets, SphereHalfQuadBottomPivot, GeoSphere5, Rock, WaterSplash2Mobile, SphereHalfLowPoly2, Cylinder, SphereLowPoly, InvertedSphere, MobileGround, SphereHalf, Hemisphere, Leave1, Shield, Sheet, SphereQuad, TerrainCollision, prop_pillar_03, prop_plank_03, Chal_Rig2, ShereUvScale2
@@ -288,7 +288,7 @@ Category: Particles | Folder group: Themed
 Version: 1.0 | Size: 66.3 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked
 Contains: 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Magic Portals and Props
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Magic Portals and Props
 Package files: Magic Portals and Props v1.0.zip (66.3 MB, 2024-09-23)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/1e183cc59eec4e1c.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=666#666
@@ -302,7 +302,7 @@ Version: 1.02 | Size: 145.2 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 126 prefabs, 74 3D models, 4 scenes, 9 scripts, 21 animations, 35 audio clips, 132 textures, 90 materials, 8 shaders. Pipeline: Not marked. Installs to: Assets/POLYMORPHFX
 Contains: 126 prefabs, 74 3D models, 4 scenes, 9 scripts, 21 animations, 35 audio clips, 132 textures, 90 materials, 8 shaders, 1 docs
 Installs to: Assets/POLYMORPHFX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Magic Spells FX Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Magic Spells FX Pack
 Package files: Magic Spells FX Pack v1.02.unitypackage (145.2 MB, 2024-09-23)
 Prefabs (80): SM_Stairs_01, FX_Corrupted_Cast, SM_Crypt, SM_Wall_02_out, FX_Stun_Impact, FX_Rays_Top, CHAR_Faceless, SM_Ground_02, FX_Void_Cast, FX_Curse_AOE, SM_Stairs_01_out, FX_Rays, FX_Embers_Blue, FX_Rage_Cast, FX_Shadow_Projectile, FX_Ground_Anomaly, FX_Rage_Buff, FX_Tornado_Twirl, SM_Wall_02_in, SM_Egg_Spider, SM_Wall_Gate, FX_Ground_Embers_02, FX_Fire_Torch, FX_Eclipse_Cast, SM_Wooden_Crate, FX_Leaves_02, FX_Lunar_Beam, FX_Elemental_Projectile, FX_Fire_Impact, SM_Vase, SM_Book, SM_Banner, SM_Gate_02, FX_Arcane_Cast, CHAR_Scale_Ref, FX_Poison_Impact, FX_Elemental_Cast, SM_Cross, FX_Hammer_Cast, SM_Wall_03_Cap, SM_Curbe_02, FX_Leaves_Wind_01, FX_Fire_Cast, SM_Wall_04_in, SM_Roof_01, FX_Void_Impact, FX_Poison_Projectile, Char_NPC_Egg, FX_Camera_Fog, SM_Wooden_Barrel, FX_Eclipse_Projectile, FX_Frost_Projectile, FX_Hammer_Impact, FX_Curse_Impact, SM_Candles, FX_Embers_Orange, FX_Tornado_Twirl_Cast, FX_Frost_Impact, FX_Fire_Projectile, SM_Wall_04_out, ... (+20 more)
 3D models (60): FX_Mesh_Cross_01, SM_Altar, SM_Rope, SM_Ground_01, SM_Stairs_01_out, FX_Mesh_Spiral_01, SM_Grid, FX_Mesh_Plane_02, FX_Mesh_Ring_01, SM_Wall_04_in, SM_Roof_01, SM_Wooden_Crate, SM_Stairs_Rug_01, SM_Wall_Gate_02, SM_Wall_02, CHAR_NPC_Egg_Hit, CHAR_Faceless_Idle, FX_Mesh_CylinderFlat_01, CHAR_Scale_Ref, SM_Curbe_01_out, SM_Cross, SM_Candles, FX_Mesh_Projectile_01, FX_Mesh_Butterfly, SM_Torch, SM_Curbe_01, FX_Mesh_ProjectileDisc, SM_Rug, SM_Mummy, SM_Vase, SM_Rug_Tile, FX_Mesh_Hammer, Char_NPC_Egg_Idle, FX_Mesh_Stun, SM_Mark, FX_Mesh_Cylinder_01, FX_Mesh_Tornado_01, SM_Stairs_01, SM_Wall_02_in, SM_Wall_02_out, SM_Curbe_01_in, FX_Mesh_Hearth, SM_Book, SM_Wooden_Plank, SM_Gate_01, FX_Mesh_Sphere_01, FX_Mesh_Sphere_Half_01, SM_Banner, Char_NPC_Egg, FX_Mesh_Arrow_01, SM_Wooden_Coffin, SM_Egg_Spider, SM_Wall_03_Cap, SM_Wall_04_out, SM_Crypt, SM_Wooden_Barrel, SM_Stairs_01_in, FX_Mesh_Ice_Spike, CHAR_Faceless_Cast, CHAR_Faceless_Attack_01
@@ -320,7 +320,7 @@ Version: 1.2 | Size: 70.1 MB | Date: 2024-11-20 | Render pipelines: Not marked
 Summary: 3 prefabs, 3 3D models, 2 scenes, 42 textures, 19 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/Hovl Studio
 Contains: 3 prefabs, 3 3D models, 2 scenes, 42 textures, 19 materials, 5 shaders, 3 docs
 Installs to: Assets/Hovl Studio, Assets/!GET_MORE_ASSETS_FOR_FREE
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Magic swords VFX
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Magic swords VFX
 Package files: Magic swords VFX v.1.2.unitypackage (70.1 MB, 2024-11-20)
 Prefabs (3): Ice sword, Fire sword, Ice sword stylized
 3D models (3): QuadToCircle4, MagicSword, IceSpikes2
@@ -337,7 +337,7 @@ Version: 1.0 | Size: 21.3 MB | Date: 2024-09-20 | Render pipelines: Not marked
 Summary: 5 prefabs, 1 scenes, 12 textures, 1 materials, 1 VFX graphs. Pipeline: Not marked. Installs to: Assets/EldamarStudio
 Contains: 5 prefabs, 1 scenes, 12 textures, 1 materials, 1 VFX graphs, 2 docs
 Installs to: Assets/EldamarStudio
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Massive VFX Explosions Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Massive VFX Explosions Pack
 Package files: Massive VFX Explosions Pack v1.0.unitypackage (21.3 MB, 2024-09-20)
 Prefabs (1): Explosion_04
 Scenes (1): ExplosionScene
@@ -353,7 +353,7 @@ Version: - | Size: 103.0 MB | Date: 2018-07-21 | Render pipelines: Not marked
 Summary: 21 prefabs, 3 3D models, 4 scenes, 20 scripts, 32 textures, 10 materials, 3 shaders. Pipeline: Not marked. Installs to: Assets/ProFlares
 Contains: 21 prefabs, 3 3D models, 4 scenes, 20 scripts, 32 textures, 10 materials, 3 shaders, 5 docs
 Installs to: Assets/ProFlares
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/ProFlares
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/ProFlares
 Package files: ProFlares.unitypackage (103.0 MB, 2018-07-21)
 Prefabs (21): SharpGlow, Pinky, SpaceSun, Siren, DeadEyeGreen, AlienSun, IceWorld, TriSun, White Star, DistantSun, BasicSun, IslandDemoAtlas, SciFiBlue, SciFiRed, CoboltFlare, White Spark, MegaAtlas, LastSunSet, BasicsAtlas, BlueStarFlare, CreepyGreen
 3D models (3): RockIsland, PROFLARES_LOGO, SkyBall
@@ -370,7 +370,7 @@ Version: 1.1 | Size: 13.0 MB | Date: 2023-10-10 | Render pipelines: Not marked
 Summary: 8 prefabs, 1 scenes, 17 textures, 14 materials. Pipeline: Not marked. Installs to: Assets/Rain and Snow Folder
 Contains: 8 prefabs, 1 scenes, 17 textures, 14 materials, 1 docs
 Installs to: Assets/Rain and Snow Folder
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Rain and Snow Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Rain and Snow Pack
 Package files: Rain and Snow Pack v1.1.unitypackage (13.0 MB, 2023-10-10)
 Prefabs (7): Rain without Ripples, Rain 2 Low Poly, Snowsystem Combined, Snowsystem 2, Rain with Ripples, Snowsystem , Rain 2 
 Scenes (1): Test_Scene
@@ -387,7 +387,7 @@ Version: 1.3.0 | Size: 210.2 MB | Date: 2024-09-23 | Render pipelines: HDRP, URP
 Summary: 102 prefabs, 30 3D models, 2 scenes, 50 scripts, 92 animations, 52 audio clips, 212 textures, 297 materials, 15 shaders. Pipeline: HDRP / URP. Installs to: Assets/KriptoFX
 Contains: 102 prefabs, 30 3D models, 2 scenes, 50 scripts, 92 animations, 52 audio clips, 212 textures, 297 materials, 15 shaders, 1 docs
 Installs to: Assets/KriptoFX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Realistic Effects Pack 4
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Realistic Effects Pack 4
 Package files: Realistic Effects Pack 4 v1.3.0.unitypackage (210.2 MB, 2024-09-23)
 Prefabs (30): Effect9, SmokeTrail, Effect15_Collision, Effect10_Hand, Effect16_Explosion, Effect21_HandAdditional, Effect1_Hand, Effect7_Hand, Effect6_Collision, Effect23_Explosion, Effect13_Collision, Effect13_Hand, Effect16_Hand, Effect6_Hand, Effect1_Collision, Effect14(Multiple), Effect21_Collision, Effect24_Hand, Effect9_Collision, Effect20_Hand, Effect26_Hand, Effect25_Collision, Effect8_Collision, Effect10_Collision, Effect12_Explosion, Effect12_Hand, Effect15_Hand, Effect21_Hand, Effect17_Collision, Effect4_Hand
 3D models (25): CrackParticlesMask, IceIciclesOptimized, Rock2, MobileGround, LightningStrike, Tornado, SphereHalfLowPoly2, Root, IceIcicles2, CrackMask, Portal, Golem, Wave, CrackMesh, Robot Kyle, Splash3D, Crystal, DecalParticlesMask, Dragon, prop_pillar_03, prop_plank_03, PortalMaskExtrude, HemiSphere, CharacterMobile, Chal_Rig2
@@ -406,7 +406,7 @@ Version: 1.55 | Size: 8.8 MB | Date: 2023-06-14 | Render pipelines: Not marked
 Summary: 68 prefabs, 15 3D models, 1 scenes, 7 scripts, 48 textures, 114 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/ShapesFX_Pack
 Contains: 68 prefabs, 15 3D models, 1 scenes, 7 scripts, 48 textures, 114 materials, 1 shaders, 1 docs
 Installs to: Assets/ShapesFX_Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Shapes FX Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Shapes FX Pack
 Package files: Shapes FX Pack v1.55.unitypackage (8.8 MB, 2023-06-14)
 Prefabs (10): Geo_Icosahedron (5), Geo_Torus_Hex_Hi (4), Geo_Octahedron (2), Geo_Sphere_Hi (2), Geo_Icosahedron_Hex (4), Geo_Octahedron_Hex, Geo_Dodecahedron (7), Geo_Torus_Hi (2), Geo_Cube, Geo_Torus_Hex_Hi (2) 1
 3D models (15): Geo_Octahedron, Geo_Sphere_Hi, Geo_Torus_Hi, Geo_Cube_low, Geo_Torus_Hex_Hi, Geo_Dodecahedron, Geo_Octahedron_Low, Geo_Octahedron_Hex, Geo_Icosahedron_Low, Geo_Icosahedron, Geo_Torus_Low, Geo_Cube, Geo_Sphere_low, Geo_Icosahedron_Hex, Geo_Torus_Hex_Low
@@ -424,7 +424,7 @@ Version: - | Size: 3.5 MB | Date: 2018-07-21 | Render pipelines: Not marked
 Summary: 68 prefabs, 14 3D models, 2 scenes, 16 scripts, 47 textures, 77 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/ShurikenMagic
 Contains: 68 prefabs, 14 3D models, 2 scenes, 16 scripts, 47 textures, 77 materials, 2 shaders
 Installs to: Assets/ShurikenMagic
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Shuriken Magic Effect Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Shuriken Magic Effect Pack
 Package files: Shuriken Magic Effect Pack.unitypackage (3.5 MB, 2018-07-21)
 Prefabs (68): zombieGrab, clawComboBase, miniHitEffect, lightningExplosionBase, greenFireBallBase, sacredGround, HolyDefenseBase, punchBeamBase, iceExplosionBase, blackHoleBase, iceBallBase, shieldSphere, singleThornBase, RainbowBallBase, singleHelixBase, stohasticArrow, berserkBase, RainbowExplosionBase, BlindBase, zombieArmBase, manaRitual, visionBuff, BloodEffect, holyExplosionBase, hitEffect2Base, fireBallBase, poisonFumeBase, hitEffect1Base, stohasticArrowLauncher, SlimeSplatEffect, stunnedEffectBase, LargeBloodEffect, biteBase, arrowRainBase, whirlwindBase, groundImpact, lightningBallBase, miniClawBase, deathExplosionBase, pentagramRitual, insectSwarmBase, fireExplosionBase, soulArrows, miniHitEffectBase, ExplodeSphere, arrowBase, lightningBoltBase, heailngRitual, shield, shieldBase, arcaneMissileBase, acidBreathBase, clawBase, thornStorm, forceFieldBase, manaExplodeBase, hitEffect4Base, hitEffect3Base, greenFireExplosionBase, holyMissileBase, ... (+8 more)
 3D models (13): woodenThorn, helixDummy, punchBeam, coin, shield, sphere, zombieArm, stunSpiral, arrow, tubeTop, iceBlock, sphere_Expanding, axe

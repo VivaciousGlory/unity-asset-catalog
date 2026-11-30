@@ -8,7 +8,7 @@ Version: 1.0 | Size: 1.5 MB | Date: 2024-06-05 | Render pipelines: Not marked
 Summary: 1 prefabs, 1 3D models, 1 scenes, 1 animations, 2 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/Fantasy animated characters pack
 Contains: 1 prefabs, 1 3D models, 1 scenes, 1 animations, 2 textures, 2 materials, 2 docs
 Installs to: Assets/Fantasy animated characters pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Elf rider female animated character
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Elf rider female animated character
 Package files: Elf rider female animated character v1.0.unitypackage (1.5 MB, 2024-06-05)
 Prefabs (1): Elf_rider_female
 3D models (1): Elf_rider_female
@@ -25,7 +25,7 @@ Version: 1.2 | Size: 286.9 MB | Date: 2023-06-21 | Render pipelines: Not marked
 Summary: 7 prefabs, 89 3D models, 7 animations, 38 textures, 23 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Fantasy characters(pack)
 Contains: 7 prefabs, 89 3D models, 7 animations, 38 textures, 23 materials, 2 shaders
 Installs to: Assets/Fantasy characters(pack)
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Fantasy Characters Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Fantasy Characters Pack
 Package files: Fantasy Characters Pack v1.2.unitypackage (286.9 MB, 2023-06-21)
 Prefabs (7): Cactus, Character Hunter, Characte Beast, Flying_Insect, Character Forest Guard, Character Hell, Flying_Golem
 3D models (60): beast@jump, Hell@jump, beast@get_hit_R, beast@attack(2), forest_guard@idle, Insect@Walk_Mec, forest_guard@walk, Golem@Flight, Hell@dead, Mesh, Hell@attack(5), Insect@landing, Hell@block, Hell@walk, Insect@Dead, forest_guard@get_hit_R, Hunter@shot, Golem@Attack(3), Hunter@aiming, beast@dead, Golem@Idle, Cactus@Attack, forest_guard@attack(3), Hunter@Get_hit_L, Cactus@Dead, Hell@run, beast@run, Hell@get_hit_R, beast@Idle, Cactus@Get_hit, Insect@Flying, Insect@Flying_Idle, Insect@Walk, Hunter@attack(1), Cactus@Walk, beast@get_hit_L, Golem@Flight_Mec, Insect@Flying_Mec, Hunter@jump, Insect@Get_Hit, forest_guard@hit_block, Cactus@Walk_Mec, forest_guard@run, Hunter@aiming_idle, forest_guard@get_hit_L, Hell@struck_block, forest_guard@jump, forest_guard@block, Hunter@walk, Insect@Flying_Attack(2), Insect@Flying_Dead, forest_guard@dead, Hunter@run, Hunter@Get_hit_R, forest_guard@block_idle, forest_guard@get_hit_block, Insect@Flying_Get_Hit, Hunter@dead, Insect@Idle, Hell@get_hit_L
@@ -42,7 +42,7 @@ Version: 1.0 | Size: 6.1 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 5 prefabs, 15 3D models, 1 scenes, 5 animations, 6 textures, 12 materials. Pipeline: Not marked. Installs to: Assets/Fantasy Characters (Pack) Vol.2
 Contains: 5 prefabs, 15 3D models, 1 scenes, 5 animations, 6 textures, 12 materials, 1 docs
 Installs to: Assets/Fantasy Characters (Pack) Vol.2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Fantasy Characters Pack Vol2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Fantasy Characters Pack Vol2
 Package files: Fantasy Characters Pack Vol2 v1.0.rar (6.1 MB, 2024-09-23)
 Prefabs (5): Ghost, Alien, Golem, Оctopus, Hippo
 3D models (11): Ghost_Animations, Alien@Animations, Animations_Golem, Mesh, Ghost@Animations, Octopus_Animations, Hippo_animations, Hippo@animations, Animations@Golem, Octopus@Animations, Alien_Animations
@@ -60,7 +60,7 @@ Version: 1.1 | Size: 44.2 MB | Date: 2024-09-20 | Render pipelines: Not marked
 Summary: 548 prefabs, 544 3D models, 1 scenes, 8 scripts, 44 animations, 545 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Characters_7
 Contains: 548 prefabs, 544 3D models, 1 scenes, 8 scripts, 44 animations, 545 textures, 3 materials, 1 docs
 Installs to: Assets/Characters_7
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Funny Characters
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Funny Characters
 Package files: Funny Characters v1.1 Repack URP.zip (44.2 MB, 2024-09-20)
 Prefabs (66): Hair_013, Shoe_Sneaker_006, Outerwear_Light_Blue_005, FullBody_Ostrich_001, Glasses_012, Backpack_020, Pants_Yellow_002, Outerwear_Yellow_001, Outerwear_Orange_008, Outerwear_Pink_015, Pants_Blue_001, Body_White_002, Hat_080, Pants_Red_002, Outerwear_Red_014, Outerwear_Black_002, Character, Pants_Green_003, Glove_010, Eyebrow_012, Outerwear_Blue_008, Shoe_Slipper_003, Outerwear_Brown_014, Outerwear_Green_001, Mustache_White_007, Pants_Light_Blue_005, Outerwear_White_009, Body_Red_002, Body_Orange_003, Pants_White_003, FullBody_Nightstand_001, Mustache_Black_004, Shoe_Boot_002, FullBody_Palm_001, Pants_Brown_006, FullBody_Lego_001, FullBody_Mushroom_001, Body_Brown_003, Mustache_Brown_006, Pants_Pink_006, FullBody_Hot_dog_001, FullBody_Alien_001, FullBody_Banana_001, FullBody_UFO_001, Pants_Black_003, Shoe_Skate_002, Body_Yellow_001, FullBody_Ghost_001, FullBody_Tooth_001, FullBody_Action_figure_001, Pants_Orange_006, FullBody_Astronaut_001, FullBody_Gift_001, Basic_Character, FullBody_Sushi_001, FullBody_Sausage_001, FullBody_Snake_001, FullBody_Trash_can_001, FullBody_Crayfish_001, FullBody_Red_Boy_001, ... (+6 more)
 3D models (60): Glove_010, FullBody_Shark_001, Outerwear_Light_Blue_012, Outerwear_Orange_002, Outerwear_White_005, Glasses_014, Shoe_Sneaker_009, Pants_Light_Blue_004, Outerwear_Green_003, Hat_053, Pants_Red_003, Backpack_008, Shoe_Slipper_006, Mustache_Black_007, Outerwear_Brown_001, Outerwear_Yellow_004, Pants_Yellow_001, Body_Orange_003, Outerwear_Blue_006, Outerwear_Red_015, Body_Blue_003, Outerwear_Black_011, Hair_008, Pants_Black_004, Body_Red_002, Outerwear_Pink_005, Mustache_Brown_004, Eyebrow_010, Body_Brown_003, FullBody_UFO_001, Mustache_White_006, Pants_White_001, Pants_Pink_005, FullBody_Lego_001, Pants_Green_003, Basic_Character, Body_White_002, FullBody_Snake_001, Pants_Orange_005, FullBody_Flower_001, FullBody_Action_figure_001, Pants_Brown_005, FullBody_Gift_001, FullBody_Mushroom_001, Pants_Blue_004, FullBody_Hot_dog_001, FullBody_Ostrich_001, FullBody_Sausage_001, FullBody_Snowman_001, FullBody_Crayfish_001, FullBody_Nightstand_001, Shoe_Skate_001, FullBody_Trash_can_001, Shoe_Boot_004, FullBody_Tooth_001, FullBody_Banana_001, FullBody_Sushi_001, Body_Yellow_001, FullBody_Astronaut_001, FullBody_Palm_001
@@ -77,7 +77,7 @@ Version: 1.0 | Size: 4.9 MB | Date: 2019-06-11 | Render pipelines: Not marked
 Summary: 1 prefabs, 8 3D models, 1 scenes, 3 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Gb_Scout
 Contains: 1 prefabs, 8 3D models, 1 scenes, 3 textures, 3 materials
 Installs to: Assets/Gb_Scout
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Goblins Invasion Scout
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Goblins Invasion Scout
 Package files: Goblins Invasion Scout v1.0.unitypackage (4.9 MB, 2019-06-11)
 Prefabs (1): Gb_Scout
 3D models (7): Gb_idle, Gb_run, Gb_death, Gb1, Gb_damage, Gb_fun_1, Gb_attack
@@ -95,7 +95,7 @@ Version: 1.0 | Size: 2.5 GB | Date: 2022-10-18 | Render pipelines: Not marked
 Summary: 18 prefabs, 128 3D models, 6 scenes, 6 animations, 210 textures, 54 materials. Pipeline: Not marked. Installs to: Assets/Zectorlab
 Contains: 18 prefabs, 128 3D models, 6 scenes, 6 animations, 210 textures, 54 materials
 Installs to: Assets/Zectorlab
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Horror Villains Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Horror Villains Pack
 Package files: Horror Villains Pack v1.0.unitypackage (2518.8 MB, 2022-10-18)
 Prefabs (18): Prefab_SavageWerewolf_Shirt, Prefab_BrutalButcher, Prefab_SavageWerewolf_Pants, Prefab_Cleaver, SM_Weapon, Prefab_FreakyLady, Prefab_SavageWerewolf_CompleteTorn, Prefab_SavageWerewolf_PantTorn, Prefab_SavageWerewolf_ShirtTorn, SM_Hammer, SK_KillerClown, Prefab_Weapon, Prefab_SavageWerewolf_Complete, Prefab_Knife, Prefab_SavageWerewolf, Prefab_CrazyDoctor, Prefab_SavageWerewolf_Naked, Prefab_EvilDoll
 3D models (60): AS_BrutalButcher_Idle_02, AS_CrazyDoctor_Death_End, SK_SavageWerewolf, AS_FreakyLady_Hit_Left, AS_FreakyLady_Idle, AS_FreakyLady_Death_Idle, AS_BrutalButcher_Walk_Fwd, AS_BrutalButcher_Death, AS_KillerClown_Idle, AS_EvilDoll_Sit, AS_FreakyLady_Attack01, AS_BrutalButcher_Sprint_Bwd_RM, AS_BrutalButcher_StandUp, AS_CrazyDoctor_Attack02, AS_SavageWerewolf_Jump_InLong, AS_SavageWerewolf_Walk_Fwd_RM, AS_BrutalButcher_HitReact_Right, AS_SavageWerewolf_Walk_Fwd, AS_EvilDoll_Jumping, AS_SavageWerewolf_Dodge_Fwd, SM_Weapon, AS_BrutalButcher_Walk_Right_RM, AS_SavageWerewolf_Jump_InPlace, AS_SavageWerewolf_Walk_Rgt_RM, AS_SavageWerewolf_Crouch_Idle, AS_CrazyDoctor_SpeedWalk, AS_SavageWerewolf_Death_02, AS_FreakyLady_Hit_Right, AS_KillerClown_WeaponSwing, AS_BrutalButcher_Walk_Left_RM, AS_EvilDoll_Run_Scary_RM, SM_Hammer, AS_BrutalButcher_Attack_02, AS_BrutalButcher_Sprint_Fwd, SM_Knife, AS_EvilDoll_Run_Scary, AS_KillerClown_ComboAttack_02, AS_CrazyDoctor_Walk, SK_EvilDoll, AS_BrutalButcher_Walk_Slow_Fwd, AS_BrutalButcher_Sprint_Bwd, AS_KillerClown_Dying, AS_BrutalButcher_Sprint_Fwd_RM, AS_SavageWerewolf_Howl, AS_CrazyDoctor_Death_Loop, AS_SavageWerewolf_Hit, AS_CrazyDoctor_HitRight, SM_Cleaver, AS_EvilDoll_Attack_Low, AS_FreakyLady_Walk, AS_EvilDoll_Dying_01, AS_SavageWerewolf_Walk_Bck_RM, AS_SavageWerewolf_Idle, AS_SavageWerewolf_Walk_Rgt, AS_KillerClown_Hit, SK_KillerClown, AS_SavageWerewolf_Attack_Long, AS_SavageWerewolf_Dodge_Bck, AS_EvilDoll_Agony, AS_EvilDoll_Walk
@@ -113,7 +113,7 @@ Version: 1.0 | Size: 5.8 MB | Date: 2024-09-20 | Render pipelines: Not marked
 Summary: 8 prefabs, 8 3D models, 1 scenes, 6 textures, 8 materials. Pipeline: Not marked. Installs to: Assets/HYPER CASUAL CHARACTERS VOLUME 1
 Contains: 8 prefabs, 8 3D models, 1 scenes, 6 textures, 8 materials, 1 docs
 Installs to: Assets/HYPER CASUAL CHARACTERS VOLUME 1
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Hyper Casual Characters Vol 1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Hyper Casual Characters Vol 1
 Package files: Hyper Casual Characters Vol 1 v1.0.unitypackage (5.8 MB, 2024-09-20)
 Prefabs (8): Sarah, Bob, Base Mesh Male, Sofia, Karen, David, Base Mesh Female, James
 3D models (8): Male Rig, Character - Bob, Character - Sofia, Character - David, Character - Sarah, Female Rig, Character - Karen, Character - James
@@ -130,7 +130,7 @@ Category: Characters > Fantasy | Folder group: Themed
 Version: 1.0 | Size: 2.0 MB | Date: 2024-09-20 | Render pipelines: Not marked
 Summary: 1 3D models, 5 textures. Pipeline: Not marked
 Contains: 1 3D models, 5 textures
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/HYPER CASUAL CHARACTERS VOLUME 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/HYPER CASUAL CHARACTERS VOLUME 2
 Package files: HYPER CASUAL CHARACTERS VOLUME 2 - GYM v1.0.zip (2.0 MB, 2024-09-20)
 3D models (1): hyper-casual-characters-volume-2-gym
 Keywords (13): processed, hyper, casual, characters, gym, store, pgiia, cfd, cec, zrmu, kusqs, ygm, baa
@@ -144,7 +144,7 @@ Category: Characters > Fantasy | Folder group: Themed
 Version: - | Size: 2.4 MB | Date: 2024-09-20 | Render pipelines: Not marked
 Summary: 1 3D models, 6 textures. Pipeline: Not marked
 Contains: 1 3D models, 6 textures
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/HYPER CASUAL CHARACTERS VOLUME 3 - ACTIVITIES
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/HYPER CASUAL CHARACTERS VOLUME 3 - ACTIVITIES
 Package files: HYPER CASUAL CHARACTERS VOLUME 3 - ACTIVITIES.zip (2.4 MB, 2024-09-20)
 3D models (1): hyper-casual-characters-3-activities
 Keywords (12): character, hyper, casual, characters, activities, store, thumb, police, engineer, teacher, delivery, dcotor
@@ -160,7 +160,7 @@ Version: 1.8 | Size: 840.7 MB | Date: 2024-09-26 | Render pipelines: HDRP, URP
 Summary: 19 prefabs, 37 3D models, 2 scenes, 2 animations, 61 textures, 39 materials, 8 shaders. Pipeline: HDRP / URP. Installs to: Assets/Polygonmaker
 Contains: 19 prefabs, 37 3D models, 2 scenes, 2 animations, 61 textures, 39 materials, 8 shaders, 6 docs
 Installs to: Assets/Polygonmaker
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Lizard Men
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Lizard Men
 Package files: Lizard Men v1.8-1.zip (840.7 MB, 2024-09-26)
 Prefabs (15): Club-Horde_2, LizardMan_2, LizardMan_Base, LizardMan_1_var, Shield-Tribal_1, LizardMan_2_var, LizardMan_4_var, Shield-Orc_1, LizardMan_3_var, GolemMesh Variant, Axe-Wraith_1, Spear-Primitive_1, Spear-Horde_1, LizardMan_Female_1, Shield-Horde_1
 3D models (34): Anim_LizardMan@run_inplace, Anim_LizardMan@StrafeL, Shield-Horde_1, Anim_LizardMan@walk_inplace, Anim_LizardMan@runL, Club-Horde_2, Anim_LizardMan@attack1, Anim_LizardMan@StrafeL_inplace, Anim_LizardMan@walk, GolemMesh, Anim_LizardMan@walkR, Anim_LizardMan@walkL, Anim_Lizardman@spearupidle, Anim_Lizardman@spearupthrow, Anim_LizardMan@run, Anim_Lizardman@fishing, Anim_LizardMan@StrafeR_inplace, Anim_LizardMan@walk-back_inplace, Anim_LizardMan@jump, Anim_LizardMan@taunt, Spear-Primitive_1, Anim_LizardMan@StrafeR, Anim_Lizardman@spearupattack, Spear-Horde_1, Anim_LizardMan@runR, Shield-Tribal_1, Axe-Wraith_1, LizardMan, Shield-Orc_1, Anim_LizardMan@walk-back, Anim_LizardMan@idle, Anim_Lizardman@attacktail, Anim_LizardMan@death, Anim_LizardMan@hit
@@ -177,7 +177,7 @@ Category: Characters > Fantasy | Folder group: Themed
 Version: - | Size: 101.9 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 1 textures. Pipeline: Not marked
 Contains: 1 textures, 1 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Modular Character - Fantasy RPG Stylized Human Male
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Modular Character - Fantasy RPG Stylized Human Male
 Package files: Modular Character - Fantasy RPG Stylized Human Male.rar (101.9 MB, 2024-09-23)
 Keywords (60): male, stylized, tier, human, blink, humble, bundle, characters, hair, beard, face, starter, customization, config, saved, armor, anim, skm, windows, instances, faces, parts, body, intermediate, eyes, coalesced, configs, moustache, eyebrow, run, sideburn, topknot, accessory, crash, report, client, eyebrows, loop, left, right, backward, accessories, game, jump, roll, jumps, chest, legs, cache, engine, forward, maps, character, user, logs, developers, collections, idle, meelee, attack
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/32a1f89bb29b635c.jpg
@@ -191,7 +191,7 @@ Version: 2.0 | Size: 971.0 MB | Date: 2023-12-15 | Render pipelines: Not marked
 Summary: 14 prefabs, 302 3D models, 7 animations, 86 textures, 38 materials. Pipeline: Not marked. Installs to: Assets/HEROIC FANTASY CREATURES FULL PACK VOL 1
 Contains: 14 prefabs, 302 3D models, 7 animations, 86 textures, 38 materials, 2 docs
 Installs to: Assets/HEROIC FANTASY CREATURES FULL PACK VOL 1
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/MUST HAVE FANTASY VILLAINS PACK
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/MUST HAVE FANTASY VILLAINS PACK
 Package files: MUST HAVE FANTASY VILLAINS PACK v2.0.unitypackage (971.0 MB, 2023-12-15)
 Prefabs (14): Hobgoblin_PBR, Goblin_Legacy, Cyclops_PBR, FatOgre_Legacy, FatOgre_PBR, Goblin_PBR, Orc_Legacy, Cyclops_Legacy, Troll_Legacy, Kobold_PBR, Hobgoblin_Legacy, Orc_PBR, Troll_PBR, Kobold_Legacy
 3D models (60): Orc@3HitComboA, Troll@Turn90Left_RM, Troll@2HitComboForward, Goblin@WalkNormalDaggers, Troll@Attack3, FatOgre@StrafeLeft_RM, Hobgoblin@Attack2, Goblin@WalkForwardSlingshot, Orc@WalkBackwards_RM, Orc@3HitComboBForward, Orc@IdleCombat, Goblin@RunSlingshot_RM, Goblin@2HitComboSwordShield, Kobold@WalkForwardCombat_RM, Hobgoblin@2HitComboForward_RM, FatOgre@Attack2Forward_RM, Goblin@Attack2Daggers, Goblin@WalkNormalSlingshot, Orc@4HitComboForward, Cyclops@LeftHandAttackForward_RM, Goblin@2HitComboDaggers, Orc@2HitComboBForward, Orc@2HitComboAForward, Orc@2HitComboB, Cyclops@Turn90Right_RM, Kobold@3HitComboForward, FatOgre@Attack2, Goblin@RunSwordShield, Cyclops@2FistsSmashAttack90Left, Goblin@2HitComboForwardSwordShield_RM, Goblin@3HitComboSwordShield, FatOgre@Attack2Forward, Goblin@RunSlingshot, Troll@SmashAttack90Right_RM, Hobgoblin@Idle, Kobold@2HitCombo2, Cyclops@GetHit4, FatOgre@Attack3Forward, Cyclops@Turn90Right, Hobgoblin@WalkForward_RM, FatOgre@Turn90Right_RM, Orc@Run, Goblin@WalkBackwardsSwordShield_RM, Troll@SmashAttack90Left_RM, Goblin@StrafeRightSlingshot_RM, Kobold@Attack2Forward_RM, Kobold@Attack4, Troll@3HitComboB, Cyclops@3HitComboAttackForward, Goblin@IdleSwordShield, Hobgoblin@3HitComboForward_RM, Troll@2HitComboForward_RM, Goblin@DeathSlingshot, Hobgoblin@Attack3Forward, Goblin@StrafeRightSwordShield, Orc@Run_RM, Cyclops@Walk_RM, Kobold@Attack4Forward_RM, Orc@WalkBackwards, Goblin@StrafeRightDaggers
@@ -208,7 +208,7 @@ Version: 1.0 | Size: 171.6 MB | Date: 2024-09-26 | Render pipelines: Not marked
 Summary: 7 prefabs, 7 3D models, 1 scenes, 6 scripts, 6 animations, 40 textures, 10 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/True_Horror_Creatures
 Contains: 7 prefabs, 7 3D models, 1 scenes, 6 scripts, 6 animations, 40 textures, 10 materials, 1 shaders, 6 docs
 Installs to: Assets/True_Horror_Creatures
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Nightmare pack 1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Nightmare pack 1
 Package files: Nightmare pack 1 v1.0.unitypackage (171.6 MB, 2024-09-26)
 Prefabs (4): catacomb1, Nightmare_c1, thc5, Zombie_hatchet
 3D models (5): thc2_rig5, catacomb1, thc5, Zombie_hatchet, hor_mon_1.1
@@ -226,7 +226,7 @@ Version: 1.9 | Size: 157.1 MB | Date: 2021-03-27 | Render pipelines: Not marked
 Summary: 8 prefabs, 101 3D models, 1 scenes, 8 animations, 32 textures, 13 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Creatures_Pack
 Contains: 8 prefabs, 101 3D models, 1 scenes, 8 animations, 32 textures, 13 materials, 1 shaders
 Installs to: Assets/Creatures_Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/PBR Creatures Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/PBR Creatures Pack
 Package files: PBR Creatures Pack v1.9.unitypackage (157.1 MB, 2021-03-27)
 Prefabs (8): Arachnid, Insect, Juggernaut, Reptile, Creature_Slug, Mutant2, Cockroach, Creature_Mutant
 3D models (60): Mutant@Death, mutant@preparation_for_attack, Juggernaut@Get_Hit_L, Mutant@Attack(1), Mesh, Insect@Idle, Mutant@GetHit, Slug@Attack(2), Slug@Run, Juggernaut@Attack(3), mutant@Get_hit_L, mutant@walk, Juggernaut@Idle, Reptil@Run, arachnid@attack(2), Cockroach@Dead, Insect@GetHit, Reptil@Run _Mec, Slug@jump, arachnid@idle, Stand, Insect@Attack(1), Reptil@Idle, Insect, Reptil@Attack(1), arachnid@shout, mutant@return_idle_ pose, mutant@preparation_for_attack_idle, Slug@Dead, Slug@Idle, Cockroach@Shout, Cockroach@Run, mutant@dead, Mutant@Idle, Slug, mutant@Get_hit_R, Reptil@Walk, arachnid@walk, Slug@Walk, Reptil@Jump, Cockroach@Walk_Mec, Juggernaut@run, Mutant, mutant@attack_combo(1), mutant@Get_hit, Mutant@Run, Cockroach@Idle, Slug@Jump_down, Juggernaut@Get_Hit_R, Insect@Death, Cockroach@Attack(3), mutant@anger, Slug@Idle_other, Slug@Get_hit, Reptil@Walk_Mec, Juggernaut@Get_Hit, Slug@Shout, Insect@Flying, Mutant@Shout, Mutant@Jump
@@ -242,7 +242,7 @@ Category: Characters > Fantasy | Folder group: Themed
 Version: - | Size: 178.9 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 18 3D models, 80 textures. Pipeline: Not marked
 Contains: 18 3D models, 80 textures, 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/real zombies
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/real zombies
 Package files: real zombies.rar (178.9 MB, 2024-09-23)
 3D models (2): female_zomb_v1, male_zomb_v1
 Keywords (29): zomb, torque, male, female, individual, zom, arise, crawl, death, idle, attack, eat, hit, reaction, walk, all, pose, run, xna, end, loop, start, lunatic, defense, fast, stand, back, zombies, list
@@ -257,7 +257,7 @@ Version: 1.0 | Size: 27.2 MB | Date: 2024-09-24 | Render pipelines: Not marked
 Summary: 4 3D models, 3 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/robot
 Contains: 4 3D models, 3 textures, 1 materials
 Installs to: Assets/robot
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Robot Warrior
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Robot Warrior
 Package files: Robot Warrior v1.0.rar (27.2 MB, 2024-09-24)
 3D models (4): robot, robot_LOD, robot_anims_separated, robotLOD_anims_separated
 Keywords (3): robot, anims, separated
@@ -272,7 +272,7 @@ Version: 2.0 | Size: 6.0 MB | Date: 2023-08-24 | Render pipelines: Not marked
 Summary: 5 prefabs, 3 3D models, 1 scenes, 13 textures, 10 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Hayq Art
 Contains: 5 prefabs, 3 3D models, 1 scenes, 13 textures, 10 materials, 1 shaders
 Installs to: Assets/Hayq Art
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Santa Claus and Elves Christmas Characters Toon Shader
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Santa Claus and Elves Christmas Characters Toon Shader
 Package files: Santa Claus and Elves Christmas Characters Toon Shader v2.0.unitypackage (6.0 MB, 2023-08-24)
 Prefabs (3): SK_Elf_LP, SK_Santa_Claus_LP, SK_Elf_Chubby_LP
 3D models (3): SK_Santa_Claus_LP, SK_Elf_LP, SK_Elf_Chubby_LP
@@ -289,7 +289,7 @@ Version: - | Size: 25.8 MB | Date: 2021-03-27 | Render pipelines: Not marked
 Summary: 3 prefabs, 1 3D models, 1 scenes, 3 scripts, 8 animations, 2 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/Troll_Assets
 Contains: 3 prefabs, 1 3D models, 1 scenes, 3 scripts, 8 animations, 2 textures, 1 materials
 Installs to: Assets/Troll_Assets
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Troll
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Troll
 Package files: Troll.unitypackage (25.8 MB, 2021-03-27)
 Prefabs (3): environment_and_lightRig, troll, camera_target_gui
 3D models (1): troll
@@ -307,7 +307,7 @@ Version: 1.1 | Size: 18.8 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 2 prefabs, 19 3D models, 1 scenes, 1 animations, 18 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Viking
 Contains: 2 prefabs, 19 3D models, 1 scenes, 1 animations, 18 textures, 7 materials
 Installs to: Assets/Viking
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Viking
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Viking
 Package files: Viking v1.1.rar (18.8 MB, 2024-09-23)
 Prefabs (2): SK_Viking_2 Variant, SK_Viking_1 Variant
 3D models (16): SK_Shield2, Crouch_F, SK_Head, SK_Hands, Run_F, SK_Helmet2, SK_Torso, SK_Beard, Roll_F, SK_Viking_1, SK_Sword, SK_Pants, Floor, Walk_F, SK_Axe, SK_Viking_all
@@ -325,7 +325,7 @@ Version: 2 | Size: 352.9 MB | Date: 2020-10-28 | Render pipelines: Not marked
 Summary: 18 prefabs, 8 3D models, 2 scenes, 2 scripts, 55 textures, 16 materials. Pipeline: Not marked. Installs to: Assets/StudioNewPunch
 Contains: 18 prefabs, 8 3D models, 2 scenes, 2 scripts, 55 textures, 16 materials, 1 docs
 Installs to: Assets/StudioNewPunch
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Fantasy/Zombies Pack V2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Fantasy/Zombies Pack V2
 Package files: Zombies Pack V2 v1.1.unitypackage (352.9 MB, 2020-10-28)
 Prefabs (16): ZombieAA_v02, ZombieABv2_Parts, ZombieABv1_Parts, ZombieAD_A_Parts, ZombieAD_A, ZombieAC_A, ZombieAEv2_parts, ZombieABv1, ZombieAA_v02_Parts, ZombieAC_B_Parts, ZombieAA_v01_Parts, ZombieAEv1_, ZombieAC_B, ZombieAC_A_Parts, ZombieAEv2_, ZombieAEv1_parts
 3D models (6): ZombieABv2, ZombieAEv2, ZombieAD_A, ZombieAC_B, ZombieAC_A, ZombieAA
@@ -343,7 +343,7 @@ Version: 5.2 | Size: 857.7 MB | Date: 2023-06-22 | Render pipelines: Not marked
 Summary: 40 prefabs, 740 3D models, 93 scenes, 18 scripts, 22 animations, 198 textures, 473 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/AllStarCharacterLibrary
 Contains: 40 prefabs, 740 3D models, 93 scenes, 18 scripts, 22 animations, 198 textures, 473 materials, 5 shaders
 Installs to: Assets/AllStarCharacterLibrary
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/All Star Character Collection
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/All Star Character Collection
 Package files: All Star Character Collection 5.2.unitypackage (857.7 MB, 2023-06-22)
 Prefabs (9): G01, C01, B04, F01, A01, D01, RenderPlates, A01_Avatar, Marketing
 3D models (60): BaseFemale@BowCombatIdle, BaseFemale@SSDeathC, BaseFemale@1HWalkF, BaseMale@RifleCombatIdle, BaseFemale@SSRunF, BaseMale@BowDeathC, BaseFemale@DualCombatRunF, BaseMale@SSWalkF, BaseMale@DualDeathC, Farmer01, BaseMale@SSRunF, BaseFemale@SpearRunF, BaseFemale@PistolAttack, BaseMale@SpearPain, BaseFemale, BaseFemale@RifleDeathB, BaseMale@PistolDeathA, BaseFemale@1HCombatRunF, BaseFemale@2HAttack, BaseMale@1HDeathC, BaseMale@1HWalkF, BaseMale@UNIdle, BaseFemale@PistolRunF, F02, Guard02, BaseMale@RifleCombatWalkF, BaseFemale@SpearPain, BaseMale@DualRunF, BaseMale@UNIdleE, BaseFemale@DualRunF, A03, BaseMale@1HCombatWalkF, BaseMale@SSDeathA, BaseMale, BaseMale@RifleIdle, BaseFemale@UNRunF, BaseFemale@RifleDeathA, BaseFemale@RifleCombatIdle, BaseFemale@PistolWalkF, BaseFemale@RifleWalkF, BaseFemale@UNCombatWalkF, BaseFemale@UNWalkF, BaseMale@UNIdleC, BaseFemale@2HCombatRunF, BaseFemale@DualDeathB, BaseMale@1HRunF, BaseMale@1HCombatRunF, BaseFemale@SSCombatRunF, BaseMale@DualDeathA, BaseMale@SpearDeathB, BaseFemale@BowDeathC, BaseMale@PistolCombatWalkF, BaseFemale@BowCombatRunF, B00, BaseFemale@RifleThrowGrenade, BaseMale@UNIdleF, BaseFemale@PistolCombatWalkF, BaseFemale@BowCombatWalkF, BaseMale@RifleRunF, BaseFemale@RifleCombatRunF
@@ -361,7 +361,7 @@ Version: 1.0 | Size: 127.7 MB | Date: 2022-03-03 | Render pipelines: Not marked
 Summary: 3 prefabs, 4 3D models, 1 scenes, 6 animations, 18 textures, 9 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/BankRobber
 Contains: 3 prefabs, 4 3D models, 1 scenes, 6 animations, 18 textures, 9 materials, 1 shaders
 Installs to: Assets/BankRobber
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Bank Robber 01
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Bank Robber 01
 Package files: Bank Robber 01 1.0.unitypackage (127.7 MB, 2022-03-03)
 Prefabs (3): BankRobber03 Variant, BankRobber02 Variant, BankRobber01 Variant
 3D models (4): Gang_BankRobber_Mask, Gang_BankRobber_HatMask, Gang_BankRobber_Hat, Gang_BankRobber
@@ -379,7 +379,7 @@ Version: 1.1 | Size: 83.6 MB | Date: 2021-05-08 | Render pipelines: Not marked
 Summary: 5 3D models, 21 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/beggar
 Contains: 5 3D models, 21 textures, 10 materials, 1 docs
 Installs to: Assets/beggar
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Beggars Model Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Beggars Model Pack
 Package files: Beggars Model Pack v1.1.unitypackage (83.6 MB, 2021-05-08)
 3D models (5): beggar2_bold_without_all_extras, beggar2_with_tools, beggar_with_tools, beggar_without_all_extras, beggar2_without_all_extras
 Keywords (13): beggar, head, extras, eye, brush, body, reg, hammer, without, all, blind, hair, bold
@@ -394,7 +394,7 @@ Version: 1.2 | Size: 93.6 MB | Date: 2023-10-09 | Render pipelines: Not marked
 Summary: 5 prefabs, 5 3D models, 1 animations, 40 textures, 10 materials. Pipeline: Not marked. Installs to: Assets/bikers
 Contains: 5 prefabs, 5 3D models, 1 animations, 40 textures, 10 materials
 Installs to: Assets/bikers
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Bikers Gang Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Bikers Gang Pack
 Package files: Bikers Gang Pack v1.2.unitypackage (93.6 MB, 2023-10-09)
 Prefabs (5): biker_v3_fbx_Prefab, biker_v4_fbx_Prefab, biker_v2_fbx_Prefab, biker_v5_fbx_Prefab, biker_v1_fbx_Prefab
 3D models (5): biker_v2_fbx, biker_v1_fbx, biker_v5_fbx, biker_v3_fbx, biker_v4_fbx
@@ -411,7 +411,7 @@ Version: 1.1 | Size: 22.0 MB | Date: 2023-06-21 | Render pipelines: Not marked
 Summary: 4 prefabs, 2 3D models, 1 scenes, 6 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/StudioNewPunch
 Contains: 4 prefabs, 2 3D models, 1 scenes, 6 textures, 2 materials
 Installs to: Assets/StudioNewPunch
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Realistic/Blue Collar Guy
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Realistic/Blue Collar Guy
 Package files: Blue Collar Guy v1.1 (2).unitypackage (22.0 MB, 2023-06-21)
 Prefabs (2): BlueCollarGuy_LOD2, BlueCollarGuy_LODs
 3D models (1): BlueCollarGuy01

@@ -8,7 +8,7 @@ Version: 3.0.1 | Size: 3.5 MB | Date: 2024-09-20 | Render pipelines: URP
 Summary: 74 prefabs, 2 scenes, 3 scripts, 4 animations, 19 textures, 40 materials. Pipeline: URP. Installs to: Assets/Small Fire Pack
 Contains: 74 prefabs, 2 scenes, 3 scripts, 4 animations, 19 textures, 40 materials
 Installs to: Assets/Small Fire Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Small Fire Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Small Fire Pack
 Package files: Small Fire Pack v3.0.1.zip (3.5 MB, 2024-09-20)
 Prefabs (55): Flame 4_URP, Fire rain, Fire tornado 2_URP, Explosion 1_URP, Fire rain 2_URP, FireBall 3, Fire rain 1_URP, FireBall 2_URP, Volcano_URP, Torch 2, Explosion 3_URP, Flame 2_URP, Sparks_URP, Explosion 3 (demo) URP, Decal 3, Flame2, Explosion 2, Decal 2_URP, Torch 2_URP, Explosion 2 (demo), Fire2, Fire 2_URP, FireBall_URP, Fire tornado 2, Bonfire_URP, Volcano, Flame 5_URP, Flame 1_URP, Torch 3_URP, Decal_URP, FireBall (Projectile) URP, FireBall (Projectile), FireBall 3 (Projectile) URP, Decal 3_URP, Explosion 3 (demo), Explosion 2 (demo) URP, FireBall 3_URP, Fire 1_URP, Explosion 5_URP, Torch_URP, Explosion 2_URP, FireBall 2 (Projectile) URP, Fire tornado_URP, Explosion 4_URP, Fire rain 3_URP, Sparks, Flame 3_URP, Explosion 4 (demo), Torch 4_URP, FireBall 2 (Projectile), Aura_URP, Bonfire, FireBall 3 (Projectile), Aura, Explosion 4 (demo) URP
 Scenes (2): Demo, Demo_URP
@@ -24,7 +24,7 @@ Version: - | Size: 724 KB | Date: 2018-02-11 | Render pipelines: Not marked
 Summary: 1 prefabs, 1 textures, 1 materials. Pipeline: Not marked. Installs to: Assets/Smoke
 Contains: 1 prefabs, 1 textures, 1 materials
 Installs to: Assets/Smoke
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Smoke Particles
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Smoke Particles
 Package files: Smoke Particles.unitypackage (0.7 MB, 2018-02-11)
 Prefabs (1): WhiteSmoke
 Keywords (2): smoke, white
@@ -39,7 +39,7 @@ Version: 1.0 | Size: 281.2 MB | Date: 2021-05-19 | Render pipelines: Not marked
 Summary: 150 prefabs, 1 scenes, 149 textures, 149 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/JFekb
 Contains: 150 prefabs, 1 scenes, 149 textures, 149 materials, 1 shaders, 1 docs
 Installs to: Assets/JFekb
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Speech Bubbles 1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Speech Bubbles 1.0
 Package files: Speech Bubbles 1.0.unitypackage (281.2 MB, 2021-05-19)
 Prefabs (15): Zoom_9, Pow_7, Knock_9, Bang_5, Boom_6, Ooops_10, What_2, Splash_6, Ok_6, Go_7, Zap_1, Hello_8, Crash_6, OMG_9, Wham!_2
 Scenes (1): Speech bubbles
@@ -54,7 +54,7 @@ Category: Particles | Folder group: Themed
 Version: 1.0 | Size: 2.5 MB | Date: 2021-05-19 | Render pipelines: Not marked
 Summary: 14 prefabs, 3 3D models, 1 scenes, 1 scripts, 44 textures, 47 materials. Pipeline: Not marked
 Contains: 14 prefabs, 3 3D models, 1 scenes, 1 scripts, 44 textures, 47 materials
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Teleport Effect
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Teleport Effect
 Package files: Teleport Effect v1.0.zip (2.5 MB, 2021-05-19)
 Prefabs (1): Teleport_1
 3D models (2): Cylinder_1, funnel
@@ -72,7 +72,7 @@ Version: 1.0 | Size: 41.9 MB | Date: 2024-09-23 | Render pipelines: URP
 Summary: 41 prefabs, 12 3D models, 2 scenes, 30 textures, 34 materials. Pipeline: URP. Installs to: Assets/Inguz Media Studio
 Contains: 41 prefabs, 12 3D models, 2 scenes, 30 textures, 34 materials
 Installs to: Assets/Inguz Media Studio
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/The Beautiful Portal Level up Teleport Warp VFX
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/The Beautiful Portal Level up Teleport Warp VFX
 Package files: The Beautiful Portal Level up Teleport Warp VFX v1.0.unitypackage (41.9 MB, 2024-09-23)
 Prefabs (39): Magic_heavy_no_loop, Hi-Tech_light_infinite, Celestial_heavy_infinite, Celestial_light_infinite, Infernal_heavy_infinite, Dark_Magic_light_no_loop, Rock_01, Hi-Tech_heavy_no_loop, Infernal_light_infinite, Background, Dark_Magic_heavy_infinite, Plane_01, Infernal_light_no_loop, Music_heavy_no_loop, Magic_light_infinite, Nature_light_infinite, Hi-Tech_heavy_infinite, Celestial_light_no_loop, Music_heavy_infinite, Dark_Magic_heavy_no_loop, Cylinders, Spiral, Nature_light_no_loop, Nature_heavy_infinite, Celestial_heavy_no_loop, Rocks_formation, Nature_heavy_no_loop, Magic_heavy_infinite, Music_light_infinite, Plant_02, Sparkles, Music_light_no_loop, Handpainted_rock, Ring, Infernal_heavy_no_loop, Dark_Magic_light_infinite, Hi-Tech_light_no_loop, Magic_light_no_loop, Cylinder_portal
 3D models (10): Rocks_formation, Spiral, Cylinder_portal, Plane_01, Plant_02, Handpainted_rock, Cylinders, Rock_01, Ring, Background
@@ -89,7 +89,7 @@ Version: - | Size: 81.2 MB | Date: 2021-05-18 | Render pipelines: Not marked
 Summary: 95 prefabs, 1 3D models, 1 scenes, 7 scripts, 63 textures, 63 materials. Pipeline: Not marked. Installs to: Assets/ToonEffect_V2
 Contains: 95 prefabs, 1 3D models, 1 scenes, 7 scripts, 63 textures, 63 materials, 4 docs
 Installs to: Assets/ToonEffect_V2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Toon Effects Volume 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Toon Effects Volume 2
 Package files: Toon Effects Volume 2.unitypackage (81.2 MB, 2021-05-18)
 Prefabs (75): Txt_Second, Punch06, Num_4, Txt_First, Txt_Pow, Race_s1_CupTrophy, Txt_Loose, Race_s0_FlagTrophy, Pouf_s1_Txt_Poof, Txt_You, Cup, Explosion_s1_Txt_Boom, Pouf_s0_Punch02, YouWin_s0_StarsOnly, Blam, Txt_End, YouWin, Txt_Win, First, Txt_Looser, Txt_PowerDown, Txt_Start, End_s1_Punch10, CountDown_s1_Num_2, Txt_Splash, Txt_Aargh, CountDown_s2_Num_1, Txt_Position, End_s2_Txt_Hit, Txt_Winner, Txt_Last, Txt_Blam, YouWin_s1_Txt_You, Txt_Poof, Txt_Third, Txt_Play, StarsOnly, Blam_s0_Punch03, Penality_s1_Num_-1, Txt_1Down, Txt_Final, Txt_Lap, Race_s2_Txt_First, Txt_LevelUp, Txt_Pop, Explosion, Txt_Shoot, Penality_s0_Num_-1, Explosion_s0_Punch01, Life_s1_Num_+1, Txt_Boom, Num_+1, Txt_Go, Txt_Loading, PenalityFee, Txt_PowerUp, Txt_Finished, Txt_Hit, YouWin_s2_Txt_Win, Life_s0_StarsOnly, ... (+15 more)
 3D models (1): Cyclo
@@ -106,7 +106,7 @@ Version: 2.0 | Size: 1.6 MB | Date: 2023-11-02 | Render pipelines: Not marked
 Summary: 16 prefabs, 1 scenes, 6 textures, 8 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/Tornado_&_Whirlwind_Effects
 Contains: 16 prefabs, 1 scenes, 6 textures, 8 materials, 2 shaders
 Installs to: Assets/Tornado_&_Whirlwind_Effects
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Tornado Whirlwind Effects
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Tornado Whirlwind Effects
 Package files: Tornado Whirlwind Effects v2.0.unitypackage (1.6 MB, 2023-11-02)
 Prefabs (2): Tornado_07, Whirl_08
 Scenes (1): Tornado_FX
@@ -123,7 +123,7 @@ Version: 1.5 | Size: 160.0 MB | Date: 2022-07-16 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked. Installs to: Assets/GabrielAguiarProductions
 Contains: 1 docs
 Installs to: Assets/GabrielAguiarProductions
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Unique AoE Magic Abilities Volume 1 
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Unique AoE Magic Abilities Volume 1 
 Package files: Unique AoE Magic Abilities Volume 1 v1.5.unitypackage (160.0 MB, 2022-07-16)
 Keywords (6): gabriel, aguiar, productions, unique, magic, abilities
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/75a68b167de554ba.jpg
@@ -137,7 +137,7 @@ Version: 1.40 | Size: 133.1 MB | Date: 2021-05-18 | Render pipelines: HDRP, URP
 Summary: 172 prefabs, 11 3D models, 3 scenes, 8 scripts, 2 animations, 105 textures, 107 materials, 6 shaders. Pipeline: HDRP / URP. Installs to: Assets/GabrielAguiarProductions
 Contains: 172 prefabs, 11 3D models, 3 scenes, 8 scripts, 2 animations, 105 textures, 107 materials, 6 shaders, 1 docs
 Installs to: Assets/GabrielAguiarProductions
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Unique Projectiles Volume 1 v1.40
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Unique Projectiles Volume 1 v1.40
 Package files: Unique Projectiles Volume 1 v1.40.unitypackage (133.1 MB, 2021-05-18)
 Prefabs (80): vfx_Muzzle_BubbleRose_Mobile, vfx_Hit_SwordFire, vfx_Projectile_BulletGreen_Mobile, vfx_Projectile_Comet_Blue_Mobile, vfx_Hit_Spell01Violet, vfx_Projectile_Fireball02_Mobile, vfx_Projectile_BubbleBlue_Mobile, vfx_Hit_SpinYellow, vfx_Hit_Comet_Blue, vfx_Muzzle_Fireball01Blue, vfx_Muzzle_PinkGum_Mobile, vfx_Hit_PinkGum, vfx_Hit_Spell02Green_Mobile, vfx_Projectile_Comet_Orange, vfx_Hit_BubbleBlue, vfx_Projectile_RadioactiveBall_Mobile, vfx_Projectile_PinkGum, vfx_Hit_ArrowGreen_Mobile, vfx_Projectile_BulletOrange, vfx_Hit_BulletGreen, vfx_Muzzle_Fireball01Blue_Mobile, vfx_Projectile_ArrowPoisoned_Mobile, vfx_Projectile_LaserRed, vfx_Hit_Fireball02Green, vfx_Hit_Spell02Green, vfx_Muzzle_Spell02Green, vfx_Muzzle_BulletOrange_Mobile, vfx_Projectile_Feather_Mobile, vfx_Muzzle_Spell02Blue, vfx_Hit_Spell02Blue_Mobile, vfx_Projectile_PinkGum_Mobile, vfx_Hit_SpinBlue, vfx_Projectile_Spell02Green, vfx_Hit_Fireball01, vfx_Hit_SpinBlue_Mobile, vfx_Projectile_LaserBlue, vfx_Muzzle_Fireball02Green_Mobile, vfx_Projectile_Spell02Green_Mobile, vfx_Projectile_SwordFire, vfx_Hit_ArrowFire, vfx_Muzzle_SwordIce_Mobile, vfx_Projectile_SpinYellow_Mobile, vfx_Hit_ArrowGreen, vfx_Muzzle_ElectricOrangeBall_Mobile, vfx_Muzzle_BulletGreen, vfx_Muzzle_Fireball02, vfx_Projectile_SwordIce_Mobile, vfx_Projectile_Spell01Orange_Mobile, vfx_Projectile_SpinYellow, vfx_Projectile_Spell02Blue, vfx_Projectile_LaserRed_Mobile, vfx_Muzzle_Spell01Violet, vfx_Muzzle_BulletOrange, vfx_Hit_SwordIce_Mobile, vfx_Hit_Fireball02_Mobile, vfx_Hit_Radioactive, vfx_Muzzle_Spell01Violet_Mobile, vfx_Hit_BulletOrange_Mobile, vfx_Projectile_ArrowBlue_Mobile, vfx_Hit_LaserBlue, ... (+20 more)
 3D models (9): RingMesh01, Sword01, ProjectileCarrot01, Path01, Cone01, ProjectileShape01, Arrow02, MuzzleSquare01, Cylinder02
@@ -154,7 +154,7 @@ Version: - | Size: 20.5 MB | Date: 2018-09-30 | Render pipelines: Not marked
 Summary: 210 prefabs, 1 3D models, 11 scenes, 5 scripts, 2 animations, 73 textures, 81 materials. Pipeline: Not marked. Installs to: Assets/VarietyParticles
 Contains: 210 prefabs, 1 3D models, 11 scenes, 5 scripts, 2 animations, 73 textures, 81 materials, 2 docs
 Installs to: Assets/VarietyParticles, Assets/KunaiEditor
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/VarietyParticlesv1.4v1.5
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/VarietyParticlesv1.4v1.5
 Package files: VarietyParticlesv1.4v1.5.unitypackage (20.5 MB, 2018-09-30)
 Prefabs (80): JumpingLavaArea3, SteamCloudyLarge, CombinedMediumFire02, FlareGreen, LeakingSmall, WeldGlow, SmokeDustyMedium, SnowSlush, FireworkMissile, BubblesSurfaceBoiling02, FireSparks, Aurora2D, GooFountain02, SmokeCloudySmall, HailArmageddon, FireworkClusterMissile, BulletImpactWater, LeavesBlowingRed, Main Camera, HailMedium, RoachesFlatTerrain, FogSteamRising, GooSplash, FireSmall03, BloodFountain, DustDark, MagicCircleEmitter, FogSmoke, LeakingPipe, FireSparksRisingFast, RainLight, SteamWispyMedium, FogSteamCalmFlat, FireClusterExplosion, GrenadeImpactWater, SmokeDustyLarge, GooSpraySmall, GooExplosionBig, SmokeDustyGreySmall, FogSteamFalling, WideWaterfall, SmokeCloudyLarge, FogSteamCalm, SparksRadialExplosionYellow, SmokeDustyGreyMedium, CombinedSmallFire01, DustSparkly, SparksElectrical, SparksExplosion, MeltedIronFlow, LeavesBlowingYellow, WaterImpactRippleBig, TorchFire, SandStreamSlanted, Aurora3DCurly, SteamCloudySmall, SmokeOilPuff, FireSparksRisingMedium, GooSmall, FireExplosionSmall, ... (+20 more)
 3D models (1): aurora_path
@@ -171,7 +171,7 @@ Version: 1.0.9 | Size: 148.0 MB | Date: 2025-01-03 | Render pipelines: HDRP, URP
 Summary: 18 prefabs, 13 3D models, 1 scenes, 9 scripts, 2 animations, 62 textures, 31 materials, 2 shaders. Pipeline: HDRP / URP. Installs to: Assets/KriptoFX
 Contains: 18 prefabs, 13 3D models, 1 scenes, 9 scripts, 2 animations, 62 textures, 31 materials, 2 shaders, 2 docs
 Installs to: Assets/KriptoFX
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Volumetric Blood Fluids
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Volumetric Blood Fluids
 Package files: Volumetric Blood Fluids v1.0.9.unitypackage (148.0 MB, 2025-01-03)
 Prefabs (4): Blood4, AttachedBloodDecal, Blood2_Right, Blood2_Left
 3D models (4): blood_mesh, Scene, Chal_Rig2, blood
@@ -188,7 +188,7 @@ Version: - | Size: 3.1 MB | Date: 2018-07-21 | Render pipelines: Not marked
 Summary: 5 prefabs, 1 3D models, 5 scenes, 1 scripts, 9 textures, 13 materials. Pipeline: Not marked. Installs to: Assets/Water FX Pack
 Contains: 5 prefabs, 1 3D models, 5 scenes, 1 scripts, 9 textures, 13 materials
 Installs to: Assets/Water FX Pack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Water FX Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Water FX Pack
 Package files: Water FX Pack.unitypackage (3.1 MB, 2018-07-21)
 Prefabs (5): Snow, Rain, VolumeSteam, Waterfall, SteamSpray
 3D models (1): OBJ_WaterfallBig
@@ -205,7 +205,7 @@ Version: 1.0 | Size: 384.9 MB | Date: 2021-05-18 | Render pipelines: Not marked
 Summary: 45 prefabs, 41 3D models, 3 scenes, 8 scripts, 20 animations, 15 audio clips, 207 textures, 139 materials, 12 shaders. Pipeline: Not marked. Installs to: Assets/Hovl Studio
 Contains: 45 prefabs, 41 3D models, 3 scenes, 8 scripts, 20 animations, 15 audio clips, 207 textures, 139 materials, 12 shaders, 4 docs
 Installs to: Assets/Hovl Studio
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/White mage spells v1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/White mage spells v1.0
 Package files: White mage spells v1.0.unitypackage (384.9 MB, 2021-05-18)
 Prefabs (42): TargetMarker2, Nature buff cast, Fantasy staff red, Magic rain hit, Light ray, Mobile Rainbow shield, Mobile Light buff, Wings buff, Poison eggs, Magic circle cast, Nature buff, Fantasy staff orange, Mobile Poison eggs, Ground shine, Light ray cast, Mobile Light bomb, Light ray attack, Wings buff cast, Ground shine attack, WindsSpinePivot, Light projectile, Glowing orb, Mobile Nature buff, Light ray long, Magic rain cast, Light bomb cast, Mobile Magic rain, Fantasy staff ice, Light Flash, Light bomb, Fantasy staff emerald, Fantasy staff violet, Light hit, Staff, Energy strike, Mobile Light bomb cast, Mobile Magic circle, Fantasy staff 1, Magic rain, Magic circle, Light buff, Rainbow shield
 3D models (30): QuadToCircle4, prop_plankpile_01, Fantasy staff, Character, HalfRing, Vortex2, Cell, build_barracks_single_01, Egg, EGACrystalPiese, prop_buckets_01, CylinderFromGround, Path6, build_small_house_01, EggBroken, prop_logpile_01, CylinderFromCenter2, WaterSphere, prop_fence_02, Twist4, prop_barrels_02, prop_boulder_02, build_wall_panel_01, СylindricalСone2, build_wall_corner_01, prop_pillar_03, Petal, Wing1, prop_barrel_01, prop_torch_01
@@ -223,7 +223,7 @@ Version: 1.4 | Size: 86.2 MB | Date: 2025-01-08 | Render pipelines: Not marked
 Summary: 42 prefabs, 24 3D models, 3 scenes, 8 scripts, 19 animations, 18 audio clips, 132 textures, 100 materials, 16 shaders. Pipeline: Not marked. Installs to: Assets/Hovl Studio
 Contains: 42 prefabs, 24 3D models, 3 scenes, 8 scripts, 19 animations, 18 audio clips, 132 textures, 100 materials, 16 shaders, 3 docs
 Installs to: Assets/Hovl Studio
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Particles/Wizard spells pack 
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Particles/Wizard spells pack 
 Package files: Wizard spells pack v1.4 (22 Dec 2024).zip (86.2 MB, 2025-01-08)
 Prefabs (38): ULT Lightning zone, TargetMarker2, Ice Faling, Fantasy staff red, Lightning strike, Projectile 1, Sword air attack, Shield buff, ULT Sword crater, SpikeSpawner, Fantasy staff orange, Lightning front attack, GroundHit, Electro orb, SwordAOE, SakuraTargetBuff, Magic shield blue, SpikeSkill, Spike2, Time cast, Sakura cast, Magic shield loop yellow, Fantasy staff ice, Fantasy staff emerald, Fantasy staff violet, ULT Lightning AOE, Ice-Rain Cast, Flash 1, Fantasy staff shine 2, ULT Sword, Shield cast, Hit 1, GroundExplSkill, GroundExplSpawner, Temporary explosion, Sword crater, Fantasy staff blue, Fantasy staff
 3D models (18): Fantasy staff, MoonSword, Character, HalfRing, Vortex2, Cell, IceSpikes1, HOVLCrystalPiese, HalfSphere3, CylinderFromCenter4, Path5, CylinderFromGround, Twist, WaterSphere, Rays1, CylindricalCone2, Petal, QuadToCircle2
@@ -241,7 +241,7 @@ Version: - | Size: 251.0 MB | Date: 2023-06-07 | Render pipelines: HDRP, URP
 Summary: 60 prefabs, 33 3D models, 1 scenes, 6 scripts, 30 animations, 68 textures, 32 materials, 1 shaders. Pipeline: HDRP / URP. Installs to: Assets/Animated Trees Package
 Contains: 60 prefabs, 33 3D models, 1 scenes, 6 scripts, 30 animations, 68 textures, 32 materials, 1 shaders, 1 docs
 Installs to: Assets/Animated Trees Package
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Animated Trees Package
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Animated Trees Package
 Package files: Animated Trees Package.unitypackage (251.0 MB, 2023-06-07)
 Prefabs (11): Acacia 1, Pine 4, Birch 3, Fir 2, Spruce 2, Dry Tree 2, Beech 1, Maple 1, Oak 2, Juniper 2, Sycamore
 3D models (14): beech_1, maple_1, pine_2, fir_3, acacia_1, birch_1, juniper_2, dry_tree_2, sycamore, oak_2, background, collider, colliders, spruce_2
@@ -259,7 +259,7 @@ Version: 1.0 | Size: 113.7 MB | Date: 2021-05-17 | Render pipelines: Not marked
 Summary: 27 prefabs, 28 3D models, 3 scenes, 94 scripts, 1 animations, 6 audio clips, 72 textures, 60 materials, 75 shaders. Pipeline: Not marked. Installs to: Assets/Decorative Plants 2
 Contains: 27 prefabs, 28 3D models, 3 scenes, 94 scripts, 1 animations, 6 audio clips, 72 textures, 60 materials, 75 shaders, 6 docs
 Installs to: Assets/Decorative Plants 2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Decorative Plants 2 v1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Decorative Plants 2 v1.0
 Package files: Decorative Plants 2 v1.0.unitypackage (113.7 MB, 2021-05-17)
 Prefabs (16): Plant 3, RollerBall, MobileTiltControlRig, ThirdPersonController, MobileAircraftControls, GridProjector, DualTouchControls, AIThirdPersonController, BlobShadowProjector, BlobLightProjector, RigidBodyFPSController, FPSController, bicycle, MobileSingleStickControl, FramerateCounter, CarTiltControls
 3D models (17): Plant 9, HumanoidRunTurnSharp, LowPolySphere, Ethan, HumanoidJumpAndFall, HumanoidIdleJumpUp, HumanoidIdle, HumanoidMidAir, RollerBall, HumanoidRun, HumanoidWalkTurn, HumanoidRunTurn, HumanoidStandTurn, HumanoidWalkTurnSharp, bicycle, HumanoidWalk, HumanoidCrouch
@@ -278,7 +278,7 @@ Version: 1.0 | Size: 1.2 GB | Date: 2023-06-08 | Render pipelines: Not marked
 Summary: 68 prefabs, 7 3D models, 2 scenes, 114 textures, 27 materials, 29 shaders. Pipeline: Not marked. Installs to: Assets/_DesertPlants
 Contains: 68 prefabs, 7 3D models, 2 scenes, 114 textures, 27 materials, 29 shaders
 Installs to: Assets/_DesertPlants
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Desert Plants
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Desert Plants
 Package files: Desert Plants v1.0.unitypackage (1209.0 MB, 2023-06-08)
 Prefabs (23): Cacti1_3, DesertPlantsBush2_2, DesertPlantsGrassCurl_2, DesertPlantsBush3_1, TreeDesert2_3, DesertPlantsDryF_3, DarkRock_G1, Cacti2_4, DesertPlantsTreeN_2, DesertPlantsBushRound_1, CactiSmall_2, DesertPlantsCu_2, DesertPlantsBushF_1, DesertPlantsDry_1, DarkRock_2, TreeDesert1_1, DesertPlantsBushFSimple_6, DesertPlantsBush4_2, DesertPlantsGrassLong_3, DesertPlantsGrassF_2, DarkRock_GF1, DarkRock_F1, DesertPlantsCuSimple_3
 3D models (7): Plants, RocksG, Cacti, Trees, Plane, Terrain, Rocks
@@ -296,7 +296,7 @@ Version: 1.0 | Size: 23.9 MB | Date: 2023-11-02 | Render pipelines: Not marked
 Summary: 10 3D models, 1 scenes, 14 textures, 11 materials. Pipeline: Not marked. Installs to: Assets/DessertVegetation
 Contains: 10 3D models, 1 scenes, 14 textures, 11 materials
 Installs to: Assets/DessertVegetation
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Desert Vegetation Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Desert Vegetation Pack
 Package files: Desert Vegetation Pack v1.0.unitypackage (23.9 MB, 2023-11-02)
 3D models (5): Floor01, Rock03, Cactus03, Bush01, Yucca02
 Scenes (1): scene
@@ -313,7 +313,7 @@ Version: 1.0 | Size: 54.3 MB | Date: 2024-08-01 | Render pipelines: Not marked
 Summary: 38 prefabs, 1 3D models, 1 scenes, 24 textures, 10 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/_FantasyPlants1
 Contains: 38 prefabs, 1 3D models, 1 scenes, 24 textures, 10 materials, 4 shaders, 1 docs
 Installs to: Assets/_FantasyPlants1
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Fantasy plants 1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Fantasy plants 1
 Package files: Fantasy plants 1 v1.0.unitypackage (54.3 MB, 2024-08-01)
 Prefabs (8): PlantFlower5_4, PlantFlower6_8, PlantFlower3_5, PlantFlower4_6, PlantFlower2_1, PlantFlower1_5, PlantFlowerF7_2, PlantFlowerS8_1
 3D models (1): PlantsAll
@@ -331,7 +331,7 @@ Version: 1.0 | Size: 59.3 MB | Date: 2025-01-21 | Render pipelines: Not marked
 Summary: 31 prefabs, 1 3D models, 1 scenes, 15 textures, 6 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/_FantasyPlants2
 Contains: 31 prefabs, 1 3D models, 1 scenes, 15 textures, 6 materials, 4 shaders, 1 docs
 Installs to: Assets/_FantasyPlants2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Fantasy Plants 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Fantasy Plants 2
 Package files: Fantasy plants 2 v1.0.zip (59.3 MB, 2025-01-21)
 Prefabs (7): PlantFruit7_1, PlantFruit8_4, PlantFruit4_4, PlantFruit9_5, PlantFruit10_3, PlantFruit1_3, PlantFruit3_1
 3D models (1): Plants2
@@ -349,7 +349,7 @@ Version: 1.4 | Size: 77.3 MB | Date: 2024-10-30 | Render pipelines: Not marked
 Summary: 8 prefabs, 8 3D models, 1 scenes, 18 textures, 10 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/GrassPack
 Contains: 8 prefabs, 8 3D models, 1 scenes, 18 textures, 10 materials, 2 shaders
 Installs to: Assets/GrassPack
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Grass Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Grass Pack
 Package files: Grass Pack v1.4.unitypackage (77.3 MB, 2024-10-30)
 Prefabs (2): Grass4, Clover1
 3D models (2): Grass6, Clover1
@@ -367,7 +367,7 @@ Version: 1.0 | Size: 28.5 MB | Date: 2024-09-24 | Render pipelines: Not marked
 Summary: 30 prefabs, 90 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Tree Pack 2
 Contains: 30 prefabs, 90 textures, 4 materials
 Installs to: Assets/Tree Pack 2
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/GreenLeaf - Tree Pack 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/GreenLeaf - Tree Pack 2
 Package files: GreenLeaf - Tree Pack 2 v1.0.rar (28.5 MB, 2024-09-24)
 Prefabs (10): oak_big_1, oak_sapling_1, birch_sapling_2, oak_medium_1, birch_big_1, birch_medium_2, birch_small_3, oak_small_3, oak_tall_1, birch_tall_3
 Keywords (17): tree, birch, oak, oaks, trees, big, medium, sapling, gloss, small, translucency, shadow, tall, bark, leaves, oka, branch
@@ -382,7 +382,7 @@ Version: 1.0 | Size: 2.4 MB | Date: 2024-08-01 | Render pipelines: Not marked
 Summary: 61 prefabs, 61 3D models, 7 scenes, 1 scripts, 1 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/ZLowPoly
 Contains: 61 prefabs, 61 3D models, 7 scenes, 1 scripts, 1 textures, 2 materials
 Installs to: Assets/ZLowPoly
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Low Poly Trees Pack - Flowers
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Low Poly Trees Pack - Flowers
 Package files: Low Poly Trees Pack - Flowers v1.0.unitypackage (2.4 MB, 2024-08-01)
 Prefabs (2): Grass_1025, Stone_007
 3D models (2): Grass_1053, Stone_014
@@ -400,7 +400,7 @@ Version: 1.0 | Size: 3.4 MB | Date: 2024-08-01 | Render pipelines: Not marked
 Summary: 47 prefabs, 47 3D models, 8 scenes, 1 scripts, 1 textures, 2 materials. Pipeline: Not marked. Installs to: Assets/ZLowPoly
 Contains: 47 prefabs, 47 3D models, 8 scenes, 1 scripts, 1 textures, 2 materials
 Installs to: Assets/ZLowPoly
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Low Poly Trees Pack - Flowers2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Low Poly Trees Pack - Flowers2
 Package files: Low Poly Trees Pack - Flowers2 v1.0.unitypackage (3.4 MB, 2024-08-01)
 Prefabs (47): flower_0029 Variant, flower_0025 Variant, flower_0003 Variant, flower_0041 Variant, flower_0024 Variant, flower_0023 Variant, flower_0028 Variant, flower_0037 Variant, flower_0035 Variant, flower_0012 Variant, flower_0045 Variant, flower_0043 Variant, flower_0009 Variant, flower_0018 Variant, flower_0047 Variant, flower_0033 Variant, flower_0036 Variant, flower_0004 Variant, flower_0019 Variant, flower_0008 Variant, flower_0031 Variant, flower_0011 Variant, flower_0005 Variant, flower_0001 Variant, flower_0010 Variant, flower_0030 Variant, flower_0042 Variant, flower_0046 Variant, flower_0020 Variant, flower_0002 Variant, flower_0044 Variant, flower_0032 Variant, flower_0016 Variant, flower_0006 Variant, flower_0039 Variant, flower_0013 Variant, flower_0017 Variant, flower_0038 Variant, flower_0027 Variant, flower_0034 Variant, flower_0007 Variant, flower_0040 Variant, flower_0014 Variant, flower_0022 Variant, flower_0021 Variant, flower_0015 Variant, flower_0026 Variant
 3D models (1): flower_0015
@@ -417,7 +417,7 @@ Version: - | Size: 7.0 MB | Date: 2023-09-05 | Render pipelines: Not marked
 Summary: 44 prefabs, 44 3D models, 2 scenes, 8 textures, 7 materials. Pipeline: Not marked. Installs to: Assets/Low Poly Vegetation Kit
 Contains: 44 prefabs, 44 3D models, 2 scenes, 8 textures, 7 materials
 Installs to: Assets/Low Poly Vegetation Kit
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Plants/Low Poly Vegetation Kit
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Plants/Low Poly Vegetation Kit
 Package files: Low Poly Vegetation Kit.unitypackage (7.0 MB, 2023-09-05)
 Prefabs (13): Small Rock 1, Big Rock 5, Grass Patch 4, Rock 5, Flower 3, Mushroom 2, Tree 4, Water 1, Mountain, Plant 1, Stump 1, Branch 3, Log
 3D models (13): Rock 2, Big Rock 1, Stump 1, Tree 3, Flower 2, Plant 2, Mushroom 3, Grass Patch 2, Small Rock 3, Water 2, Branch 1, Log, Mountain

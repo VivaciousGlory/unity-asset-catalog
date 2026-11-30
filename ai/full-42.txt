@@ -8,7 +8,7 @@ Version: 1.2 | Size: 46.2 MB | Date: 2023-06-02 | Render pipelines: Not marked
 Summary: 16 prefabs, 51 3D models, 31 scenes, 154 scripts, 27 animations, 24 textures, 35 materials. Pipeline: Not marked. Installs to: Assets/Plugins
 Contains: 16 prefabs, 51 3D models, 31 scenes, 154 scripts, 27 animations, 24 textures, 35 materials, 6 docs
 Installs to: Assets/Plugins
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/PuppetMaster v1.2
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/PuppetMaster v1.2
 Package files: PuppetMaster v1.2.unitypackage (46.2 MB, 2023-06-02)
 Prefabs (16): Ground, Dummy Root, Pilot Root, Puppet, M4, Ball, Blood 1, Bone Splinters, Dummy Ragdoll (Character Joints), MP-40, Dummy Ragdoll (Configurable Joints), Puppet (with Fall), Fall, Bot Puppet, Prop Melee, Prop M4
 3D models (48): CowboyAnimationTarget, Idles, Reviving, Viking Walk, Stand Turn, Run Turn, Viking Run, Mid Air 2, Aim MP-40 Standing Idle, Teddy, Walk Turn Sharp, M4, CowboyPuppet, Crouch, Run Turn Sharp, Swing Right Loop, Dummy, Walk and Run In Place, Walk, Embryotic, Aim MP-40 Standing Down, Soccer Kick, Viking Idle, Pilot, Run, MP-40, Aim MP-40 Standing Left, Wolf, Strafing, Aim MP-40 Standing Back, Aim MP-40 Standing Right, Kick Low, Mech Bot Idle, Aim MP-40 Standing Up, Walk Turn, Upperbody Swing Prop, PuppetMaster, Wave Hands, Die Backwards, Boxing, Mech Bot Walk Forward, Viking Humanoid, Aim MP-40 Standing Breathe, Walk Backwards, Mine Bot Idle, Mine Bot Walk Forward, Aim MP-40 Standing Front, Sphere128
@@ -24,7 +24,7 @@ Version: 2.1 | Size: 2.5 GB | Date: 2025-06-29 | Render pipelines: URP
 Summary: 215 prefabs, 193 3D models, 5 scenes, 16 scripts, 430 textures, 196 materials, 20 shaders. Pipeline: URP. Installs to: Assets/BK
 Contains: 215 prefabs, 193 3D models, 5 scenes, 16 scripts, 430 textures, 196 materials, 20 shaders, 2 docs
 Installs to: Assets/BK
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Pure Nature 2 Islands
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Pure Nature 2 Islands
 Package files: Pure Nature 2 Islands v2.1 (31 Mar 2025).unitypackage (638.6 MB, 2025-04-03); Pure Nature 2 Oasis Desert v1.1 (01 Apr 2025).zip (1906.5 MB, 2025-06-29)
 Prefabs (76): Shell1, Plaveina1, Homis2, Aloe2, Bush3, Pearl, Fesh1, Algae2, Verdivalis2, Gonegin2, IslandCliff2_underwater, Branchs, DryPalm1, Frondura1, Barrel_1, Grass1, Aquila3, Whister3, Coconut4, Pekel1, Ferneil1, BigKelp2, Escala1, Flagilis2, Silvabor2, Pandanace3, Pepette1, Shell1_Down, Lucida1, Starfish2, Boulder_15, Cerfolet2, IslandClif2_Sand, Glocus1, Couec1, Blindweed, Plankton, Sylphide2, Environment Manager, Shell1_Up, Cordyline1, IslandCliff2, GodRays, Bubbles, Muck2, IslandCliff1_Sand, Pirate, IslandCliff1_underwater, Pirate_Ragdoll, DesertCliff_1, Branches, Deadtree11, DesertBoulder_4, WaterSplash, Reeds3, Datepalm4, RubbleDense_2, DesertRock_3, Buttercup4, Olivebush2, ... (+16 more)
 3D models (58): IslandCliff2, Pearl, Frondura3, Escala2, BigKelp1, Whister3, Lucida3, Ferneil2, Glocus3, Grass1, Cordyline1, Boulder_13, Barrel_3, Pirate, Coconut1, Silvabor1, Algae1, Aloe3, Verdivalis2, Aquila1, Muck2, Fesh2, Bush2, Shell2, Couec2, Flagilis1, Sylphide1, Starfish1, Plaveina1, Homis1, Pandanace2, Cerfolet1, Pekel2, DryPalm2, Blindweed, Pepette1, Gonegin1, Shell1_Down, Branches, Shell1_Up, Malcomia1, Deadtree8, DesertArch_2, Perennial1, DesertBoulder_1, DesertRock_4, Buttercup3, DesertCliff_0, WaterFall01, Olivetree4, Palm1, RubbleDense_3, Datepalm1, Reeds1, RubbleSparse_3, Lillypads2, DesertHighCliff_1, Olivebush3
@@ -42,7 +42,7 @@ Version: 1.5 | Size: 5.6 MB | Date: 2025-06-30 | Render pipelines: URP
 Summary: 46 prefabs, 45 3D models, 1 scenes, 2 scripts, 30 animations, 9 textures, 10 materials, 3 shaders. Pipeline: URP. Installs to: Assets/Quirky Series Ultimate
 Contains: 46 prefabs, 45 3D models, 1 scenes, 2 scripts, 30 animations, 9 textures, 10 materials, 3 shaders
 Installs to: Assets/Quirky Series Ultimate
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Quirky Series - River Animals Vol1
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Quirky Series - River Animals Vol1
 Package files: Quirky Series - River Animals Vol1 v1.5.zip (5.6 MB, 2025-06-30)
 Prefabs (19): Arowana_LOD0, Swan_LOD0, SnappingTurtle_LOD1, Arowana, Frog_LOD3, Beaver_LOD2, Crocodile_LOD1, Manatee, Manatee_LOD2, Kingfisher_LOD3, Carp_LOD1, DemoController, Swan, SnappingTurtle, Frog, Carp, Beaver, Kingfisher, Crocodile
 3D models (18): Arowana_LOD2, Crocodile_LOD1, Manatee_LOD1, Beaver_LOD3, SnappingTurtle_LOD3, Crocodile_Animations, Carp_LOD1, Swan_Animations, Swan_LOD1, Kingfisher_LOD1, Frog_LOD2, Frog_Animations, Arowana_Animations, Kingfisher_Animations, Beaver_Animations, Manatee_Animations, SnappingTurtle_Animations, Carp_Animations
@@ -60,7 +60,7 @@ Version: 2.03 | Size: 541.0 MB | Date: 2025-07-02 | Render pipelines: HDRP, URP
 Summary: 22 prefabs, 3 3D models, 1 scenes, 106 textures, 57 materials, 8 shaders. Pipeline: HDRP / URP. Installs to: Assets/DAVFX
 Contains: 22 prefabs, 3 3D models, 1 scenes, 106 textures, 57 materials, 8 shaders, 4 docs
 Installs to: Assets/DAVFX
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Realistic 6D Lighting Explosions Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Realistic 6D Lighting Explosions Pack
 Package files: Realistic 6D Lighting Explosions Pack v2.03.zip (541.0 MB, 2025-07-02)
 Prefabs (6): Explosion 3, Debris, Global Volume, Ground Plane, Explosions Base, Light
 3D models (3): Explosions_Base, Debris, Ground Plane
@@ -78,7 +78,7 @@ Version: 1.0 | Size: 487.2 MB | Date: 2026-10-06 | Render pipelines: Not marked
 Summary: 1 prefabs, 1 3D models, 1 scenes, 14 textures, 6 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Realistic FPS Hands
 Contains: 1 prefabs, 1 3D models, 1 scenes, 14 textures, 6 materials, 1 shaders, 2 docs
 Installs to: Assets/Realistic FPS Hands, Assets/!GET_MORE_ASSETS_FOR_FREE
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Realistic FPS Hands
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Realistic FPS Hands
 Package files: Realistic FPS Hands v1.0.unitypackage (487.2 MB, 2026-10-06)
 Prefabs (1): FPS Hands prefab
 3D models (1): FPS Hands
@@ -96,7 +96,7 @@ Version: 2.0 | Size: 139.8 MB | Date: 2025-07-04 | Render pipelines: HDRP, URP
 Summary: 69 prefabs, 2 scenes, 34 scripts, 18 audio clips, 31 textures, 19 materials, 5 shaders, 71 VFX graphs. Pipeline: HDRP / URP. Installs to: Assets/Dee-Shaw
 Contains: 69 prefabs, 2 scenes, 34 scripts, 18 audio clips, 31 textures, 19 materials, 5 shaders, 71 VFX graphs, 4 docs
 Installs to: Assets/Dee-Shaw
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Realistic Magic VFX Pack
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Realistic Magic VFX Pack
 Package files: Realistic Magic VFX Pack 2.0.unitypackage (139.8 MB, 2025-07-04)
 Prefabs (50): Hit, Line Muzzle Flash, Atom Muzzle Flash, FireBall Hit, Nuclear, Empty, Broken Pieces, Shield Shoot Spawner, Smoke Muzzle Flash, Electric Bolt, Rage Mode Attack Hit, Line_Attack, Healing, Magic_Ball, Laser (1), Vector Shield, Rage Mode Ground Attack , Hit Missile, Main Camera, Ring Shield, Magic Muzzle Flash, Rage Attack Spawn, Sphere 2, Bolt Muzzle Flssh, Live Shield, Abstract Muzzle Flash, Atomic Crusher, XD, Magic Ball Missile Target Lock, Abstract smoke, Electric, Smoke_Ball, Power Shield, Shield Shoot, Vector Smart Grenade, Grow Muzzle Flash, Dark Stripes, FireBall Muzzle Flash, Enemy Dummy, Bolt, Fire Ball, Live Shield Shooters, Post-process Volume, Electric Bolt Muzzle Flash, Sphere Shield, Live Hit, Fierol Shield, White Smoke Shield, Magic Ball Missile Spawn, Grow Ball
 Scenes (2): VFX scene.unity HDRP, VFX scene LWRP
@@ -114,7 +114,7 @@ Version: 1.0 | Size: 27.3 MB | Date: 2025-07-04 | Render pipelines: Not marked
 Summary: 1 prefabs, 2 3D models, 1 scenes, 21 textures, 16 materials, 5 shaders. Pipeline: Not marked. Installs to: Assets/Hovl Studio
 Contains: 1 prefabs, 2 3D models, 1 scenes, 21 textures, 16 materials, 5 shaders
 Installs to: Assets/Hovl Studio
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Realistic water splash
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Realistic water splash
 Package files: Realistic water splash 1.0.unitypackage (27.3 MB, 2025-07-04)
 Prefabs (1): Realistic water splash
 3D models (2): QuadToCircle, Droplet
@@ -132,7 +132,7 @@ Version: 1.6.6 | Size: 117.3 MB | Date: 2025-09-15 | Render pipelines: Not marke
 Summary: 26 prefabs, 13 3D models, 2 scenes, 229 scripts, 62 textures, 37 materials, 7 shaders. Pipeline: Not marked. Installs to: Assets/PampelGames
 Contains: 26 prefabs, 13 3D models, 2 scenes, 229 scripts, 62 textures, 37 materials, 7 shaders, 2 docs
 Installs to: Assets/PampelGames
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Road Constructor
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Road Constructor
 Package files: Road Constructor v1.6.6.zip (117.3 MB, 2025-09-15)
 Prefabs (26): Crossing_Smallx2, Road Builder Editor, GrassPlant, Arrow_Forward, BirchTerrain, Road Builder Player, Arrow_Right, Seperation_Fence, Light_TwoSided, SpotLight, TrafficLight_One, Birch, Light_OneSided, Pointer, Crossing_Small, Seperation, BridgeSupport_8m_Two-Lane, BridgeSupport_4m_Two-Lane, Crossing_Big, Road Constructor, TrafficLight_Two, BridgeSupport_4m_Four-Lane, BridgeSupport_8m_Four-Lane, Arrow_Left, PointerDemolish, Railing
 3D models (13): TrafficLight_One, Seperation, Crossing_Big, Light_TwoSided, Railing, TrafficLight_Two, BridgeSupport_8m, Arrow, Quad, Crossing_Small, BridgeSupport_4m, Light_OneSided, GrassPlant
@@ -149,7 +149,7 @@ Category: Other (guessed from name) | Folder group: New For Backup
 Version: 4.26 | Size: 1.2 GB | Date: 2025-09-18 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked
 Contains: 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Rubble and Debris - Modular Set
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Rubble and Debris - Modular Set
 Package files: Rubble and Debris - Modular Set 4.26+.zip (1202.5 MB, 2025-09-18)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/30516a02ae06a784.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1032#1032
@@ -163,7 +163,7 @@ Version: - | Size: 78.9 MB | Date: 2025-09-18 | Render pipelines: Not marked
 Summary: 140 audio clips, 1 textures. Pipeline: Not marked. Installs to: Assets/Runner Games Sound Effects and Music Pack Vol.1
 Contains: 140 audio clips, 1 textures, 2 docs
 Installs to: Assets/Runner Games Sound Effects and Music Pack Vol.1
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Runner_Games_Sound_Effects_and_Music_Pack_Vol_1_v2_0
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Runner_Games_Sound_Effects_and_Music_Pack_Vol_1_v2_0
 Package files: Runner_Games_Sound_Effects_and_Music_Pack_Vol_1_v2_0.zip (78.9 MB, 2025-09-18)
 Audio clips (30): SFX_VOX_Female_Relaxed, SFX_UI_Click_Close_2, STGR_Synthetic_Win_1, SFX_Footstep_Squeaky_5, SFX_UI_Click_Buy_1, SFX_Collect_Gem_Ruby_Tier_1, SFX_Pop_3, MUSC_Dance_Electronic_Motivational_Energetic_30sec, SFX_Fillup_Pickup_Soft_Tier_03, SFX_UI_Click_Generic_3, SFX_Item_Drop_Lose_2, SFX_Footstep_SolidGround_2, SFX_Jump_1, SFX_Fillup_Pickup_Coin_1, SFX_Fillup_Pickup_Liquid_Tier_5, MUSC_Dance_Electronic_Motivational_Energetic_60sec, STGR_Win_Short_1, SFX_Footstep_HighHeels_4, SFX_Collect_Stack_Plastic_1, SFX_Confetti_Designed_Pop_2, SFX_Fillup_Pickup_Cute_Tier_4, STGR_Cute_Win_1, MUSC_Runner_Jazz_60sec, SFX_Collect_Stack_Plastic_Huge_1, SFX_Confetti_Designed_Chimes_Pops_2, SFX_Collect_Gem_Ruby_Light_1, SFX_VOX_Female_Ouch, SFX_UI_Bonus_Tier_1, SFX_VOX_Male_Grunt, Sound Effects and Stingers Preview
 Keywords (60): sfx, music, runner, games, pickup, fillup, collect, tier, soft, footsteps, gem, liquid, plastic, voices, footstep, female, click, pop, vox, confetti, drop, cartoon, cute, male, lose, jump, stack, high, heels, item, solid, ground, bonus, success, stinger, electronic, rattle, stgr, squeky, squeaky, ruby, musc, jazz, checkpoint, easy, sec, designed, loop, win, dance, motivational, energetic, generic, point, organic, multiple, close, synthetic, chimes, pops
@@ -178,7 +178,7 @@ Version: 1.0 | Size: 115.4 MB | Date: 2025-10-07 | Render pipelines: Not marked
 Summary: 64 prefabs, 24 3D models, 2 scenes, 97 textures, 31 materials. Pipeline: Not marked. Installs to: Assets/Sci-fi Apartment
 Contains: 64 prefabs, 24 3D models, 2 scenes, 97 textures, 31 materials, 2 docs
 Installs to: Assets/Sci-fi Apartment
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Sci-Fi Apartment
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Sci-Fi Apartment
 Package files: Sci-Fi Apartment v1.0.unitypackage (115.4 MB, 2025-10-07)
 Prefabs (54): Lamp2, Bed_White, BedroomWall_Short, Bedroom_Column, Bed_Green, Crate_Blue, Painting2, Bedroom_AirDuct, Pillow, Shelf, CoffeeTable_Corner, TV, FlowerHolder, BedroomFloor_Metal_3, PDA, Crate_Green, Desk, HoloPadSmall, BedroomFloor_Rubber, Bedroom_CeilingL, BedroomFloor_Metal_Small, Paper1, BedroomFloor_Metal.001_Small, WindowFrame, Nightstand, HoloPad, Sofa, CoffeeTable, Book2, BedroomFloor_Wood, Keyboard, BedroomFloor_Wood_Small, BedroomWall_DoorHole, BedCover, Bedroom_CeilingLight, Bedroom_Light_Lit, Crate, WaterLily, ElectronicPiece, Bedroom_Corner2, SmallPlant2 1, Bed_Purple, Bookshelf, Chair, BedroomWall_Corner, BedroomWall_WindowSmall, SciFiTable, BedroomWall_WindowLarge, SmallPlant 1, BedroomWall_Long, DoorProp, FernPlant 1, ScreenProp, Bed_Black
 3D models (23): SmallPlant, Bookshelf, Crate, Chair, Sofa, HoloPad, ModularApartment, ScreenSet, WaterLily, FernPlant, Nighstand, BedCover, MiscItems, WindowFrame, Bed, DoorProp, Bedroom_SmallPieces, Bedroom_Corner2, TV, FlowerHolder, CoffeeTables, SciFiTable, Desk
@@ -196,7 +196,7 @@ Version: - | Size: 436.5 MB | Date: 2025-10-07 | Render pipelines: Not marked
 Summary: 254 prefabs, 44 3D models, 11 scenes, 93 textures, 55 materials. Pipeline: Not marked. Installs to: Assets/SpaceStationsCreator
 Contains: 254 prefabs, 44 3D models, 11 scenes, 93 textures, 55 materials, 2 docs
 Installs to: Assets/SpaceStationsCreator
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Sci_Fi_Space_Stations_Creator
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Sci_Fi_Space_Stations_Creator
 Package files: Sci_Fi_Space_Stations_Creator_V2.zip (436.5 MB, 2025-10-07)
 Prefabs (80): Part07, BonusSpaceStation4, SensorArray2(Main), SpaceStation18, MilitaryFacilities1(Main), Debris2, HolderArm(Main), SpaceShipyard_Part03(Parts), SpaceObject2, Crate3, StorgeCapsule(Main), BonusSpaceStationI_Part02, ControlCenterBase(Main), WarpGates01(Parts), SpherePiece_02, BigPart, Battery(Main), Plasma, StationDebris3, SensorArrayArm1(Main), SensorArrayBase(Main), Turret1(PartsExample), TurretsBase2(Main), ShipDebris4, Cylinder, Base(Main), CommunictionBase(Main), Turrets_Part08(Parts), SpaceshipsYard2(PartsExample), Core, SensorArray1(Main), WarpGate_Part04(Parts), Turrets_Part03(Parts), PowerGenerator(Main), Hangars1(Main), WarpGate_Part01(Parts), SpaceGate(PartsExample), Turrets_Part06(Parts), SpaceStationHook(Main), Turrets_Part04(Parts), SpaceShipyard_Part04(Parts), Turrets_Part05(Parts), Turret3(PartsExample), Hangars2(Main), SpaceshipsYard1(PartsExample), CorePart1(Main), SolarPanel, WarpGate_Part02(Parts), WarpGates02(Parts), ControlCenter1(Main), ConnectionPart1(Main), Dish, PowerGenerators2(Main), Wall, SpaceShipsHangar(Main), ControlCenterArm(Main), PowerGeneratorBase(Main), Turrets_Part07(Parts), SensorArray3(Main), Turrets_Part01(Parts), ... (+20 more)
 3D models (12): SpaceObject9, Crates2, SpaceStation7, DebrisExamples3, SpaceDebrisExamplesModular1, SpaceObjectsModules, SpaceStationsMainModules, DebrisModules, SpaceStationsPartsModules, SpaceStations_AssembledParts, BonusSpaceStations_Examples, BonusSpaceStations_Modules
@@ -214,7 +214,7 @@ Version: 1.0 | Size: 48.2 MB | Date: 2025-06-30 | Render pipelines: Not marked
 Summary: 3 prefabs, 5 3D models, 1 scenes, 5 scripts, 2 animations, 8 audio clips, 12 textures, 3 materials. Pipeline: Not marked. Installs to: Assets/Scythe girl pack
 Contains: 3 prefabs, 5 3D models, 1 scenes, 5 scripts, 2 animations, 8 audio clips, 12 textures, 3 materials, 3 docs
 Installs to: Assets/Scythe girl pack, Assets/!GET_MORE_ASSETS_FOR_FREE
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Scythe girl
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Scythe girl
 Package files: Scythe girl v1.0.zip (48.2 MB, 2025-06-30)
 Prefabs (3): MODEL ANIMATION, MODEL_MECANIM, WEAPON
 3D models (5): Idle_SidesSteps_Idle, MODEL_ANIAMION, cloak, MODEL_MECANIM, WEAPON
@@ -232,7 +232,7 @@ Version: 1.20 | Size: 10.5 MB | Date: 2026-11-28 | Render pipelines: Built-in, H
 Summary: 87 prefabs, 6 scenes, 310 scripts, 2 audio clips, 9 textures, 4 materials. Pipeline: Built-in / HDRP / URP. Installs to: Assets/Kamgam
 Contains: 87 prefabs, 6 scenes, 310 scripts, 2 audio clips, 9 textures, 4 materials, 3 docs
 Installs to: Assets/Kamgam
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Settings Game Options - Unified Menu
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Settings Game Options - Unified Menu
 Package files: Settings Game Options - Unified Menu v1.20 (11 Sep 2024).zip (10.5 MB, 2026-11-28)
 Prefabs (80): Motion Blur - ToggleUGUI (SettingPrefabUGUI), Ambient Occlusion - ToggleUGUI (SettingPrefabUGUI), ButtonImportantUGUI, SettingsApplier, ColorPickerUGUI, Color Options - ColorPickerUGUI (SettingPrefabUGUI), Vignette - ToggleUGUI (SettingPrefabUGUI), Shadow Resolution - DropdownUGUIWithLabel (SettingPrefabUGUI), SliderConsoleUGUI (Setting), HeadlineUGUI, RefreshRate - DropdownUGUI  (SettingPrefabUGUI), Shadows - ToggleUGUI (SettingPrefabUGUI), AmbientLight Brightness - SliderUGUI (SettingPrefabUGUI), StepperTwoButtonsConsoleUGUI, DropdownUGUIWithLabel (Setting), InputBindingConsoleUGUI (Setting), DropdownUGUIWithLabel, ColorPickerConsoleUGUI (Setting), ToggleConsoleUGUI, Audio Music Volume - SliderUGUI (SettingPrefabUGUI), OptionsButtonUGUI, DropdownUGUI, StepperOneButtonStepsConsoleUGUI (Setting), ColorUGUI, InputBindingUGUI (Setting), ButtonDefaultUGUI, StepperOneButtonStepsConsoleUGUI, Resolution - DropdownUGUI (SettingPrefabUGUI), TabButtonUGUI, OptionsButtonConsoleUGUI (Setting), Full Screen - ToggleUGUI (SettingPrefabUGUI), FrameRate - DropdownUGUI  (SettingPrefabUGUI), StepperStepConsoleUGUI (Setting), AntiAliasing DLSS - DropdownUGUI  (SettingPrefabUGUI), Gamma - SliderUGUI (SettingPrefabUGUI), StepperStepConsoleUGUI, Text Player Name - TextfieldUGUI (SettingPrefabUGUI), SettingsInitializerSaveLoadToFile, UIElementClickEvent, ToggleUGUI (Setting), SliderUGUI, OptionsArrowButtonsUGUI, InputKeyConsoleUGUI (Setting), SliderUGUI (Setting), TextfieldConsoleUGUI, StepperUGUI, V-Sync - ToggleUGUI (SettingPrefabUGUI), StepperOneButtonConsoleUGUI, SliderConsoleUGUI, SelectionConsoleUGUI, Monitor - DropdownUGUIWithLabel (SettingPrefabUGUI), InputKeyConsoleUGUI, TextfieldConsoleUGUI (Setting), ColorPickerButtonUGUI, Audio Effect Volume - SliderUGUI (SettingPrefabUGUI), InputBindingConsoleUGUI, OptionsArrowButtonsUGUI (Setting), Audio Sound On Off - ToggleUGUI (SettingPrefabUGUI), Audio Master Volume - SliderUGUI (SettingPrefabUGUI), Window Mode - DropdownUGUI (SettingPrefabUGUI), ... (+20 more)
 Scenes (6): SettingsFromAssetDemo UI (loaded additive), SettingsFromAssetDemo, SettingsFromAssetConsoleDemo UI (loaded additive), SettingsFromAsset InputBinding Demo, SettingsFromCodeDemo, SettingsFromCodeDemo UI (loaded additive)
@@ -249,7 +249,7 @@ Version: 1.2 | Size: 1.5 MB | Date: 2025-07-09 | Render pipelines: Not marked
 Summary: 68 prefabs, 28 3D models, 28 textures, 30 materials. Pipeline: Not marked. Installs to: Assets/SimpleCars
 Contains: 68 prefabs, 28 3D models, 28 textures, 30 materials
 Installs to: Assets/SimpleCars
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Simple Cars - Cartoon Vehicles
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Simple Cars - Cartoon Vehicles
 Package files: Simple Cars - Cartoon Vehicles v1.2.zip (1.5 MB, 2025-07-09)
 Prefabs (68): small4x4_green_seperate_prefab , forklift_prefab, family_van_blue_seperate_prefab, milk_truck_prefab, small4x4_red_seperate_prefab , sedan_white_prefab, regular_truck_prefab, tow_aqua_prefab, limo_green_seperate_prefab, station_wagon_red_prefab, icecream_truck_seperate_prefab, old_car_01_white_prefab, family_van_red_seperate_prefab , regular_truck_red_prefab, limo_blue_prefab, family_van_yellow_prefab, old_car_02_red_prefab, swat_truck_prefab, station_wagon_green_seperate_prefab , sedan_black_prefab, old_car_01_blue_prefab, icecream_truck_prefab, sedan_black_seperate_prefab, sedan_blue_prefab, large_truck_01_black_prefab , large_truck_01_red_prefab, large_truck_02_red_prefab , sedan_blue_seperate_prefab , container_red_prefab, limo_black_seperate_prefab , limo_blue_seperate_prefab , large_truck_02_blue_prefab , old_car_02_black_prefab, limo_black_prefab, large_truck_02_white_prefab , sedan_green_seperate_prefab , swat_truck_seperate_prefab, large_truck_01_white_prefab , limo_white_seperate_prefab , old_car_01_red_prefab, station_wagon_blue_prefab, old_car_01_black_prefab, milk_truck_seperate_prefab, limo_white_prefab, mail_truck_prefab, station_wagon_green_prefab, old_car_02_blue_prefab, regular_truck_white_seperate, small4x4_blue_prefab, family_van_yellow_seperate_prefab , small4x4_red_prefab, small4x4_green_prefab, mail_truck_seperate_prefab, tow_red_seperate_prefab , family_van_blue_prefab, tow_aqua_seperate_prefab, small4x4_blue_seperate_prefab, sedan_white_seperate_prefab , tow_red_prefab, limo_green_prefab, ... (+8 more)
 3D models (28): regular_truck_mesh, forklift_seperate, milk_mesh, large_truck_02_seperate, mail_mesh, swat_mesh, old_car_seperate, mail_seperate, sedan_seperate, small4x4_mesh, family_van_mesh, tow_mesh, limo_seperate, small_4x4_seperate, icecream_seperate, station_wagon_mesh, sedan_mesh, icecream_mesh, old_car_02_seperate, swat_seperate, truck_seperate, container_mesh, milk_seperate, large_truck_seperate, tow_seperate, family_van_seperate, station_wagon_seperate, limmo_mesh
@@ -266,7 +266,7 @@ Version: 1.0 | Size: 3.5 MB | Date: 2025-07-09 | Render pipelines: Not marked
 Summary: 224 prefabs, 222 3D models, 1 scenes, 3 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/SimpleSpaceInteriors
 Contains: 224 prefabs, 222 3D models, 1 scenes, 3 textures, 5 materials
 Installs to: Assets/SimpleSpaceInteriors
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Simple Space Interiors - Cartoon Assets
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Simple Space Interiors - Cartoon Assets
 Package files: Simple Space Interiors - Cartoon Assets v1.0.zip (3.5 MB, 2025-07-09)
 Prefabs (80): SM_Env_Space_Wall_01, SM_Item_Book_06, SM_Prop_ControlDesk_Vintage_04, SM_Env_Construction_Wall_02, SM_Prop_Phone_01, SM_Prop_Desk_Lab_02, SM_Env_Vents_03, SM_Prop_Panel_Vintage_02, SM_Prop_Console_06, SM_Env_ControlRoom_Doorway_01, SM_Prop_Hatch_03, SM_Prop_Plants_01, SM_Env_Wall_06, SM_Prop_Computer_02, SM_Prop_Simulator_01, SM_Env_Construction_Roof_01, SM_Env_Transition_Door_Curved_01, SM_Env_Construction_Block_02, SM_Prop_Desk_01, SM_Prop_Pole_01, SM_Prop_Panel_07, SM_Env_Construction_Floor_02, SM_Prop_Light_01, SM_Env_CableRack_02, SM_Prop_Button_05, SM_Prop_Battery_01, SM_Prop_Lockers_01, SM_Prop_Bed_01, SM_Item_Health_01, SM_Prop_ControlDesk_03, SM_Env_Window_03, SM_Prop_Cables_01, SM_Env_Construction_Panel_01, SM_Item_Drink_01, SM_Env_ControlRoom_Door_01, SM_Item_Extinguisher_01, SM_Env_Consoles_Corner_01, SM_Prop_SwivelChair_02, SM_Item_Book_Floating_01, SM_Env_Construction_Rail_02, SM_Item_Hammer_01, SM_Env_Ceiling_Vents_02, SM_Prop_Server_02, SM_Prop_Monitor_01, SM_Prop_Handle_01, SM_Prop_Flightstick_01, SM_Env_Wall_Curved_04, FX_Bubbles, SM_Prop_Pipe_01, SM_Prop_Scales_01, SM_Prop_Microscope_01, SM_Env_CornerPanel_01, SM_Prop_TestTube_01, SM_Prop_Ladder_01, SM_Prop_Shuttle_01, SM_Env_Ceiling_Sprinkler_01, SM_Prop_Container_02, SM_Env_Centrifuge_Center_01, SM_Item_Drill_01, SM_Prop_Stairs_01, ... (+20 more)
 3D models (60): SM_Item_Food_03, SM_Env_Consoles_Corner_01, SM_Env_ControlRoom_Door_01, SM_Env_Window_01, SM_Prop_Seat_01, SM_Prop_Hatch_02, SM_Env_Ceiling_Sprinkler_01, SM_Env_Ceiling_Light_01, SM_Prop_Light_01, SM_Env_Construction_Stairs_01, SM_Prop_Lockers_01, SM_Prop_Pipe_01, SM_Env_Construction_Rail_01, SM_Prop_Cables_03, SM_Prop_Plants_05, SM_Env_PlantWall_01, SM_Env_Construction_Block_04, SM_Env_Construction_Floor_02, SM_Prop_Panel_Vintage_05, SM_Env_ControlRoom_Wall_01, SM_Prop_SwivelChair_02, SM_Prop_Button_03, SM_Env_Wall_05, SM_Item_Saw_01, SM_Item_Book_01, SM_Prop_Desk_Lab_02, SM_Prop_Console_07, SM_Env_Wall_Curved_03, SM_Prop_Cabinets_01, SM_Env_Transition_Door_Curved_01, SM_Prop_Satellite_01, SM_Env_Floor_01, SM_Prop_ControlDesk_03, SM_Prop_Pole_01, SM_Prop_Stairs_01, SM_Prop_AirBalloon_01, SM_Env_Vents_02, SM_Prop_Computer_01, SM_Env_WorldMap_02, SM_Env_Window_End, SM_Env_Construction_Panel_01, SM_Prop_Tape_02, SM_Item_Extinguisher_01, SM_Prop_ControlDesk_Vintage_03, SM_Prop_3DPrinter_01, SM_Prop_Desk_01, SM_Prop_Handle_01, SM_Item_Drink_01, SM_Item_Camera_01, SM_Env_Large_Corner_01, SM_Env_Construction_Roof_01, SM_Prop_Phone_01, SM_Prop_Server_03, SM_Prop_Monitor_01, SM_Env_Ceiling_01, SM_Prop_Beaker_01, SM_Prop_Simulator_01, SM_Env_Construction_Wall_01, SM_Env_CableRack_01, SM_Prop_Table_01
@@ -284,7 +284,7 @@ Version: 1.0 | Size: 132.4 MB | Date: 2025-07-02 | Render pipelines: Not marked
 Summary: 12 prefabs, 1 scenes, 24 animations, 12 textures. Pipeline: Not marked. Installs to: Assets/Speedlines Backgrounds
 Contains: 12 prefabs, 1 scenes, 24 animations, 12 textures
 Installs to: Assets/Speedlines Backgrounds
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Speedlines
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Speedlines
 Package files: Speedlines 1.0.zip (132.4 MB, 2025-07-02)
 Prefabs (1): Backgroud 09
 Scenes (1): Demo Scene
@@ -300,7 +300,7 @@ Version: 1.0 | Size: 163.7 MB | Date: 2025-06-30 | Render pipelines: Not marked
 Summary: 34 prefabs, 34 3D models, 1 scenes, 55 textures, 16 materials, 4 shaders. Pipeline: Not marked. Installs to: Assets/LeartesStudios
 Contains: 34 prefabs, 34 3D models, 1 scenes, 55 textures, 16 materials, 4 shaders
 Installs to: Assets/LeartesStudios
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Stable Environment
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Stable Environment
 Package files: Stable Environment v1.0 (08 May 2023).zip (163.7 MB, 2025-06-30)
 Prefabs (33): SpiderWebs_Plane_004_17, DefaultSceneRoot, Ceiling_5, Cylinder_69, Log_121, DomSide15, HayBale_2, Rope_A_57, Tools_Shovel_5, Door_2, PillarB_13, SpiderWebs_Plane_003_14, Hay_6, Terrain_2, Wheelbarrow_10, Shoe_3, Front_2, DomBack7, SM_GrassFoliage, SpiderWebs_Plane_002_11, DoorDom_62, InstancedFoliageActor_0, SpiderWebs_Plane_001_8, SpiderWebs_Plane_5, Supports_65, SpiderWebs_Plane_005_22, Lamp_5, Tools_Rake_2, DomFront_53, Pillar_56, Rope_B_60, Bucket_2, Rope_C_63
 3D models (27): SM_ToolsRake, SM_Terrain, SM_Door, SM_Front, SM_Rope_C, SM_SpiderWebs_003, SM_DomSide, SM_DomFront, SM_Wheelbarrow, SM_ToolsShovel, SM_Rope_A, SM_Rope_B, SM_Log, SM_DoorDom, SM_Grass, SM_Lamp, SM_Fence, SM_Hay, SM_Shoe, SM_HayBale, SM_Pillar, SM_Bucket, SM_Ceiling, SM_PillarB, SM_Rope_D, SM_Supports, SM_DomBack
@@ -317,7 +317,7 @@ Category: Animations (guessed from name) | Folder group: New For Backup
 Version: 4.27 | Size: 50.3 MB | Date: 2025-09-17 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked
 Contains: 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Stealth Kills animations (Motion Cast#10
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Stealth Kills animations (Motion Cast#10
 Package files: Stealth Kills animations (Motion Cast#10 Vol.1) 4.27+.zip (50.3 MB, 2025-09-17)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/95d066e0dd4f9d94.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1042#1042
@@ -330,7 +330,7 @@ Version: - | Size: 254.3 MB | Date: 2023-05-19 | Render pipelines: Not marked
 Summary: 1 prefabs, 35 3D models, 1 scenes, 23 textures, 22 materials. Pipeline: Not marked. Installs to: Assets/SteelMill
 Contains: 1 prefabs, 35 3D models, 1 scenes, 23 textures, 22 materials, 1 docs
 Installs to: Assets/SteelMill
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Steel Mill Warehouse
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Steel Mill Warehouse
 Package files: Steel Mill Warehouse.unitypackage (254.3 MB, 2023-05-19)
 Prefabs (1): SteelMill
 3D models (25): roof, screen_static, window_frame, steel, generator, roof_beam1, door_frame_front, machine_frame1, steel_column, walls, frame3, walsMachine, rails, trolleySmall, screen_door, coil, roof_portal, door, crane, floor, podium2, roof_hatch, trolleyBig, controlHouse, rollerMachine
@@ -348,7 +348,7 @@ Version: - | Size: 1.4 GB | Date: 2023-05-18 | Render pipelines: Not marked
 Summary: 81 3D models, 1 scenes, 1 animations, 1167 textures, 123 materials. Pipeline: Not marked. Installs to: Assets/STYLE - Character Customization Kit
 Contains: 81 3D models, 1 scenes, 1 animations, 1167 textures, 123 materials
 Installs to: Assets/STYLE - Character Customization Kit
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/STYLE_CharacterCustomizationKit
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/STYLE_CharacterCustomizationKit
 Package files: STYLE_CharacterCustomizationKit.unitypackage (1409.2 MB, 2023-05-18)
 3D models (18): eyes, hair2, brous10, beard10, jacket, turtleneck, hoody, coat, shirt1, T-shirt1, Man_FullRig, pants1, Man_Rig_Correct 1, Man_New@Male Standing Pose, Man_Rig_Correct 1@Male Standing Pose, Man_New@Idle, Bg, Woman_Rig_Correct
 Scenes (1): Demo
@@ -363,7 +363,7 @@ Category: Environment (guessed from name) | Folder group: New For Backup
 Version: 1.0 | Size: 76.5 MB | Date: 2025-07-09 | Render pipelines: Not marked
 Summary: No Unity assets listed. Pipeline: Not marked
 Contains: 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Stylized Lowpoly Cyberpunk City
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Stylized Lowpoly Cyberpunk City
 Package files: Stylized Lowpoly Cyberpunk City v1.0.zip (76.5 MB, 2025-07-09)
 Screenshot: https://vivaciousglory.github.io/unity-asset-catalog/thumbs/6731cada4b66ebc0.jpg
 Open in the catalog: https://vivaciousglory.github.io/unity-asset-catalog/?pick=1045#1045
@@ -377,7 +377,7 @@ Version: - | Size: 114.2 MB | Date: 2025-09-19 | Render pipelines: Not marked
 Summary: 21 prefabs, 17 3D models, 2 scenes, 33 textures, 21 materials, 17 shaders. Pipeline: Not marked. Installs to: Assets/Ilumisoft
 Contains: 21 prefabs, 17 3D models, 2 scenes, 33 textures, 21 materials, 17 shaders, 1 docs
 Installs to: Assets/Ilumisoft
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Summer_Forest___Stylized_Nature_Environment
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Summer_Forest___Stylized_Nature_Environment
 Package files: Summer_Forest___Stylized_Nature_Environment_v1_0.rar (114.2 MB, 2025-09-19)
 Prefabs (14): SM_Rock_01, SM_Grass_Patch_01, Red Leaves, SM_Tree_02, Butterfly Particle System, FloatingDust, SM_Flower_03, SM_Grass_Billboard, Bird Particle System, SM_Pebbles_01, Yellow Leaves, SM_Mountain_01, FallingLeaves, SM_Bush_01
 3D models (10): SM_Flower_02, SM_Rock_04, SM_Tree_02, SM_Butterfly, SM_Bird, SM_Bush_01, SM_Pebbles_01, SM_Grass_Billboard, SM_Grass_Patch_01, SM_Mountain_01
@@ -394,7 +394,7 @@ Category: Water (guessed from name) | Folder group: New For Backup
 Version: - | Size: 63.5 MB | Date: 2025-07-09 | Render pipelines: Not marked
 Summary: 3 3D models, 7 textures. Pipeline: Not marked
 Contains: 3 3D models, 7 textures
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Swimming_Pool
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Swimming_Pool
 Package files: Swimming_Pool_V4.zip (63.5 MB, 2025-07-09)
 3D models (1): swimming-pool-v4
 Keywords (11): stone, perfect, pool, vein, gray, group, arch, leaf, puro, istockphoto, palmbrk
@@ -410,7 +410,7 @@ Version: - | Size: 9.6 MB | Date: 2025-10-07 | Render pipelines: Not marked
 Summary: 4 prefabs, 62 3D models, 3 scenes, 5 animations, 3 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Target Training Dummy Evolution Pack Cute Series
 Contains: 4 prefabs, 62 3D models, 3 scenes, 5 animations, 3 textures, 4 materials, 6 docs
 Installs to: Assets/Target Training Dummy Evolution Pack Cute Series
-On the drive: /Volumes/Hard Drive/Unity Packages/New For Backup1/Target_Training_Dummy_Evolution_Pack_Cute_Series
+Location: Office Assets Hard Disk/Unity Packages/New For Backup1/Target_Training_Dummy_Evolution_Pack_Cute_Series
 Package files: Target_Training_Dummy_Evolution_Pack_Cute_Series_v1_0.zip (9.6 MB, 2025-10-07)
 Prefabs (4): Target Dummy, Training Dummy, Practice Dummy, Ground
 3D models (60): Training Dummy@Run Forward In Place, Target Dummy@Dodge Left, Practice Dummy, Target Dummy@Walk Forward In Place, Training Dummy@Run Forward W Root, Practice Dummy@Dodge Right, Target Dummy@Spin Torso Attack In Place, Training Dummy@Smash Attack, Target Dummy@Run Forward W Root, Training Dummy@Walk Forward In Place, Training Dummy@Clap Attack, Practice Dummy@Stationary, Training Dummy@Jump In Place, Target Dummy@Idle, Target Dummy@Take Damage, Practice Dummy@Right Punch Attack, Training Dummy@Left Punch, Target Dummy@Dodge Right, Training Dummy@Jump Smash Attack W Root, Practice Dummy@Jump Forward W Root, Target Dummy@Die, Training Dummy@Cast Spell, Practice Dummy@Idle, Target Dummy@Turn Left, Target Dummy, Practice Dummy@Take Damage, Target Dummy@Jump W Root, Training Dummy@Walk Forward W Root, Training Dummy@Right Punch, Training Dummy@Idle, Practice Dummy@Cast Spell, Practice Dummy@Jump Forward In Place, Target Dummy@Turn Right, Target Dummy@Cast Spell, Practice Dummy@Turn Right, Target Dummy@Run Forward In Place, Training Dummy, Practice Dummy@Turn Left, Training Dummy@Turn Right, Training Dummy@Turn Left, Target Dummy@Walk Forward W Root, Training Dummy@Die, Training Dummy@Jump Smash Attack In Place, Target Dummy@Spin Torso Attack W Root, Target Dummy@Head Attack, Training Dummy@Spin Attack, Practice Dummy@Jump Forward Fast In Place, Practice Dummy@Dodge Left, Training Dummy@Jump W Root, Practice Dummy@Left Punch Attack, Training Dummy@Push Kick Attack, Target Dummy@Left Projectile Attack, Practice Dummy@Head Attack, Target Dummy@Dash Head Attack, Practice Dummy@Jump Forward Fast W Root, Target Dummy@Spin Attack, Target Dummy@Right Projectile Attack, Practice Dummy@Spin Attack, Target Dummy@Stationary, Target Dummy@Jump In Place

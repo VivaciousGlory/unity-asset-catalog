@@ -8,7 +8,7 @@ Version: 3.1 | Size: 152.8 MB | Date: 2024-09-25 | Render pipelines: Not marked
 Summary: 13 prefabs, 3 3D models, 1 scenes, 93 textures, 51 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Dahlia Hart
 Contains: 13 prefabs, 3 3D models, 1 scenes, 93 textures, 51 materials, 1 shaders, 1 docs
 Installs to: Assets/Dahlia Hart
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Dahlia Hart Stylized Sci-Fi Character
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Dahlia Hart Stylized Sci-Fi Character
 Package files: Dahlia Hart Stylized Sci-Fi Character 3.1.rar (152.8 MB, 2024-09-25)
 Prefabs (4): Hairstyle1_Outfit1, Hairstyle3_Outfit2, StagePlane, Hairstyle2_Outfit2
 3D models (1): Dahlia_Hairstyle3
@@ -25,7 +25,7 @@ Version: 1.0 | Size: 67.4 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 7 prefabs, 45 3D models, 1 scenes, 3 scripts, 12 animations, 23 textures, 15 materials, 13 shaders. Pipeline: Not marked. Installs to: Assets/Suriyun
 Contains: 7 prefabs, 45 3D models, 1 scenes, 3 scripts, 12 animations, 23 textures, 15 materials, 13 shaders, 2 docs
 Installs to: Assets/Suriyun
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Eri 1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Eri 1.0
 Package files: Eri 1.0.unitypackage (67.4 MB, 2021-05-05)
 Prefabs (7): Eri_pajama, Eri_schooluniform, Eri_sweather, HairclipA, Eri_nobra, Eri_hairband, Eri_bikini
 3D models (40): Anim@Run_L, AvatarA_v1.0, Eri_schooluniform, Anim@Jump, Anim@Rei, Anim@Atk4, Anim@Damage, Emo@Face_SadB, Anim@Cry, Eri_hairband, Anim@Walk_back, Eri_sweather, HairclipA, Anim@Run, Anim@Bye, Anim@Angpose, Anim@Run_R, Anim@Cutepose, Anim@DieB, Anim@IdleB, Anim@IdleF, Anim@Walk_R, Emo@Face_SmileA, Emo@Face_EyeClose, Anim@Walk, Eri_bikini, Emo@Face_Surprise, Anim@IdleE, Anim@Idle_A, Anim@CastspellB, Anim@CastspellC, Emo@Face_Ang1, Emo@Face_SadA, Anim@CastspellA, Anim@Thinking, Eri_pajama, Anim@DieA, Anim@Walk_L, Anim@IdleC, Emo@Face_SmileB
@@ -43,7 +43,7 @@ Version: 1.0 | Size: 4.2 MB | Date: 2019-01-29 | Render pipelines: Not marked
 Summary: 9 prefabs, 19 3D models, 2 scenes, 9 scripts, 1 animations, 5 textures, 5 materials. Pipeline: Not marked. Installs to: Assets/AceAsset
 Contains: 9 prefabs, 19 3D models, 2 scenes, 9 scripts, 1 animations, 5 textures, 5 materials
 Installs to: Assets/AceAsset
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Fighter School Girl
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Fighter School Girl
 Package files: Fighter - School Girl v1.0.unitypackage (4.2 MB, 2019-01-29)
 Prefabs (9): Girl, Teddy_Test, Dude_Test, Wood Fence, Teddy2_Test, U_Character_Test, HitBloodRed, HitBloodGreen, [SceneScript]
 3D models (16): Girl, Girl@Damage, Girl@Jump, Girl@JumpLand, Girl@Attack, Girl@Idle, Girl@Skill, Girl@JumpFall, Girl@JumpStart, Girl@Die, Girl@Standup, Girl@AttackIdle, Girl@Walk, Girl@Run, Woodfence, Girl@Dodge
@@ -60,7 +60,7 @@ Category: Characters > Stylized & Anime | Folder group: Themed
 Version: 1.1 | Size: 80.2 MB | Date: 2021-05-04 | Render pipelines: Not marked
 Summary: 4 prefabs, 4 3D models, 4 scenes, 86 textures, 38 materials. Pipeline: Not marked
 Contains: 4 prefabs, 4 3D models, 4 scenes, 86 textures, 38 materials, 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Four Cartoon Girls Volume 1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Four Cartoon Girls Volume 1
 Package files: Four Cartoon Girls Volume 1 v1.1.zip (80.2 MB, 2021-05-04)
 Prefabs (4): Beauty, Coconut, Flower, Sweet
 3D models (1): Girl4
@@ -77,7 +77,7 @@ Category: Characters > Stylized & Anime | Folder group: Themed
 Version: 1.1 | Size: 82.3 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 5 prefabs, 21 3D models, 4 scenes, 81 textures, 42 materials. Pipeline: Not marked
 Contains: 5 prefabs, 21 3D models, 4 scenes, 81 textures, 42 materials, 2 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Four Cartoon Girls Volume 2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Four Cartoon Girls Volume 2
 Package files: Four Cartoon Girls Volume 2 v1.1.zip (82.3 MB, 2021-05-05)
 Prefabs (4): Beauty, Coconut, Flower In Pajama, Sweet
 3D models (17): Boxe_Stand, Cat_Walk, Combo1, Crawl, Dance, dive, fall, Fly, Get_hit, Get_Up, Idle, Jump, Run, sit_ellegant, Talk, walk_ellegant, Girl4
@@ -95,7 +95,7 @@ Version: - | Size: 320.8 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 510 3D models, 1 scenes, 2 scripts, 204 textures, 239 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/HonokaFutabaBasicSet
 Contains: 510 3D models, 1 scenes, 2 scripts, 204 textures, 239 materials, 2 shaders, 7 docs
 Installs to: Assets/HonokaFutabaBasicSet
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Honoka Futaba Basic Set
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Honoka Futaba Basic Set
 Package files: Honoka Futaba Basic Set.unitypackage (320.8 MB, 2021-05-05)
 3D models (60): f01_leotard_01_h, f01@f01_guard_21_p, f01@f01_guard_20_a_p, f01@f01_greet_02, f01_casualwear_10_m, f01_leotard_01_m, f01@f01_jump_11, f01_schoolwear_020_l, f01_leotard_00_h, f01@f01_sit_04, f01_schoolwear_110_h, f01@f01_kick_23, f01_schoolwear_210_l, f01_blazer_000_m, f01@f01_kick_25_p, f01@f01_damage_24, f01_schoolwear_110_l, f01_bathtowel_01_l, f01@f01_idle_10_p, f01_schoolwear_110_m, f01@f01_down_21_p, f01@f01_pose_02, f01_blazer_310_m, f01_blazer_320_m, f01_blazer_220_m, f01_blazer_010_m, f01@f01_skirtblow_10_c, f01_bathtowel_02_m, f01@f01_down_22_p, f01_swimwear_00_l, f01_schoolwear_000_m, f01_schoolwear_310_l, f01_schoolwear_120_l, f01_blazer_210_m, f01@f01_guard_20, f01@f01_jump_11_a, f01@f01_punch_20, f01@f01_jump_14_a, f01_schoolwear_310_h, f01@f01_special_21_p, f01@f01_wink_00, f01@f01_refuse_00, f01_blazer_320_l, f01_schoolwear_300_l, f01@f01_jump_14_b, f01_swimwear_30_l, f01@f01_thrown_20, f01_blazer_110_h, f01_blazer_220_h, f01_schoolwear_010_l, f01@f01_getup_20_p, f01@f01_throw_20_p, f01@f01_kick_24_p, f01@f01_down_20_p, f01_blazer_020_m, f01@f01_down_23_a_p, f01@f01_down_22, f01_swimwear_30_m, f01@f01_forward_20, f01_blazer_200_m
 Scenes (1): honoka_viewer
@@ -112,7 +112,7 @@ Version: 2 | Size: 336.4 MB | Date: 2021-04-24 | Render pipelines: Not marked
 Summary: 1 prefabs, 23 3D models, 2 scenes, 1 scripts, 3 animations, 83 textures, 69 materials. Pipeline: Not marked. Installs to: Assets/jimmy_adventure
 Contains: 1 prefabs, 23 3D models, 2 scenes, 1 scripts, 3 animations, 83 textures, 69 materials, 1 docs
 Installs to: Assets/jimmy_adventure
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Jimmy adventure - Stylized character v2
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Jimmy adventure - Stylized character v2
 Package files: Jimmy adventure - Stylized character v2.unitypackage (336.4 MB, 2021-04-24)
 Prefabs (1): jmy_adv_combined
 3D models (23): jmy_hair_a, jmy_hair_b, jmy_adv_hands_a, jmy_adv_pouch_b, jmy_adv_bpack_a, jmy_hair_c, jmy_hat_b, jmy_adv_pouch_a, jmy_hat_c, adv_axe_a, jmy_eyes_a, jmy_eyepatch_a, jmy_adv_shoulderpad_a, jmy_eyeglint_right, jmy_adv_combined, jmy_adv_scarf_a, jmy_hat_a, jmy_eyeglint_left, jmy_head_a, adv_gun_a, ground, jmy_adv_torso_a, jmy_adv_lower_a
@@ -130,7 +130,7 @@ Version: - | Size: 569.8 MB | Date: 2022-12-03 | Render pipelines: Built-in, HDR
 Summary: 17 prefabs, 9 3D models, 3 scenes, 115 textures, 141 materials, 2 shaders. Pipeline: Built-in / HDRP / URP. Installs to: Assets/KPOP_Ryu
 Contains: 17 prefabs, 9 3D models, 3 scenes, 115 textures, 141 materials, 2 shaders, 1 docs
 Installs to: Assets/KPOP_Ryu
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/K-POP_SERIES_Ryu_Full_
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/K-POP_SERIES_Ryu_Full_
 Package files: K-POP_SERIES_Ryu_Full_v1.1.unitypackage (569.8 MB, 2022-12-03)
 Prefabs (7): SK_RYU_CASUAL_02 Variant, SK_RYU_LINGERIE Variant, SK_RYU_CASUAL_01 Variant, SK_RYU_PERFORMANCE Variant, SK_RYU_NUDE Variant, DefaultSceneRoot, SK_RYU_AllPartsTogether Variant
 3D models (6): SK_RYU_PERFORMANCE, SK_RYU_NUDE, SK_RYU_CASUAL_02, Stand, SK_RYU_AllPartsTogether, SK_RYU_LINGERIE
@@ -147,7 +147,7 @@ Version: 1.0 | Size: 54.1 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 5 prefabs, 42 3D models, 1 scenes, 3 scripts, 9 animations, 22 textures, 14 materials, 13 shaders. Pipeline: Not marked. Installs to: Assets/Suriyun
 Contains: 5 prefabs, 42 3D models, 1 scenes, 3 scripts, 9 animations, 22 textures, 14 materials, 13 shaders, 2 docs
 Installs to: Assets/Suriyun
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Kazuko
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Kazuko
 Package files: Kazuko 1.0.unitypackage (54.1 MB, 2021-05-05)
 Prefabs (5): Kazuko_claymore, Kazuko_bikini, Kazuko_nobra, Kazuko, Elf_ears
 3D models (37): Anim@Run_L, AvatarA_v1.0, Kazuko, Elf_ears, Anim@Jump, Anim@Rei, Anim@Atk4, Anim@Damage, Kazuko_bikini, Emo@Face_SadB, Anim@Cry, Anim@Walk_back, Anim@Run, Anim@Bye, Anim@Angpose, Anim@Run_R, Anim@Cutepose, Anim@DieB, Anim@IdleB, Anim@IdleF, Anim@Walk_R, Emo@Face_SmileA, Emo@Face_EyeClose, Anim@Walk, Emo@Face_Surprise, Anim@IdleE, Anim@Idle_A, Anim@CastspellB, Anim@CastspellC, Emo@Face_Ang1, Emo@Face_SadA, Kazuko_claymore, Anim@CastspellA, Anim@DieA, Anim@Walk_L, Anim@IdleC, Emo@Face_SmileB
@@ -165,7 +165,7 @@ Version: - | Size: 1.4 GB | Date: 2023-11-16 | Render pipelines: HDRP, URP
 Summary: 38 prefabs, 43 3D models, 3 scenes, 72 scripts, 2 animations, 2 audio clips, 792 textures, 508 materials, 1 shaders. Pipeline: HDRP / URP. Installs to: Assets/Mameshiba Games
 Contains: 38 prefabs, 43 3D models, 3 scenes, 72 scripts, 2 animations, 2 audio clips, 792 textures, 508 materials, 1 shaders, 4 docs
 Installs to: Assets/Mameshiba Games
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Kekos - Customizable 3D Character Cartoon Kids
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Kekos - Customizable 3D Character Cartoon Kids
 Package files: Kekos - Customizable 3D Character Cartoon Kids_v1.1.0.unitypackage (1458.1 MB, 2023-11-16)
 Prefabs (38): RuntimeControl, FrameScene, Pinky, Wires, MenuButton, Antonio, ItemButton, KekosCharacter, Keko, ChaosMigu, Cuco, Leaves_Particles, Lalito, Cherry, Gazpacha, ColorButton, FACP_30_GlassesTime_01, Pepa, Cerebro, FaceExpressionButton, ItemButton_Circle Variant, Salmoreja, TedaxQueen, Israel, Sandy, ItemButton_WithText Variant, Nora, GenericContent, Lettuce, Tama, Sira, Urkel, RuntimeCharacter, Montorco, ItemButton_BigIcon Variant, Pincho, Wendolin, ElsaCapuntas
 3D models (42): CAP_51_Baseball_01, InPlace_Jump_InAir, HAI_00_Spiky_01, HAI_60_BoyShort_01, KekosCharacter, FrameScene, Dance, FACP_30_Glasses_02, SavePose, HAI_61_Spiky_01, CAP_51_WoolCap_01, FACP_30_GlassesSnow_01, HAI_61_Ponytails_01, FACP_30_Googles_01, FACP_30_GlassesTime_01, Jump, HAI_60_GirlCurly_01, HAI_61_BoyShort_01, HAI_60_Mid_01, HAI_60_Braids_01, HAI_60_GirlShort_01, PunchIdle, Environment, Background, Idle, HAI_61_Braids_01, KekosCharacterRIG, FACP_30_DiveMask_01, Leave, Walk, HAI_60_Ponytails_01, Pose, Run, Punch, Tree, HAI_61_Mid_01, HAI_61_GirlCurly_01, CAP_51_FisherCap_01, HAI_61_GirlShort_01, InPlace_Jump, Bg_Runtime, CAP_52_SwimmingCap_01
@@ -184,7 +184,7 @@ Version: 2.6 | Size: 44.2 MB | Date: 2023-06-23 | Render pipelines: Not marked
 Summary: 110 prefabs, 270 3D models, 2 scenes, 37 scripts, 35 animations, 1 audio clips, 34 textures, 64 materials, 2 shaders. Pipeline: Not marked. Installs to: Assets/polyperfect
 Contains: 110 prefabs, 270 3D models, 2 scenes, 37 scripts, 35 animations, 1 audio clips, 34 textures, 64 materials, 2 shaders, 1 docs
 Installs to: Assets/polyperfect
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Low Poly Animated People
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Low Poly Animated People
 Package files: Low Poly Animated People 2.6.unitypackage (44.2 MB, 2023-06-23)
 Prefabs (80): man_cyclist, man_prehistoric, woman_actionhero, man_business, woman_post, woman_doctor, woman_pilot, man_police, man_mummy, man_doctor, man_weightlifter, woman_metalhead, man_reporter, woman_judge, woman_reporter, woman_zombie, woman_naval_officer, woman_prehistoric, man_zombie, flashes, woman_chef, woman_clown, birds, woman_farm, woman_astronaut, man_post, Face Tile, man_pirate, woman_police, woman_skate, man_cowboy, woman_soldier, man_swimsuit, woman_pirate, man_butler, woman_scientist, man_superhero, man_basketball_player, woman_swimsuit, man_construction_worker, man_fire, woman_paramedic, woman_sumo, woman_eskimo, man_sumo, man_actionhero, man_mechanic, woman_hazard, woman_tennis, man_viking, man_carpenter, crowd, man_skate, man_astronaut, woman_plumber, man_boxer, woman_fire, woman_mechanic, man_pilot, man_chef, ... (+20 more)
 3D models (60): man-scientist, woman_swimsuit_Rig, man-metalhead, woman-business, woman_clown_Rig, woman-paramedic, man_reporter_Rig, tribune-round, man-carpenter, woman-cowgirl, man_cowboy_Rig, palm, man-post, man_cyclist_Rig, man_astronaut_Rig, man_judge_Rig, bench-old, woman-plumber, man-construction-worker, man_scientist_Rig, woman_weightlifter_Rig, Punch_LeftHand, woman_explorer_Rig, fire-hydrant, Run_InPlace, man-eskimo, woman_ninja_Rig, Idle_Generic, island, man_pirate_Rig, stadium-ground, man_clown_Rig, man_actionhero_Rig, Walk_Crouching, man-basketball-player, woman_fire_Rig, car-repair-tools, man-ninja, woman_cyclist_Rig, Running_Jump, man-boxer, man_paramedic_Rig, man_wizard_Rig, man_naval_officer_Rig, Walk_Male, woman-carpenter, woman_plumber_Rig, woman_pirate_Rig, shark-fin, woman_metalhead_Rig, woman_dentist_Rig, woman_actionhero_Rig, man-farm, Wizard_Attack_2, moon, man-hazard, woman-mummy, planet-sea, car-taxi, woman-chef
@@ -203,7 +203,7 @@ Version: 1.1 | Size: 22.9 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 8 prefabs, 48 3D models, 8 textures, 8 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/LowPolyCivilians
 Contains: 8 prefabs, 48 3D models, 8 textures, 8 materials, 1 shaders, 1 docs
 Installs to: Assets/LowPolyCivilians
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Low Poly Civilian Character Pack
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Low Poly Civilian Character Pack
 Package files: Low Poly Civilian Character Pack v1.1.rar (22.9 MB, 2024-09-23)
 Prefabs (2): FemaleCivilian03, MaleCivilian02
 3D models (34): Female_Civilian@death01, Male_Civilian@maleMelee05, Male_Civilian@maleRun, Female_Civilian@crouch, Male_Civilian@maleFireRifle, Male_Civilian@maleWalk, Male_Civilian@maleGetHit, Female_Civilian@meleeAttack01, Female_Civilian@firePistol, Male_Civilian, Male_Civilian@maleIdle, Female_Civilian@strafeLeftWithWeapon, Male_Civilian@maleCrouch, Female_Civilian@walkWithPistol, Male_Civilian@maleDeath01, Female_Civilian, Female_Civilian@idle, Female_Civilian@jump, Male_Civilian@maleStrafeLeftWithWeapon, Female_Civilian@fireRifle, Male_Civilian@maleSideDodge, Female_Civilian@walkWithWeapon, Male_Civilian@maleFirePistol, Female_Civilian@duckBlock, Male_Civilian@maleStrafeRightWithWeapon, Female_Civilian@strafeRightWithWeapon, Male_Civilian@maleDuckBlock, Female_Civilian@dodgeLeft, Female_Civilian@walk, Male_Civilian@maleJump, Male_Civilian@maleWalkWithWeapon, Female_Civilian@getHit, Male_Civilian@maleWalkWithPistol, Female_Civilian@run
@@ -220,7 +220,7 @@ Version: 1.0 | Size: 84.0 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 6 prefabs, 1 3D models, 1 scenes, 1 animations, 40 textures, 46 materials. Pipeline: Not marked. Installs to: Assets/StylizedHumanFemale
 Contains: 6 prefabs, 1 3D models, 1 scenes, 1 animations, 40 textures, 46 materials
 Installs to: Assets/StylizedHumanFemale
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Modular Fantasy Stylized Human Female v1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Modular Fantasy Stylized Human Female v1.0
 Package files: Modular Fantasy Stylized Human Female v1.0.unitypackage (84.0 MB, 2021-05-05)
 Prefabs (1): HumanFemale_01
 3D models (1): HumanFemale
@@ -237,7 +237,7 @@ Version: 1.1 | Size: 42.8 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 3 prefabs, 33 3D models, 1 scenes, 3 scripts, 9 animations, 20 textures, 12 materials, 13 shaders. Pipeline: Not marked. Installs to: Assets/Suriyun
 Contains: 3 prefabs, 33 3D models, 1 scenes, 3 scripts, 9 animations, 20 textures, 12 materials, 13 shaders, 2 docs
 Installs to: Assets/Suriyun
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Naoko
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Naoko
 Package files: Naoko 1.1.unitypackage (42.8 MB, 2021-05-05)
 Prefabs (3): Naoko, Naoko_Nobra, Naoko_Bikini
 3D models (31): Anim@Run_L, AvatarA_v1.0, Anim@Jump, Anim@Rei, Anim@Damage, Emo@Face_SadB, Naoko, Anim@Cry, Anim@Walk_back, Anim@Run, Anim@Bye, Anim@Angpose, Anim@Run_R, Anim@Cutepose, Anim@DieB, Anim@IdleB, Anim@Walk_R, Emo@Face_SmileA, Emo@Face_EyeClose, Anim@Walk, Emo@Face_Surprise, Anim@IdleE, Anim@Idle_A, Naoko_Bikini, Emo@Face_Ang1, Emo@Face_SadA, Anim@DieA, Naoko_Hairband, Anim@Walk_L, Anim@IdleC, Emo@Face_SmileB
@@ -255,7 +255,7 @@ Version: 1.0 | Size: 5.6 MB | Date: 2024-09-23 | Render pipelines: Not marked
 Summary: 2 3D models, 1 scenes, 1 animations, 19 textures, 106 materials. Pipeline: Not marked. Installs to: Assets/FBX_Models
 Contains: 2 3D models, 1 scenes, 1 animations, 19 textures, 106 materials, 2 docs
 Installs to: Assets/FBX_Models
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Professions Models 1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Professions Models 1
 Package files: Professions Models 1.0.rar (5.6 MB, 2024-09-23)
 3D models (2): men, lady character 2
 Scenes (1): CharecterScene
@@ -271,7 +271,7 @@ Version: 1.0 | Size: 35.5 MB | Date: 2021-05-11 | Render pipelines: Not marked
 Summary: 1 prefabs, 1 3D models, 13 textures, 4 materials. Pipeline: Not marked. Installs to: Assets/Raider_character
 Contains: 1 prefabs, 1 3D models, 13 textures, 4 materials
 Installs to: Assets/Raider_character
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/raider
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/raider
 Package files: Raider v1.0.unitypackage (35.5 MB, 2021-05-11)
 Prefabs (1): raider
 3D models (1): raider 1
@@ -287,7 +287,7 @@ Version: - | Size: 144.2 MB | Date: 2022-03-04 | Render pipelines: Not marked
 Summary: 10 prefabs, 1 3D models, 1 scenes, 95 textures, 67 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Rhett Cosmo - EverydayStyle
 Contains: 10 prefabs, 1 3D models, 1 scenes, 95 textures, 67 materials, 1 shaders, 1 docs
 Installs to: Assets/Rhett Cosmo - EverydayStyle
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Rhett Cosmo Stylized
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Rhett Cosmo Stylized
 Package files: Rhett Cosmo Stylized Casual Character.unitypackage (144.2 MB, 2022-03-04)
 Prefabs (4): Set, Hair2_Outfit1, Hat_Outfit1, Hair1_Outfit2
 3D models (1): Rhett_Casual
@@ -304,7 +304,7 @@ Version: 1.7 | Size: 45.8 MB | Date: 2021-05-05 | Render pipelines: Not marked
 Summary: 8 prefabs, 31 3D models, 1 scenes, 3 scripts, 13 animations, 22 textures, 21 materials, 13 shaders. Pipeline: Not marked. Installs to: Assets/Suriyun
 Contains: 8 prefabs, 31 3D models, 1 scenes, 3 scripts, 13 animations, 22 textures, 21 materials, 13 shaders, 3 docs
 Installs to: Assets/Suriyun
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Riko v1.7
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Riko v1.7
 Package files: Riko v1.7.unitypackage (45.8 MB, 2021-05-05)
 Prefabs (6): Particle System 1, Riko_optimized, Riko_Bikini, Riko_Nobra, Riko_Tanktop, Riko
 3D models (29): Anim@Run_L, AvatarA_v1.0, Anim@Jump, Riko_optimized, Anim@Damage, Emo@Face_SadB, Anim@Cry, Anim@Walk_back, Anim@Run, Anim@Bye, Anim@Angpose, Anim@Run_R, Anim@Cutepose, Anim@DieB, Anim@IdleB, Anim@Walk_R, Emo@Face_SmileA, Emo@Face_EyeClose, Anim@Walk, Emo@Face_Surprise, Riko_Bikini, Anim@Idle_A, Emo@Face_Ang1, Emo@Face_SadA, Riko, Anim@DieA, Anim@Walk_L, Anim@IdleC, Emo@Face_SmileB
@@ -322,7 +322,7 @@ Version: 1.0 | Size: 15.8 MB | Date: 2021-05-04 | Render pipelines: Not marked
 Summary: 3 prefabs, 2 3D models, 1 scenes, 2 scripts, 11 animations, 23 textures, 11 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Shirley 3d - Anime Style
 Contains: 3 prefabs, 2 3D models, 1 scenes, 2 scripts, 11 animations, 23 textures, 11 materials, 1 shaders, 1 docs
 Installs to: Assets/Shirley 3d - Anime Style
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Shirley Anime-Style Character For Games And VRChat v1.0
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Shirley Anime-Style Character For Games And VRChat v1.0
 Package files: Shirley Anime-Style Character For Games And VRChat v1.0.unitypackage (15.8 MB, 2021-05-04)
 Prefabs (3): Scythe Prefab, Shirley Black Prefab, Shirley White Prefab
 3D models (2): Scythe FBX, Shirley (Atlas FBX)
@@ -339,7 +339,7 @@ Version: 1.0 | Size: 37.2 MB | Date: 2023-10-11 | Render pipelines: Built-in, UR
 Summary: 16 prefabs, 33 3D models, 6 scenes, 7 scripts, 57 animations, 12 textures, 20 materials, 125 shaders. Pipeline: Built-in / URP. Installs to: Assets/Argyle
 Contains: 16 prefabs, 33 3D models, 6 scenes, 7 scripts, 57 animations, 12 textures, 20 materials, 125 shaders, 10 docs
 Installs to: Assets/Argyle
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/SionKun_Japanese Anime Style 3D Charactor
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/SionKun_Japanese Anime Style 3D Charactor
 Package files: SionKun_Japanese Anime Style 3D Charactor v1.0.unitypackage (37.2 MB, 2023-10-11)
 Prefabs (15): Ag001_Book, Ag001_SionKun_Action_Check_URP, Ag001_School_Chair, Ag001_School_Chair_URP, Ag001_SionKun_URP, Ag001_SionKun_Pose_And_Item_Check, Ag001_Book_URP, Ag001_SionKun_Pose_And_Item_Check_URP, Ag001_SionKun, Ag001_School_Desk, Ag001_SionKun_Pose_Check_URP, Ag001_SionKun_Action_Check, Ag001_School_Desk_URP, Main Camera, Ag001_SionKun_Pose_Check
 3D models (33): Ag001_GiggleSmile_Fbx, Ag001_Pose_13_Fbx, Ag001_Book_URP, Ag001_Pose_04_Fbx, Ag001_Pose_01_Fbx, Ag001_SionKun_Fbx, Ag001_Run_Fbx, Ag001_Pose_07_Fbx, Ag001_Pose_05_Fbx, Ag001_Pose_08_Fbx, Ag001_Skip_Fbx, Ag001_Walk_Fbx, Ag001_Glasses_Fbx, Ag001_School_desk_chair_01_L, Ag001_Book, Ag001_SionKun_URP_Fbx, Ag001_Joy_Fbx, Ag001_Pose_16_Fbx, Ag001_Pose_15_Fbx, Ag001_Sorrow_Fbx, Ag001_Pose_14_Fbx, Ag001_Pose_02_Fbx, Ag001_Pose_12_Fbx, Ag001_Pose_03_Fbx, Ag001_Idle_Fbx, Ag001_Fast Walk_Fbx, Ag001_School_desk_chair_01_L_URP, Ag001_Pose_10_Fbx, Ag001_Anger_Fbx, Ag001_Pose_11_Fbx, Ag001_Pose_09_Fbx, Ag001_Pose_06_Fbx, Ag001_Pose_17_Fbx
@@ -356,7 +356,7 @@ Category: Characters > Stylized & Anime | Folder group: Themed
 Version: - | Size: 152.8 MB | Date: 2022-11-01 | Render pipelines: Not marked
 Summary: 118 prefabs, 73 3D models, 4 scenes, 3 scripts, 60 animations, 194 textures, 210 materials. Pipeline: Not marked
 Contains: 118 prefabs, 73 3D models, 4 scenes, 3 scripts, 60 animations, 194 textures, 210 materials, 4 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Toon Kids
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Toon Kids
 Package files: ToonKids3.0.zip (152.8 MB, 2022-11-01)
 Prefabs (24): TKFeetAL, TKFeetAS, TKFeetB, TKGDressL, TKGDressS, TKGFeetC, TKGLegsSkirt, TKLegsLA, TKLegsLB, TKLegsLC, TKLegsSA, TKLegsSB, TKShirtL, TKShirtS, TKSweeter, TKTshirtLA, TKTshirtLB, TKTshirtS, TKBoyA (1), TKBoyB (1), TKBoyC (1), TKGirlA (1), TKGirlB (1), TKGirlC (1)
 3D models (58): IP_fall1, IP_hit1, IP_jump, IP_run, IP_runbackwards, IP_runjump, IP_runstrafeL, IP_runstrafeR, IP_sprint, IP_strafeL, IP_strafeR, IP_turnL45, IP_turnR45, IP_walk1, IP_walkbackwards, TK_catchthrow, TK_clap, TK_cry, TK_fall1, TK_freefall, TK_grabdown, TK_grabup, TK_hit1, TK_idle1, TK_idleafraid, TK_idleamazed, TK_idleangry, TK_idlehappy, TK_idlesad, TK_jump, TK_land, TK_laugh, TK_poses, TK_run, TK_runbackwards, TK_runjump, TK_runstrafeL, TK_runstrafeR, TK_sitdown, TK_sitdownidle1, TK_sprint, TK_strafeL, TK_strafeR, TK_talk1, TK_turnL45, TK_turnR45, TK_walk1, TK_walkbackwards, TK_wave, clothes, TKavatar, TKBoyA, TKBoyB, TKBoyC, TKGirlA, TKGirlB, TKGirlC, stairs
@@ -373,7 +373,7 @@ Category: Characters > Stylized & Anime | Folder group: Themed
 Version: 2.3 | Size: 172.2 MB | Date: 2020-10-28 | Render pipelines: Not marked
 Summary: 131 prefabs, 77 3D models, 3 scenes, 40 animations, 269 textures, 311 materials. Pipeline: Not marked
 Contains: 131 prefabs, 77 3D models, 3 scenes, 40 animations, 269 textures, 311 materials, 5 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Toon People
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Toon People
 Package files: Toon People v2.3 [Exported].rar (172.2 MB, 2020-10-28)
 Prefabs (36): TPFemaleA (1), TPFemaleB (1), TPFemaleC (1), TPMaleA (1), TPMaleB (1), TPMaleC (1), TPFDressL, TPFDressS, TPFeetA, TPFeetB, TPFFeetC, TPFLeggings, TPFSkirt, TPLegsL, TPLegsS, TPShirtAL, TPShirtAS, TPShirtBL, TPShirtBS, TPSuit, TPSweater, TPTShirtB, TPTshirtL, TPTshirtS, TPFemaleA RD, TPFemaleB RD, TPFemaleC RD, TPMaleA RD, TPMaleB RD, TPMaleC RD, TPVRFemaleA, TPVRFemaleB, TPVRFemaleC, TPVRMaleA, TPVRMaleB, TPVRMaleC
 3D models (60): ._M_idle3, ._M_talk1, F_clap, F_cry, F_fall1, F_freefall, F_idle1, F_idle_afraid, F_idle_angry, F_idle_happy, F_idle_sad, F_jump, F_land, F_laugh, F_run, F_run_jump, F_scream, F_talk1, F_telloff, F_turnL45, F_turnR45, F_walk, F_walk_backwards, F_wave, M_clap, M_cry, M_fall1, M_freefall, M_idle1, M_idle_afraid, M_idle_angry, M_idle_happy, M_idle_sad, M_jump, M_land, M_laugh, M_run, M_run_jump, M_scream, M_talk1, M_telloff, M_turnL45, M_turnR45, M_walk, M_walk_backwards, M_wave, Fposes, Mposes, Clothes, TPFemaleA, TPFemaleavatar, TPFemaleB, TPFemaleC, TPMaleA, TPMaleavatar, TPMaleB, TPMaleC, TPVRFemaleA, TPVRFemaleB, TPVRFemaleC
@@ -390,7 +390,7 @@ Category: Characters > Stylized & Anime | Folder group: Themed
 Version: 1.0 | Size: 323.5 MB | Date: 2020-10-28 | Render pipelines: Not marked
 Summary: 187 prefabs, 168 3D models, 6 scenes, 6 scripts, 23 animations, 254 textures, 259 materials. Pipeline: Not marked
 Contains: 187 prefabs, 168 3D models, 6 scenes, 6 scripts, 23 animations, 254 textures, 259 materials, 7 docs
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Toon Teens
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Toon Teens
 Package files: Toon Teens v1.0 [Exported].rar (323.5 MB, 2020-10-28)
 Prefabs (79): TTBoyA (1), TTBoyA nude (1), TTBoyB (1), TTBoyB nude (1), TTBoyC (1), TTBoyC nude (1), TTBoyD (1), TTBoyD nude (1), TTGirlA (1), TTGirlA nude (1), TTGirlB (1), TTGirlB nude (1), TTGirlC (1), TTGirlC nude (1), TTGirlD (1), TTGirlD nude (1), phone, TTBFeetA, TTBFeetB, TTBFeetC, TTBFeetD, TTBHatA, TTBHatB, TTBHoodA, TTBHoodB, TTBJacket, TTBLegsLA, TTBLegsLB, TTBLegsLC, TTBLegsLD, TTBLegsSA, TTBLegsSB, TTBLegsSC, TTBSweater, TTBTshirtLA, TTBTshirtLB, TTBTshirtLC, TTBTshirtLD, TTBTshirtSA, TTBTshirtSB, TTBTshirtSC, TTGDressA, TTGDressB, TTGDressC, TTGFeetA, TTGFeetB, TTGFeetC, TTGFeetD, TTGHatA, TTGHatB, TTGHoodA, TTGHoodB, TTGJacket, TTGLegsA, TTGLegsB, TTGLegsC, TTGLegsD, TTGLegsHA, TTGLegsHB, TTGLegsHS, ... (+19 more)
 3D models (60): IPTTBbrake, IPTTBfall1, IPTTBfreefall, IPTTBhit1, IPTTBJump, IPTTBland, IPTTBrun, IPTTBrunbackwards, IPTTBrunINOUT, IPTTBrunjump, IPTTBrunturn180, IPTTBsprint, IPTTBturn180, IPTTBturnL45, IPTTBturnR45, IPTTBwalk1, IPTTBwalkbackwards, IPTTGbrake, IPTTGfall1, IPTTGfreefall, IPTTGHit1, IPTTGjump, IPTTGland, IPTTGrun, IPTTGrunbackwards, IPTTGRunINOUT, IPTTGrunjump, IPTTGrunturn180, IPTTGsprint, IPTTGturn180, IPTTGturnL45, IPTTGturnR45, IPTTGwalk1, IPTTGwalkbackwards, TTB_poses, TTB_poses_sitdown, TTG_poses, TTG_poses_sitdown, TTBbrake, TTBclap, TTBcrouch, TTBCry, TTBDizzy, TTBFall1, TTBFreefall, TTBGrab1, TTBHit1, TTBIdle1, TTBIdleamazed, TTBIdleangry, TTBIdleembarrassed, TTBIdlehappy, TTBIdlesad, TTBJump, TTBLand, TTBLaugh, TTBLookback, TTBPhoneamazed, TTBPhoneangry, TTBPhoneidle
@@ -408,7 +408,7 @@ Version: - | Size: 432.9 MB | Date: 2022-03-04 | Render pipelines: Not marked
 Summary: 132 prefabs, 26 3D models, 1 scenes, 268 textures, 185 materials, 1 shaders. Pipeline: Not marked. Installs to: Assets/Stylized Office - Women
 Contains: 132 prefabs, 26 3D models, 1 scenes, 268 textures, 185 materials, 1 shaders, 1 docs
 Installs to: Assets/Stylized Office - Women
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Ultimate stylized Woman
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Ultimate stylized Woman
 Package files: Ultimate Stylized Business Women.unitypackage (432.9 MB, 2022-03-04)
 Prefabs (42): CoffeeCup, Abigail_Hairstyle2_Outfit4, Abigail_Hairstyle4_Outfit5, Dahlia_Hairstyle2_Outfit2, Dahlia_Hairstyle5_Outfit6, Abigail_Hairstyle6_Outfit3, Scarlett_Hairstyle1_Outfit6, Dahlia_Hairstyle3_Outfit6, DP_Dahlia_Hairstyle6_Outfit4, Scarlett_Hairstyle3_Outfit6, Dahlia_Hairstyle4_Outfit5, DP_Abigail_Hairstyle6_Outfit6, DP_Dahlia_Hairstyle1_Outfit2, Scarlett_Hairstyle6_Outfit6, Scarlett_Hairstyle4_Outfit4, Floor1, DP_Abigail_Hairstyle5_Outfit5, MainBackDrop, Abigail_Hairstyle3_Outfit6, DP_Dahlia_Hairstyle3_Outfit3, Abigail_Hairstyle5_Outfit6, Pen, Tablet, Abigail_Hairstyle1_Outfit4, DP_Dahlia_Hairstyle2_Outfit5, Scarlett_Hairstyle2_Outfit4, Dahlia_Hairstyle1_Outfit4, DP_Abigail_Hairstyle4_Outfit4, Scarlett_Hairstyle5_Outfit5, Phone_Locked, Dahlia_Hairstyle6_Outfit3, PropTable, IDCard, DP_Abigail_Hairstyle2_Outfit2, Clipboard, DP_Dahlia_Hairstyle5_Outfit6, DP_Dahlia_Hairstyle4_Outfit1, Pencil, DP_Abigail_Hairstyle1_Outfit1, DP_Abigail_Hairstyle3_Outfit3, BriefcaseBag, Phone_Unlocked
 3D models (11): BriefcaseBag, Dahlia_Hairstyle4, Tablet, Scarlett_Hairstyle3, CoffeeCup, IDCard, Abigail_Hairstyle4, Pencil, Phone, Clipboard, Pen
@@ -425,7 +425,7 @@ Version: 1.1 | Size: 32.8 MB | Date: 2021-05-04 | Render pipelines: Not marked
 Summary: 11 prefabs, 31 3D models, 2 scenes, 48 scripts, 8 animations, 30 textures, 14 materials, 79 shaders. Pipeline: Not marked. Installs to: Assets/Yuka
 Contains: 11 prefabs, 31 3D models, 2 scenes, 48 scripts, 8 animations, 30 textures, 14 materials, 79 shaders, 2 docs
 Installs to: Assets/Yuka
-On the drive: /Volumes/Hard Drive/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Yuka v1.1
+Location: Office Assets Hard Disk/Unity Packages/Assets After Backup/Characters/Stylized & Anime/Yuka v1.1
 Package files: Yuka v1.1.unitypackage (32.8 MB, 2021-05-04)
 Prefabs (10): Yuka_mecanim, JumpPos, Main Camera, CamPos, FrontPos, katana, Yuka_student_2, Yuka, Yuka_bikini, LookAtPos
 3D models (28): Yuka@Idle_C, Yuka@Idle_Atk, Yuka@Run_R, Yuka@Damaged, katana, Yuka_student_1, Yuka@Cry, Yuka@Atk2, Yuka_bikini, Yuka@Walk_R, Yuka@Cry_loop, Yuka@die, Yuka@Fear, Yuka, Yuka@Idle_B, Yuka@Cry_nUp, Yuka@SS_L, Yuka@Jump, Yuka@SS_C, Yuka@bye, Yuka@Idle_A, Yuka@Run_L, Yuka@Walk1, Yuka@Run, Yuka@Walk_back, Yuka@Cute1, Yuka@Walk_L, Yuka@SS_R
