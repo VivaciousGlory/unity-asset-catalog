@@ -54,6 +54,16 @@ main{padding:16px 0 60px}
 .sub{color:var(--muted);font-size:12px}
 .sum{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .drv{font-size:11.5px;color:var(--muted)}
+.pickbtn{position:absolute;top:6px;right:6px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:18px;line-height:34px;padding:0;cursor:pointer;z-index:1}
+.pickbtn.on{background:#f5b301;color:#1d1d1b}
+.pickpanel{margin:8px 0 2px}.pickpanel.on{background:#f5b301;border-color:#f5b301;color:#1d1d1b}
+#picksbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}#picksbtn b{font-weight:700}
+.rmbtn{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--surface-2);color:var(--text);border-radius:8px;padding:4px 9px;cursor:pointer;align-self:flex-start;margin-top:8px}
+.picksec{margin:0 0 30px}.pickhead{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 6px}
+.pickhead h2{font-size:18px;margin:0;flex:1;min-width:160px}.pickhead h2 span,.grouphead h3 span{color:var(--muted);font-weight:500;font-size:.85em;margin-left:4px}
+.picknote{margin:0 0 12px}.pickgroup{margin:0 0 20px}
+.grouphead{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:4px 0 6px;margin:0 0 10px}
+.grouphead h3{margin:0;flex:1;font-size:14px;text-transform:none;letter-spacing:0;color:var(--text)}
 .store{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .storebtn{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none;font-weight:600}
 .why{font-size:11.5px;color:var(--text);background:var(--hit);border-radius:5px;padding:2px 6px;align-self:flex-start;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -95,7 +105,8 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
   .wrap{padding:0 12px}
   .top{gap:8px;padding:10px 0 8px}
   h1{flex:1;min-width:0;font-size:16px;overflow:hidden;text-overflow:ellipsis}
-  #drivebtn{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #drivebtn{max-width:26vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #picksbtn{flex:none}#picksbtn .pl{display:none}
   #theme{flex:none}
   .search{order:3;flex:1 1 100%}
   .search input{font-size:16px;padding:9px 12px 9px 36px} /* 16px stops iPhone zooming in on tap */
@@ -128,6 +139,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     </div>
     <div class="meta" id="meta"></div>
     <button class="btn" id="drivebtn" title="Where the hard drive's Unity Packages folder is on this computer">Drive location</button>
+    <button class="btn" id="picksbtn" title="Your picks">⭐<span class="pl"> Picks</span> <b id="pickcount"></b></button>
     <button class="btn" id="theme" title="Toggle theme">◐</button>
   </div>
   <div class="bar">
@@ -142,6 +154,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
   <div class="pickbar" id="pickbar" hidden></div>
   <p class="count" id="count"></p>
   <div class="grid" id="grid"></div>
+  <div id="picksview" hidden></div>
 </main>
 <div class="shade" id="shade"></div>
 <aside class="panel" id="panel" aria-hidden="true"></aside>
@@ -291,22 +304,34 @@ if (MULTI) {
   $("#drive").hidden = false;
 }
 
-// AI picks: a link like ?pick=12,40,77&why=Forest+level shows only those assets, in that order.
+// Picks. Two lists, both shown in the Picks view, grouped by folder path:
+//  - picks from the link (?pick=12,40&why=...), e.g. what an AI chose; removing one updates the link
+//  - my picks: chosen with the star on any asset, saved in this browser
 const URLP = new URLSearchParams(location.search);
-const PICK = (URLP.get("pick") || "").split(/[^0-9]+/).filter(Boolean).map(Number).filter((n, i, a) => BYID.has(n) && a.indexOf(n) === i);
+const parseIds = s => (s || "").split(/[^0-9]+/).filter(Boolean).map(Number).filter((n, i, a) => BYID.has(n) && a.indexOf(n) === i);
+let linkPicks = parseIds(URLP.get("pick"));
 const PICK_WHY = (URLP.get("why") || "").slice(0, 300);
-const state = { q: PICK.length ? "" : (store.get("q")||""), cat: "", drive: "", group: "", pipe: "", sort: "rel", pick: PICK.length ? PICK : null };
-$("#q").value = state.q;
-const PICK_QS = location.search; // kept so "Back to AI picks" can return after a reset
-function clearPick() {
-  state.pick = null;
-  history.replaceState(null, "", location.pathname + location.hash);
-  LIMIT = 120; render();
+let myPicks = parseIds(store.get("myPicks"));
+const isMine = id => myPicks.includes(id);
+function saveMine() { store.set("myPicks", myPicks.join(",")); }
+function saveLink() {
+  const u = new URLSearchParams(location.search);
+  u.delete("pick"); if (!linkPicks.length) u.delete("why");
+  const rest = u.toString();
+  const qs = (linkPicks.length ? "pick=" + linkPicks.join(",") : "") + (rest ? (linkPicks.length ? "&" : "") + rest : "");
+  history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
 }
-function restorePick() {
-  state.pick = PICK.slice(); state.q = ""; $("#q").value = ""; state.cat = "";
-  history.replaceState(null, "", location.pathname + PICK_QS);
-  LIMIT = 120; render(); scrollTo(0, 0);
+function toggleMine(id) { myPicks = isMine(id) ? myPicks.filter(x => x !== id) : [...myPicks, id]; saveMine(); }
+const state = { q: linkPicks.length ? "" : (store.get("q")||""), cat: "", drive: "", group: "", pipe: "", sort: "rel", view: linkPicks.length ? "picks" : "all" };
+$("#q").value = state.q;
+function showView(v) { state.view = v; LIMIT = 120; render(); scrollTo(0, 0); }
+// Heading for an asset in the Picks view: where it sits on the drive (theme folder › sub-folder).
+function pathGroup(e) {
+  const where = e.group === "Themed" ? e.cat + (e.sub ? " › " + e.sub : "") : (e.group || "Other");
+  return (MULTI ? e.drive + " › " : "") + where;
+}
+function packagePaths(e) {
+  return (e.files && e.files.length ? e.files.map(f => drivePath(e.drive, f.p)) : [drivePath(e.drive, e.folder)]).join("\n");
 }
 
 function score(e, terms) {
@@ -331,9 +356,7 @@ function score(e, terms) {
 function filtered() {
   const terms = words(state.q);
   const out = [];
-  const pickSet = state.pick ? new Set(state.pick) : null;
   for (const e of D) {
-    if (pickSet && !pickSet.has(e.id)) continue;
     if (state.cat && e.cat !== state.cat) continue;
     if (state.drive && e.drive !== state.drive) continue;
     if (state.group && e.group !== state.group) continue;
@@ -342,7 +365,6 @@ function filtered() {
     out.push({ e, ...r });
   }
   const k = state.sort;
-  if (pickSet && k === "rel" && !terms.length) return out.sort((a,b) => state.pick.indexOf(a.e.id) - state.pick.indexOf(b.e.id));
   out.sort((a,b) => k==="name" ? a.e.name.localeCompare(b.e.name)
     : k==="size" ? b.e.size-a.e.size : k==="new" ? (b.e.date||"").localeCompare(a.e.date||"")
     : k==="prefabs" ? ((b.e.counts||{}).prefabs||0)-((a.e.counts||{}).prefabs||0)
@@ -356,8 +378,12 @@ function hl(text, terms) {
   return h;
 }
 
-function card(e, why, terms) {
-  const th = e.thumb ? `<div class="thumb" ${thumbAttrs(e)}>` : `<div class="thumb none">No screenshot`;
+function pickBtn(e) {
+  const on = isMine(e.id);
+  return `<button class="pickbtn${on ? " on" : ""}" data-pick="${e.id}" title="${on ? "Remove from my picks" : "Add to my picks"}" aria-label="${on ? "Remove from my picks" : "Add to my picks"}">${on ? "★" : "☆"}</button>`;
+}
+function card(e, why, terms, opts) {
+  const th = (e.thumb ? `<div class="thumb" ${thumbAttrs(e)}>` : `<div class="thumb none">No screenshot`) + pickBtn(e);
   const pipes = (e.pipes||[]).map(p => `<span class="pipe ${esc(p)}">${esc(p)}</span>`).join("");
   return `<div class="card" data-id="${e.id}">${th}<span class="badge">${esc(e.cat)}</span></div>
     <div class="body"><div class="name">${hl(e.name, terms||[])}</div>
@@ -365,26 +391,61 @@ function card(e, why, terms) {
     ${MULTI ? `<div class="drv">💽 ${esc(e.drive)}</div>` : ""}
     ${e.broken ? `<div class="broken">⚠ Broken backup: re-download</div>` : ""}
     ${why ? `<div class="why">contains: ${esc(why)}</div>` : ""}
-    <div class="sum">${esc(e.summary||"")}</div><div class="pipes">${pipes}</div></div></div>`;
+    <div class="sum">${esc(e.summary||"")}</div><div class="pipes">${pipes}</div>
+    ${opts && opts.remove ? `<button class="rmbtn" data-unpick="${opts.remove}:${e.id}">✕ Remove</button>` : ""}</div></div>`;
+}
+
+// The Picks view: link picks and my picks, each grouped under folder-path headings.
+function pickSection(kind, ids, title, note, actions) {
+  const items = ids.map(id => BYID.get(id)).filter(Boolean);
+  const groups = new Map();
+  for (const e of items) { const g = pathGroup(e); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(e); }
+  const names = [...groups.keys()].sort((a, b) => a.localeCompare(b));
+  return `<section class="picksec" data-kind="${kind}"><div class="pickhead"><h2>${title} <span>${items.length}</span></h2>${actions}</div>` +
+    (note ? `<p class="sub picknote">${note}</p>` : "") +
+    (items.length ? names.map(g => {
+      const list = groups.get(g).sort((a, b) => a.name.localeCompare(b.name));
+      return `<div class="pickgroup"><div class="grouphead"><h3>📁 ${esc(g)} <span>${list.length}</span></h3>` +
+        `<button class="btn" data-copypaths="${kind}|${esc(g)}" title="Copy the package file paths of everything in this folder">Copy paths</button></div>` +
+        `<div class="grid">${list.map(e => card(e, "", [], { remove: kind })).join("")}</div></div>`;
+    }).join("") : `<div class="empty">No picks yet. Tap ☆ on any asset to add it here.</div>`) + `</section>`;
+}
+function renderPicks() {
+  let html = "";
+  if (linkPicks.length) html += pickSection("link", linkPicks, "🤖 Picks from the link", PICK_WHY ? esc(PICK_WHY) : "",
+    `<button class="btn" data-pickact="addall">☆ Add all to my picks</button><button class="btn" data-pickact="copylink-link">Copy link</button><button class="btn" data-pickact="clear-link">Clear</button>`);
+  html += pickSection("mine", myPicks, "⭐ My picks", "Saved in this browser.",
+    myPicks.length ? `<button class="btn" data-pickact="copylink-mine">Copy link</button><button class="btn" data-pickact="clear-mine">Clear all</button>` : "");
+  $("#picksview").innerHTML = html;
+  watchThumbs($("#picksview"));
+}
+function updatePickUi() {
+  const n = new Set([...linkPicks, ...myPicks]).size;
+  $("#pickcount").textContent = n ? n : "";
+  document.querySelectorAll("[data-pick]").forEach(b => {
+    const on = isMine(+b.dataset.pick);
+    b.classList.toggle("on", on);
+    b.textContent = b.classList.contains("pickpanel") ? (on ? "★ In my picks" : "☆ Add to my picks") : (on ? "★" : "☆");
+    b.title = on ? "Remove from my picks" : "Add to my picks";
+  });
 }
 
 let LIMIT = 120;
 function render() {
   store.set("q", state.q);
   const terms = words(state.q), res = filtered();
-  $("#count").textContent = `${res.length} of ${state.pick ? state.pick.length + " picked" : D.length} assets` + (state.q ? ` match “${state.q}”` : "");
-  $("#pickbar").hidden = !PICK.length;
-  $("#pickbar").classList.toggle("off", !state.pick);
-  if (state.pick) {
-    $("#pickbar").innerHTML = `<div><b>🤖 Picked by AI · ${state.pick.length} asset${state.pick.length === 1 ? "" : "s"}</b>` +
-      (PICK_WHY ? `<div class="sub">${esc(PICK_WHY)}</div>` : "") + `</div>` +
-      `<button class="btn" id="pickcopy">Copy link</button><button class="btn primary" id="pickall">↺ Reset · all assets</button>`;
-    $("#pickall").onclick = clearPick;
-    $("#pickcopy").onclick = ev => { copyText(location.href.split("#")[0]); ev.target.textContent = "Copied"; setTimeout(() => ev.target.textContent = "Copy link", 1200); };
-  } else if (PICK.length) {
-    $("#pickbar").innerHTML = `<div class="sub">Showing all assets</div><button class="btn primary" id="pickback">↩ Back to AI picks (${PICK.length})</button>`;
-    $("#pickback").onclick = restorePick;
-  }
+  const picksView = state.view === "picks";
+  $("#grid").hidden = picksView; $("#picksview").hidden = !picksView;
+  $("#picksbtn").classList.toggle("on", picksView);
+  $("#count").textContent = picksView ? "" : `${res.length} of ${D.length} assets` + (state.q ? ` match “${state.q}”` : "");
+  const total = new Set([...linkPicks, ...myPicks]).size;
+  $("#pickbar").hidden = !picksView && !total;
+  $("#pickbar").classList.toggle("off", !picksView);
+  $("#pickbar").innerHTML = picksView
+    ? `<div><b>📌 Picks</b><div class="sub">Grouped by folder on the drive. ✕ removes one; ☆/★ adds or removes it from your picks.</div></div><button class="btn primary" data-pickact="view-all">← All assets</button>`
+    : `<div class="sub">⭐ ${total} picked</div><button class="btn primary" data-pickact="view-picks">View picks</button>`;
+  updatePickUi();
+  if (picksView) { renderPicks(); }
   $("#grid").innerHTML = res.length ? res.slice(0, LIMIT).map(r => card(r.e, r.why, terms)).join("")
     + (res.length > LIMIT ? `<div class="empty" style="grid-column:1/-1"><button class="btn" id="more">Show ${Math.min(240, res.length-LIMIT)} more</button></div>` : "")
     : `<div class="empty" style="grid-column:1/-1">Nothing found. Try a broader word, or clear the filters.</div>`;
@@ -467,6 +528,7 @@ function open(id) {
       : `<img class="hero" data-thumb="${esc(thumbName(e))}" alt="" style="min-height:200px">`}
     <div class="pbody">
       <h2>${esc(e.name)}</h2>
+      <button class="btn pickpanel${isMine(e.id) ? " on" : ""}" data-pick="${e.id}">${isMine(e.id) ? "★ In my picks" : "☆ Add to my picks"}</button>
       <div class="sub">${esc(e.cat)}${e.sub ? " › " + esc(e.sub) : ""}${e.guessed ? " (guessed from name)" : ""} · ${esc(e.group)}</div>
       <p>${esc(e.summary||"")}</p>
       <div class="stats">${order.filter(([k]) => c[k]).map(([k,l]) => `<div class="stat"><b>${c[k]}</b>${l}</div>`).join("") || ""}</div>
@@ -494,6 +556,36 @@ function close() { $("#panel").classList.remove("open"); $("#shade").classList.r
 
 document.addEventListener("click", ev => {
   const t = ev.target;
+  const pb = t.closest("[data-pick]");
+  if (pb) { toggleMine(+pb.dataset.pick); if (state.view === "picks") render(); else updatePickUi(); return; }
+  const rb = t.closest("[data-unpick]");
+  if (rb) {
+    const [kind, id] = rb.dataset.unpick.split(":");
+    if (kind === "link") { linkPicks = linkPicks.filter(x => x !== +id); saveLink(); } else { myPicks = myPicks.filter(x => x !== +id); saveMine(); }
+    render(); return;
+  }
+  const cp = t.closest("[data-copypaths]");
+  if (cp) {
+    const [kind, g] = cp.dataset.copypaths.split(/\|(.*)/s);
+    const ids = kind === "link" ? linkPicks : myPicks;
+    copyText(ids.map(id => BYID.get(id)).filter(e => e && pathGroup(e) === g).map(packagePaths).join("\n"));
+    cp.textContent = "Copied"; setTimeout(() => cp.textContent = "Copy paths", 1200); return;
+  }
+  const act = t.closest("[data-pickact]");
+  if (act) {
+    const a = act.dataset.pickact, base = location.href.split(/[?#]/)[0];
+    if (a === "view-all") showView("all");
+    else if (a === "view-picks") showView("picks");
+    else if (a === "addall") { myPicks = [...myPicks, ...linkPicks.filter(id => !isMine(id))]; saveMine(); render(); }
+    else if (a === "clear-link") { linkPicks = []; saveLink(); render(); }
+    else if (a === "clear-mine") { if (confirm("Remove all " + myPicks.length + " of your picks?")) { myPicks = []; saveMine(); render(); } }
+    else if (a.startsWith("copylink")) {
+      const ids = a.endsWith("mine") ? myPicks : linkPicks;
+      copyText(base + "?pick=" + ids.join(",") + (a.endsWith("link") && PICK_WHY ? "&why=" + encodeURIComponent(PICK_WHY) : ""));
+      act.textContent = "Copied"; setTimeout(() => act.textContent = "Copy link", 1200);
+    }
+    return;
+  }
   const cardEl = t.closest(".card"); if (cardEl) { open(+cardEl.dataset.id); return; }
   if (t.closest("#cats .chip")) { state.cat = t.closest(".chip").dataset.cat; LIMIT = 120; render(); return; }
   if (t.id === "x" || t.id === "shade") { close(); return; }
@@ -508,6 +600,7 @@ document.addEventListener("keydown", e => {
   if (e.key === "/" && document.activeElement !== $("#q")) { e.preventDefault(); $("#q").focus(); $("#q").select(); }
   if (e.key === "Escape") { if ($("#zoom").classList.contains("open")) $("#zoom").classList.remove("open"); else close(); }
 });
+$("#picksbtn").onclick = () => showView(state.view === "picks" ? "all" : "picks");
 $("#theme").onclick = () => { const cur = document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   const nx = cur === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = nx; store.set("theme", nx); };
 if (store.get("theme")) document.documentElement.dataset.theme = store.get("theme");
