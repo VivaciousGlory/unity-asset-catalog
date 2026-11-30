@@ -19,6 +19,7 @@
 :root[data-theme="dark"]{--bg:#141413;--surface:#1d1d1b;--surface-2:#262624;--text:#ececea;--muted:#9a9a94;--line:#31312e;
   --accent:#8ea2ff;--accent-soft:#252c47;--hit:#5a4b12;--shadow:0 1px 2px rgba(0,0,0,.4);--urp:#69db7c;--hdrp:#e599f7;--birp:#ced4da;}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .wrap{max-width:1500px;margin:0 auto;padding:0 20px}
@@ -325,10 +326,19 @@ function toggleMine(id) { myPicks = isMine(id) ? myPicks.filter(x => x !== id) :
 const state = { q: linkPicks.length ? "" : (store.get("q")||""), cat: "", drive: "", group: "", pipe: "", sort: "rel", view: linkPicks.length ? "picks" : "all" };
 $("#q").value = state.q;
 function showView(v) { state.view = v; LIMIT = 120; render(); scrollTo(0, 0); }
-// Heading for an asset in the Picks view: where it sits on the drive (theme folder › sub-folder).
+// Where an asset is, starting from the hard drive's name: "Office Assets Hard Disk › Unity Packages › ...".
+function driveRootName(drive) {
+  const root = (META.drives && META.drives[drive] && META.drives[drive].root) || META.root || "Unity Packages";
+  return root.replace(/[\\/]+$/, "").split(/[\\/]/).pop();
+}
+function driveLocation(e, rel) {
+  return [e.drive, driveRootName(e.drive), ...String(rel || "").split(/[\\/]/).filter(Boolean)].join(" › ");
+}
+// Heading for an asset in the Picks view: its folder on the drive (theme folder › sub-folder).
 function pathGroup(e) {
-  const where = e.group === "Themed" ? e.cat + (e.sub ? " › " + e.sub : "") : (e.group || "Other");
-  return (MULTI ? e.drive + " › " : "") + where;
+  const parts = String(e.folder || "").split(/[\\/]/).filter(Boolean);
+  const keep = e.group === "Themed" ? parts.slice(0, e.sub ? 3 : 2) : parts.slice(0, 1);
+  return [e.drive, ...(keep.length ? keep : [e.group || "Other"])].join(" › ");
 }
 function packagePaths(e) {
   return (e.files && e.files.length ? e.files.map(f => drivePath(e.drive, f.p)) : [drivePath(e.drive, e.folder)]).join("\n");
@@ -419,6 +429,15 @@ function renderPicks() {
   $("#picksview").innerHTML = html;
   watchThumbs($("#picksview"));
 }
+function updatePickBar() {
+  const picksView = state.view === "picks";
+  const total = new Set([...linkPicks, ...myPicks]).size;
+  $("#pickbar").hidden = !picksView && !total;
+  $("#pickbar").classList.toggle("off", !picksView);
+  $("#pickbar").innerHTML = picksView
+    ? `<div><b>📌 Picks</b><div class="sub">Grouped by folder on the drive. ✕ removes one; ☆/★ adds or removes it from your picks.</div></div><button class="btn primary" data-pickact="view-all">← All assets</button>`
+    : `<div class="sub">⭐ ${total} picked</div><button class="btn primary" data-pickact="view-picks">View picks</button>`;
+}
 function updatePickUi() {
   const n = new Set([...linkPicks, ...myPicks]).size;
   $("#pickcount").textContent = n ? n : "";
@@ -438,12 +457,7 @@ function render() {
   $("#grid").hidden = picksView; $("#picksview").hidden = !picksView;
   $("#picksbtn").classList.toggle("on", picksView);
   $("#count").textContent = picksView ? "" : `${res.length} of ${D.length} assets` + (state.q ? ` match “${state.q}”` : "");
-  const total = new Set([...linkPicks, ...myPicks]).size;
-  $("#pickbar").hidden = !picksView && !total;
-  $("#pickbar").classList.toggle("off", !picksView);
-  $("#pickbar").innerHTML = picksView
-    ? `<div><b>📌 Picks</b><div class="sub">Grouped by folder on the drive. ✕ removes one; ☆/★ adds or removes it from your picks.</div></div><button class="btn primary" data-pickact="view-all">← All assets</button>`
-    : `<div class="sub">⭐ ${total} picked</div><button class="btn primary" data-pickact="view-picks">View picks</button>`;
+  updatePickBar();
   updatePickUi();
   if (picksView) { renderPicks(); }
   $("#grid").innerHTML = res.length ? res.slice(0, LIMIT).map(r => card(r.e, r.why, terms)).join("")
@@ -538,6 +552,7 @@ function open(id) {
         <div>Pipeline</div><div>${(e.pipes||[]).map(p => `<span class="pipe ${esc(p)}">${esc(p)}</span>`).join(" ") || "—"}</div>
         <div>Installs to</div><div class="path">${(e.top||[]).map(t => "Assets/" + esc(t)).join("<br>") || "—"}</div>
         <div>Hard drive</div><div><b>💽 ${esc(e.drive)}</b></div>
+        <div>Location</div><div class="path">${esc(driveLocation(e, e.folder))}</div>
         <div>Asset Store</div><div class="store">${/^https:\/\/assetstore\.unity\.com\/packages\//.test(e.store||"") ? `<a class="btn storebtn" href="${esc(e.store)}" target="_blank" rel="noopener">Open on Asset Store ↗</a> ` : ""}<a href="https://assetstore.unity.com/search?q=${encodeURIComponent(e.name.replace(/\bv?\d+(\.\d+)+.*/,""))}" target="_blank" rel="noopener">Search for it ↗</a></div>
       </div>
       <h3>Package files</h3>
@@ -556,7 +571,7 @@ function close() { $("#panel").classList.remove("open"); $("#shade").classList.r
 document.addEventListener("click", ev => {
   const t = ev.target;
   const pb = t.closest("[data-pick]");
-  if (pb) { toggleMine(+pb.dataset.pick); if (state.view === "picks") render(); else updatePickUi(); return; }
+  if (pb) { toggleMine(+pb.dataset.pick); if (state.view === "picks") render(); else { updatePickUi(); updatePickBar(); } return; }
   const rb = t.closest("[data-unpick]");
   if (rb) {
     const [kind, id] = rb.dataset.unpick.split(":");
