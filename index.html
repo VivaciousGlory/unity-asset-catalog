@@ -384,7 +384,7 @@ function pickBtn(e) {
 }
 function card(e, why, terms, opts) {
   const th = (e.thumb ? `<div class="thumb" ${thumbAttrs(e)}>` : `<div class="thumb none">No screenshot`) + pickBtn(e);
-  const pipes = (e.pipes||[]).map(p => `<span class="pipe ${esc(p)}">${esc(p)}</span>`).join("");
+  const pipes = (e.pipes||[]).filter(p => p !== "Not marked").map(p => `<span class="pipe ${esc(p)}">${esc(p)}</span>`).join(""); // cards: only real pipelines
   return `<div class="card" data-id="${e.id}">${th}<span class="badge">${esc(e.cat)}</span></div>
     <div class="body"><div class="name">${hl(e.name, terms||[])}</div>
     <div class="sub">${e.ver ? "v" + esc(e.ver) + " · " : ""}${esc(e.sizeH)}${e.group!=="Themed" ? " · " + esc(e.group) : ""}</div>
